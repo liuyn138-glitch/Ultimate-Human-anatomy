@@ -1,0 +1,64 @@
+{
+  "schema": "healthhub.rcr.v1",
+  "synthetic": true,
+  "steps": 240,
+  "period_s": 1,
+  "pv_mmHg": 5,
+  "mean_dp_mmHg": 90,
+  "amplitude_mmHg": 15,
+  "scheme": "backward_euler/discrete_periodic",
+  "cases": {
+    "symmetric": {
+      "L": {
+        "bed": {
+          "rp": 2.0,
+          "rd": 8.0,
+          "c": 0.12
+        },
+        "mean_in": 8.999999999999966,
+        "mean_out": 9.000000000000009,
+        "analytical_mean": 9.0,
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "max_abs_balance_ml_s": 4.2099657093785936e-13
+      },
+      "R": {
+        "bed": {
+          "rp": 2.0,
+          "rd": 8.0,
+          "c": 0.12
+        },
+        "mean_in": 8.999999999999966,
+        "mean_out": 9.000000000000009,
+        "analytical_mean": 9.0,
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "max_abs_balance_ml_s": 4.2099657093785936e-13
+      }
+    },
+    "left_rp_x2": {
+      "L": {
+        "bed": {
+          "rp": 4,
+          "rd": 8.0,
+          "c": 0.12
+        },
+        "mean_in": 7.499999999999889,
+        "mean_out": 7.500000000000055,
+        "analytical_mean": 7.5,
+        "periodic_error_mmHg": 7.105427357601002e-15,
+        "max_abs_balance_ml_s": 5.679900993982301e-13
+      },
+      "R": {
+        "bed": {
+          "rp": 2.0,
+          "rd": 8.0,
+          "c": 0.12
+        },
+        "mean_in": 8.999999999999966,
+        "mean_out": 9.000000000000009,
+        "analytical_mean": 9.0,
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "max_abs_balance_ml_s": 4.2099657093785936e-13
+      }
+    }
+  }
+}

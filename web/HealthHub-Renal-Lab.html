@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HealthHub · 双肾分流实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 4vw 30px;max-width:1250px;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;background:#f4f7f6;color:#183542;--sea:#006b64;--line:#d7e2df;--gray:#516973;font-variant-numeric:tabular-nums}header,.brand,.row,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.spread{justify-content:space-between}header{padding-bottom:15px;border-bottom:1px solid var(--line)}.brand{font-size:23px;font-weight:740;letter-spacing:-.8px;gap:7px}.brand small{font-size:11px;padding:2px 8px;border-radius:20px;background:#e0eeec;color:var(--sea);font-weight:650;letter-spacing:1px;margin-left:5px}nav{gap:2px}button,.btn,select{font:inherit;font-size:14px;cursor:pointer;padding:8px 15px;line-height:1.55;border-radius:8px;border:1px solid var(--line);background:white;color:#23434b;font-weight:600;display:inline-block;text-decoration:none}button:hover,.btn:hover{border-color:#00978c}.on,.filled,button[aria-pressed=true]{background:var(--sea);color:white;border-color:var(--sea)}button:disabled{opacity:.45;cursor:default}nav button{border:0;background:none}a{color:var(--sea);text-underline-offset:3px}.ey{font-size:11px;letter-spacing:2px;font-weight:750;color:var(--sea);margin-top:24px}h1{font-size:clamp(23px,3vw,34px);margin:3px 0;line-height:1.45;letter-spacing:-.5px}h2{font-size:17px;margin:0 0 8px}p{margin:4px 0 13px;color:var(--gray)}.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(318px,1fr);gap:16px;margin:20px 0 16px}.panel{border:1px solid var(--line);border-radius:15px;background:#fff;padding:21px;min-width:0}.muted,small,footer{font-size:13px;color:var(--gray)}.note{font-size:14px;padding:13px 16px;border-left:3px solid #078e83;background:#eaf5f2;color:#204948;margin-top:12px;border-radius:0 7px 7px 0}#network{width:100%;height:auto;display:block;max-height:348px;margin-top:5px}#network text{font:500 15px system-ui,sans-serif;fill:#395962;text-anchor:middle}#network .big{font:700 26px system-ui;fill:#143e48}.slider{display:block;margin:18px 0 6px}.slider output{color:var(--sea);font-size:18px;font-weight:650}input[type=range]{width:100%;accent-color:var(--sea);margin:9px 0}.mode{display:flex;gap:6px}.mode button{flex:1}.readings{display:flex;justify-content:space-around;background:#f5f8f8;text-align:center;border-radius:9px;padding:10px 0;margin-top:10px}.readings b{display:block;font-size:20px;line-height:1.25}footer{padding-top:18px}summary{cursor:pointer;color:var(--sea);font-weight:700}.equ{font:18px/1.6 Georgia,serif;letter-spacing:.3px;color:#103547;display:block;margin:10px 0}details p{margin-bottom:0}.code{font-family:ui-monospace,monospace;font-size:13px}.list{margin:12px 0}table{border-collapse:collapse;width:100%;text-align:left;font-size:13.5px}td,th{border-bottom:1px solid #e6edeb;padding:6px 4px}th{color:#49656a;font-size:12px}td:last-child{text-align:right}input[type=checkbox]{accent-color:var(--sea)}#viewer{width:100%;display:block;height:410px;border-radius:10px;touch-action:none;cursor:grab}#viewer:active{cursor:grabbing}.empt{padding:25px;background:#f2f7f6;border-radius:12px;margin:8px 0 14px}.empt h2{font-size:19px}.empt ol{padding-left:22px}.empt li{margin:8px 0}#message{font-size:14px;overflow-wrap:anywhere}#message.error{color:#a33b24}.tag{font-size:12px;color:#896224;background:#fff4db;padding:3px 8px;border-radius:5px}[hidden]{display:none!important}#upload{max-width:100%;margin:8px 0;display:block}input::file-selector-button{color:white;background:var(--sea);border:0;padding:10px 13px;border-radius:7px;cursor:pointer;margin-right:9px}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #f2c66a}
+@media(max-width:820px){.grid{grid-template-columns:1fr;gap:12px}.panel{padding:15px}body{padding:14px}.brand{font-size:21px}#viewer{height:340px}nav button{padding:7px 10px}.note{font-size:14px}}
+</style>
+<header><div class="brand"><svg width="31" height="31" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#006b64"/><path d="M9 10V26M27 10V26M9 18H27" stroke="white" stroke-width="3"/><circle cx="18" cy="18" r="4" fill="#fdc16e"/></svg>HealthHub <small>LAB 01</small></div><nav><button id="t0" class="on" aria-pressed="true">01　分流实验</button><button id="t1" aria-pressed="false">02　解剖模型</button></nav></header>
+<main id="sim">
+<div class="ey">RENAL CIRCULATION　 /　 0D</div>
+<h1>左侧阻力增加，右侧流量会变吗？</h1>
+<p>先猜答案，再切换边界条件。这个模型只保留两条并联支路，所有数值均为演示用的相对量。</p>
+<div class="grid">
+<section class="panel"><div class="row spread"><b>双肾供血的简化示意</b><span class="tag">非解剖比例 · 非患者数据</span></div>
+<svg id="network" viewBox="0 0 600 342" role="img" aria-label="两条并联支路，箭头由动脉指向静脉。右肾在画面左侧。">
+<g fill="none" stroke-linecap="round"><path d="M300 37V65M145 65H455" stroke="#c56b48" stroke-width="9"/><path d="M145 279H455M300 279V307" stroke="#4c88ae" stroke-width="9"/>
+<path id="pr" d="M145 65V279" stroke="#087e73" stroke-width="10"/><path id="pl" d="M455 65V279" stroke="#087e73" stroke-width="10"/></g>
+<g fill="#087e73"><path d="M135 105h20l-10 13ZM445 105h20l-10 13ZM135 245h20l-10 13ZM445 245h20l-10 13Z"/></g>
+<text x="300" y="23">动脉入口</text><text x="300" y="334">静脉回流</text>
+<g fill="#f1f8f6" stroke="#91bdb6"><rect x="49" y="124" width="192" height="104" rx="16"/><rect x="359" y="124" width="192" height="104" rx="16"/></g>
+<text x="145" y="150">右肾支路</text><text x="455" y="150">左肾支路</text><text class="big" id="qr" x="145" y="184"></text><text class="big" id="ql" x="455" y="184"></text><text id="dr" x="145" y="211"></text><text id="dl" x="455" y="211"></text>
+<text x="300" y="163" style="font-size:14px">压差 ΔP</text><text class="big" x="300" y="191" id="dp" style="font-size:20px"></text>
+</svg>
+<div class="readings"><div><small>入口总流量</small><b id="total"></b></div><div><small>左侧占比</small><b id="ratio"></b></div><div><small>流量守恒残差</small><b id="err"></b></div></div>
+</section>
+<section class="panel"><h2>边界条件</h2><div class="mode"><button id="bp" aria-pressed="true">固定压差</button><button id="bf" aria-pressed="false">固定总流量</button></div>
+<label class="slider"><span class="row spread">左侧等效阻力 Rʟ<output id="rlv"></output></span><input id="rl" type="range" min=".5" max="4" step=".05" value="2" aria-label="左侧等效阻力"></label>
+<label class="slider"><span class="row spread">右侧等效阻力 Rʀ<output id="rrv"></output></span><input id="rr" type="range" min=".5" max="4" step=".05" value="1" aria-label="右侧等效阻力"></label>
+<div class="row"><button id="reset">双侧相等</button><button id="two">左侧加倍</button></div>
+<div id="take" class="note" aria-live="polite"></div>
+<div class="row spread" style="margin-top:17px"><button id="csv">导出两组 CSV</button><button id="go" class="filled">查看解剖模型 →</button></div></section></div>
+<details class="panel" open><summary>复算公式与适用范围</summary>
+<span class="equ">G = 1/R<sub>L</sub> + 1/R<sub>R</sub>　　 Q<sub>i</sub> = ΔP / R<sub>i</sub>　　 Q = Q<sub>L</sub> + Q<sub>R</sub></span>
+<p>固定压差时指定 ΔP = 1，计算入口流量 Q = G。固定总流量时指定 Q = 2，计算所需压差 ΔP = 2/G。基准为两侧阻力都等于 1，每侧流量也等于 1。残差为 |Q − Q<sub>L</sub> − Q<sub>R</sub>|。线宽提示流量大小，百分数相对基准计算。</p>
+<p>两条支路只代表两侧肾循环。入口总流量仅指供给这两条支路的流量。模型忽略脉动、血管顺应性、其他器官及肾脏自身调节。阻力倍数不等同于血管狭窄百分比。这里无法预测肾小球滤过率或任何人的实际反应。</p></details></main>
+<main id="ana" hidden><div class="ey">BODYPARTS3D　 /　 IS-A 4.0</div><h1>从全身图谱中提取八个结构</h1><p>用原始文件编号匹配双肾及其大血管。网格仅在本机读取，分流实验的数值不会被写成解剖测量值。</p>
+<div class="grid"><section class="panel"><div class="row spread"><h2>参考解剖 · 局部视图</h2><span class="tag">不含人体数据包</span></div>
+<div class="empt" id="how"><h2>导入官方模型</h2><ol>
+<li>从 <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html" target="_blank" rel="noreferrer">LSDB 下载页</a> 选择第 8 项，或直接<a href="https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip" target="_blank" rel="noreferrer">下载 IS-A 网格包</a>（约 136 MB）。</li>
+<li>在下方选择文件 <span class="code">isa_BP3D_4.0_obj_99.zip</span>。也可解压后多选原始 OBJ。建议使用近期桌面版 Chrome 或 Edge。</li>
+<li>拖动旋转，滚轮缩放。核对结构后导出合并 OBJ，用 Blender 打开并按对象拆分。导出保留源坐标，视图朝向仅供浏览。</li></ol></div>
+<canvas id="viewer" hidden></canvas>
+<input type="file" id="upload" accept=".zip,.obj" aria-label="选择官方图谱 ZIP 或多个 OBJ 文件" multiple>
+<p id="message" aria-live="polite">尚未导入。缺少的网格会明确列出。</p>
+<div class="row"><button id="home" disabled>重置视角</button><button disabled id="exp">导出已选 OBJ</button><button id="manifest">导出编号表 CSV</button></div>
+</section><section class="panel"><h2>结构与网格编号</h2><p class="muted">一项结构可能对应多个文件。勾选项目控制显示及导出。</p>
+<table><thead><tr><th>显示</th><th>结构</th><th>FMA</th><th style="text-align:right">源文件 ID</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="note">器官与血管的外形不能确定管腔、流向与边界条件。这里导出的是参考表面，转入血流计算前仍要检查分支连接、管腔和尺度。</div></section></div>
+<details class="panel"><summary>数据来源与许可</summary><p>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. 依据官方 IS-A 4.0 映射表选择网格，导出时合并同一概念的部件并重建面索引，略去材质、纹理和原法线。原始数据许可证以 <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" target="_blank" rel="noreferrer">LSDB 许可页</a> 为准。<a href="https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt" target="_blank" rel="noreferrer">核对 FMA 与网格编号</a>。使用者需自行核查导入文件的来源、适用性与许可。</p></details>
+</main>
+<footer>HealthHub　/　教学与工程原型　·　不用于诊断、治疗或个体预测　·　<a href="https://www.ncbi.nlm.nih.gov/books/NBK470310/" target="_blank" rel="noreferrer">血流动力学基础</a>　·　<a href="https://pulse.kitware.com/_renal_methodology.html" target="_blank" rel="noreferrer">Pulse 肾脏模型</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),txt=(id,s)=>$(id).textContent=s,press=(id,t)=>{$(id).setAttribute('aria-pressed',String(t));$(id).classList.toggle('on',t)};
+function page(n){$('sim').hidden=n===1;$('ana').hidden=n===0;press('t0',!n);press('t1',!!n);window.scrollTo(0,0);if(n)draw()}
+$('t0').onclick=()=>page(0);$('go').onclick=$('t1').onclick=()=>page(1);
+const save=(name,s,type='text/plain')=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+function calc(flow,l,r){const g=1/l+1/r,d=flow?2/g:1,q=flow?2:g;return {left:d/l,right:d/r,q,d,error:Math.abs(q-d/l-d/r)}}
+let fixed=false;
+function update(){
+ const l=+$('rl').value,r=+$('rr').value,a=calc(fixed,l,r),b=calc(!fixed,l,r);
+ press('bp',!fixed);press('bf',fixed);txt('rlv',l.toFixed(2)+' ×');txt('rrv',r.toFixed(2)+' ×');
+ for(const [id,q] of [['l',a.left],['r',a.right]]){
+  txt('q'+id,q.toFixed(3));txt('d'+id,'较基准 '+(q>1+1e-10?'+':'')+((q-1)*100).toFixed(1)+'%');$('p'+id).setAttribute('stroke-width',4+6*q)
+ }
+ txt('dp',a.d.toFixed(3));txt('ratio',(a.left/a.q*100).toFixed(1)+'%');txt('total',a.q.toFixed(3));txt('err',a.error<1e-12?'< 10⁻¹²':a.error.toExponential(1));
+ txt('take',(fixed?'入口总流量保持 2，压差随阻力改变。':'两侧共享固定压差，单独改变左侧阻力时，右侧流量不变。')+' 保持这组阻力，切换为'+(fixed?'固定压差':'固定总流量')+'，右侧流量为 '+b.right.toFixed(3)+'，左侧为 '+b.left.toFixed(3)+'。')
+}
+$('bp').onclick=()=>{fixed=false;update()};$('bf').onclick=()=>{fixed=true;update()};$('rl').oninput=$('rr').oninput=update;
+function preset(n){$('rl').value=n;$('rr').value=1;update()}
+$('reset').onclick=()=>preset(1);$('two').onclick=()=>preset(2);
+$('csv').onclick=()=>{let l=+$('rl').value,r=+$('rr').value;
+save('HealthHub-0D.csv','model,boundary,R_L,R_R,delta_P,Q_L,Q_R,Q_sum,residual\n'+[false,true].map(f=>{let a=calc(f,l,r);return ['synthetic_dimensionless',f?'fixed_flow':'fixed_pressure',l,r,a.d,a.left,a.right,a.q,a.error].join(',')}).join('\n'),'text/csv')};update()
+</script>
+<script>
+const parts=[
+ ['腹主动脉',3789,'Abdominal_aorta','1932'],['下腔静脉',10951,'Inferior_vena_cava','3441 3659'],
+ ['左肾',7205,'Left_kidney','3145'],['右肾',7204,'Right_kidney','3147'],
+ ['左肾动脉',14753,'Left_renal_artery','2046'],['右肾动脉',14752,'Right_renal_artery','2038'],
+ ['左肾静脉',14336,'Left_renal_vein','3477 3478'],['右肾静脉',14335,'Right_renal_vein','3577 3578']
+].map(([name,id,key,s],i)=>({id,name,key,ids:s.split(' ').map(n=>'FJ'+n),color:([0,4,5].includes(i)?[.87,.31,.18]:[2,3].includes(i)?[.64,.34,.39]:[.18,.49,.71])}));
+const need=parts.flatMap(p=>p.ids),mem=new Map();
+for(let p of parts){let tr=document.createElement('tr');tr.innerHTML='<td><input type="checkbox" id="i'+p.id+'" aria-label="'+p.name+'" checked disabled></td><td><label for="i'+p.id+'">'+p.name+'</label></td><td>'+p.id+'</td><td class="code">'+p.ids.join('<br>')+'</td>';$('rows').append(tr);p.check=$('i'+p.id);p.check.onchange=()=>{refresh();draw()}}
+$('manifest').onclick=()=>save('HealthHub-anatomy.csv','\ufeffstructure,english,FMA,element\n'+parts.flatMap(p=>p.ids.map(id=>[p.name,p.key,'FMA'+p.id,id].join(','))).join('\n'),'text/csv');
+function idFor(name){
+ let f=name.split(/[\\/]/).pop();if(!f||f.startsWith('._')||!f.toLowerCase().endsWith('.obj'))return;
+ return need.find(id=>new RegExp('(^|[^A-Z0-9])'+id+'([^0-9]|$)','i').test(f))
+}
+async function readZip(file){
+ const bytes=new Uint8Array(await file.arrayBuffer()),data=new DataView(bytes.buffer),u16=p=>data.getUint16(p,true),u32=p=>data.getUint32(p,true),found=new Map();
+ let end=bytes.length-22;
+ while(end>=Math.max(0,bytes.length-65557)&&u32(end)!==0x06054b50)end--;
+ if(end<Math.max(0,bytes.length-65557))throw Error('无法读取 ZIP 目录。可先解压再多选 OBJ。');
+ let z=u32(end+16),total=0;
+ for (let n=u16(end+10);n>0;n--){
+  if(u32(z)!==0x02014b50)throw Error('无法读取压缩目录，请改为导入 OBJ。');
+  const len=u16(z+28),name=new TextDecoder().decode(bytes.subarray(z+46,z+46+len)),id=idFor(name);
+  if(id&&!found.has(id)){
+   const k=u32(z+42),method=u16(z+10),size=u32(z+24),cs=u32(z+20),start=k+30+u16(k+26)+u16(k+28);
+   total+=size;
+   if(total>60000000||size>24000000||start+cs>file.size||u32(k)!==0x04034b50||u16(z+8)&1)throw Error('未能识别预期的网格条目。');
+   let raw=bytes.subarray(start,start+cs);
+   if(method===8){
+    if(!window.DecompressionStream)throw Error('此浏览器不支持直接解压。请解压后多选 OBJ。');
+    let reader=new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();
+    let out=new Uint8Array(size),offset=0;
+    for(;;){let {done,value}=await reader.read();if(done)break;if(offset+value.length>size){await reader.cancel();throw Error('文件大小不一致。')}out.set(value,offset);offset+=value.length}
+    if(offset!==size)throw Error('ZIP 中的网格不完整。');raw=out
+   }else if(method!==0||raw.length!==size)throw Error('请在电脑上解压后直接选取 OBJ。');
+   found.set(id,new TextDecoder().decode(raw))
+  }
+  z+=46+len+u16(z+30)+u16(z+32)
+ }
+ return found
+}
+function parseOBJ(s,id){
+ const v=[],f=[];
+ for(let line of s.split(/\r\n?|\n/)){
+  let a=line.split('#')[0].trim().split(/\s+/);
+  if(a[0]==='v'){if(a.length<4)throw Error(id+' 顶点不全');let pt=a.slice(1,4).map(Number);if(pt.some(x=>!Number.isFinite(x)||Math.abs(x)>1e8))throw Error(id+' 顶点无效');v.push(pt)}
+  if(a[0]==='f'){let ids=a.slice(1).map(s=>{let i=Number(s.split('/')[0]);return i>0?i-1:i+v.length});if(ids.length<3||ids.length>256)throw Error(id+' 面无效');
+   for(let k=1;k+1<ids.length;k++)f.push([ids[0],ids[k],ids[k+1]])}
+  if(v.length+f.length>800000)throw Error(id+' 超过此轻量查看器的容量')
+ }
+ if(!v.length||!f.length||f.some(t=>t.some(i=>!Number.isInteger(i)||i<0||i>=v.length)))throw Error(id+' 面或顶点缺失');
+ return {v,f}
+}
+let gl,prog,az=0,alt=0,zoom=1,drag=null;const cv=$('viewer');
+function glstart(){
+ gl=cv.getContext('webgl',{antialias:true,alpha:false});if(!gl)throw Error('未启用 WebGL。仍可导出 OBJ 在 Blender 中查看。');
+ function shader(type,s){let a=gl.createShader(type);gl.shaderSource(a,s);gl.compileShader(a);if(!gl.getShaderParameter(a,gl.COMPILE_STATUS))throw Error('着色器不可用');return a}
+ prog=gl.createProgram();
+ gl.attachShader(prog,shader(gl.VERTEX_SHADER,'attribute vec3 pos,norm; uniform mat3 rot; uniform vec2 scale; varying vec3 N; void main(){vec3 p=rot*pos;gl_Position=vec4(p.xy*scale,-p.z*.43,1.);N=rot*norm;}'));
+ gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,'precision mediump float; varying vec3 N; uniform vec3 color; void main(){vec3 n=normalize(N);if(n.z<0.)n=-n;float d=max(.0,dot(n,normalize(vec3(-.42,.66,.65))));gl_FragColor=vec4(color*(.59+.5*d)+.12*pow(max(0.,n.z),10.),1.);}'));
+ gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error('无法创建三维视图');gl.useProgram(prog);gl.enable(gl.DEPTH_TEST)
+}
+function setup(){
+ if(!gl||!prog)glstart();
+ let mn=[Infinity,Infinity,Infinity],mx=mn.map(x=>-x);
+ for(let a of mem.values())for(let v of a.v)for(let i=0;i<3;i++){mn[i]=Math.min(v[i],mn[i]);mx[i]=Math.max(v[i],mx[i])}
+ let mid=mn.map((x,i)=>(x+mx[i])/2),size=Math.max(1e-9,...mx.map((x,i)=>x-mn[i]))/1.76;
+ for(let m of mem.values()){
+  let p=m.v.map(v=>[(v[0]-mid[0])/size,(v[2]-mid[2])/size,-(v[1]-mid[1])/size]);
+  let data=new Float32Array(18*m.f.length),k=0;
+  for(let t of m.f){
+   let a=p[t[0]],b=p[t[1]],c=p[t[2]],u=b.map((x,j)=>x-a[j]),v=c.map((x,j)=>x-a[j]),norm=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],r=Math.hypot(...norm)||1;norm=norm.map(x=>x/r);
+   for(let j of t){data.set(p[j],k);data.set(norm,k+3);k+=6}
+  }
+  m.buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,m.buf);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW)
+ }
+ cv.hidden=false;$('how').hidden=true;$('home').disabled=false;home()
+}
+function draw(){
+ if(!gl||cv.hidden||$('ana').hidden)return;
+ const dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(cv.clientWidth*dpr);cv.height=Math.round(cv.clientHeight*dpr);
+ let w=cv.width,h=cv.height,c=Math.cos(az),s=Math.sin(az),a=Math.cos(alt),b=Math.sin(alt);
+ gl.viewport(0,0,w,h);gl.clearColor(.94,.966,.961,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.uniformMatrix3fv(gl.getUniformLocation(prog,'rot'),false,[c,b*s,-a*s,0,a,b,s,-b*c,c*a]);gl.uniform2f(gl.getUniformLocation(prog,'scale'),zoom*Math.min(1,h/w),zoom*Math.min(1,w/h));
+ for(let p of parts)if(p.check.checked&&!p.check.disabled){
+  gl.uniform3fv(gl.getUniformLocation(prog,'color'),p.color);
+  for(let id of p.ids){
+   let m=mem.get(id);if(!m?.buf)continue;gl.bindBuffer(gl.ARRAY_BUFFER,m.buf);
+   for(let [name,offset] of [['pos',0],['norm',12]]){let loc=gl.getAttribLocation(prog,name);gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,3,gl.FLOAT,false,24,offset)}
+   gl.drawArrays(gl.TRIANGLES,0,m.f.length*3)
+  }
+ }
+}
+function home(){az=alt=0;zoom=1;draw()}
+$('home').onclick=home;
+cv.onpointerdown=e=>{drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(!drag)return;az+=(e.clientX-drag[0])*.012;alt+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY];draw()};
+cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=()=>drag=null;
+cv.onwheel=e=>{e.preventDefault();zoom=Math.min(8,Math.max(.35,zoom*Math.exp(-e.deltaY*.001)));draw()};window.addEventListener('resize',draw);
+const chosen=()=>parts.filter(p=>p.check.checked&&!p.check.disabled);
+function refresh(){$('exp').disabled=!chosen().length}
+$('upload').onchange=async e=>{
+ let files=Array.from(e.target.files);if(!files.length)return;
+ e.target.disabled=true;$('message').className='';txt('message','正在本地读取目标网格…');
+ try{
+  let data=new Map(),f=files.find(f=>/\.zip$/i.test(f.name));
+  if(f){if(f.size>300000000)throw Error('请选用原始 4.0 IS-A 精简包。');data=await readZip(f)}
+  else{for(let f of files){let id=idFor(f.name);if(id&&f.size<24000000)data.set(id,await f.text())}}
+  let models=new Map();for(let [id,s]of data)models.set(id,parseOBJ(s,id));
+  if(!models.size)throw Error('未匹配到所需部件。请确认是第 8 项 IS-A 4.0 包，或选择带 FJ 编号的 OBJ 文件。');
+  for(let m of mem.values())if(m.buf)gl.deleteBuffer(m.buf);mem.clear();for(let kv of models)mem.set(...kv);
+  for(let p of parts){p.check.checked=p.ids.every(id=>mem.has(id));p.check.disabled=!p.check.checked}
+  refresh();const missing=need.filter(id=>!mem.has(id));
+  txt('message','已读入 '+mem.size+' / 11 个文件，'+chosen().length+' / 8 个完整结构。'+(missing.length?'不完整结构未加载。缺少 '+missing.join('、'):'拖动旋转，滚轮缩放。红色为动脉，蓝色为静脉。'));
+  if(chosen().length)setup();else{cv.hidden=true;$('how').hidden=false;$('home').disabled=true}
+ }catch(err){$('message').className='error';txt('message','本次导入提示　'+err.message+(mem.size?' 当前可导出的内容以勾选表为准。':''))}
+ finally{e.target.disabled=false;e.target.value=''}
+};
+$('exp').onclick=()=>{
+ let rows=['# BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International','# https://creativecommons.org/licenses/by/4.0/','# https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html','# HealthHub | subset with regrouped vertices and triangulated faces; original coordinate system.'];let off=1;
+ for(let p of chosen()){
+  rows.push('o '+p.key+'_FMA'+p.id);
+  for(let id of p.ids){let m=mem.get(id);rows.push('# '+id);for(let v of m.v)rows.push('v '+v.join(' '));for(let t of m.f)rows.push('f '+t.map(j=>j+off).join(' '));off+=m.v.length}
+ }
+ save('HealthHub-anatomy.obj',rows.join('\n')+'\n')
+}
+</script></html>
