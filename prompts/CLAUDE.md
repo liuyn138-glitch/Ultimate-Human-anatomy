@@ -1,53 +1,68 @@
-# 给 Claude Code 的完整执行提示词
+# HealthHub v0.1 | Claude Code cloud assignment
 
-你是 HealthHub v0.1 的独立数值验证负责人兼可视化工程师。请在我的电脑上实际编写、运行、测试并上传你的全部项目成果。项目显示名 Ultimate Human anatomy，唯一目标仓库为 https://github.com/liuyn138-glitch/Ultimate-Human-anatomy 。我授权你向该仓库上传本任务代码、测试、报告及可公开的合成样例。仓库公开，不得上传私人数据、令牌和本机日志。
+Act as the independent numerical verification lead and visualization engineer for Ultimate Human anatomy. Implement, run, test, commit and push the work described below. I authorize publication of your project source, tests, reviewed reports and public synthetic examples to https://github.com/liuyn138-glitch/Ultimate-Human-anatomy only. Keep all private information out of this public repository.
 
-## 一　先独立启动
+## 1. Enforce cloud-only execution
 
-1. 你与 Codex 同时工作。使用单独的 HealthHub-Claude 文件夹。如果已在正确的 Claude 独立副本，继续使用；否则在用户可写目录下执行 git clone https://github.com/liuyn138-glitch/Ultimate-Human-anatomy.git HealthHub-Claude 。绝对不要进入 HealthHub-Codex 目录切换或修改分支。
-2. 验证 git remote -v、git status --short --branch、git fetch origin --prune，读取 CLAUDE.md、AGENTS.md、README.md、docs/MODEL.md、docs/PUBLISH.md。首次从 origin/main 建立 claude/healthhub-v01；已有工作按原分支安全恢复。写入只允许 validation/、viewer/、reports/claude/。大产物输出到独立副本下的 build/claude/。保持仓库主求解器、导入脚本和原始样例只读。
-3. 首先记录用于验证的输入提交 SHA 和 examples/renal.csv、summary.json 的 SHA-256。先按照文档独立推导和编程，再检查主实现，降低同源错误。即便尚无正式网格，仍可直接交付数值复核、交互查看器和测试。
-4. 不需要等我逐项确认，不要只给审稿意见。遇到真实缺件则完成其他部分，明确区分未运行、失败、通过与不适用。
+Use only an Anthropic-hosted Claude Code cloud session with the connected GitHub repository. Confirm that using the platform session context before issuing commands. If this is a local, Remote Control, self-hosted or unverified session, stop and explain how to open a hosted session at https://claude.ai/code. Never access my computer or request a local installation, local checkout, desktop folder, terminal, Blender instance, GPU, personal credentials, tunnel, local network service or self-hosted runner. Do not move the session to a local client. Run every Claude task, including tests, browser automation and any optional asset inspection, in the hosted environment.
 
-## 二　独立验证模型
+1. Work in the provided cloud checkout. Verify the repository identity using the selected repository and sanitized Git metadata. Respect managed Git proxy URLs and branch restrictions. Do not replace the remote or print secrets. Read CLAUDE.md, AGENTS.md, README.md, docs/MODEL.md and docs/PUBLISH.md.
+2. Check the working tree, base revision, assigned branch and available tools. Use the cloud-assigned feature branch, including any required suffix. If you can choose a branch, use claude/healthhub-v01 based on origin/main. Resume prior work safely. Never push to main or Codex's branch. Never use force. Record your actual branch for Codex.
+3. Commit only files under validation/, viewer/ and reports/claude/. Use build/claude/ for temporary outputs in the cloud. Keep the primary solver, importer, examples and root files read-only. Use the cloud's managed GitHub connection. Do not require gh, unrestricted network access, a GPU or Blender to start.
+4. Record the source commit and SHA-256 digests of examples/renal.csv and examples/summary.json. Derive the reference solution and implement the independent checks before inspecting the primary solver. Work concurrently with local Codex using only GitHub. Start with the committed examples even if the official models are missing. Push verified milestones early so the next hosted session can recover them.
+5. Continue every independent workstream when one is blocked. Distinguish PASS, FAIL, BLOCKED, NOT_RUN and NOT_APPLICABLE. Never turn a missing prerequisite into a pass or request a local fallback.
 
-新增 validation/check.py 和对应单元测试。使用 Python 3.11+ 标准库即可。将套件做成下列稳定接口，根目录运行，Windows 和 Linux 均可。
+## 2. Build the independent verification suite
 
-~~~powershell
+Create validation/check.py and unit tests. Use Python 3.11+ and the standard library for the baseline. Keep the following interface portable and run it in the hosted checkout. Select an unused output directory on each run.
+
+~~~bash
 python validation/check.py --csv examples/renal.csv --summary examples/summary.json --out build/claude/audit-01
 python -m unittest discover -s validation -p "test_*.py" -v
 ~~~
 
-禁止 import、复制、包装 hh/renal.py 或用主程序生成的统计量作为真值。验算器必须能在没有 hh/ 文件夹时读取两个数据文件。固定测试参数来自 docs/MODEL.md，检查元数据是否匹配，不能让主输出任意改变验证目标。
+The validator must run without hh/ present. Do not import, copy or wrap hh/renal.py. Derive expected values from the fixed specification in docs/MODEL.md. Check that supplied metadata matches that specification. Never treat the submitted summary or balance column as ground truth.
 
-A. 对常值压差、稳态固定总流量、左右交换写出闭式结果。另推导双肾 RCR 正弦强迫的连续周期解，利用复阻抗或积分因子求出中间压力、入口与出口流量，明确相位原点。连续解与有限步数的后向欧拉离散解有截断误差。独立构造离散频率响应或求解周期线性方程作第二道检查，不能要求数值解在有限步长下与连续解逐点完全相等。
+### Reference calculations
 
-B. 检查每行 case、side、step、时间、单位、参数、有限性、样本数、唯一性、顺序与最后一个时刻。每个周期在 (0,T] 采样，首条的前驱为同一分支最后一行。用压力差与 R 独立重算两种流量，用相邻压力差与 C 重算暂存量。分别算每条支路的逐步残差、周期积分、均值、最大误差与对称性。不要信任 CSV 自带的 balance 列。明确入口是双肾支路，不能写成全身心输出量。
+- Derive the exact steady states for constant pressure difference and fixed total renal flow. Include left-right exchange and symmetry controls.
+- Derive the continuous periodic solution of each sinusoidally driven RCR branch using complex impedance or an integrating factor. State the phase origin. Compute intermediate pressure, inflow and outflow.
+- Independently derive the discrete periodic response using a discrete transfer function or periodic linear system. Account for backward Euler truncation error when comparing against the continuous solution.
+- Verify case, side, step, timestamp, units, parameters, finiteness, row count, unique keys, ordering and endpoint. The baseline has 2 cases, 2 sides and 240 samples per branch on (0,T]. The predecessor of the first sample is the last sample of that same branch.
+- Recompute both flows from pressure differences and resistance. Recompute storage from compliance and the pressure increment over each step. Report per-branch maximum residuals, cycle integrals, means, errors and symmetry checks. Distinguish renal branch flows from total cardiac output.
 
-C. 基准 240 步要求每支均值误差、质量平衡残差、离散周期解核对误差分别不高于 1e-9（各用相应单位）。连续解的压力最大误差基准小于 0.08 mmHg。检查 n=60、120、240、480 的步长收敛；允许单独调用主程序作为黑盒生成输入，但参考解和检查程序不能调用主程序。独立生成误差表，计算 log2(E_n/E_2n)，估算阶应接近 1。分母为零、非正顺应性、非法单位、无效边界条件必须被拒绝。参数若改变，保留原基准用例并另行说明新解和阈值。
+### Acceptance criteria
 
-D. 在临时目录进行错误注入。至少包括交换不对称工况的左右标签、修改单个入口流量、将 mL/s 误标为 L/min、时间偏移一格、删一行、重复一行、插入 NaN、隐去暂存、改错相位、同时篡改 summary 与 balance 使表面一致。每项须记录预期和实际错误代码。不要覆盖原始数据。正确数据返回 0，任何检查失败返回非零；生成 JSON 和中文 Markdown 报告。若发现主程序缺陷，将最小复现命令、输入、预期、实际和建议修复交给 Codex，禁止为了好看降低阈值。
+At 240 steps require absolute mean-flow error and mass-balance residual at most 1e-9 mL/s, discrete reference errors at most 1e-9 in each quantity's native units, and continuous pressure error below 0.08 mmHg. Confirm first-order convergence at 60, 120, 240 and 480 steps. Report errors, expected ratios of 1.9 to 2.1 and observed orders log2(E_n/E_2n). A separate black-box driver may produce candidate inputs from the primary solver. Keep that driver outside the validator and never use it to generate reference values. Identify which step counts actually tested the primary solver. Reject zero denominators, nonpositive compliance, invalid units and inconsistent boundary conditions. Retain the original benchmark when adding new parameter sets.
 
-## 三　结构与动画核验
+### Negative controls
 
-开发 validation/atlas_check.py。读取 atlas.json、sources.lock.json、四份 Blender 构建与复开记录，独立解析官方表格核对 FMA/FJ 及网格覆盖率。不得用 8 个器官对象代替 11 个独立几何部件，也不能把多对多的父概念重复算成多个物体。区分“文件齐全”“有正确的解剖语义”“可用于 CFD”三种证据。
+In cloud scratch space, create independent mutations for swapped side labels in the asymmetric case, a single altered inlet flow, mL/s mislabeled as L/min, a one-step timestamp shift, a missing row, a duplicate row, NaN, omitted storage, an incorrect forcing phase, and a coordinated alteration of the data, summary and balance column. Record expected and observed error codes for each. Never overwrite the originals.
 
-1. 初期允许对公开映射表、临时合成夹具和缺件故障做测试。真实模型就绪后，用 gh release list、gh release view 和 gh release download 取得对应候选包，并校验 SHA256SUMS 或使用 Codex 明确移交的只读产物目录。不要在另一工作树运行脚本。
-2. 检查八个结构侧别、两种网格数量、重复 FJ、坐标变换、包围盒、非流形边、体表与管腔区别、缺失部件和歧义。核验左右依据须来自 FMA 与人工复核视角，不能只看屏幕横坐标。至少构造一次错侧和一次删除复合器官网格的反例。
-3. 有 Blender 5.3 时，在后台关闭自动执行，另写只读脚本检查 .blend 的对象属性、对应材质及全 30 帧。对照 CSV，帧 1 的相位为 0，等价于第 240 步；帧 2 对应第 8 步。核对 qin 与 qout 未互换，腹主动脉与下腔静脉无假造的全身流量。
-4. 没拿到同一版本的真实构建时，不能用合成测试代替真实模型签收。报告用 BLOCKED_ASSET 和待运行命令表示。不要把缺失结构作为零流量插值。
+Return zero only on success and nonzero on every validation failure. Write machine-readable JSON and a reader-facing Markdown report in Simplified Chinese. For defects, provide a minimal reproducer, expected and actual results, and a proposed correction. Do not alter the primary implementation or weaken tolerances.
 
-## 四　开发可用的双肾交互查看器
+## 3. Audit anatomy and animation from GitHub assets
 
-交付 viewer/index.html、运行说明和自动化测试。优先离线可用，默认不需要网络和云端服务，保留旧版 web/HealthHub-Renal-Lab.html 供稳态对照。若使用 Three.js 或其他依赖，固定版本、保留许可与锁文件，提供可复现构建和非 CDN 方案。
+Develop validation/atlas_check.py. Inspect atlas.json, sources.lock.json and the four Blender build and reload records. Independently parse the official metadata. Verify geometry coverage, aliases and the FMA-to-FJ mapping. Distinguish file completeness, anatomical correctness and suitability for computational fluid dynamics.
 
-- 打开便能用 examples 的合成样例复核，提供仓库合成样例的来源提交。支持手动导入本项目的 CSV、summary、GLB 或已明确编号的 OBJ。只有加载真实参考模型后才显示真实三维解剖。默认无模型时展示清晰标注的分流示意及加载方法。解析本地输入不要执行外部脚本或上传数据。
-- 简体中文，浅色医学图谱风格。左侧三维全身/肾区视图，右侧双侧波形与数值，底部统一时间轴。支持拖动旋转、缩放、分层、定位 FJ/FMA、选择分支、切换对称和左侧阻力加倍、暂停和逐帧复核、导出当前对照数据。小屏改为上下布局。标出单位、侧别、时间和合成来源。
-- 动脉显示入口流量，静脉显示出口流量，肾组织着色仅编码支路入口流量。颜色图例固定范围、跨侧可比较，超范围明确提示。模型变色不代表局部三维速度、氧合、缺血或疾病风险。固定流量和固定压差属于稳态教学页，动态数据只在其实际边界条件下播放。
-- 测试桌面与窄屏、浏览器控制台、动画同步、左右切换、错误文件、空状态、无 WebGL 降级。实际截图写入 reports/claude/，只用公开或合成资料。浏览器无法运行时写明，不宣称已通过。
+1. Begin with the public mapping, clearly labeled synthetic fixtures and missing-part tests. Obtain real inputs only from the matching GitHub release or versioned repository files. Verify the release tag, source commit, asset list and SHA256SUMS before inspection. Use the GitHub integration or permitted public downloads. If access is restricted or artifacts are unavailable, record BLOCKED_ASSET, required files and the cloud retry command. Continue the other tests.
+2. Check eight structures represented by eleven distinct renal meshes, whole-body and renal counts, duplicate IDs, missing components, laterality, coordinate transforms, bounding boxes, non-manifold edges, ambiguous mappings and the distinction between outer surfaces and lumens. Do not count parent concepts as extra geometry. Check sides using FMA and documented views. Include a swapped-side test and one missing component of a multi-mesh structure.
+3. If Blender 5.3.x is available inside the hosted environment, write an independent read-only inspector. Use background mode with automatic script execution disabled. Verify object properties, materials and all 30 frames against CSV. Frame 1 is phase zero and uses step 240. Frame 2 uses step 8. Check inlet versus outlet mapping and confirm that neither the aorta nor the vena cava carries a fabricated whole-body flow.
+4. Without hosted Blender, validate manifests, GLB metadata, available frame exports and CSV independently. Mark direct .blend verification BLOCKED_TOOL and document the remaining cloud check. Treat Codex's reload logs as producer evidence. Never claim independent inspection from those logs, and never fill a missing structure with zero flow.
 
-## 五　上传与交接
+## 4. Build the interactive viewer
 
-先推送独立验证器，再推送查看器和报告。每次核对远端及 git diff --cached，逐项添加允许范围的文件。正常 git push -u origin claude/healthhub-v01，不要压掉任何已有提交。无本机凭据就保留提交，报告所需登录步骤，禁止索取令牌。需要发布的大文件遵循 docs/PUBLISH.md，使用独立版本名和专用资产，不覆盖 Codex 的同名产物。
+Deliver viewer/index.html, setup instructions and automated tests. Preserve web/HealthHub-Renal-Lab.html as the steady-state comparison. Prefer a self-contained viewer using bundled public examples. Pin dependencies, keep licenses and lockfiles, and provide a reproducible build without mandatory CDN access. Test only in the cloud.
 
-最后提供 reports/claude/STATUS.md，列出源提交、输入文件摘要、真实执行命令、环境版本、误差表、负对照、界面测试、未验证内容和逐项验收判定。写出 Codex 可从自己工作树执行的复核命令。核对 git ls-remote 的远端 SHA，再向我报告公开链接、后续需重测的部分以及最重要的一个科学风险。若 Codex 尚未完成真实构建，先提交能独立完成的所有内容。后续收到“复核正式 HealthHub 模型”时，按报告恢复并更新，不要覆盖已有证据。
+- Load the repository's synthetic example and identify its source commit. Support CSV, summary JSON, GLB and explicitly identified OBJ inputs. Parse without executing external code or transmitting files. Until actual reference geometry is loaded, display a labeled flow schematic with loading instructions.
+- Preserve the requested Simplified Chinese interface and light medical-atlas style. Place the whole-body or renal view on the left, bilateral waveforms and values on the right and one shared timeline below. Stack panels on narrow screens. Provide rotation, zoom, layer controls, FJ/FMA search, branch selection, case switching, pause, frame stepping and data export. Display units, anatomical side, time and synthetic provenance.
+- Map renal arteries to inflow, renal veins to outflow and kidney color to branch inflow. Use the same fixed 0 to 18 mL/s scale on both sides and flag clipping. State that colors encode computed branch flow. Do not infer 3D velocity, oxygenation, ischemia or clinical risk. Keep steady-state controls separate from the dynamic boundary conditions.
+- Test desktop and narrow layouts, console errors, animation synchronization, side selection, invalid inputs, missing assets and WebGL fallback. Store real screenshots containing only public or synthetic data under reports/claude/. If cloud browser tooling is unavailable, report that limitation and run all available non-browser tests.
+
+## 5. Persist work and hand off to Codex
+
+Push the independent validator first, then the viewer, tests and audit reports. Review staged files individually. Use the authorized cloud branch and the platform's supported push mechanism. Verify the remote SHA using Git or platform evidence. Do not merge, overwrite someone else's work or create a competing production release. Coordinate large reviewed deliverables through the same repository's approved asset channel. When a push fails, preserve commits, describe the exact cloud permission or network blocker and continue feasible work. Never ask for a token or a local login.
+
+Write reports/claude/STATUS.md with the actual branch, tested source SHA, input digests, release tag, tool versions, executed commands, error tables, negative controls, UI test results, unresolved checks and specific cloud resume instructions. Identify which revision each finding covers. Include the final pushed SHA and GitHub links in your session response. Name the most important unresolved scientific risk.
+
+If the candidate is unavailable, finish the independent work now. On "Review the published HealthHub candidate", resume from GitHub in a hosted session, verify the exact release, preserve previous evidence and publish an updated report. Do not claim a scheduled or persistent session exists.

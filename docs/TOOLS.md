@@ -6,7 +6,7 @@
 
 | 工作 | 首选工具 | 用到什么程度 |
 |---|---|---|
-| 代码与任务 | Codex、Claude Code、[Git](https://git-scm.com/)、[GitHub CLI](https://cli.github.com/) | 两份独立 clone、分支和验收报告。可用 VS Code 查看差异。 |
+| 代码与任务 | Codex、Claude Code、[Git](https://git-scm.com/)、[GitHub CLI](https://cli.github.com/) | Codex 在本地，Claude Code 仅在 Anthropic 托管云端。通过 GitHub 分支、报告和同版本发布资产交接。 |
 | 基础运行 | [Python 3.11+](https://www.python.org/downloads/)、venv、unittest、csv、zipfile、hashlib | 当前模拟与数据处理只用标准库。PowerShell 仅用于调度。 |
 | 图谱 | [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html)、FMA | 下载第 8 项 IS-A 包和三张元数据表。记录元素级来源与多对多别名。 |
 | 建模 | [Blender 5.3](https://docs.blender.org/manual/en/latest/advanced/command_line/)、bpy、mathutils、Workbench | 批处理与 .blend 回读；Eevee 用于预览，Cycles 用于少量出版质量静帧。 |

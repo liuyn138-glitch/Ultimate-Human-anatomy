@@ -8,14 +8,30 @@
 
 ## 从哪里开始
 
-在本机分别打开两个可写目录，把对应任务书全文交给各自的 AI。也可让它们先克隆本仓库到下列独立目录，再按各自任务书实际执行。双方可以同时启动。
+**本地只运行 Codex。Claude Code 仅在 Anthropic 托管的云端会话中工作。** 两份完整英文任务书可以并行启动。GitHub 负责交换版本、验收记录和经许可的模型文件。
 
-| 负责人 | 本地目录及远端分支 | 交付物 |
+| 负责人 | 执行环境及分支 | 交付物 |
 |---|---|---|
-| Codex | HealthHub-Codex · codex/healthhub-v01 | 自动获取图谱、生成全身与双肾场景、绑定流量与三维对象、导出、集成、核验和发布 |
-| Claude Code | HealthHub-Claude · claude/healthhub-v01 | 独立推导和复算、注入错误、交互查看器、图谱核查和审查记录 |
+| [Codex](prompts/CODEX.md) | 本机 HealthHub-Codex · codex/healthhub-v01 | 自动获取图谱、Blender 5.3 建模、血流求解、集成、核验和发布 |
+| [Claude Code](prompts/CLAUDE.md) | [Claude Code 云端](https://claude.ai/code) · 平台授权的独立分支 | 独立推导和复算、错误注入、交互查看器、图谱核查和审查记录 |
 
-Claude Code 可先用 [renal.csv](examples/renal.csv) 和 [summary.json](examples/summary.json) 开始。等正式场景生成后，可用“复核正式 HealthHub 模型”让它续跑。两条分支都完成后，由 Codex 执行“继续集成 HealthHub”。无常驻代理或自动定时任务。
+### 启动本地 Codex
+
+在本地 Codex 中发送以下英文指令。
+
+~~~text
+Start HealthHub v0.1 on this workstation. Clone https://github.com/liuyn138-glitch/Ultimate-Human-anatomy.git into HealthHub-Codex or safely reuse the correct checkout. Read AGENTS.md and execute prompts/CODEX.md in full. I authorize the official BodyParts3D download, local Blender 5.3 builds, renal simulation and publication of all reviewed public project deliverables to this GitHub repository. Never run Claude Code locally. Use GitHub for the cloud handoff. Start now.
+~~~
+
+### 启动云端 Claude Code
+
+在 Claude Code 网页端选择 Anthropic 托管的云环境，连接本 GitHub 仓库，从 main 开始新会话。请勿选择 Remote Control、连接本机文件夹或转移到本地终端。发送以下英文指令。
+
+~~~text
+Run HealthHub v0.1 exclusively in this Anthropic-hosted Claude Code cloud session for liuyn138-glitch/Ultimate-Human-anatomy. If hosting cannot be confirmed, stop before running commands. Never access my computer or use a local fallback. Read CLAUDE.md and AGENTS.md and execute prompts/CLAUDE.md in full. Start with the committed examples. I authorize you to push your reviewed validator, viewer, tests and reports to the assigned GitHub feature branch. Report its name and commit. Start now.
+~~~
+
+云端可先用 [renal.csv](examples/renal.csv) 和 [summary.json](examples/summary.json) 开始。正式场景发布后，向云端 Claude Code 发送 “Review the published HealthHub candidate”。两方就绪后，向本地 Codex 发送 “Continue HealthHub integration”。没有常驻代理或自动定时任务。
 
 ## 初始版本实际验证了什么
 

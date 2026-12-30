@@ -12,11 +12,13 @@
 
 Release 的每个文件都要小于 2 GiB。较大资产按可重建的分卷或不同分系统拆分，给出重组步骤、每片及重组后哈希。常规 Git 不直接跟踪超过 100 MiB 的文件。不要把资产仅留在过期的 CI artifact 或外部网盘。
 
-## 两个独立工作目录
+## 本地 Codex 与云端 Claude Code
 
-两方都先 fetch。首次使用 git switch -c 分支名 origin/main，有同名远端工作分支就跟踪并续用，不重设已有历史。一个目录只运行一个代理。分工见 AGENTS.md。
+本地 Codex 使用 HealthHub-Codex 目录和 codex/healthhub-v01 分支。先 fetch，首次从 origin/main 建立工作分支，已有远端工作则安全续用。仅本地 Codex 负责下面的 PowerShell、Blender 和发行流程。禁止在本机运行 Claude Code。
 
-每轮先 git status --short，逐项 git add，执行 git diff --cached --check、git diff --cached --stat 并审查实际改动。确认无密钥或本机信息后按里程碑提交和推送，使用 git ls-remote origin refs/heads/分支名 对照 git rev-parse HEAD。远端已有用户新提交时先审阅，不强推。若分支受保护则走 PR，由 Codex 负责集成两个分支。独立报告写入被测代码 SHA，不得用提交报告之前的结果描述后续改版。
+Claude Code 仅使用 Anthropic 托管云端工作区和平台授权的 GitHub 功能分支。保留托管 Git 代理配置与允许的分支名。云端只在 validation/、viewer/、reports/claude/ 提交成果，独立审查记录必须带上被测源提交和对应资产摘要。禁止访问本机目录、终端、服务或凭据。云端若无法打开 .blend，则单独标记此项未验证。
+
+双方每轮检查工作树、逐项暂存、核对差异，在各自分支提交并验证远端提交。缺少权限时保留进度并报告原因。通过本仓库交接，禁止强推。Codex 在 docs/STATUS.md 记录候选发行版本、输入清单、校验和及小型证据包，云端在 reports/claude/STATUS.md 记录实际分支和被测版本。Codex 审查并集成，若有分支保护则走正常 PR 流程。变更了输入或主程序时明确需要复核的范围。
 
 ## 本地构建、核验和发布
 
@@ -42,7 +44,7 @@ $lines = Get-ChildItem -LiteralPath $dir -File | Where-Object Name -ne 'SHA256SU
 Get-Content (Join-Path $dir 'SHA256SUMS')
 ~~~
 
-核对 $sha 已推送且对应本次构建。使用 gh release view 与 git ls-remote --tags 检查是否已有同标签，存在时先核对资产，绝不盲目覆盖。Claude 若另发大型验收资料使用 healthhub-validation- 前缀。不要重复发布同一模型。
+核对 $sha 已推送且对应本次构建。使用 gh release view 与 git ls-remote --tags 检查是否已有同标签，存在时先核对资产，绝不盲目覆盖。云端验收资料由 Codex 审阅后纳入对应发行版本。不要重复发布同一模型。
 
 ~~~powershell
 $files = @(Get-ChildItem -LiteralPath $dir -File | ForEach-Object { $_.FullName })

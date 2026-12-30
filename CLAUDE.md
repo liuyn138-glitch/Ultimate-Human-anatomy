@@ -1,3 +1,5 @@
-# HealthHub · Claude Code 入口
+# HealthHub | Claude Code instructions
 
-在本项目工作前阅读 AGENTS.md 与 docs/MODEL.md。用户启动协作任务时，执行 prompts/CLAUDE.md。独立目录及分支，优先实现可以反驳主求解器的测试。不要修改 Codex 的实现来让验证通过。共享输出只写在 validation/、viewer/、reports/claude/。账户和授权信息只通过本机已配置的凭据管理器使用。
+This project assigns Claude Code to Anthropic-hosted cloud sessions only. Check the session context before running commands. If the session is local, attached to a personal computer, or cannot be confirmed as hosted, stop before accessing the workstation. Direct the user to https://claude.ai/code and the GitHub repository liuyn138-glitch/Ultimate-Human-anatomy. Never use a local fallback.
+
+Read AGENTS.md and docs/MODEL.md. When the user starts the HealthHub assignment, execute prompts/CLAUDE.md in the hosted checkout. Keep all tests, browser automation, scratch files and previews inside that cloud environment. Use only the session's authorized branch and GitHub connection. Commit only under validation/, viewer/ and reports/claude/. Keep the primary implementation read-only. Use GitHub for every handoff. Never request a desktop connection, personal files, local shell commands, local Blender access, tokens, or an SSH tunnel.
