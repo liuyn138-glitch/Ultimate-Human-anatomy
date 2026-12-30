@@ -62,6 +62,8 @@ class MeshMetrics(unittest.TestCase):
         split = Mesh(positions, [(i, i + 1, i + 2) for i in range(0, len(positions), 3)])
         self.assertEqual(audit_mesh(split)["welded_vertices"], 8)
         self.assertEqual(audit_mesh(split)["digest"], audit_mesh(good)["digest"])
+        # Unmerged seams must not be mistaken for anatomical openings.
+        self.assertEqual((audit_mesh(split)["boundary_edges_stored"], audit_mesh(split)["boundary_edges"]), (36, 0))
 
     def test_obj_reader(self):
         mesh = read_obj(b"# File ID: FJ1\nmtllib evil.mtl\nv 0 0 0\nv 1 0 0\nv 0 1 0\nf -3//1 2/3/4 3\n")

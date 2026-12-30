@@ -1,5 +1,5 @@
 // Real-browser tests of the built index.html (Chromium through Playwright).
-//   node test/browser.mjs [--out results.json] [--shots DIR] [--only TEXT]
+//   node test/browser.mjs [--out results.json] [--shots DIR] [--only TEXT] [--asset renal.glb]
 // Expected values are read straight from examples/renal.csv, not from the viewer.
 import assert from 'node:assert/strict';
 import { execFileSync, execSync } from 'node:child_process';
@@ -55,6 +55,7 @@ function editGlb(source, change) {
 const flags = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--enable-precise-memory-info', '--js-flags=--expose-gc'];
 const browser = await playwright.chromium.launch({ args: flags });
 const tests = [];
+const metrics = {};
 const test = (name, run, options = {}) => tests.push({ name, run, options });
 const snap = (page) => page.evaluate(() => window.healthhub.snapshot());
 const shot = (page, name, extra = {}) => (shots ? page.screenshot({ path: join(shots, `${name}.png`), ...extra }) : null);
@@ -445,14 +446,45 @@ test('no WebGL: complete 2D fallback', async (page) => {
   await shot(page, 'no-webgl');
 }, { noWebgl: true });
 
+// Published reference geometry, only when a release asset is supplied.
+const asset = option('--asset');
+if (asset) {
+  test('published renal.glb: identity, side, colours and attribution', async (page) => {
+    await page.setInputFiles('#model-input', asset);
+    await page.waitForFunction(() => window.healthhub.snapshot().renderer.mode === 'asset');
+    let s = await snap(page);
+    assert.deepEqual([...new Set(s.parts.map((p) => p.role))].sort(), ['abdominal_aorta', 'inferior_vena_cava', 'kidney_L', 'kidney_R', 'renal_artery_L', 'renal_artery_R', 'renal_vein_L', 'renal_vein_R']);
+    assert.equal(s.parts.length, 11);
+    for (const p of s.parts.filter((q) => /kidney|artery/.test(q.role) && /_[LR]$/.test(q.role))) assert.ok(p.role.endsWith('_L') ? p.center[0] > 0 : p.center[0] < 0, p.role);
+    assert.match(await page.textContent('#model-note'), /摘要与 release-03 的登记值一致.*11 个部件齐全/);
+    assert.match(await page.textContent('#credit'), /BodyParts3D.*CC Attribution 4.0/);
+    for (let frame = 1; frame <= 30; frame += 1) {
+      await page.locator('#frame').fill(String(frame));
+      s = await snap(page);
+      for (const p of s.parts.filter((q) => /_[LR]$/.test(q.role))) {
+        const expected = truth.get(`left_rp_x2/${p.role.at(-1)}/${stepOf(frame)}`);
+        flowRamp(p.role.includes('vein') ? expected.qout : expected.qin).forEach((c, i) => near(p.color[i], c, 1e-6));
+      }
+    }
+    metrics.assetTriangles = s.renderer.triangles;
+    await page.locator('#frame').fill('8');
+    await page.locator('#play').focus();
+    await page.waitForTimeout(150);
+    await shot(page, 'reference-flow');
+    await page.click('#color [data-value="tissue"]');
+    await page.click('[data-view="back"]');
+    await page.waitForTimeout(150);
+    await shot(page, 'reference-back');
+  }, { deviceScaleFactor: 2 });
+}
+
 // ------------------------------------------------------------------- runner
 
-const metrics = {};
 const results = [];
 let plain = null;
 async function execute({ name, run, options }) {
   const host = options.noWebgl ? (plain ??= await playwright.chromium.launch({ args: ['--disable-3d-apis'] })) : browser;
-  const context = await host.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, acceptDownloads: true, ...options });
+  const context = await host.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: shots ? 2 : 1, acceptDownloads: true, ...options });
   const page = await context.newPage();
   const problems = [];
   const requests = [];

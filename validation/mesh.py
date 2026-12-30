@@ -128,6 +128,9 @@ def audit_mesh(mesh: Mesh) -> dict:
     for (a, b), count in directed.items():
         undirected[(a, b) if a < b else (b, a)] += count
     boundary = sum(c == 1 for c in undirected.values())
+    # The same count on the stored indices: seams of duplicated vertices look like openings.
+    stored: Counter = Counter(
+        (a, b) if a < b else (b, a) for face in mesh.faces for a, b in zip(face, face[1:] + face[:1]))
     nonmanifold = sum(c > 2 for c in undirected.values())
     misoriented = sum(undirected[e] == 2 and directed.get(e, 0) != 1 for e in undirected)
 
@@ -156,7 +159,8 @@ def audit_mesh(mesh: Mesh) -> dict:
         "components": components, "degenerate_faces": degenerate, "zero_area_triangles": zero_area,
         "duplicate_faces": sum(c - 1 for c in seen_faces.values()),
         "unreferenced_vertices": len(points) - len(used),
-        "boundary_edges": boundary, "nonmanifold_edges": nonmanifold, "misoriented_edges": misoriented,
+        "boundary_edges": boundary, "boundary_edges_stored": sum(c == 1 for c in stored.values()),
+        "nonmanifold_edges": nonmanifold, "misoriented_edges": misoriented,
         "euler_characteristic": len(used) - len(undirected) + len(valid),
         "closed": closed, "consistently_oriented": misoriented == 0 and nonmanifold == 0,
         "signed_volume": math.fsum(volume.values()),

@@ -363,6 +363,10 @@ function renderModel() {
       missing.length ? `缺少肾区部件 ${missing.join('、')}` : '肾区 11 个部件齐全',
     ].join('。') + '。';
   }
+  // Attribution travels with the picture, not only with the page footer.
+  const credit = asset ? [...new Set(state.model.files.map((f) => f.credit.split('|')[0].trim().slice(0, 120)))].filter(Boolean).join('；') : '';
+  $('credit').hidden = !credit;
+  $('credit').textContent = credit;
   renderLayers();
   renderList();
   renderDetail();

@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from atlas_check import CONTRACT, ROLE_OF, frame_step, side_problems  # noqa: E402
+from mesh import Mesh, audit_mesh  # noqa: E402
 
 try:
     import bpy
@@ -38,6 +39,21 @@ def ramp(flow: float) -> tuple[float, float, float]:
 def world_bounds(obj) -> list[list[float]]:
     points = [obj.matrix_world @ v.co for v in obj.data.vertices]
     return [[min(p[i] for p in points) for i in range(3)], [max(p[i] for p in points) for i in range(3)]]
+
+
+def surface(obj) -> dict:
+    """Topology with and without merging vertices that share identical coordinates."""
+    data = obj.data
+    uses: dict[tuple[int, int], int] = {}
+    for polygon in data.polygons:
+        for edge in polygon.edge_keys:
+            uses[edge] = uses.get(edge, 0) + 1
+    metrics = audit_mesh(Mesh([tuple(v.co) for v in data.vertices], [tuple(p.vertices) for p in data.polygons]))
+    return {
+        "vertices_stored": len(data.vertices), "boundary_edges_stored": sum(n == 1 for n in uses.values()),
+        **{f"{k}_welded": metrics[k] for k in ("welded_vertices", "boundary_edges", "nonmanifold_edges", "misoriented_edges",
+                                               "components", "euler_characteristic", "closed", "signed_volume")},
+    }
 
 
 def inspect(blend: Path, csv_path: Path, scope: str, case: str = "left_rp_x2") -> dict:
@@ -63,10 +79,11 @@ def inspect(blend: Path, csv_path: Path, scope: str, case: str = "left_rp_x2") -
     problems += [f"{fj} missing" for fj in ROLE_OF if fj not in by_fj]
     if scope == "renal":
         problems += [f"unexpected object {fj}" for fj in by_fj if fj not in ROLE_OF]
-    boxes = {}
+    boxes, surfaces = {}, {}
     for fj, role in ROLE_OF.items():
         for obj in by_fj.get(fj, []):
             boxes[fj] = world_bounds(obj)
+            surfaces[fj] = surface(obj)
             if obj.get("hh_role") != role or CONTRACT[role][0] not in str(obj.get("hh_fma", "")).split(","):
                 problems.append(f"{fj}: role {obj.get('hh_role')!r}, FMA {obj.get('hh_fma')!r}; expected {role}")
             if obj.matrix_world.to_3x3().determinant() <= 0:
@@ -117,7 +134,7 @@ def inspect(blend: Path, csv_path: Path, scope: str, case: str = "left_rp_x2") -
         "schema": "healthhub.claude.scene.v1", "scene": blend.name, "sha256": digest, "scope": scope,
         "blender": bpy.app.version_string, "fixture": fixture, "objects": len(meshes), "frames": 30 if samples else 0,
         "samples": samples, "max_flow_error_ml_s": worst_flow, "max_color_error": worst_color,
-        "problems": problems, "verdict": "FAIL" if problems else "PASS",
+        "surfaces": surfaces, "problems": problems, "verdict": "FAIL" if problems else "PASS",
     }
 
 

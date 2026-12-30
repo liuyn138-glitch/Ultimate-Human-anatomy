@@ -31,7 +31,7 @@ if __package__ in (None, ""):
 
 from check import prepare_output, write_json
 from dataset import InputError
-from mesh import MeshError, audit_mesh, bounds, read_glb, read_obj
+from mesh import Mesh, MeshError, audit_mesh, bounds, read_glb, read_obj
 
 HERE = Path(__file__).resolve().parent
 PASS, FAIL, WARN = "PASS", "FAIL", "WARN"
@@ -92,6 +92,8 @@ CODES = {
     "L_TRANSFORM": "节点变换含镜像或退化",
     "L_BOUNDS": "GLB 坐标与源网格不符",
     "L_SIDE": "GLB 中左右位置与标签矛盾",
+    "L_INVENTORY": "GLB 的面数或包围盒与生产方几何清单不符",
+    "L_SURFACE": "GLB 表面的开口、连通块与非流形边",
     "B_MAPPING": "信号绑定的部件或概念不符",
     "B_FIELD": "流入 / 流出字段或侧别绑定错误",
     "B_CONTEXT": "腹主动脉或下腔静脉被赋予流量",
@@ -130,7 +132,7 @@ class Candidate:
     Archive members are read in memory by base name; nothing is ever extracted.
     """
 
-    BUNDLES = ("HealthHub-reports.zip", "BodyParts3D-IS-A-inputs.zip")
+    BUNDLES = ("HealthHub-reports.zip", "HealthHub-evidence.zip", "HealthHub-atlas.zip", "BodyParts3D-IS-A-inputs.zip")
 
     def __init__(self, root: Path) -> None:
         if not root.is_dir():
@@ -348,17 +350,19 @@ def audit_checksums(audit: Audit, candidate: Candidate) -> None:
     if sums is None:
         audit.add("R_CHECKSUM", BLOCKED_ASSET, "SHA256SUMS")
         return
-    problems, listed = [], set()
+    problems, listed, absent = [], set(), []
     for line in sums.decode("ascii").splitlines():
         value, _, name = line.partition("  ")
         listed.add(name)
         path = candidate.files.get(name)
         if path is None:
-            problems.append(f"{name} is listed but absent")
+            absent.append(f"{name} is listed but not available")
         elif digest(path.read_bytes()) != value:
             problems.append(f"{name} digest differs")
     problems += [f"{n} is not listed" for n in candidate.files if n not in listed and n != "SHA256SUMS"]
-    audit.verdict("R_CHECKSUM", problems, "SHA256SUMS", files=len(listed))
+    audit.verdict("R_CHECKSUM", problems, "available files", files=len(listed) - len(absent))
+    if absent:
+        audit.add("R_CHECKSUM", BLOCKED_ASSET, "missing files", absent)
 
 
 # --------------------------------------------------------------------------
@@ -399,7 +403,7 @@ def side_problems(boxes: dict[str, list[list[float]]]) -> list[str]:
 def audit_geometry(audit: Audit, candidate: Candidate, scope: str) -> dict[str, dict]:
     """Renal source meshes by default; every mesh of the archive with scope body."""
     codes = ("G_COVERAGE", "G_PARSE", "G_HEADER", "G_QUALITY", "G_NONMANIFOLD", "G_ORIENTATION",
-             "G_CLOSED", "G_DUPLICATE", "G_SIDE", "G_LUMEN")
+             "G_CLOSED", "G_DUPLICATE", "G_SIDE")
     data = candidate.read(ARCHIVE)
     if data is None:
         for code in codes:
@@ -448,30 +452,38 @@ def audit_geometry(audit: Audit, candidate: Candidate, scope: str) -> dict[str, 
         seen.setdefault(m["digest"], fj)
     audit.verdict("G_DUPLICATE", twins, scope)
     audit.verdict("G_SIDE", side_problems({fj: metrics[fj]["bounds"] for fj in ROLE_OF if fj in metrics}), "renal")
-    vessels = [fj for fj, role in ROLE_OF.items() if fj in metrics and "kidney" not in role]
-    if vessels:
-        audit.add("G_LUMEN", WARN, "vessels", [
-            f"{fj}: {'closed outer surface, no inlet or outlet' if metrics[fj]['closed'] else 'open or non-manifold surface'}, "
-            f"{metrics[fj]['components']} component(s)" for fj in vessels] + [
-            "wall thickness, lumen and caps are not annotated; not usable for CFD without a separate lumen model"],
-            cfd_ready=False)
     return metrics
 
 
-def audit_glb(audit: Audit, candidate: Candidate, name: str, metrics: dict[str, dict], expected: set[str] | None) -> None:
+def audit_lumen(audit: Audit, metrics: dict[str, dict], source: str) -> None:
+    """A closed outer surface has no inlet, outlet or wall; say so explicitly."""
+    vessels = [fj for fj, role in ROLE_OF.items() if fj in metrics and "kidney" not in role]
+    if not vessels:
+        audit.add("G_LUMEN", BLOCKED_ASSET, "vessels")
+        return
+    audit.add("G_LUMEN", WARN, f"vessels in {source}", [
+        f"{fj}: {'closed outer surface, no inlet or outlet' if metrics[fj]['closed'] else 'open or non-manifold surface'}, "
+        f"{metrics[fj]['components']} component(s)" for fj in vessels] + [
+        "wall thickness, lumen and caps are not annotated; not usable for CFD without a separate lumen model"],
+        cfd_ready=False)
+
+
+def audit_glb(audit: Audit, candidate: Candidate, name: str, metrics: dict[str, dict],
+              expected: set[str] | None) -> dict[str, dict]:
+    """Returns our own surface metrics of the renal parts, in native millimetres."""
     data = candidate.read(name)
-    codes = ("L_PARSE", "L_COVERAGE", "L_IDENTITY", "L_TRANSFORM", "L_BOUNDS", "L_SIDE")
+    codes = ("L_PARSE", "L_COVERAGE", "L_IDENTITY", "L_TRANSFORM", "L_BOUNDS", "L_SIDE", "L_INVENTORY", "L_SURFACE")
     if data is None:
         for code in codes:
             audit.add(code, BLOCKED_ASSET, name)
-        return
+        return {}
     try:
         document, nodes = read_glb(data)
     except (MeshError, KeyError, IndexError, TypeError, ValueError) as error:
         audit.add("L_PARSE", FAIL, name, str(error))
         for code in codes[1:]:
             audit.add(code, NOT_RUN, name)
-        return
+        return {}
     audit.add("L_PARSE", PASS, name, sha256=digest(data), nodes=len(nodes), animations=len(document.get("animations", [])),
               copyright=document.get("asset", {}).get("copyright", ""))
     ids = [n.fj for n in nodes]
@@ -510,6 +522,26 @@ def audit_glb(audit: Audit, candidate: Candidate, name: str, metrics: dict[str, 
     else:
         audit.add("L_BOUNDS", BLOCKED_ASSET, name, f"needs {ARCHIVE}")
     audit.verdict("L_SIDE", side_problems(boxes), name)
+    surfaces = {n.fj: audit_mesh(Mesh([(x * 1000, -z * 1000, y * 1000) for x, y, z in n.mesh.vertices], n.mesh.faces))
+                for n in nodes if n.fj in ROLE_OF}
+    audit.add("L_SURFACE", WARN if any(not m["closed"] or m["components"] > 1 for m in surfaces.values()) else PASS, name, [
+        f"{fj} {ROLE_OF[fj]}: {m['boundary_edges']} boundary edges, {m['components']} components, "
+        f"{m['nonmanifold_edges']} non-manifold, {m['misoriented_edges']} misoriented" for fj, m in surfaces.items()])
+    inventory = candidate.json(name.replace(".glb", "_geometry.json"))
+    if inventory is None:
+        audit.add("L_INVENTORY", BLOCKED_ASSET, name.replace(".glb", "_geometry.json"))
+        return surfaces
+    problems = [f"{fj} missing from the inventory" for fj in boxes if fj not in inventory]
+    counts = {n.fj: len(n.mesh.faces) for n in nodes}
+    for fj in set(boxes) & set(inventory):
+        gap = max(abs(a - b) for p, q in zip(boxes[fj], inventory[fj]["bounds"]) for a, b in zip(p, q))
+        if gap > GLB_TOLERANCE_MM:
+            problems.append(f"{fj}: bounds differ by {gap:.4g} mm")
+        if counts[fj] != inventory[fj]["faces"]:
+            problems.append(f"{fj}: {counts[fj]} triangles, inventory lists {inventory[fj]['faces']} faces")
+    audit.verdict("L_INVENTORY", problems, name, compared=len(set(boxes) & set(inventory)),
+                  evidence="GLB parsed independently, inventory from the producer")
+    return surfaces
 
 
 # --------------------------------------------------------------------------
@@ -680,6 +712,7 @@ def run(candidate_dir: Path | None, csv_path: Path, scope: str = "renal", scene_
     audit = Audit()
     audit_contract(audit)
     metrics: dict[str, dict] = {}
+    surfaces: dict[str, dict] = {}
     candidate = Candidate(candidate_dir) if candidate_dir else None
     if candidate is None:
         for code in CODES:
@@ -695,7 +728,8 @@ def run(candidate_dir: Path | None, csv_path: Path, scope: str = "renal", scene_
         audit_tables(audit, candidate, atlas)
         audit_checksums(audit, candidate)
         metrics = audit_geometry(audit, candidate, scope)
-        audit_glb(audit, candidate, "renal.glb", metrics, None)
+        surfaces = audit_glb(audit, candidate, "renal.glb", metrics, None)
+        audit_lumen(audit, metrics or surfaces, ARCHIVE if metrics else "renal.glb")
         if "body.glb" in candidate.files or (atlas and atlas.get("fixture") is False):
             body = {i["fj"] for i in atlas["items"]} if atlas else set()
             audit_glb(audit, candidate, "body.glb", metrics, body)
@@ -712,7 +746,7 @@ def run(candidate_dir: Path | None, csv_path: Path, scope: str = "renal", scene_
     return {
         "schema": "healthhub.claude.atlas-audit.v1",
         "verdict": FAIL if counts[FAIL] else "INCOMPLETE" if blocked else PASS,
-        "counts": dict(counts), "scope": scope, "checks": audit.records, "geometry": metrics,
+        "counts": dict(counts), "scope": scope, "checks": audit.records, "geometry": metrics or surfaces, "geometry_source": ARCHIVE if metrics else "renal.glb",
         "conclusions": {
             "file_completeness": "见 G_COVERAGE、A_COUNT、L_COVERAGE",
             "anatomical_correctness": "只核对编号、名称与左右关系；形态是否正确需要解剖专业审阅",
@@ -731,7 +765,7 @@ def render(result: dict) -> str:
         lines.append(f"| {r['code']} | {CODES[r['code']]} | {r['status']} | {r['scope']} | "
                      f"{'生产方' if r['evidence'] == 'producer' else '独立'} | {detail} |")
     if result["geometry"]:
-        lines += ["", "## 网格指标", "", "| FJ | 角色 | 顶点 | 面 | 连通块 | 边界边 | 非流形边 | 欧拉数 | 封闭 | 体积 (cm³) | X 范围 (mm) |",
+        lines += ["", f"## 网格指标（来自 {result['geometry_source']}，坐标相同的顶点已合并）", "", "| FJ | 角色 | 顶点 | 面 | 连通块 | 边界边 | 非流形边 | 欧拉数 | 封闭 | 体积 (cm³) | X 范围 (mm) |",
                   "|---|---|---:|---:|---:|---:|---:|---:|---|---:|---|"]
         for fj, m in list(result["geometry"].items())[:60]:
             lo, hi = m["bounds"]
