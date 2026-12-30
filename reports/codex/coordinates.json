@@ -1,0 +1,44 @@
+{
+  "axes": [
+    "left",
+    "posterior",
+    "superior"
+  ],
+  "caveat": "The mesh extends below Z=0. No recentering or normalization.",
+  "front_camera": "from -Y, image right = anatomical left",
+  "glb_units": "m",
+  "native_mm_to_gltf_m": [
+    [
+      0.001,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0.001,
+      0
+    ],
+    [
+      0,
+      -0.001,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "native_to_blender": "identity, 1 BU = 1 mm",
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "rotation_determinant": 1,
+  "source": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/coordinate_system.png"
+}

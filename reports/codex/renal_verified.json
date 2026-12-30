@@ -1,0 +1,25 @@
+{
+  "animated_roles": [
+    "kidney_L",
+    "kidney_R",
+    "renal_artery_L",
+    "renal_artery_R",
+    "renal_vein_L",
+    "renal_vein_R"
+  ],
+  "blend_sha256": "19a63227f3de533be4ff0a4c1bca92ef612109802d24342c97ca63c973f1075a",
+  "blender": "5.3.1",
+  "closing_key_checked": true,
+  "count": 11,
+  "external_paths": [],
+  "faces": 21062,
+  "fixture": false,
+  "frames_checked": 30,
+  "geometry_checked": 11,
+  "max_flow_error_ml_s": 4.492272083211901e-07,
+  "scope": "renal",
+  "signal_samples": 248,
+  "texts": [
+    "READ_ME"
+  ]
+}

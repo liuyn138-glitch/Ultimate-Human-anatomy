@@ -1,0 +1,18 @@
+{
+  "animated_roles": [],
+  "blend_sha256": "3bf67d16259b99ba0ed52846f80d6fcdc292af0b54b5bfa61893a638de4f725c",
+  "blender": "5.3.1",
+  "closing_key_checked": false,
+  "count": 2234,
+  "external_paths": [],
+  "faces": 6681030,
+  "fixture": false,
+  "frames_checked": 0,
+  "geometry_checked": 2234,
+  "max_flow_error_ml_s": 0,
+  "scope": "body",
+  "signal_samples": 0,
+  "texts": [
+    "READ_ME"
+  ]
+}

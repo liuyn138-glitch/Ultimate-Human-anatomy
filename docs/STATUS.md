@@ -1,8 +1,10 @@
-# HealthHub v0.1 现场记录
+# HealthHub v0.1 · 候选构建交接
 
-从主仓库 main 的 034306250338c8127a37b88898e805ab501b0a51 创建 codex/healthhub-v01。仅使用 LSDB BodyParts3D IS-A 4.0 参考图谱和合成血流。没有个体数据，不作临床解释。
+主仓库 liuyn138-glitch/Ultimate-Human-anatomy，工作分支 codex/healthhub-v01，基线 034306250338c8127a37b88898e805ab501b0a51。仅使用参考图谱和合成血流。
 
-1. 运行基线与 Blender 5.3.1 合成夹具，锁定官方 ZIP 和三张表，清点 FJ、FMA、侧别与坐标。
-2. 在本机先构建双肾，再构建全身。复核拓扑、系统分层、GLB 与场景回读、逐帧信号及静帧。
-3. 对比两种边界条件和参数扰动，保存守恒误差、解析解误差、收敛阶和回归记录。
-4. 审查公开清单，候选版逐项回下载校验。云端分支或 Fork PR 独立核查尚待交接，正式版待双方验收。
+生产批次 release-03 已在本机完成，尚待独立复核。[研究与复现记录](../reports/codex/RUN.md) · [来源锁](../reports/codex/sources.lock.json) · [本机测试](../reports/codex/tests.txt) · [解剖索引](../reports/codex/organs.csv) · [逐帧读回](../reports/codex/frames.json)
+
+- Blender 5.3.1 生产批次已核对 2,234 个全身网格和 11 个局部网格，两个 GLB 已另行导入核验。看图从 [双肾动画](../reports/codex/renal-cycle.webp) 开始。
+- 本地 28 项单元测试和单独的四面体烟雾测试已通过。图谱原始表面不满足已验证的封闭流体域条件。计算限于合成双支路 RCR 模型。
+- 生产构建提交 ed101c17550636174e1136ce1ccbcc661077cf7f，验收和打包代码随后提交。当前 PR #1 指向本工程分支。截至本次打包前，未见独立托管云端分支、Fork PR 或带被测提交和资产摘要的独立报告。
+- 发布时将源提交、下载位置与 SHA-256 补入本页。独立复核只经 GitHub 交接，须核实来源、测试证据和候选版本后再决定集成与正式发行。
