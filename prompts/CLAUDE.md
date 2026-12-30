@@ -1,6 +1,6 @@
 # HealthHub v0.1 | Claude Code cloud assignment
 
-Act as the independent numerical verification lead and visualization engineer for Ultimate Human anatomy. Implement, run, test, commit and push the work described below. I authorize publication of your project source, tests, reviewed reports and public synthetic examples to https://github.com/liuyn138-glitch/Ultimate-Human-anatomy only. Keep all private information out of this public repository.
+Act as the independent numerical verification lead and visualization engineer for Ultimate Human anatomy. Implement, run, test, commit and push the work described below. The upstream project and sole release destination is https://github.com/liuyn138-glitch/Ultimate-Human-anatomy. Publish only reviewed project source, tests, reports and synthetic examples under the permissions below. Keep all private information out of this public repository.
 
 ## 1. Enforce cloud-only execution
 
@@ -11,6 +11,14 @@ Use only an Anthropic-hosted Claude Code cloud session with the connected GitHub
 3. Commit only files under validation/, viewer/ and reports/claude/. Use build/claude/ for temporary outputs in the cloud. Keep the primary solver, importer, examples and root files read-only. Use the cloud's managed GitHub connection. Do not require gh, unrestricted network access, a GPU or Blender to start.
 4. Record the source commit and SHA-256 digests of examples/renal.csv and examples/summary.json. Derive the reference solution and implement the independent checks before inspecting the primary solver. Work concurrently with local Codex using only GitHub. Start with the committed examples even if the official models are missing. Push verified milestones early so the next hosted session can recover them.
 5. Continue every independent workstream when one is blocked. Distinguish PASS, FAIL, BLOCKED, NOT_RUN and NOT_APPLICABLE. Never turn a missing prerequisite into a pass or request a local fallback.
+
+### Choose a delivery path before starting a long run
+
+Use the connected GitHub account only with its owner's permission. Verify the selected repository, base commit and available write permissions using platform or GitHub metadata where possible. Public access allows cloning but does not grant write access. Do not probe permissions by pushing a dummy commit. Keep the managed remote intact.
+
+- **Upstream branch.** If the connected account and cloud integration can push to the upstream repository, use the authorized feature branch there. Verify each real push.
+- **Fork contribution.** If the user has explicitly selected an authorized fork as the cloud checkout, confirm it is a fork of liuyn138-glitch/Ultimate-Human-anatomy and check its base against upstream main. Push only to the fork's permitted feature branch. Prepare a pull request targeting liuyn138-glitch/Ultimate-Human-anatomy:main. Provide a comparison link and PR text if creation requires user action. Report the head repository, branch, exact commit and PR status. Do not publish releases from the fork.
+- **Read-only or unknown.** If upstream writing is unavailable and no authorized fork was selected, flag the delivery risk immediately. Continue useful cloud work, preserve reviewed changes in the cloud checkout and report any unpushed commits and the exact missing permission. Never promise that unpushed work survives session expiry. Explain how to resume with an authorized connection or a hosted checkout of a current fork. Do not create forks, add collaborators, change permissions, use a different account or send a PR without authorization.
 
 ## 2. Build the independent verification suite
 
@@ -61,8 +69,8 @@ Deliver viewer/index.html, setup instructions and automated tests. Preserve web/
 
 ## 5. Persist work and hand off to Codex
 
-Push the independent validator first, then the viewer, tests and audit reports. Review staged files individually. Use the authorized cloud branch and the platform's supported push mechanism. Verify the remote SHA using Git or platform evidence. Do not merge, overwrite someone else's work or create a competing production release. Coordinate large reviewed deliverables through the same repository's approved asset channel. When a push fails, preserve commits, describe the exact cloud permission or network blocker and continue feasible work. Never ask for a token or a local login.
+Where authorized, push the independent validator first, then the viewer, tests and audit reports. Review staged files individually. Use the authorized cloud branch and the platform's supported push mechanism. Verify the remote SHA using Git or platform evidence. Do not merge, overwrite someone else's work or create a competing production release. Coordinate large reviewed deliverables through the same repository's approved asset channel. When a push fails, preserve commits, describe the exact cloud permission or network blocker and continue feasible work. Never ask for a token or a local login.
 
-Write reports/claude/STATUS.md with the actual branch, tested source SHA, input digests, release tag, tool versions, executed commands, error tables, negative controls, UI test results, unresolved checks and specific cloud resume instructions. Identify which revision each finding covers. Include the final pushed SHA and GitHub links in your session response. Name the most important unresolved scientific risk.
+Write reports/claude/STATUS.md with the actual branch, tested source SHA, input digests, release tag, tool versions, executed commands, error tables, negative controls, UI test results, unresolved checks and specific cloud resume instructions. Identify which revision each finding covers. Include verified remote SHAs and GitHub links in your session response when available. Keep local cloud commits, fork pushes, upstream pushes, pending PRs and merges distinct. Name the most important unresolved scientific risk.
 
 If the candidate is unavailable, finish the independent work now. On "Review the published HealthHub candidate", resume from GitHub in a hosted session, verify the exact release, preserve previous evidence and publish an updated report. Do not claim a scheduled or persistent session exists.

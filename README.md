@@ -8,7 +8,7 @@
 
 ## 从哪里开始
 
-**本地只运行 Codex。Claude Code 仅在 Anthropic 托管的云端会话中工作。** 两份完整英文任务书可以并行启动。GitHub 负责交换版本、验收记录和经许可的模型文件。
+**本地只运行 Codex。Claude Code 仅在 Anthropic 托管的云端会话中工作。** Codex 使用中文任务书，Claude Code 使用英文任务书，两者可以并行启动。GitHub 负责交换版本、验收记录和经许可的模型文件。
 
 | 负责人 | 执行环境及分支 | 交付物 |
 |---|---|---|
@@ -17,21 +17,23 @@
 
 ### 启动本地 Codex
 
-在本地 Codex 中发送以下英文指令。
+在本地 Codex 中发送以下中文指令。
 
 ~~~text
-Start HealthHub v0.1 on this workstation. Clone https://github.com/liuyn138-glitch/Ultimate-Human-anatomy.git into HealthHub-Codex or safely reuse the correct checkout. Read AGENTS.md and execute prompts/CODEX.md in full. I authorize the official BodyParts3D download, local Blender 5.3 builds, renal simulation and publication of all reviewed public project deliverables to this GitHub repository. Never run Claude Code locally. Use GitHub for the cloud handoff. Start now.
+正式启动 HealthHub v0.1。请在本机将 https://github.com/liuyn138-glitch/Ultimate-Human-anatomy.git 克隆到 HealthHub-Codex，或核对远端后安全复用已有副本，保留现有修改。先读取 AGENTS.md 和主仓库最新版 prompts/CODEX.md，按中文任务书完整执行。
+
+我授权你自动下载官方 BodyParts3D，调用本机 Blender 5.3，建立全身与双肾三维模型，完成双肾血流模拟、测试及公开成果发布。Claude Code 仅在云端运行，禁止在本机安装、启动或连接它。通过 GitHub 审查其独立分支或来自 Fork 的 PR，核对版本后集成。不要变更仓库权限。云端成果未就绪时继续本地工作。现在开始执行。
 ~~~
 
 ### 启动云端 Claude Code
 
-在 Claude Code 网页端选择 Anthropic 托管的云环境，连接本 GitHub 仓库，从 main 开始新会话。请勿选择 Remote Control、连接本机文件夹或转移到本地终端。发送以下英文指令。
+在 Claude Code 网页端选择 Anthropic 托管的云环境，如果绑定账号与应用有主仓库写权限，选择本仓库的 main。若只有读权限，可在账号持有人授权下选择已同步的 Fork，从其 main 开始，最终通过 PR 交回主仓库。详见[跨账号交接流程](docs/PUBLISH.md)。请勿选择 Remote Control、连接本机文件夹或转移到本地终端。发送以下英文指令。
 
 ~~~text
-Run HealthHub v0.1 exclusively in this Anthropic-hosted Claude Code cloud session for liuyn138-glitch/Ultimate-Human-anatomy. If hosting cannot be confirmed, stop before running commands. Never access my computer or use a local fallback. Read CLAUDE.md and AGENTS.md and execute prompts/CLAUDE.md in full. Start with the committed examples. I authorize you to push your reviewed validator, viewer, tests and reports to the assigned GitHub feature branch. Report its name and commit. Start now.
+Run HealthHub v0.1 exclusively in this Anthropic-hosted Claude Code cloud session for liuyn138-glitch/Ultimate-Human-anatomy. If hosting cannot be confirmed, stop before running commands. Never access my computer or use a local fallback. Read CLAUDE.md and AGENTS.md and execute prompts/CLAUDE.md in full. Start with the committed examples. Check delivery permissions first. Use an authorized upstream feature branch or the explicitly selected authorized fork and prepare a PR to upstream main. If read-only, report that limitation immediately. Do not change permissions. Report the actual repository, branch, commit and PR status. Start now.
 ~~~
 
-云端可先用 [renal.csv](examples/renal.csv) 和 [summary.json](examples/summary.json) 开始。正式场景发布后，向云端 Claude Code 发送 “Review the published HealthHub candidate”。两方就绪后，向本地 Codex 发送 “Continue HealthHub integration”。没有常驻代理或自动定时任务。
+云端可先用 [renal.csv](examples/renal.csv) 和 [summary.json](examples/summary.json) 开始。正式场景发布后，向云端 Claude Code 发送 “Review the published HealthHub candidate”。两方就绪后，向本地 Codex 发送 “继续集成 HealthHub”。没有常驻代理或自动定时任务。
 
 ## 初始版本实际验证了什么
 

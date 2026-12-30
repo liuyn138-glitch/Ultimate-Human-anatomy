@@ -18,6 +18,10 @@ Release 的每个文件都要小于 2 GiB。较大资产按可重建的分卷或
 
 Claude Code 仅使用 Anthropic 托管云端工作区和平台授权的 GitHub 功能分支。保留托管 Git 代理配置与允许的分支名。云端只在 validation/、viewer/、reports/claude/ 提交成果，独立审查记录必须带上被测源提交和对应资产摘要。禁止访问本机目录、终端、服务或凭据。云端若无法打开 .blend，则单独标记此项未验证。
 
+公开读取并不赋予推送权限。仅使用账号所有者授权的 GitHub 连接。若主仓库允许云端账号和应用推送分支，直接使用平台许可的独立分支。若没有写权限，可以由账号持有人先创建或同步本项目的 Fork，在云端选择该 Fork 并提交独立分支，向主仓库 main 发起 PR。记录来源仓库、分支、提交 SHA、目标仓库和 PR 状态。Fork 中的提交只有合并后才进入主仓库。所有正式发行仍在主仓库完成。只读会话应尽早报告交付风险，不能承诺云端未推送的内容永久保存。
+
+参考 [Claude 云端会话](https://code.claude.com/docs/en/web-quickstart) · [GitHub 个人仓库权限](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/permission-levels-for-a-personal-account-repository) · [从 Fork 发起 PR](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request-from-a-fork)
+
 双方每轮检查工作树、逐项暂存、核对差异，在各自分支提交并验证远端提交。缺少权限时保留进度并报告原因。通过本仓库交接，禁止强推。Codex 在 docs/STATUS.md 记录候选发行版本、输入清单、校验和及小型证据包，云端在 reports/claude/STATUS.md 记录实际分支和被测版本。Codex 审查并集成，若有分支保护则走正常 PR 流程。变更了输入或主程序时明确需要复核的范围。
 
 ## 本地构建、核验和发布
