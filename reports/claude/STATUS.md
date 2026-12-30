@@ -41,7 +41,7 @@
 
 ## 环境
 
-Anthropic 托管云端容器，Linux x86_64，4 个虚拟 CPU（Xeon 2.30 GHz），15 GiB 内存，无 GPU。Python 3.13.18，Node 22.24.0，Chromium 159（软件渲染），Playwright 1.63.0，Blender 5.3.1（PyPI 的 bpy 包），svZeroDSolver `b56efa1`，three.js 0.188.0，esbuild 0.28.2。没有访问任何个人电脑。
+Anthropic 托管云端容器，Linux x86_64，4 个虚拟 CPU（Xeon 2.30 GHz），15 GiB 内存，无 GPU。Python 3.13.18（单元测试另在 3.11.18 与 3.12.3 通过），Node 22.24.0，Chromium 159（软件渲染），Playwright 1.63.0，Blender 5.3.1（PyPI 的 bpy 包），svZeroDSolver `b56efa1`，three.js 0.188.0，esbuild 0.28.2。没有访问任何个人电脑。
 
 ## 恢复与复核命令
 

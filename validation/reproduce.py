@@ -78,7 +78,7 @@ def execute(item: tuple[str, tuple]) -> tuple[str, dict]:
     extra = dict(extra)
     folder = extra.pop("cwd", str(ROOT))
     started = time.monotonic()
-    done = subprocess.run(command, cwd=folder, env={**os.environ, **extra}, capture_output=True, text=True, encoding="utf-8")
+    done = subprocess.run(command, cwd=folder, env={**os.environ, "PYTHONUTF8": "1", **extra}, capture_output=True, text=True, encoding="utf-8")
     text = done.stdout + done.stderr
     record = {"status": statuses.get(done.returncode, FAIL), "exit": done.returncode, "seconds": round(time.monotonic() - started, 1)}
     if name.startswith("unit/"):

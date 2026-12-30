@@ -22,8 +22,9 @@ const root = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const page0 = pathToFileURL(join(root, 'viewer/index.html')).href;
 const shots = option('--shots');
 if (shots) mkdirSync(shots, { recursive: true });
+const python = process.env.PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
 const temp = mkdtempSync(join(tmpdir(), 'healthhub-'));
-execFileSync('python3', [join(root, 'validation/fixtures.py'), '--out', join(temp, 'fixture')]);
+execFileSync(python, [join(root, 'validation/fixtures.py'), '--out', join(temp, 'fixture')]);
 
 const csvText = readFileSync(join(root, 'examples/renal.csv'), 'utf8');
 const summaryText = readFileSync(join(root, 'examples/summary.json'), 'utf8');
@@ -254,7 +255,7 @@ test('invalid files keep the previous state and explain why', async (page) => {
 }, { quiet: false });
 
 test('import of a different valid batch and of an inconsistent one', async (page) => {
-  execFileSync('python3', ['-c', `
+  execFileSync(python, ['-c', `
 import sys, json; sys.path.insert(0, sys.argv[1] + '/validation')
 from dataset import reference_dataset, write_csv
 rows, summary = reference_dataset(480); write_csv(sys.argv[2] + '/r480.csv', rows); open(sys.argv[2] + '/r480.json', 'w').write(json.dumps(summary))`, root, temp]);
