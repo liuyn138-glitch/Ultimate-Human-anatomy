@@ -107,7 +107,7 @@ class Geometry(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             raw=Path(d)/"raw";fixture(raw)
             tab=raw/ELEMENTS
-            tab.write_text(tab.read_text().replace("FJ3478","FJ3477"))
+            tab.write_text("".join(line for line in tab.read_text().splitlines(True) if "FJ3478" not in line))
             with self.assertRaisesRegex(ValueError,"FMA14336"):index(raw,fixture=True)
 
     def test_obj_indices(self):
