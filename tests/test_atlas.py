@@ -53,6 +53,13 @@ class SourceContract(unittest.TestCase):
                 acquire(root, offline=True)
             self.assertEqual(json.loads((root/"sources.lock.json").read_text())[PARTS]["sha256"], old)
 
+    def test_liver_segments_are_not_veins(self):
+        import re
+        from hh.systems import ROOTS, FALLBACK
+        self.assertIn(15737, ROOTS["Viscera"])
+        self.assertIsNone(re.search(FALLBACK["Venous"], "hepatovenous segment vi"))
+        self.assertIsNotNone(re.search(FALLBACK["Venous"], "dorsal venous network of left hand"))
+
     def test_missing_archive(self):
         with tempfile.TemporaryDirectory() as directory:
             with self.assertRaisesRegex(FileNotFoundError, ARCHIVE):

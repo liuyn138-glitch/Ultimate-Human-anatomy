@@ -18,11 +18,11 @@ ROOTS = {
     "Neural": (256237, 83143, 11195, 55676, 45638, 78447, 242770, 62493, 83840),
     "Muscle": (5022, 85453, 10474),
     "Skeletal": (5018, 55107, 10483),
-    "Viscera": (12224, 14092, 86212, 71856, 7203)
+    "Viscera": (12224, 14092, 86212, 71856, 7203, 15737)
 }
 FALLBACK = {
     "Arterial": r"arter(y|ies|ial)|aorta|palmar arch",
-    "Venous": r"vein|venous|vena cava",
+    "Venous": r"\bveins?\b|\bvenous\b|vena cava",
     "Neural": r"nerve|thalamus|neuraxis|spinal cord|cerebral|dura mater|subarachnoid|interventricular foramen|pineal body|tentorium cerebelli",
     "Skeletal": r"cartilage|sternum|manubrium|xiphoid process|tooth|intervertebral disk",
     "Muscle": r"tendon|tendinous|trapezius|lumbricals|interossei|interspinales|intertransversarii|levatores costarum|iliotibial",
@@ -100,7 +100,7 @@ def enrich(raw, atlas):
             terms = [ZH[int(key[3:])]] if int(key[3:]) in ZH else []
             terms += [zh for k,zh in KEYWORDS if "FMA"+str(k) in aliases]
             if "hepatovenous segment" in name:
-                terms.append("肝静脉分段 "+name.split()[-1].upper())
+                terms.append("肝段（按肝静脉分区） "+name.split()[-1].upper())
             if "valve" in name and layer == "Viscera":
                 terms.append("心脏瓣膜")
             item.update(primary=key, name=name, system=layer, system_basis=basis,
