@@ -155,6 +155,20 @@ class ContinuousDynamics(unittest.TestCase):
             self.assertGreater(cmath.phase(ana.transfer_qin(bed, w)), 0.0)
             self.assertLess(cmath.phase(ana.transfer_qout(bed, w)), 0.0)
 
+    def test_outflow_is_invariant_under_resistance_exchange(self):
+        """R and tau are symmetric in Rp <-> Rd, hence so is the outflow response.
+
+        Outflow data alone can therefore never tell the two resistances apart;
+        inflow or intermediate pressure is needed.
+        """
+        a, b = Bed(4.0, 8.0, 0.12), Bed(8.0, 4.0, 0.12)
+        for w in (0.0, 1.0, DRIVE.omega, 50.0):
+            self.assertLess(abs(ana.transfer_qout(a, w) - ana.transfer_qout(b, w)), 1e-16)
+        w = DRIVE.omega
+        self.assertGreater(abs(ana.transfer_qin(a, w) - ana.transfer_qin(b, w)), 0.05)
+        for p, q in zip(disc.transfer_solution(a, DRIVE, 60), disc.transfer_solution(b, DRIVE, 60)):
+            self.assertAlmostEqual(p.qout, q.qout, places=12)
+
     def test_dynamic_fixed_total_flow(self):
         beds = CASES["left_rp_x2"]
         dp, flows = ana.fixed_total_flow_phasors(beds, 3 + 1j, DRIVE.omega)
