@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '{{SCRIPT_HASH}}'; style-src '{{STYLE_HASH}}'; img-src data: blob:; connect-src blob:; base-uri 'none'; form-action 'none'">
+<title>HealthHub 双肾血流查看器</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<header class="top">
+  <h1>HealthHub <span>双肾血流查看器</span></h1>
+  <p class="origin" id="origin"></p>
+  <div class="actions">
+    <button id="open-data" type="button">载入数据</button>
+    <button id="export-csv" type="button">导出 CSV</button>
+    <button id="export-json" type="button">导出此帧</button>
+  </div>
+  <input id="data-input" type="file" accept=".csv,.json,text/csv,application/json" multiple hidden>
+</header>
+
+<div class="controls">
+  <fieldset><legend>工况</legend><div class="seg" id="cases" role="radiogroup" aria-label="工况"></div></fieldset>
+  <fieldset><legend>支路</legend><div class="seg" role="radiogroup" aria-label="支路" id="branch">
+    <button type="button" role="radio" data-value="both">双侧</button>
+    <button type="button" role="radio" data-value="R">右 R</button>
+    <button type="button" role="radio" data-value="L">左 L</button></div></fieldset>
+  <fieldset><legend>着色</legend><div class="seg" role="radiogroup" aria-label="着色" id="color">
+    <button type="button" role="radio" data-value="flow">流量</button>
+    <button type="button" role="radio" data-value="tissue">结构</button></div></fieldset>
+  <p class="synthetic">合成教学工况，不是测量值，不用于诊疗</p>
+</div>
+
+<div class="notice" id="notice" role="status" hidden><p></p><button type="button" aria-label="关闭提示">关闭</button></div>
+
+<main>
+  <section class="stage-card" aria-label="结构视图">
+    <div class="stage" id="stage">
+      <svg class="leaders" id="leaders" aria-hidden="true"></svg>
+      <div id="callouts"></div>
+      <div class="edge left" id="edge-left"></div><div class="edge right" id="edge-right"></div>
+      <div class="edge up" id="edge-top"></div><div class="edge down" id="edge-bottom"></div>
+      <p class="kind" id="kind"></p>
+      <div class="views" id="views" role="group" aria-label="视角">
+        <button type="button" data-view="front">前</button><button type="button" data-view="back">后</button>
+        <button type="button" data-view="right">右</button><button type="button" data-view="left">左</button>
+        <button type="button" data-view="top">上</button><button type="button" data-view="oblique">斜</button>
+        <button type="button" data-region="all" id="region-all">全部</button><button type="button" data-region="renal" id="region-renal">肾区</button>
+      </div>
+      <figure class="scale" id="scale"><div class="ramp"></div><figcaption><span>0</span><span>9</span><span>18 mL/s</span></figcaption></figure>
+    </div>
+    <div class="structures">
+      <div class="structures-head">
+        <h2>结构</h2>
+        <button id="open-model" type="button">载入 GLB / OBJ</button>
+        <button id="drop-model" type="button" hidden>移除模型</button>
+        <input id="model-input" type="file" accept=".glb,.obj" multiple hidden>
+      </div>
+      <p class="model-note" id="model-note"></p>
+      <label class="search"><span>检索</span><input id="search" type="search" placeholder="中文、英文、FJ 或 FMA 编号" autocomplete="off"></label>
+      <div class="layers" id="layers" hidden></div>
+      <ul id="list"></ul>
+      <p class="count" id="count"></p>
+      <div class="detail" id="detail" hidden></div>
+    </div>
+  </section>
+
+  <section class="waves" aria-label="波形与数值">
+    <div class="now">
+      <table id="now"><caption>此刻数值</caption></table>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="charts" id="charts"></div>
+  </section>
+</main>
+
+<section class="timeline" aria-label="时间轴">
+  <div class="transport">
+    <button type="button" id="prev" aria-label="上一帧">‹</button>
+    <button type="button" id="play" aria-pressed="false">播放</button>
+    <button type="button" id="next" aria-label="下一帧">›</button>
+  </div>
+  <input id="frame" type="range" min="1" max="30" step="1" value="1" aria-label="帧">
+  <output id="clock" for="frame"></output>
+  <label class="speed">速度 <select id="speed"><option value="1">1×</option><option value="0.5">1/2×</option><option value="0.25" selected>1/4×</option><option value="0.1">1/10×</option></select></label>
+</section>
+
+<section class="tables">
+  <article>
+    <h2>周期平均与守恒</h2>
+    <div class="scroll"><table id="means"></table></div>
+    <p>流入与流出在每一时刻并不相等，差值进入储血。一个周期内两者的平均值相等。残差由压力、流量和 C 重新计算，不读取文件中的守恒列。</p>
+  </article>
+  <article>
+    <h2>换一种边界条件，右侧会怎样</h2>
+    <div class="scroll"><table id="steady"></table></div>
+    <p>上方曲线规定两侧压差，所以只改左侧阻力时右侧不变。若改为规定两侧总流量，右侧会升高。两种结果都是边界条件的数学推论，不是生理观察。这里是稳态计算，不参与动画。</p>
+  </article>
+  <article>
+    <h2>逐点数据</h2>
+    <details><summary>展开当前工况的全部样本</summary><div class="scroll tall"><table id="samples"></table></div></details>
+    <h2>读图须知</h2>
+    <ul class="limits">
+      <li>颜色表示整条支路的计算流量，左右使用同一 0–18 mL/s 色标。它不是三维流速，也不表示氧合、缺血、组织灌注或临床风险。</li>
+      <li>肾动脉与肾脏对应流入，肾静脉对应流出。腹主动脉和下腔静脉没有模型流量。</li>
+      <li>同一静脉的两个网格显示同一信号，不能相加。</li>
+      <li>参考表面不是血管管腔，不能直接用于流体计算。</li>
+    </ul>
+  </article>
+</section>
+<footer>
+  <p id="provenance"></p>
+  <p>模型几何（自行载入时）：BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International。三维绘制使用 three.js（MIT）。</p>
+</footer>
+<script>{{SCRIPT}}</script>
+</body>
+</html>
