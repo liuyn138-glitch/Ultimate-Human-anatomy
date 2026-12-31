@@ -19,8 +19,14 @@ from pathlib import Path
 
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")  # one thread per worker process
 
-import numpy as np
-from scipy import ndimage, signal
+try:
+    import numpy as np
+    from scipy import ndimage, signal
+except ImportError as missing:
+    if __name__ == "__main__":
+        print(f"BLOCKED_TOOL: {missing.name} is not installed", file=sys.stderr)
+        sys.exit(3)
+    raise
 
 from artery import MMHG, RESISTANCE
 from check import FAIL, PASS, prepare_output, write_json
