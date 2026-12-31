@@ -76,7 +76,17 @@ def evidence_bytes(src):
     if src.suffix==".png":
         return public_png(src)
     data=src.read_bytes()
-    return data.replace(b"\r\n",b"\n") if src.suffix==".md" else data
+    if src.suffix==".md" or src.name=="sources.lock.json":
+        return data.replace(b"\r\n",b"\n")
+    return data
+
+
+def check_evidence(source):
+    # Git status considers some CRLF changes clean. The published bytes must
+    # agree with the exact blobs from the named commit in every checkout.
+    for name in sorted(EVIDENCE_PATHS):
+        expected=subprocess.check_output(["git","cat-file","blob",source+":"+name],cwd=ROOT)
+        require(evidence_bytes(ROOT/name)==expected,"working tree differs from Git blob "+name)
 
 
 def write_archive(destination,contents,credit):
@@ -126,6 +136,7 @@ def audit_input(ports,fields,studio,app,zstd):
 
 def pack(a):
     source_guard(a.source)
+    check_evidence(a.source)
     batch=audit_input(a.ports,a.fields,a.studio,a.app,a.zstd)
     dest=a.dest
     dest.mkdir(parents=True,exist_ok=False)
