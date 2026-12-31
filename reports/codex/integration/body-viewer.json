@@ -1,0 +1,13 @@
+{
+  "browser": "159.0.8154.113",
+  "frames": {
+    "first": 1,
+    "next": 2,
+    "outstanding": 1,
+    "paused": 2
+  },
+  "meshes": 2234,
+  "muscleToggle": 437,
+  "regionMeshes": 11,
+  "problems": []
+}

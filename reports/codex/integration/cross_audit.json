@@ -1,0 +1,1431 @@
+{
+  "schema": "healthhub.claude.cross-audit.v1",
+  "verdict": "PASS",
+  "sha256": "320b6300c78047221f1210edb36f8693bc2baad3b4ce1885303f02f2097fdfb0",
+  "compared": 284,
+  "failed": [],
+  "not_covered": [],
+  "largest_difference": 3.6004976777803677e-11,
+  "rows": [
+    {
+      "value": "refinements/L/120/observed_order",
+      "difference": 2.028821555200011e-12,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/observed_order",
+      "difference": 9.46331901729991e-12,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/observed_order",
+      "difference": 3.6004976777803677e-11,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/observed_order",
+      "difference": 6.031841692788475e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/observed_order",
+      "difference": 5.294653604437372e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/observed_order",
+      "difference": 2.623457007189245e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/cyclic_balance_ml_s",
+      "difference": 1.652011860642233e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/inlet_range_ml_s",
+      "difference": 1.1013412404281553e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/max_abs_balance_ml_s",
+      "difference": 1.652011860642233e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/max_pressure_error_mmHg",
+      "difference": 4.405364961712621e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/max_qin_error_ml_s",
+      "difference": 1.1013412404281553e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/max_qout_error_ml_s",
+      "difference": 5.5067062021407764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/mean_in",
+      "difference": 1.1013412404281553e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/mean_out",
+      "difference": 5.5067062021407764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/net_volume_ml",
+      "difference": 1.652011860642233e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/outlet_range_ml_s",
+      "difference": 5.5067062021407764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/periodic_error_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/rms_pressure_error_mmHg",
+      "difference": 4.405364961712621e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/L/t0_pc_mmHg",
+      "difference": 4.405364961712621e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/cyclic_balance_ml_s",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/inlet_range_ml_s",
+      "difference": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/max_abs_balance_ml_s",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/max_pressure_error_mmHg",
+      "difference": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/max_qin_error_ml_s",
+      "difference": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/max_qout_error_ml_s",
+      "difference": 7.105427357601002e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/mean_in",
+      "difference": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/mean_out",
+      "difference": 7.105427357601002e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/net_volume_ml",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/outlet_range_ml_s",
+      "difference": 7.105427357601002e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/periodic_error_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/rms_pressure_error_mmHg",
+      "difference": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/constant/R/t0_pc_mmHg",
+      "difference": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/cyclic_balance_ml_s",
+      "difference": 6.625811010962934e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/inlet_range_ml_s",
+      "difference": 1.1546319456101628e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/max_abs_balance_ml_s",
+      "difference": 5.679900993982301e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/max_pressure_error_mmHg",
+      "difference": 4.334310688136611e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/max_qin_error_ml_s",
+      "difference": 1.0835776720341528e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/max_qout_error_ml_s",
+      "difference": 5.417888360170764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/mean_in",
+      "difference": 1.1102230246251565e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/mean_out",
+      "difference": 5.5067062021407764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/net_volume_ml",
+      "difference": 1.6600424738536882e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/outlet_range_ml_s",
+      "difference": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/periodic_error_mmHg",
+      "difference": 7.105427357601002e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/rms_pressure_error_mmHg",
+      "difference": 1.734723475976807e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/L/t0_pc_mmHg",
+      "difference": 4.476419235288631e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/cyclic_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/inlet_range_ml_s",
+      "difference": 4.973799150320701e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/max_abs_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/max_pressure_error_mmHg",
+      "difference": 7.105427357601002e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/max_qin_error_ml_s",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/max_qout_error_ml_s",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/mean_in",
+      "difference": 3.375077994860476e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/mean_out",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/net_volume_ml",
+      "difference": 4.2995237000316894e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/outlet_range_ml_s",
+      "difference": 1.2434497875801753e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/periodic_error_mmHg",
+      "difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/rms_pressure_error_mmHg",
+      "difference": 1.1851630787873546e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/left_rp_x2/R/t0_pc_mmHg",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/cyclic_balance_ml_s",
+      "difference": 6.625811010962934e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/inlet_range_ml_s",
+      "difference": 1.1546319456101628e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/max_abs_balance_ml_s",
+      "difference": 5.679900993982301e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/max_invariance_error_ml_s",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/max_pressure_error_mmHg",
+      "difference": 4.405364961712621e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/max_qin_error_ml_s",
+      "difference": 1.1013412404281553e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/max_qout_error_ml_s",
+      "difference": 5.5067062021407764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/mean_in",
+      "difference": 1.1102230246251565e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/mean_out",
+      "difference": 5.5067062021407764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/net_volume_ml",
+      "difference": 1.6600424738536882e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/outlet_range_ml_s",
+      "difference": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/periodic_error_mmHg",
+      "difference": 7.105427357601002e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/rms_pressure_error_mmHg",
+      "difference": 2.2690183065776637e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/L/t0_pc_mmHg",
+      "difference": 4.547473508864641e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/cyclic_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/inlet_range_ml_s",
+      "difference": 4.973799150320701e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/max_abs_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/max_invariance_error_ml_s",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/max_pressure_error_mmHg",
+      "difference": 7.105427357601002e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/max_qin_error_ml_s",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/max_qout_error_ml_s",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/mean_in",
+      "difference": 3.375077994860476e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/mean_out",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/net_volume_ml",
+      "difference": 4.2995237000316894e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/outlet_range_ml_s",
+      "difference": 1.2434497875801753e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/periodic_error_mmHg",
+      "difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/rms_pressure_error_mmHg",
+      "difference": 1.1851630787873546e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/shift_plus_11/R/t0_pc_mmHg",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/cyclic_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/inlet_range_ml_s",
+      "difference": 4.973799150320701e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/max_abs_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/max_invariance_error_ml_s",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/max_pressure_error_mmHg",
+      "difference": 7.105427357601002e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/max_qin_error_ml_s",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/max_qout_error_ml_s",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/mean_in",
+      "difference": 3.375077994860476e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/mean_out",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/net_volume_ml",
+      "difference": 4.2995237000316894e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/outlet_range_ml_s",
+      "difference": 1.2434497875801753e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/periodic_error_mmHg",
+      "difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/rms_pressure_error_mmHg",
+      "difference": 1.1851630787873546e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/L/t0_pc_mmHg",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/cyclic_balance_ml_s",
+      "difference": 6.625811010962934e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/inlet_range_ml_s",
+      "difference": 1.1546319456101628e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/max_abs_balance_ml_s",
+      "difference": 5.679900993982301e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/max_invariance_error_ml_s",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/max_pressure_error_mmHg",
+      "difference": 4.334310688136611e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/max_qin_error_ml_s",
+      "difference": 1.0835776720341528e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/max_qout_error_ml_s",
+      "difference": 5.417888360170764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/mean_in",
+      "difference": 1.1102230246251565e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/mean_out",
+      "difference": 5.5067062021407764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/net_volume_ml",
+      "difference": 1.6600424738536882e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/outlet_range_ml_s",
+      "difference": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/periodic_error_mmHg",
+      "difference": 7.105427357601002e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/rms_pressure_error_mmHg",
+      "difference": 1.734723475976807e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/swapped/R/t0_pc_mmHg",
+      "difference": 4.476419235288631e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/cyclic_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/inlet_range_ml_s",
+      "difference": 4.973799150320701e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/max_abs_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/max_pressure_error_mmHg",
+      "difference": 7.105427357601002e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/max_qin_error_ml_s",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/max_qout_error_ml_s",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/mean_in",
+      "difference": 3.375077994860476e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/mean_out",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/net_volume_ml",
+      "difference": 4.2995237000316894e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/outlet_range_ml_s",
+      "difference": 1.2434497875801753e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/periodic_error_mmHg",
+      "difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/rms_pressure_error_mmHg",
+      "difference": 1.1851630787873546e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/L/t0_pc_mmHg",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/cyclic_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/inlet_range_ml_s",
+      "difference": 4.973799150320701e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/max_abs_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/max_pressure_error_mmHg",
+      "difference": 7.105427357601002e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/max_qin_error_ml_s",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/max_qout_error_ml_s",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/mean_in",
+      "difference": 3.375077994860476e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/mean_out",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/net_volume_ml",
+      "difference": 4.2995237000316894e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/outlet_range_ml_s",
+      "difference": 1.2434497875801753e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/periodic_error_mmHg",
+      "difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/rms_pressure_error_mmHg",
+      "difference": 1.1851630787873546e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "cases/symmetric/R/t0_pc_mmHg",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/cyclic_balance_ml_s",
+      "difference": 1.9051427102567686e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/inlet_range_ml_s",
+      "difference": 1.9539925233402755e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/max_abs_balance_ml_s",
+      "difference": 1.151023720780131e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/max_pressure_error_mmHg",
+      "difference": 7.815970093361102e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/max_qin_error_ml_s",
+      "difference": 1.9539925233402755e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/max_qout_error_ml_s",
+      "difference": 9.769962616701378e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/mean_in",
+      "difference": 1.9539925233402755e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/mean_out",
+      "difference": 1.0658141036401503e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/net_volume_ml",
+      "difference": 3.058294358500764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/outlet_range_ml_s",
+      "difference": 1.2434497875801753e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/periodic_error_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/rms_pressure_error_mmHg",
+      "difference": 2.6367796834847468e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/60/t0_pc_mmHg",
+      "difference": 7.105427357601002e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/cyclic_balance_ml_s",
+      "difference": 2.8910207561239076e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/inlet_range_ml_s",
+      "difference": 4.973799150320701e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/max_abs_balance_ml_s",
+      "difference": 2.425837308805967e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/max_pressure_error_mmHg",
+      "difference": 1.8474111129762605e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/max_qin_error_ml_s",
+      "difference": 4.618527782440651e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/max_qout_error_ml_s",
+      "difference": 2.3092638912203256e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/mean_in",
+      "difference": 4.529709940470639e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/mean_out",
+      "difference": 2.3092638912203256e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/net_volume_ml",
+      "difference": 6.864138886915801e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/outlet_range_ml_s",
+      "difference": 2.3092638912203256e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/periodic_error_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/rms_pressure_error_mmHg",
+      "difference": 6.022959908591474e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/120/t0_pc_mmHg",
+      "difference": 1.9184653865522705e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/cyclic_balance_ml_s",
+      "difference": 6.625811010962934e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/inlet_range_ml_s",
+      "difference": 1.1546319456101628e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/max_abs_balance_ml_s",
+      "difference": 5.679900993982301e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/max_pressure_error_mmHg",
+      "difference": 4.334310688136611e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/max_qin_error_ml_s",
+      "difference": 1.0835776720341528e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/max_qout_error_ml_s",
+      "difference": 5.417888360170764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/mean_in",
+      "difference": 1.1102230246251565e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/mean_out",
+      "difference": 5.5067062021407764e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/net_volume_ml",
+      "difference": 1.6600424738536882e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/outlet_range_ml_s",
+      "difference": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/periodic_error_mmHg",
+      "difference": 7.105427357601002e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/rms_pressure_error_mmHg",
+      "difference": 1.734723475976807e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/240/t0_pc_mmHg",
+      "difference": 4.476419235288631e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/cyclic_balance_ml_s",
+      "difference": 1.5376588891058418e-12,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/inlet_range_ml_s",
+      "difference": 2.0961010704922955e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/max_abs_balance_ml_s",
+      "difference": 1.0509371151101732e-12,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/max_pressure_error_mmHg",
+      "difference": 8.668621376273222e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/max_qin_error_ml_s",
+      "difference": 2.1671553440683056e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/max_qout_error_ml_s",
+      "difference": 1.0835776720341528e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/mean_in",
+      "difference": 2.0161650127192843e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/mean_out",
+      "difference": 1.0036416142611415e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/net_volume_ml",
+      "difference": 3.0242660227960037e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/outlet_range_ml_s",
+      "difference": 1.0302869668521453e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/periodic_error_mmHg",
+      "difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/rms_pressure_error_mmHg",
+      "difference": 3.113828639378369e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/L/480/t0_pc_mmHg",
+      "difference": 7.673861546209082e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/cyclic_balance_ml_s",
+      "difference": 1.5543122344752192e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/inlet_range_ml_s",
+      "difference": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/max_abs_balance_ml_s",
+      "difference": 9.237055564881302e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/max_pressure_error_mmHg",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/max_qin_error_ml_s",
+      "difference": 2.1316282072803006e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/max_qout_error_ml_s",
+      "difference": 5.329070518200751e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/mean_in",
+      "difference": 1.9539925233402755e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/mean_out",
+      "difference": 3.552713678800501e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/net_volume_ml",
+      "difference": 2.401042327922672e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/outlet_range_ml_s",
+      "difference": 5.329070518200751e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/periodic_error_mmHg",
+      "difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/rms_pressure_error_mmHg",
+      "difference": 1.0269562977782698e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/60/t0_pc_mmHg",
+      "difference": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/cyclic_balance_ml_s",
+      "difference": 4.476419235288631e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/inlet_range_ml_s",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/max_abs_balance_ml_s",
+      "difference": 2.2870594307278225e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/max_pressure_error_mmHg",
+      "difference": 8.526512829121202e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/max_qin_error_ml_s",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/max_qout_error_ml_s",
+      "difference": 1.0658141036401503e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/mean_in",
+      "difference": 3.907985046680551e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/mean_out",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/net_volume_ml",
+      "difference": 4.9382720135326964e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/outlet_range_ml_s",
+      "difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/periodic_error_mmHg",
+      "difference": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/rms_pressure_error_mmHg",
+      "difference": 1.9095836023552692e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/120/t0_pc_mmHg",
+      "difference": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/cyclic_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/inlet_range_ml_s",
+      "difference": 4.973799150320701e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/max_abs_balance_ml_s",
+      "difference": 4.2099657093785936e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/max_pressure_error_mmHg",
+      "difference": 7.105427357601002e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/max_qin_error_ml_s",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/max_qout_error_ml_s",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/mean_in",
+      "difference": 3.375077994860476e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/mean_out",
+      "difference": 8.881784197001252e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/net_volume_ml",
+      "difference": 4.2995237000316894e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/outlet_range_ml_s",
+      "difference": 1.2434497875801753e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/periodic_error_mmHg",
+      "difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/rms_pressure_error_mmHg",
+      "difference": 1.1851630787873546e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/240/t0_pc_mmHg",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/analytical_mean",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/cyclic_balance_ml_s",
+      "difference": 2.9674041002181184e-12,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/inlet_range_ml_s",
+      "difference": 3.552713678800501e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/max_abs_balance_ml_s",
+      "difference": 8.162359677044151e-13,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/max_pressure_error_mmHg",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/max_qin_error_ml_s",
+      "difference": 2.1316282072803006e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/max_qout_error_ml_s",
+      "difference": 5.329070518200751e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/mean_in",
+      "difference": 3.552713678800501e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/mean_out",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/net_volume_ml",
+      "difference": 4.5186077102243874e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/outlet_range_ml_s",
+      "difference": 3.552713678800501e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/periodic_error_mmHg",
+      "difference": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/rms_pressure_error_mmHg",
+      "difference": 8.909539772616881e-15,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/t0_exact_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "refinements/R/480/t0_pc_mmHg",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "steady/left_rp_x2/dp_90",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "steady/left_rp_x2/total_18",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "steady/symmetric/dp_90",
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "value": "steady/symmetric/total_18",
+      "difference": 0.0,
+      "status": "PASS"
+    }
+  ]
+}

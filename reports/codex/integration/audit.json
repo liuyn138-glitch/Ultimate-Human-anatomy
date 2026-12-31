@@ -1,0 +1,781 @@
+{
+  "schema": "healthhub.claude.audit.v1",
+  "verdict": "PASS",
+  "error_codes": [],
+  "counts": {
+    "PASS": 81,
+    "FAIL": 0,
+    "NOT_RUN": 0,
+    "NOT_APPLICABLE": 0
+  },
+  "inputs": {
+    "csv": {
+      "name": "renal.csv",
+      "sha256": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38"
+    },
+    "summary": {
+      "name": "summary.json",
+      "sha256": "582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01"
+    }
+  },
+  "steps": 240,
+  "python": "3.12.14",
+  "branches": [
+    {
+      "case": "symmetric",
+      "side": "L",
+      "mean_in_ml_s": 8.999999999999966,
+      "mean_out_ml_s": 9.000000000000009,
+      "analytical_mean_ml_s": 9.0,
+      "mean_error_ml_s": 3.375077994860476e-14,
+      "pc_discrete_error_mmHg": 1.2789769243681803e-13,
+      "pc_continuous_error_mmHg": 0.07668503343438715,
+      "pc_continuous_predicted_mmHg": 0.0771774956163322,
+      "qin_discrete_error_ml_s": 6.394884621840902e-14,
+      "qout_discrete_error_ml_s": 1.5987211554602254e-14,
+      "storage_discrete_error_ml_s": 8.189005029635155e-13,
+      "max_residual_from_pressure_ml_s": 4.2099657093785936e-13,
+      "max_residual_from_recorded_flow_ml_s": 4.2099657093785936e-13,
+      "cycle_volume_error_ml": -4.2995237000316894e-14,
+      "periodic_closure_mmHg": 8.526512829121202e-14,
+      "max_instantaneous_qin_minus_qout_ml_s": 5.7371833286205405,
+      "implied_parameters": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 0.11999999999999952
+      }
+    },
+    {
+      "case": "symmetric",
+      "side": "R",
+      "mean_in_ml_s": 8.999999999999966,
+      "mean_out_ml_s": 9.000000000000009,
+      "analytical_mean_ml_s": 9.0,
+      "mean_error_ml_s": 3.375077994860476e-14,
+      "pc_discrete_error_mmHg": 1.2789769243681803e-13,
+      "pc_continuous_error_mmHg": 0.07668503343438715,
+      "pc_continuous_predicted_mmHg": 0.0771774956163322,
+      "qin_discrete_error_ml_s": 6.394884621840902e-14,
+      "qout_discrete_error_ml_s": 1.5987211554602254e-14,
+      "storage_discrete_error_ml_s": 8.189005029635155e-13,
+      "max_residual_from_pressure_ml_s": 4.2099657093785936e-13,
+      "max_residual_from_recorded_flow_ml_s": 4.2099657093785936e-13,
+      "cycle_volume_error_ml": -4.2995237000316894e-14,
+      "periodic_closure_mmHg": 8.526512829121202e-14,
+      "max_instantaneous_qin_minus_qout_ml_s": 5.7371833286205405,
+      "implied_parameters": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 0.11999999999999952
+      }
+    },
+    {
+      "case": "left_rp_x2",
+      "side": "L",
+      "mean_in_ml_s": 7.499999999999889,
+      "mean_out_ml_s": 7.500000000000055,
+      "analytical_mean_ml_s": 7.5,
+      "mean_error_ml_s": 1.1102230246251565e-13,
+      "pc_discrete_error_mmHg": 4.689582056016661e-13,
+      "pc_continuous_error_mmHg": 0.051921324234371014,
+      "pc_continuous_predicted_mmHg": 0.05219330793168724,
+      "qin_discrete_error_ml_s": 1.1901590823981678e-13,
+      "qout_discrete_error_ml_s": 5.861977570020827e-14,
+      "storage_discrete_error_ml_s": 8.185396804805123e-13,
+      "max_residual_from_pressure_ml_s": 6.656897255652439e-13,
+      "max_residual_from_recorded_flow_ml_s": 6.630251903061435e-13,
+      "cycle_volume_error_ml": -1.6600424738536882e-13,
+      "periodic_closure_mmHg": -9.947598300641403e-14,
+      "max_instantaneous_qin_minus_qout_ml_s": 3.339980737146073,
+      "implied_parameters": {
+        "rp": 4.0,
+        "rd": 8.0,
+        "c": 0.12000000000000037
+      }
+    },
+    {
+      "case": "left_rp_x2",
+      "side": "R",
+      "mean_in_ml_s": 8.999999999999966,
+      "mean_out_ml_s": 9.000000000000009,
+      "analytical_mean_ml_s": 9.0,
+      "mean_error_ml_s": 3.375077994860476e-14,
+      "pc_discrete_error_mmHg": 1.2789769243681803e-13,
+      "pc_continuous_error_mmHg": 0.07668503343438715,
+      "pc_continuous_predicted_mmHg": 0.0771774956163322,
+      "qin_discrete_error_ml_s": 6.394884621840902e-14,
+      "qout_discrete_error_ml_s": 1.5987211554602254e-14,
+      "storage_discrete_error_ml_s": 8.189005029635155e-13,
+      "max_residual_from_pressure_ml_s": 4.2099657093785936e-13,
+      "max_residual_from_recorded_flow_ml_s": 4.2099657093785936e-13,
+      "cycle_volume_error_ml": -4.2995237000316894e-14,
+      "periodic_closure_mmHg": 8.526512829121202e-14,
+      "max_instantaneous_qin_minus_qout_ml_s": 5.7371833286205405,
+      "implied_parameters": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 0.11999999999999952
+      }
+    }
+  ],
+  "checks": [
+    {
+      "code": "E_HEADER",
+      "scope": "csv",
+      "status": "PASS"
+    },
+    {
+      "code": "E_PARSE",
+      "scope": "csv",
+      "status": "PASS"
+    },
+    {
+      "code": "E_NONFINITE",
+      "scope": "csv",
+      "status": "PASS"
+    },
+    {
+      "code": "E_UNKNOWN_KEY",
+      "scope": "csv",
+      "status": "PASS"
+    },
+    {
+      "code": "E_ROW_COUNT",
+      "scope": "csv",
+      "status": "PASS"
+    },
+    {
+      "code": "E_DUPLICATE_ROW",
+      "scope": "csv",
+      "status": "PASS"
+    },
+    {
+      "code": "E_MISSING_ROW",
+      "scope": "csv",
+      "status": "PASS"
+    },
+    {
+      "code": "E_ORDER",
+      "scope": "csv",
+      "status": "PASS"
+    },
+    {
+      "code": "E_TIME_GRID",
+      "scope": "csv",
+      "status": "PASS"
+    },
+    {
+      "code": "E_PV",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 1
+    },
+    {
+      "code": "E_PA_DRIVE",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 1.4210854715202004e-14,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 41
+    },
+    {
+      "code": "E_PC_DISCRETE",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 1.2789769243681803e-13,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 71
+    },
+    {
+      "code": "E_PC_CONTINUOUS",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 0.07668503343438715,
+      "limit": 0.08,
+      "unit": "mmHg",
+      "step": 7
+    },
+    {
+      "code": "E_QIN_FORMULA",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_QOUT_FORMULA",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_STORAGE_FORMULA",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 4.098943406916078e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_QIN_DISCRETE",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 6.394884621840902e-14,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 71
+    },
+    {
+      "code": "E_QOUT_DISCRETE",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 1.5987211554602254e-14,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 71
+    },
+    {
+      "code": "E_STORAGE_DISCRETE",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 8.189005029635155e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 10
+    },
+    {
+      "code": "E_BALANCE_PRESSURE",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 4.2099657093785936e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 6
+    },
+    {
+      "code": "E_BALANCE_RECORDED",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 4.2099657093785936e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 6
+    },
+    {
+      "code": "E_BALANCE_COLUMN",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 4.098943406916078e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_CYCLE_VOLUME",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 4.2995237000316894e-14,
+      "limit": 1e-09,
+      "unit": "mL"
+    },
+    {
+      "code": "E_PERIODIC",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 8.526512829121202e-14,
+      "limit": 1e-09,
+      "unit": "mmHg"
+    },
+    {
+      "code": "E_MEAN_FLOW",
+      "scope": "symmetric/L",
+      "status": "PASS",
+      "measured": 3.375077994860476e-14,
+      "limit": 1e-09,
+      "unit": "mL/s"
+    },
+    {
+      "code": "E_PV",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 1
+    },
+    {
+      "code": "E_PA_DRIVE",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 1.4210854715202004e-14,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 41
+    },
+    {
+      "code": "E_PC_DISCRETE",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 1.2789769243681803e-13,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 71
+    },
+    {
+      "code": "E_PC_CONTINUOUS",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 0.07668503343438715,
+      "limit": 0.08,
+      "unit": "mmHg",
+      "step": 7
+    },
+    {
+      "code": "E_QIN_FORMULA",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_QOUT_FORMULA",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_STORAGE_FORMULA",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 4.098943406916078e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_QIN_DISCRETE",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 6.394884621840902e-14,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 71
+    },
+    {
+      "code": "E_QOUT_DISCRETE",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 1.5987211554602254e-14,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 71
+    },
+    {
+      "code": "E_STORAGE_DISCRETE",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 8.189005029635155e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 10
+    },
+    {
+      "code": "E_BALANCE_PRESSURE",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 4.2099657093785936e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 6
+    },
+    {
+      "code": "E_BALANCE_RECORDED",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 4.2099657093785936e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 6
+    },
+    {
+      "code": "E_BALANCE_COLUMN",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 4.098943406916078e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_CYCLE_VOLUME",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 4.2995237000316894e-14,
+      "limit": 1e-09,
+      "unit": "mL"
+    },
+    {
+      "code": "E_PERIODIC",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 8.526512829121202e-14,
+      "limit": 1e-09,
+      "unit": "mmHg"
+    },
+    {
+      "code": "E_MEAN_FLOW",
+      "scope": "symmetric/R",
+      "status": "PASS",
+      "measured": 3.375077994860476e-14,
+      "limit": 1e-09,
+      "unit": "mL/s"
+    },
+    {
+      "code": "E_PV",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 1
+    },
+    {
+      "code": "E_PA_DRIVE",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 1.4210854715202004e-14,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 41
+    },
+    {
+      "code": "E_PC_DISCRETE",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 4.689582056016661e-13,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 103
+    },
+    {
+      "code": "E_PC_CONTINUOUS",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 0.051921324234371014,
+      "limit": 0.08,
+      "unit": "mmHg",
+      "step": 25
+    },
+    {
+      "code": "E_QIN_FORMULA",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 1.7763568394002505e-15,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 35
+    },
+    {
+      "code": "E_QOUT_FORMULA",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 8.881784197001252e-16,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 35
+    },
+    {
+      "code": "E_STORAGE_FORMULA",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 4.0945025148175773e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 46
+    },
+    {
+      "code": "E_QIN_DISCRETE",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 1.1901590823981678e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 159
+    },
+    {
+      "code": "E_QOUT_DISCRETE",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 5.861977570020827e-14,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 103
+    },
+    {
+      "code": "E_STORAGE_DISCRETE",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 8.185396804805123e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 104
+    },
+    {
+      "code": "E_BALANCE_PRESSURE",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 6.656897255652439e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 46
+    },
+    {
+      "code": "E_BALANCE_RECORDED",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 6.630251903061435e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 46
+    },
+    {
+      "code": "E_BALANCE_COLUMN",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 4.0945025148175773e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 46
+    },
+    {
+      "code": "E_CYCLE_VOLUME",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 1.6600424738536882e-13,
+      "limit": 1e-09,
+      "unit": "mL"
+    },
+    {
+      "code": "E_PERIODIC",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 9.947598300641403e-14,
+      "limit": 1e-09,
+      "unit": "mmHg"
+    },
+    {
+      "code": "E_MEAN_FLOW",
+      "scope": "left_rp_x2/L",
+      "status": "PASS",
+      "measured": 1.1102230246251565e-13,
+      "limit": 1e-09,
+      "unit": "mL/s"
+    },
+    {
+      "code": "E_PV",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 1
+    },
+    {
+      "code": "E_PA_DRIVE",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 1.4210854715202004e-14,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 41
+    },
+    {
+      "code": "E_PC_DISCRETE",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 1.2789769243681803e-13,
+      "limit": 1e-09,
+      "unit": "mmHg",
+      "step": 71
+    },
+    {
+      "code": "E_PC_CONTINUOUS",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 0.07668503343438715,
+      "limit": 0.08,
+      "unit": "mmHg",
+      "step": 7
+    },
+    {
+      "code": "E_QIN_FORMULA",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_QOUT_FORMULA",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_STORAGE_FORMULA",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 4.098943406916078e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_QIN_DISCRETE",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 6.394884621840902e-14,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 71
+    },
+    {
+      "code": "E_QOUT_DISCRETE",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 1.5987211554602254e-14,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 71
+    },
+    {
+      "code": "E_STORAGE_DISCRETE",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 8.189005029635155e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 10
+    },
+    {
+      "code": "E_BALANCE_PRESSURE",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 4.2099657093785936e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 6
+    },
+    {
+      "code": "E_BALANCE_RECORDED",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 4.2099657093785936e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 6
+    },
+    {
+      "code": "E_BALANCE_COLUMN",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 4.098943406916078e-13,
+      "limit": 1e-09,
+      "unit": "mL/s",
+      "step": 1
+    },
+    {
+      "code": "E_CYCLE_VOLUME",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 4.2995237000316894e-14,
+      "limit": 1e-09,
+      "unit": "mL"
+    },
+    {
+      "code": "E_PERIODIC",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 8.526512829121202e-14,
+      "limit": 1e-09,
+      "unit": "mmHg"
+    },
+    {
+      "code": "E_MEAN_FLOW",
+      "scope": "left_rp_x2/R",
+      "status": "PASS",
+      "measured": 3.375077994860476e-14,
+      "limit": 1e-09,
+      "unit": "mL/s"
+    },
+    {
+      "code": "E_SYMMETRY",
+      "scope": "symmetric/L vs symmetric/R",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "native"
+    },
+    {
+      "code": "E_CONTROL_SIDE",
+      "scope": "symmetric/R vs left_rp_x2/R",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 1e-09,
+      "unit": "native"
+    },
+    {
+      "code": "E_SUMMARY_SCHEMA",
+      "scope": "summary",
+      "status": "PASS"
+    },
+    {
+      "code": "E_SUMMARY_METADATA",
+      "scope": "summary",
+      "status": "PASS"
+    },
+    {
+      "code": "E_PARAMETER_DOMAIN",
+      "scope": "summary",
+      "status": "PASS"
+    },
+    {
+      "code": "E_SUMMARY_BED",
+      "scope": "summary",
+      "status": "PASS"
+    },
+    {
+      "code": "E_SUMMARY_MEAN",
+      "scope": "summary",
+      "status": "PASS"
+    },
+    {
+      "code": "E_SUMMARY_RESIDUAL",
+      "scope": "summary",
+      "status": "PASS"
+    }
+  ],
+  "warnings": [],
+  "diagnoses": [],
+  "scope_note": "Synthetic teaching parameters. Verifies equations and data, not physiology."
+}

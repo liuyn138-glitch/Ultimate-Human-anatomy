@@ -1,0 +1,106 @@
+{
+  "tag": "healthhub-v0.1-rc-e1b9cd577d",
+  "source_commit": "e1b9cd577dc1201eae2b95ef1598a7884b789ba5",
+  "release_id": 504537831,
+  "prerelease": true,
+  "verification": "Separate draft and anonymous public downloads via the GitHub Releases API. Both byte and SHA-256 checks passed.",
+  "total_bytes": 516795651,
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 678,
+      "id": 974167060,
+      "sha256": "cc3af3b0eb6fd8b785e5c180deaffb13e58d6ba33d58e8f3341608e419ecfb9d",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/ATTRIBUTION.txt"
+    },
+    "BodyParts3D-IS-A-inputs.zip": {
+      "bytes": 144197788,
+      "id": 975847058,
+      "sha256": "d175ee73256c0db3fb48a857d727b455b302090ae38b7a616f7a65989617ff58",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/BodyParts3D-IS-A-inputs.zip"
+    },
+    "HealthHub-atlas.zip": {
+      "bytes": 71937745,
+      "id": 975847040,
+      "sha256": "5ddef4e99289dd8569f25e99dbaf719cb7342fa1c9b3ecda5fbc2fad9927d014",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/HealthHub-atlas.zip"
+    },
+    "HealthHub-evidence.zip": {
+      "bytes": 1047221,
+      "id": 974167284,
+      "sha256": "017ccfad09bf4b76bc74d336ccd896b18eddbe34c92b3746e37972a4e66a4bad",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/HealthHub-evidence.zip"
+    },
+    "HealthHub-reports.zip": {
+      "bytes": 513876,
+      "id": 974167057,
+      "sha256": "2ba703ef366bd5ee687a4eaf300beb545a3e72c59ae66e34999160c37af1811f",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/HealthHub-reports.zip"
+    },
+    "SHA256SUMS": {
+      "bytes": 916,
+      "id": 974167056,
+      "sha256": "1f5ba5bc67d614e7edb8c76d1b389e4bc46a3e798a71ac167299c04ab7b491ad",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/SHA256SUMS"
+    },
+    "body.blend": {
+      "bytes": 149401715,
+      "id": 975847041,
+      "sha256": "3bf67d16259b99ba0ed52846f80d6fcdc292af0b54b5bfa61893a638de4f725c",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/body.blend"
+    },
+    "body.glb": {
+      "bytes": 147826360,
+      "id": 975847064,
+      "sha256": "54b5658b4ef0661f374097f2b922ea4e3dddf00033571db8a8aeec69af3ce169",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/body.glb"
+    },
+    "build.json": {
+      "bytes": 1669,
+      "id": 974167070,
+      "sha256": "687373631dc6e781d79a0e19de408c9bc769244df07bc0d1877cf27cd8ea6553",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/build.json"
+    },
+    "renal-cycle.webp": {
+      "bytes": 821118,
+      "id": 974167273,
+      "sha256": "78bc5d30c9f275f8528f8e3149ca1d5215fc91522b84a1434e667350c4a30285",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/renal-cycle.webp"
+    },
+    "renal.blend": {
+      "bytes": 573273,
+      "id": 974167217,
+      "sha256": "19a63227f3de533be4ff0a4c1bca92ef612109802d24342c97ca63c973f1075a",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/renal.blend"
+    },
+    "renal.glb": {
+      "bytes": 473292,
+      "id": 974167068,
+      "sha256": "328eaeee3e7ed6b7c1364839b98f6e6395b2174973ca7e02bd43568f43bffd54",
+      "draft_matches": true,
+      "public_matches": true,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/renal.glb"
+    }
+  }
+}
