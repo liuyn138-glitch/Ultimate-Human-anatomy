@@ -222,6 +222,13 @@ dialog::backdrop{background:#0719288f;backdrop-filter:blur(4px)}
 #delay.inactive{--accent:#95a9b2;--track:#e7edef}
 .conditions{justify-content:space-between}
 #loadCopy{min-height:50px}
+#designTable td:not(:first-child){background:#fafbfb;padding-block:15px}
+#designTable b{display:inline-block;margin-right:10px;font-size:15px}
+#designTable small{font-size:12px;color:var(--muted)}
+#designTable .ok{color:#00736b}
+#designTable .wideBound{color:#ad421e}
+#designTable .rankDef{color:#746496}
+#deviceRead,.terminal{font-variant-numeric:tabular-nums}
 #travel{height:280px;cursor:crosshair;touch-action:none}
 #mapValue,.terminal .num{font-size:15px;color:var(--green)}
 .mapKey{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font:12px var(--ui);color:var(--muted);padding:8px 4px 0 35px}

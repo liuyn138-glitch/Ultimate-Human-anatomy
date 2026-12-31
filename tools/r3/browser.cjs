@@ -50,6 +50,7 @@ async function main(){
     };
     const shot=async(name)=>{
       await active();
+      await at("#toast").waitFor({state:"hidden"});
       const pic=dest(name+".png");
       await p.screenshot({path:pic,fullPage:true,animations:"disabled"});
       report.screenshots[path.basename(pic)]=sha(pic);
@@ -191,8 +192,20 @@ async function main(){
     await group("fitModel",1);await group("fitRate",0);await group("fitLag",0);await group("fitAmp",1);
     assert.match(await text("#fitRead"),/4 \/ 4/);
     await group("fitRate",1);await group("fitLag",1);await group("fitAmp",2);
-    await download("two");await shot("identifiability");
+    await download("two");
     ok("one or two pressure stations, independent flow offset, ranks, weak and strong harmonics");
+    assert.match(await text("#deviceRead"),/入口压力与入口流量/);
+    assert.match(await text("#deviceRead"),/4\.9662 ms/);
+    assert.equal(await at("#phaseTable tbody tr").count(),6);
+    assert.match(await text("#designRead"),/2\.660 ms/);
+    await group("freeC",0);
+    assert.match(await text("#designTable"),/0\.813 ms/);
+    await group("jointRate",0);
+    assert.match(await text("#designRead"),/60 Hz/);
+    await group("freeC",1);await group("jointRate",1);
+    assert.match(await text("#designTable"),/0\.633 ms/);
+    await download("design","#designExport");await shot("identifiability");
+    ok("estimated or known speed, collocated and distributed sensors, separate grid and delay checks");
     await nav(3);await group("viscosity",1);
     assert.match(await text("#convergeCopy"),/直管/);
     await group("viscosity",0);
@@ -234,7 +247,7 @@ async function main(){
     await p.waitForFunction(()=>document.body.dataset.ready);
     assert.equal(await p.locator("body").getAttribute("data-ready"),"failed");
     assert.match(await text("#fatal"),/数据摘要不符/);
-    for(const el of ["#export","#allFields","#play"])assert.equal(await at(el).isDisabled(),true);
+    for(const el of ["#export","#allFields","#play","#designExport"])assert.equal(await at(el).isDisabled(),true);
     assert.deepEqual(report.errors,[]);assert.deepEqual(report.external_requests,[]);
     // Remove only our own deliberately invalid scratch artifact.
     fs.unlinkSync(bad);

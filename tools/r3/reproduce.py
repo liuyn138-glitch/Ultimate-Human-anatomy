@@ -198,7 +198,8 @@ def replay(args, out, report):
                         "--out", out/"independent"],
         "browser": [node, "tools/r3/browser.cjs", out/"lab"/PAGE, out/"browser"],
     }
-    src = ["--raw", raw, "--waves", out/"waves", "--clocks", out/"timing", "--origins", out/"origins"]
+    src = ["--raw", raw, "--waves", out/"waves", "--clocks", out/"timing", "--origins", out/"origins",
+           "--independent", out/"independent"]
     commands["lab"] = [py, "-m", "tools.r3.lab", *src, "--out", out/"lab"]
     commands["exports"] = [py, "-m", "tools.r3.exports", *src, "--web", out/"browser", "--lab", out/"lab",
                            "--out", out/"exports.json"]

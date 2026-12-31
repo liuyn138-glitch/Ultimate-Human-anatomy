@@ -20,7 +20,7 @@ const labels = ["压力", "流量", "面积"], place = ["入口","中点","出�
 const pos = [0,.5,1], keys = ["in","mid","out"];
 const hasLayout = () => $("main").clientWidth>0 && document.documentElement.clientWidth>1;
 const state = {page:0, unit:0, frame:156, field:0, probe:mid, load:2, clock:false, lag:5, zero:true,
-  playing:false, speed:1, where:2, what:1, cycleType:0, freq:0, length:80, hz:7, rp:4, bound:0,
+  playing:false, speed:1, freeC:1, jointRate:1, where:2, what:1, cycleType:0, freq:0, length:80, hz:7, rp:4, bound:0,
   fitModel:0, fitLag:1, fitAmp:0, fitRate:1, near:true, velocity:9, viscosity:0, origins:1, benchField:0};
 const axes = new Map(), sets = {}, plotData = [];
 const number = (x,n=2) => Math.abs(x) < .5*10**-n ? (0).toFixed(n) : x.toFixed(n).replace("-","−");
@@ -76,7 +76,7 @@ function fail(error){
   pause();
   $("fatal").hidden=false;
   text("fatal","数据或渲染检查失败，已停止演示。"+String(error.message||error));
-  $("export").disabled=$("play").disabled=$("allFields").disabled=true;
+  $("export").disabled=$("play").disabled=$("allFields").disabled=$("designExport").disabled=true;
   document.body.dataset.ready="failed";
 }
 const flatten = o => o.shape.reduce((v,n)=>v*n,1);
@@ -582,7 +582,7 @@ function clocks(){
     "完全匹配的无黏线性管，单点曲线只含 x/c + δ。拖动波速时，80 mm 的两条曲线始终重合。再加一个共钟测点，检查同样的假设能否解释两处数据。");
   const wrap=c.trials[0].cross_spectrum.at(-1);
   text("timeWrap",`互谱相位有整周歧义。${wrap.Hz} Hz 的周期为 ${wrap.period_ms} ms，真实 ${number(wrap.true_ms,3)} ms 可读成 ${signed(wrap.signed_apparent_ms,3)} ms。上图是解析反例的压力波形，时间从激励前 20 ms 开始截取。`);
-  fit(); phase();
+  fit(); phase(); design();
 }
 const selectFit=()=>data.fit.find(r=>r.model===["0D","1D"][state.fitModel] &&
   r.rate===cfg.clock.rates_Hz[state.fitRate] && r.lag===cfg.clock.delays_ms[state.fitLag] &&
@@ -634,12 +634,33 @@ function fit(){
 }
 function phase(){
   const p=data.phase;
-  text("phaseRead","全幅算例与最细网格之间的相位差以等效时差表示。下列值单位均为 ms。");
+  text("phaseRead","全幅非线性压力驱动 · 出口流量 7 Hz · 相位差转换为等效时差，负值表示超前。");
   const rows=data.budget.filter(r=>r.model==="C-pressure"&&r.station==="out"&&r.field==="Q"&&+r.Hz===7);
   const obs=p.nonlinear_device.find(v=>v.delta_ms===5&&v.hz===240);
-  table("phaseTable",["网格","时间步缩减","7 Hz 相对细网","细网相对线性","观测引入","线性模型反演"],
-    rows.map(r=>[r.n+" 格","1 / "+r.divisor,sci(+r.relative_to_fine_ms),number(+r.fine_minus_linear_ms,4),
-      number(obs.shifts.out_7Hz.q_instrument.lag_ms,4),number(obs.estimate[3],4)]));
+  table("phaseTable",["网格","时间步 / μs","相对细网 / ms","细网相对线性 / ms","相对线性总差 / ms"],
+    rows.map(r=>[r.n+" 格",number(+r.dt_s*1e6,3),sci(+r.relative_to_fine_ms),number(+r.fine_minus_linear_ms,4),
+      number(+r.net_minus_linear_ms,4)]));
+  text("deviceRead","另做一次仪器试验。对 400 格原步长结果以 240 Hz 取样。仅将流量观测延后 5 ms，出口 7 Hz 观测相对真值滞后 "+
+       number(obs.shifts.out_7Hz.q_instrument.lag_ms,4)+" ms。用入口压力与入口流量按线性模型反演，估得 "+
+       number(obs.estimate[3],4)+" ms，入口 7 Hz 保留预测误差为 "+percent(obs.forecast_rel)+"。");
+}
+function design(){
+  const hz=cfg.clock.rates_Hz[state.jointRate];
+  const selected=data.design.rows.filter(r=>r.hz===hz&&r.unknown_speed===Boolean(state.freeC));
+  const layouts=["inlet","duplicate_inlet","inlet_terminal"];
+  const names=["一个入口测点","入口同址双测","入口与出口各一"];
+  const extract=(l,a)=>selected.find(r=>r.layout===l&&r.second_mmHg===a);
+  const show=r=>{
+    const body=r.delay_sd_ms==null?"欠秩":number(r.delay_sd_ms,3)+" ms";
+    const style=r.delay_sd_ms==null?"rankDef":r.precision?"ok":"wideBound";
+    return '<b class="'+style+'">'+body+'</b><small>'+r.rank+' / '+r.n+'</small>';
+  };
+  table("designTable",["流量通道","无二次谐波","0.25 mmHg","4 mmHg"],layouts.map((l,i)=>
+    [names[i],...cfg.clock.second_mmHg.map(a=>show(extract(l,a)))]));
+  const estimates=layouts.map(l=>number(extract(l,4).delay_sd_ms,3)+" ms");
+  text("designRead",(state.freeC?"同时估计波速，未知量有五个。":"固定波速 6 m/s，未知量有四个。")+
+    "在 "+hz+" Hz 采样、4 mmHg 二次谐波下，单个入口测点给出 "+estimates[0]+"。再加一个独立通道，同址时为 "+
+    estimates[1]+"，放在出口时为 "+estimates[2]+"。后两项的样本总数相同。局部下界只反映模型内的信息量。");
 }
 
 const fieldNames=["中点压力","中点流量","半径变化","全段压降"];
@@ -720,7 +741,7 @@ function guide(){
     <p>界面静压 p(L) = p꜀ + RₚQ(L)，储腔 C dp꜀/dt = Q(L) − (p꜀ − pᵥ)/Rᵈ。高频压力反射系数近似为 (Rₚ − Zc)/(Rₚ + Zc)。前行与回波取 (Δp ± Zc Q)/2。有限振幅与储腔效应会使实测波形偏离此近似。</p>
     <p>出口与储腔读数来自帧间插值。压力按插值面积重算，因此显示值相加存在微小差异。边界残差在原生 Runge–Kutta 各级独立检验。</p>\n    <p>启用时差后仅改 Q 观测。计算 Q(t − δ) 时在帧间线性插值，窗口外显示缺测，压力、面积及原始流率保持不变。0D 入口压由同一高斯输入与负载的解析卷积得到。</p>
     <h3>02　模型对照</h3><p>有黏的周期工况使用静脉压 5 mmHg，与孤立波的静息设置分开。下方决策表独立采用线性化管阻，给定入口流量；选择不同的测点、物理量、阻力和时钟不确定性可查看结论如何变化。</p>
-    <h3>03　时钟与辨识</h3><p>先关闭近端测点，拖动假定波速，再打开近端。流量反演部分依次对比单频、弱双频和强双频，用同一模型下的保留频率检验拟合。</p>
+    <h3>03　时钟与辨识</h3><p>先关闭近端测点，拖动假定波速，再打开近端。流量反演部分依次对比单频、弱双频和强双频，用同一模型下的保留频率检验拟合。测点设计部分为主分析后增加的局部信息分析，可切换是否将波速也视为未知量。</p>
     <h3>04　复核与导出</h3><p>内嵌原始量采用小端 Float64。导出按钮随页面切换，依次导出三站全部时刻、周期波形、反演轮廓、颈动脉参考与各时间原点的对照。传播页另可导出全部空间位置。CSV 以 # 开头的行记录来源、单位、工况与摘要。</p>
     <p class="code">当前物理场 SHA-256<br>${r.field.sha256}</p>`);
   $("help").showModal();
@@ -756,6 +777,15 @@ function exportTable(all){
       series:"full_cycle_without_harmonic_filter",selected_Hz:toneHz[state.freq]});
     rows.push(["t_s",...keys.flatMap(k=>["p_Pa","Q_m3_s","A_m2"].map(t=>k+"_"+t)),"zero_p_Pa","zero_Q_m3_s"]);
     for(let j=0;j<src.shape[0];j++)rows.push(src.a.slice(j*12,j*12+12));
+  }else if(state.page===2&&all){
+    name="sensor-design";
+    Object.assign(meta,{design_sha256:data.design_sha256,source:"exploratory_spatial_ODE",
+      noise_sd_mL_s:cfg.clock.noise_q_ml_s,common_flow_lag_ms:data.design.delay_ms,
+      model:"linear_1D_known_inlet_pressure",precision_threshold_ms:cfg.clock.max_sd_ms,
+      missing:"rank_deficient_or_fixed_parameter"});
+    rows.push(["rate_Hz","second_mmHg","layout","unknown_speed","rank","n","delay_sd_ms","speed_sd_m_s"]);
+    for(const r of data.design.rows)
+      rows.push([r.hz,r.second_mmHg,r.layout,r.unknown_speed,r.rank,r.n,r.delay_sd_ms,r.speed_sd_m_s]);
   }else if(state.page===2){
     const r=selectFit();
     name="timing-"+r.name;
@@ -795,6 +825,8 @@ async function exportFile(all=false){
 function bind(){
   const groups=[
     ["units","unit",["常用","SI"]],
+    ["freeC","freeC",["已知波速","估计波速"],design],
+    ["jointRate","jointRate",["60 Hz","240 Hz"],design],
     ["load","load",["低阻","匹配","高阻"]],
     ["field","field",["压力 p","流量 Q","面积 A"]],
     ["cycleType","cycleType",["静态匹配","重复计阻","压力驱动"]],
@@ -856,6 +888,7 @@ function bind(){
   };
   $("guide").onclick=guide;$("close").onclick=()=>$("help").close();
   $("export").onclick=()=>exportFile(false);$("allFields").onclick=()=>exportFile(true);
+  $("designExport").onclick=()=>exportFile(true);
   document.addEventListener("keydown",e=>{
     if(e.altKey||e.ctrlKey||e.metaKey||$("help").open||state.page!==0)return;
     if(e.target.matches("input:not(#time),select,textarea,[contenteditable]"))return;
@@ -901,7 +934,7 @@ await init().catch(fail);
 launch().catch(err=>{
   $("fatal").hidden=false;
   $("fatal").textContent="数据读取失败，已停止演示。"+String(err.message||err);
-  $("export").disabled=$("play").disabled=$("allFields").disabled=true;
+  $("export").disabled=$("play").disabled=$("allFields").disabled=$("designExport").disabled=true;
   document.body.dataset.ready="failed";
 });
 })();

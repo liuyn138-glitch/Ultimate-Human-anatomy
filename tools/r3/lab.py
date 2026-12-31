@@ -4,6 +4,7 @@ from base64 import b64encode
 import csv
 import hashlib
 from html.parser import HTMLParser
+from itertools import product
 import json
 import math
 from pathlib import Path
@@ -71,9 +72,33 @@ def rows(path):
         return list(csv.DictReader(f))
 
 
-def payload(raw, waves, clocks, origins):
+def check_design(speed, cfg):
+    """Do not accept a complete-looking table with a missing experimental factor."""
+    clock = cfg["clock"]
+    expected = set(product(clock["rates_Hz"], clock["second_mmHg"],
+                           ["inlet", "duplicate_inlet", "inlet_terminal"], [False, True]))
+    items = speed["rows"]
+    require(len(items) == len(expected) and speed["delay_ms"] == 5. and
+            {(r["hz"], r["second_mmHg"], r["layout"], r["unknown_speed"])
+             for r in items} == expected, "incomplete design")
+    for row in items:
+        n = row["n"]
+        sd, c_sd = row["delay_sd_ms"], row["speed_sd_m_s"]
+        require(n == (5 if row["unknown_speed"] else 4) and 0 < row["rank"] <= n and
+                (sd is None) == (row["rank"] < n) and
+                (c_sd is not None) == (row["unknown_speed"] and row["rank"] == n) and
+                all(v is None or 0 < v < math.inf for v in (sd, c_sd)) and
+                row["precision"] == (sd is not None and sd <= clock["max_sd_ms"]), "inconsistent design")
+
+
+def payload(raw, waves, clocks, origins, independent):
     cfg = protocol()
     manifest = read(waves/"manifest.json")
+    speed = read(independent/"speed.json")
+    check_design(speed, cfg)
+    cross = read(independent/"independent.json")
+    require(cross["inputs_sha256"] == sha(CONFIG) and len(speed["rows"]) == 36 and
+            cross["decisions"]["consistent"] == len(rows(waves/"decision.csv")), "supplementary design")
     registered = manifest["run_inputs"]
     require(registered["configuration"] == sha(CONFIG) and registered == read(raw/"inputs.json"),
             "different study")
@@ -129,7 +154,8 @@ def payload(raw, waves, clocks, origins):
                             aux=["p0D_Pa", "Q0D_m3_s", "Pc0D_Pa", "Pc_Pa", "Qd_m3_s"]),
                 pulses=pulses, cycle=cycle, models=[branch["nonlinear"][s] for s in database],
                 decision=decisions, properties=branch["units"], echoes=branch["echoes"],
-                fit=fit, common=read(waves/"common.json"), samples=timings["n_datasets"],
+                design=speed, design_sha256=sha(independent/"speed.json"), fit=fit,
+                common=read(waves/"common.json"), samples=timings["n_datasets"],
                 phase=phase, budget=rows(waves/"phase-budget.csv"),
                 a=snapshots, b=pack(np.column_stack((trace, alt[:, 1:]))), origin=origin,
                 summary=dict(jobs=len(jobs), windows=manifest["windows"], steps=manifest["total_steps"],
@@ -145,8 +171,8 @@ class FileOnly(HTMLParser):
                         "external resource "+tag+" "+key)
 
 
-def build(raw, waves, clocks, origins, out):
-    data = payload(raw, waves, clocks, origins)
+def build(raw, waves, clocks, origins, independent, out):
+    data = payload(raw, waves, clocks, origins, independent)
     text = json.dumps(data, separators=(",", ":"), ensure_ascii=False, allow_nan=False).replace("<", r"\u003c")
     page = (HERE/"lab.html").read_text("utf-8")
     for key, name in (("STYLE", "lab.css"), ("SCRIPT", "lab.js")):
@@ -169,6 +195,6 @@ def build(raw, waves, clocks, origins, out):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    for key in ("raw", "waves", "clocks", "origins", "out"):
+    for key in ("raw", "waves", "clocks", "origins", "independent", "out"):
         parser.add_argument("--"+key, required=True, type=Path)
     build(**vars(parser.parse_args()))

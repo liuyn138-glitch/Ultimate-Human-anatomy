@@ -166,7 +166,18 @@
     <article class="panel slab"><h2><em>03</em> 网格误差能解释这次延迟吗？</h2>
       <div id="phaseRead"></div>
       <div class="tableScroll"><table id="phaseTable"></table></div>
-      <p class="muted">对完整非线性压力驱动解，观测出口 Q。网格差均以 400 格、时间步缩至 1/4 为参考，不能当作总误差上界。与线性参考的差还包含有限振幅与基流效应。</p>
+      <p class="muted">出口 Q 对比采用 400 格、时间步缩至 1/4 的参考解。网格差不能当作总误差上界，细网与线性参考的差还包含有限振幅和基流效应。</p>
+      <p class="note" id="deviceRead"></p>
+    </article>
+    <article class="panel slab">
+      <div class="row front"><h2><em>04</em> 波速也未知时，传感器放在哪里？</h2>
+        <div class="pack"><div class="segment" id="freeC" aria-label="是否估计波速"></div>
+        <div class="segment" id="jointRate" aria-label="测点设计的采样率"></div></div></div>
+      <p class="muted">补充探索 · 相同流量时钟 +5 ms，入口压力已知。下表是时差的局部标准差下界和灵敏度矩阵秩。列标题是 2 Hz 压力幅值，均另含均值和 1 Hz。</p>
+      <div class="tableScroll"><table id="designTable"></table></div>
+      <p class="note" id="designRead"></p>
+      <div class="row bottom"><span>独立同方差噪声 · 下界小于 2 ms 仍需实验确认 · 空白估计表示欠秩或参数固定</span>
+      <button class="plain" id="designExport"><svg><use href="#ic-export"/></svg>导出 36 种测点设计</button></div>
     </article>
   </section>
 

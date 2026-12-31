@@ -113,18 +113,24 @@ def pulse(path, raw, case, delta, count):
 
 def check_browser(audit):
     require(audit["schema"] == "healthhub.pulse.offline.v1" and
-            len(audit["tests"]) == len(set(audit["tests"])) == 12 and
+            len(audit["tests"]) == len(set(audit["tests"])) == 13 and
             len(audit["layouts"]) == 16, "incomplete browser coverage")
+    required = ("file protocol", "clock affects", "first and last frame", "three separately",
+                "time-position crosshair", "spatial probe", "negative fractional", "guide, 3 cycles",
+                "one or two pressure", "estimated or known speed", "both pulse references",
+                "all four tabs", "changed embedded metadata")
+    require(all(sum(test.startswith(prefix) for test in audit["tests"]) == 1 for prefix in required),
+            "wrong browser checks")
     require({(row["viewport"], row["tab"]) for row in audit["layouts"]
              if row["painted"] and row["canvases"] > 0 and row["viewport"] == row["scrollWidth"]} ==
             {(w, p) for w in (340, 390, 900, 1440) for p in range(4)}, "layout coverage")
     require(set(audit["screenshots"]) == {name+".png" for name in (
         "propagation", "clock-flow", "models", "mobile", "identifiability", "validation")}, "screenshots")
-    require(len(audit["downloads"]) == 12 and all(Path(k).name == k and k.endswith(".csv")
+    require(len(audit["downloads"]) == 13 and all(Path(k).name == k and k.endswith(".csv")
             for k in audit["downloads"]), "download scope")
 
 
-def verify(web, raw, waves, clocks, origins, lab):
+def verify(web, raw, waves, clocks, origins, lab, independent):
     audit = read(web/"browser.json")
     check_browser(audit)
     require(audit["status"] == "PASS" and not audit["errors"] and not audit["external_requests"] and
@@ -161,6 +167,18 @@ def verify(web, raw, waves, clocks, origins, lab):
             require([float(delay), status, float(cost) if cost else None,
                      float(forecast) if forecast else None] == expected, "profile export")
         results[name] = dict(rows=len(rows), exact=True)
+    meta, header, rows = exported(web/"design.csv")
+    speed = independent/"speed.json"
+    require(meta["design_sha256"] == digest(speed) and meta["source"] == "exploratory_spatial_ODE" and
+            header == ["rate_Hz", "second_mmHg", "layout", "unknown_speed", "rank", "n",
+                       "delay_sd_ms", "speed_sd_m_s"] and len(rows) == 36, "speed metadata")
+    for row, ref in zip(rows, read(speed)["rows"], strict=True):
+        freq, amp, loc, speed_flag, rank, count, lag, sigma = row
+        require([int(freq), float(amp), loc, speed_flag, int(rank), int(count),
+                 float(lag) if lag else None, float(sigma) if sigma else None] ==
+                [ref["hz"], ref["second_mmHg"], ref["layout"], str(ref["unknown_speed"]).lower(),
+                 ref["rank"], ref["n"], ref["delay_sd_ms"], ref["speed_sd_m_s"]], "speed design")
+    results["design"] = dict(rows=len(rows), exact=True)
     require({k+".csv" for k in results} == set(audit["downloads"]), "coverage mismatch")
     require(all(r["rows"] == audit["downloads"][k+".csv"]["rows"] for k, r in results.items()), "row count")
     return dict(status="PASS", html=audit["page"], rows=sum(r["rows"] for r in results.values()),
@@ -169,7 +187,7 @@ def verify(web, raw, waves, clocks, origins, lab):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    for key in ("web", "raw", "waves", "clocks", "origins", "lab", "out"):
+    for key in ("web", "raw", "waves", "clocks", "origins", "lab", "independent", "out"):
         parser.add_argument("--"+key, required=True, type=Path)
     args = vars(parser.parse_args())
     output = args.pop("out")

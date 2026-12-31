@@ -35,6 +35,20 @@ class PortableArtifact(unittest.TestCase):
 
 @unittest.skipUnless(find_spec("numpy") and find_spec("scipy"), "requires NumPy and SciPy")
 class Data(unittest.TestCase):
+    def test_sensor_design_and_missing_rows(self):
+        page = (lab.CONFIG.parent/lab.PAGE).read_text("utf-8")
+        doc = json.loads(re.search(r'id="data" type="application/json"[^>]*>(.*?)</script>', page)[1])
+        design = doc["design"]
+        self.assertEqual(len(design["rows"]), 36)
+        lab.check_design(design, protocol())
+        for key, value in (("rank", 0), ("delay_sd_ms", 0.), ("unknown_speed", True),
+                           ("layout", "unsupported"), ("precision", not design["rows"][0]["precision"])):
+            bad = [design["rows"][0] | {key: value}] + design["rows"][1:]
+            with self.subTest(field=key), self.assertRaisesRegex(ValueError, "design"):
+                lab.check_design(dict(design, rows=bad), protocol())
+        with self.assertRaisesRegex(ValueError, "incomplete design"):
+            lab.check_design(dict(design, rows=design["rows"][1:]+[design["rows"][1]]), protocol())
+
     def test_file_only(self):
         lab.FileOnly().feed('<svg><use href="#go"/></svg><script>const src=0</script>')
         for src in ('<img src="x.png">', '<script src="//external">', '<use href="bad#fragment">',
