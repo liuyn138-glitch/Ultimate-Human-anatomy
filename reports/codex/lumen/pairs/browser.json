@@ -1,0 +1,33 @@
+{
+  "chromium": "159.0.8154.113",
+  "html_sha256": "940cf464bd66a894e77d507979d6f95df6d4ac8de58f5df229eed48f326b3fb3",
+  "simulated_widths": [
+    320,
+    360,
+    390,
+    490,
+    600,
+    640,
+    820,
+    850,
+    855,
+    920,
+    1024,
+    1120,
+    1280,
+    1440
+  ],
+  "pairs_selected": 900,
+  "checked_levels": 2700,
+  "errors_or_network_requests": [],
+  "checked": [
+    "contact",
+    "small gap",
+    "cursor keys",
+    "reset",
+    "selects",
+    "detail values",
+    "integrity",
+    "cross section and three overlap areas"
+  ]
+}
