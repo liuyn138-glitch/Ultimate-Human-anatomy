@@ -1,0 +1,228 @@
+{
+  "schema": "healthhub.r5a.protocol.v1",
+  "version": "1.0.0",
+  "status": "candidate_unapproved",
+  "base": "17032bc505f6c038b93f0eb26a30e89f5bce9eb8",
+  "prior_pilot_seen": true,
+  "primary": "R5-2",
+  "secondary": "R5-3",
+  "future": [
+    "R5-4",
+    "R5-5",
+    "R5-6",
+    "R5-7",
+    "R5-8"
+  ],
+  "access": {
+    "allow_only": "716/1",
+    "confirmation_open": false,
+    "doi": "10.6084/m9.figshare.29737739.v1",
+    "source_manifest_sha256": "3d7f409bea8375c527396a30472f6de73537524861ddb5e144bf1c43c47f5f31",
+    "files": [
+      {
+        "role": "data",
+        "id": 57290330,
+        "bytes": 22003060,
+        "md5": "7a94cc36a1c7f95b88321d617218ddd2"
+      },
+      {
+        "role": "beats",
+        "id": 57290117,
+        "bytes": 19029,
+        "md5": "c4de94ae3ddcb7305ac70476b207ed8c"
+      }
+    ],
+    "public_outputs": "noninvertible_summary_only"
+  },
+  "channels": [
+    "column 3",
+    "column 4"
+  ],
+  "units": {
+    "time": "s",
+    "pressure": "mmHg",
+    "file_flow": "mL/min",
+    "flow": "mL/s",
+    "resistance": "mmHg s/mL",
+    "compliance": "mL/mmHg",
+    "inertance": "mmHg s^2/mL"
+  },
+  "acquisition": {
+    "hz": 1000,
+    "step_tolerance_s": 0.00001,
+    "interval_ms": [
+      150,
+      600
+    ],
+    "min_beats": 32,
+    "pressure_only": {
+      "rise_ms": 8,
+      "distance_ms": 165,
+      "min_rise_mmHg": 3
+    },
+    "training_mean_pressure_mmHg": [
+      15,
+      200
+    ],
+    "training_mean_flow_ml_s": [
+      0.05,
+      8
+    ]
+  },
+  "split": "chronological_floor_half_complete_beats",
+  "window": "half_open_raw_no_detrend",
+  "frequency": "training_median_interval",
+  "harmonics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "mask": {
+    "p_fraction_min": 0.0001,
+    "q_fraction_min": 0.0001,
+    "coherence_min": 0.5,
+    "relative_norm_floor": 1e-12,
+    "min_ac_rms_native": 1e-9,
+    "scope": "per_channel_all_models_training_only"
+  },
+  "models": [
+    "R",
+    "template",
+    "RCR",
+    "delay",
+    "split",
+    "inertia",
+    "free"
+  ],
+  "fitting": {
+    "pressure_origin_mmHg": 0,
+    "share_logit": [
+      -14,
+      14
+    ],
+    "log_tau_s": [
+      -11,
+      4
+    ],
+    "log_dynamic_ratio": [
+      -5,
+      5
+    ],
+    "delay_ms": [
+      -50,
+      50
+    ],
+    "log_L": [
+      -18,
+      5
+    ],
+    "starts": 12,
+    "max_nfev": 500,
+    "tolerance": 1e-11,
+    "svd_rtol": 1e-8,
+    "soft_sigma": 0.01,
+    "seed": 53100
+  },
+  "assessment": {
+    "free_factor": 1.6,
+    "R_factor": 0.5,
+    "ties": "not_strict_success",
+    "beat_signal_floor": 0.02,
+    "min_center_skill": 0,
+    "min_delta_skill": 0,
+    "min_template_gain": 0,
+    "block_beats": 10,
+    "block_draws": 199,
+    "seed": 53101,
+    "paired_bootstrap_draws": 999,
+    "bootstrap_lengths": [
+      10,
+      30,
+      60
+    ],
+    "require_both_channels": true
+  },
+  "synthetic": {
+    "fixture_seed": 20261231,
+    "seed": 53102,
+    "beats": 200,
+    "period_s": 0.31,
+    "low_sd": 0.01,
+    "high_sd": 0.25,
+    "base_pressure": 80,
+    "truth": [
+      {
+        "rp": 18,
+        "rd": 62,
+        "c": 0.0012
+      },
+      {
+        "rp": 24,
+        "rd": 48,
+        "c": 0.0018
+      }
+    ],
+    "challenge": {
+      "delay_ms": [
+        -6,
+        0,
+        3,
+        6,
+        12
+      ],
+      "pressure_zero_mmHg": [
+        -20,
+        -10,
+        0,
+        10,
+        20
+      ],
+      "lowpass_hz": [
+        5,
+        10,
+        20,
+        40,
+        100
+      ],
+      "clock_ppm": [
+        -200,
+        -50,
+        0,
+        50,
+        200
+      ],
+      "noise_fraction": [
+        0,
+        0.02,
+        0.1,
+        0.3
+      ],
+      "hr_fraction": [
+        0,
+        0.03,
+        0.1,
+        0.2
+      ],
+      "ar1": 0.8,
+      "seeds": 8
+    },
+    "r3": {
+      "x_m": [
+        0.04,
+        0.08
+      ],
+      "speed_m_s": [
+        6,
+        12
+      ],
+      "delay_s": 0.005
+    }
+  }
+}
