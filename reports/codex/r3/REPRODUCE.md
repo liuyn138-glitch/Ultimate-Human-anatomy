@@ -86,9 +86,17 @@ python -m tools.r3.reproduce --workers 5 --out build/full-study --data build/inp
 ## 逐字节比较和保留范围
 
 - [本批比较清单](evidence/comparison.json)逐份核对首次修正批与最新干净检出。40 份 NPZ 共 174,829,419 字节，哈希全部相同。38 份带噪估计归档和 40 份轻量结果均相同。运行时间、硬件信息等记录分开管理。体积较大的估计、原始轨迹和外部 ZIP 由命令重建。
-- [工作批浏览器](platform/browser.json)与[最新干净检出](evidence/clean-browser.json)的 14 组测试、14 份 CSV、6 张 PNG 均相同。4 种视口宽度、4 个标签页无横向溢出，外部请求和记录的脚本异常均为零。篡改元数据时阻止使用。43,520 行下载包括 32,481 行全场。全场与独立读取原生记录的最大绝对差为压力 $3.46\times10^{-11}$ Pa、流量 $5.25\times10^{-21}$ m³/s 以内。0、+5、−9.95 ms 三种观测下真实量的 CSV 哈希相同。
+- [工作批浏览器](platform/browser.json)与[ed9c3bc 干净检出](evidence/clean-browser.json)的 14 组测试、14 份 CSV、6 张 PNG 均相同。4 种视口宽度、4 个标签页无横向溢出，外部请求和记录的脚本异常均为零。篡改元数据时阻止使用。43,520 行下载包括 32,481 行全场。全场与独立读取原生记录的最大绝对差为压力 $3.46\times10^{-11}$ Pa、流量 $5.25\times10^{-21}$ m³/s 以内。0、+5、−9.95 ms 三种观测下真实量的 CSV 哈希相同。
 - [第一版干净检出](evidence/earlier-replay.json) 68a1875 为 193 项、12 组浏览器操作。[第二版](evidence/second-replay.json) e2bb5b2 为 196 项、13 组，原界面和截图放在 [web](web/browser.json)。第二版一张移动截图曾出现[像素差异](evidence/second-comparison.json)。当前页面以 [platform](platform/browser.json) 为准。各版没有加总计分。
 - 主求解输出的每项 `trace.npz` 含最后一个窗的端点时序、RK 体积凭据、末态和选定时刻的单元场。`trace` 的 9 列是入口、中点、出口各一对面积和体积流量，接储压、管内容积和远端流出。`receipts` 每行是一个时间步的入口、接口、远端、入口绝对流量的 RK 积分，单位 m³。前面周期仅保留逐窗摘要，需要完整过程时重新运行。重算此前的逐步明细需在该窗进入下一周期前读取内存中的记录。
+
+## 含档案补充的完整复算
+
+为验证统一入口，又从远端新克隆 [4262329acfd9b788e4cd4f7cab3a52fb7d79690c](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/4262329acfd9b788e4cd4f7cab3a52fb7d79690c)。使用本地已有的带哈希 wheel、两个 npm 包和四个输入，参数为前述 `--wheelhouse`、`--node-archives`、`--data`，仍在新的虚拟环境安装。仅浏览器隔离运行时断网，未更改机器联网设置。起止版本相同且检出干净。[整套回执](evidence/combined.json)含 7 个外层步骤，其中第一步包含原 [12 个阶段](evidence/combined-replay.json)。全部退出码为零。主研究输出目录层级为 `study/replay`。
+
+外层用时 840.105 s，[包含监测封装](evidence/combined-wall.json)为 840.813 s、抽样峰值 1,005,953,024 字节。[当时的 194 个文件](evidence/combined-verify.json)通过核验。40 份主归档、38 份估计、40 份轻量产物、14 个下载和 6 份补充文件均逐件相同。7 个[时间窗测试](evidence/window-controls.txt)、5 个[分母对照](evidence/rms-controls.txt)及 8 个[记录负对照](evidence/record-controls.json)均通过。文档、第二浏览器记录与 PDF 在此提交之后加入，所以当前清单文件数更大。标准输出保存时由 CRLF 统一为 LF。计算文件按原始字节核对。
+
+与 [ed9c3bc 的浏览器回执](evidence/clean-browser.json)相比，[本次 Chrome 回执](evidence/combined-browser.json)只有截图哈希不同。6 张中 5 张一致。在 1,440 × 1,674 的[传播图](evidence/combined-propagation.png)中，从左上角零起始坐标 (964, 741) 处恰有一个颜色通道相差一个量化级。[差值和哈希](evidence/combined-difference.json)保留，未重拍覆盖。
 
 ## 单文件在第二个浏览器上的独立检查
 

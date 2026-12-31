@@ -1,0 +1,12 @@
+test_dias_sign_and_scale (__main__.Windows.test_dias_sign_and_scale) ... ok
+test_incomplete (__main__.Windows.test_incomplete) ... ok
+test_last_digit_and_signed_bounds (__main__.Windows.test_last_digit_and_signed_bounds) ... ok
+test_nonperiodic_shift (__main__.Windows.test_nonperiodic_shift) ... ok
+test_one_based_time (__main__.Windows.test_one_based_time) ... ok
+test_periodic_agreement (__main__.Windows.test_periodic_agreement) ... ok
+test_zero_normalizer (__main__.Windows.test_zero_normalizer) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK

@@ -6,7 +6,9 @@
 
 2026-12-31 UTC。[草稿 PR #19](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/19) 基于 13543359d8a6a542e168f71dfe03ff4abfd4b856。实际数值、浏览器和双传感器复算使用 [ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781)。仅提交研究增量，没有合并、发行、调整权限或改动正式场景。
 
-[中文实验台](../examples/r3/HealthHub-Pulse-Wave.html) · [R3 结果](../reports/codex/r3/README.md) · [数学模型](r3/MODEL.md) · [复算与环境](../reports/codex/r3/REPRODUCE.md) · [失败保留](../reports/codex/r3/failures/README.md) · [英文交接](r3/HANDOFF.md)
+[完整复算入口和补充核对](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/4262329acfd9b788e4cd4f7cab3a52fb7d79690c)另在干净检出中执行。[七步回执](../reports/codex/r3/evidence/combined.json)含 12 个核心阶段、8 个负对照和 12 个补充测试。Chrome 与 Edge 各 14 组，数据下载相同，像素差异保留。
+
+[中文实验台](../examples/r3/HealthHub-Pulse-Wave.html) · [七页图文指南](../reports/codex/r3/HealthHub-R3.pdf) · [R3 结果](../reports/codex/r3/README.md) · [数学模型](r3/MODEL.md) · [复算与环境](../reports/codex/r3/REPRODUCE.md) · [失败保留](../reports/codex/r3/failures/README.md) · [英文交接](r3/HANDOFF.md)
 
 - 两套 Windows VTK 9.3.1、9.5.2 环境各通过 201 项单测，无跳过。最小环境 83 通过、118 跳过。两版分别识别 Q 与 Q 的 3/2 次幂，沿用原阈值。旧 G_PAIRS 四对冲突仍在。
 - [全新检出的 12 个阶段](../reports/codex/r3/evidence/replay.json)全部执行。40 个主批工况加一项独立探索，14 组离线浏览器检查。相同环境的 40 份原始归档、38 份估计和 14 份下载均与工作批次相同。

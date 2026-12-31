@@ -63,13 +63,15 @@
 | [本地预注册数值检查](results/checks.json) | 10 | 0 | 0 |
 | [正文严格口径的 B 组 RMS](results/B.json) | 3 | 1 | 0 |
 
+使用本地缓存、全新环境的[整套复算](evidence/combined.json)在 840.105 秒内完成。40 份原始轨迹、38 份估计归档、14 个 CSV 和 6 份补充产物均与记录一致。[传播图有一个像素的差异](evidence/combined-difference.json)，图像不作科学回归判据。
+
 各行对象不同，部分检查相互包含。未把最小依赖下的跳过计为通过。历史 G_PAIRS 原始失败、第三方求解器故障、云端提交的复测范围及本地首次失败见下表。新验证不取代原有正式版验收。
 
 | 需要复核的内容 | 入口 |
 |---|---|
 | 主方案、方程、单位、边界、能量和稳定性 | [预注册协议](../../../docs/r3/PROTOCOL.md) · [模型推导](../../../docs/r3/MODEL.md) · [输入来源和 SHA-256](../../../examples/r3/inputs.json) |
 | 探索性研究登记 | [论文时间原点](../../../docs/r3/ORIGINS.md) · [空间积分和未知波速](../../../docs/r3/CROSSCHECK.md) · [双传感器带噪比较](../../../docs/r3/SENSORS.md) · [相邻周期](../../../docs/r3/WINDOWS.md) · [RMS 分母](../../../docs/r3/RMS.md) |
-| 工程与研究复算 | [完整命令、运行资源及复验](REPRODUCE.md) · [运行回执](evidence/replay.json) · [跨批次比较](evidence/comparison.json) · [文件哈希](SHA256SUMS) |
+| 工程与研究复算 | [完整命令、运行资源及复验](REPRODUCE.md) · [数值回执](evidence/replay.json) · [含补充研究的完整回执](evidence/combined.json) · [跨批次比较](evidence/comparison.json) · [文件哈希](SHA256SUMS) |
 | 保留证据 | [失败与修正](failures/README.md) · [第三方 Skyline 诊断](cloud/SKYLINE.md) · [旧版严格验收](regression/README.md) |
 | 云端协作 | [PR #20、#21 和 R5 分支的本地复核](CLOUD.md) · [英文独立复核交接](../../../docs/r3/HANDOFF.md) |
 

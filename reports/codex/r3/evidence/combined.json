@@ -1,0 +1,56 @@
+{
+  "checkout": {
+    "clean": true,
+    "head": "4262329acfd9b788e4cd4f7cab3a52fb7d79690c"
+  },
+  "numerical_record": "5ab8d808ea09ba4b2d87fc5901d77976c2b27968e7cfd0e68c4383e540f6b054",
+  "scope": "reproduction of recorded research, no clinical or release verdict",
+  "seconds": 840.105,
+  "stages": [
+    {
+      "exit": 0,
+      "name": "bootstrap",
+      "seconds": 823.305
+    },
+    {
+      "exit": 0,
+      "name": "evidence",
+      "seconds": 1.853
+    },
+    {
+      "exit": 0,
+      "name": "record_controls",
+      "seconds": 0.479
+    },
+    {
+      "exit": 0,
+      "name": "window_controls",
+      "seconds": 0.283
+    },
+    {
+      "exit": 0,
+      "name": "windows",
+      "seconds": 4.253
+    },
+    {
+      "exit": 0,
+      "name": "rms_controls",
+      "seconds": 0.73
+    },
+    {
+      "exit": 0,
+      "name": "rms",
+      "seconds": 9.177
+    }
+  ],
+  "status": "PASS",
+  "supplement": {
+    "audit.json": "c40e31f4a0788a5440ea95652bfc98c5ec07e994293d0014fe1f5002566b707f",
+    "change.csv": "cbaac4a3cf0482c77862940bb86f86bb17e9fd3be884b8dba0d75f811c838f3d",
+    "denominators.json": "5dc4e4cfe54fef94d15a6f3547dd315c6b529e3bc04037b918520cb05c1c3c73",
+    "intervals.csv": "90f387d18b6ba51008103fc7112f3b9fa36cba9383c67a02957a555986221a03",
+    "slices.csv": "feaab60eafd8dce5d3b67844748ecc57417aecabf095094c296700ee42663e96",
+    "values.csv": "4117ad54cab80206f6799e482b67c785c4d8caee2605b52d2e6a6b71914d91ef"
+  },
+  "supplement_only": false
+}
