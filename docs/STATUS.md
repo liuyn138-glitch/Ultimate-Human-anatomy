@@ -2,6 +2,10 @@
 
 ## 下一阶段研究，独立于 v0.1.0
 
+[研究预览 healthhub-renal-ports-v0.2.0-alpha.1](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-renal-ports-v0.2.0-alpha.1) · [下载离线端面复核页](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/HealthHub-Port-Review.html) · [操作与限制](../reports/codex/lumen/REVIEW.md) · [逐件回执](../reports/codex/lumen/release.json) · [模型复验](../reports/codex/lumen/RELEASE.md)
+
+2026-12-31 07:12:08 UTC，GitHub Release 505028846 已公开，保留为预发行。[PR 13](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/13) 引入场景、端面通量和离线页。[PR 14](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/14) 固定打包证据，标签指向 [b580d391ab565bf7a7b6cec24f7fd4386dce738c](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/b580d391ab565bf7a7b6cec24f7fd4386dce738c)。SHA256SUMS 的 SHA-256 为 `eb1573ad4aaf0b06ecbe76eaa3613afed7ad2b364c22a625bcba74aa1d0c17dc`。本机 107 项项目测试通过。11 件、42,239,833 字节，草稿和匿名公开回下载均逐件相同。两轮 VTK 复切、Blender 重新导出和 GLB 回导通过。公开 HTML 另经 10 组浏览器检查。复核单只使用合成测试，真实端面与双人复标结果未知。
+
 2026-12-31，codex/renal-trunks 的 79e64fa 完成两种算法的[跨结构检查](../reports/codex/lumen/CROSS.md)。77651e8 完成[局部截取与入口、出口候选](../reports/codex/lumen/PORTS.md)。本机 92 项测试通过，VTK 复核 8 个 PolyData、100 个常规截面和 112 个扰动截面。ports.json 的 SHA-256 为 `44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38`。假设缩放比例 0.85，四段之间未自动连接。需要独立标注者复核端面选择，尚无真实管腔内径或流体边界测量。
 
 ## 已发布 HealthHub v0.1.0
@@ -15,6 +19,10 @@
 ### 正式版的独立通过意见
 
 云端[正式复核](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/a78545595358cef1c79d854c5a2390e4b5611d5f/reports/claude/RELEASE_V010.md)覆盖 14 件文件，结论通过。原始 G_PAIRS 的失败保留。整合方对照 130 条审计、场景和 2,234 行拓扑表。[PR 10](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/10) 提交 a785455 在本机完成 132 项测试及所有可选阶段，无跳过。这一版的结果单独记录，不改变历史计数。[R2 复算与时钟实验](../reports/codex/r2/README.md)列出合成条件、观察结果和未解决的输入边界。
+
+[PR 10 合并与重建记录](../reports/codex/r2/MERGED.md) · [含失败的复测记录](../reports/codex/r2/integration-attempts.json) · [离线恢复](../reports/codex/r2/offline-drill.json)
+
+主线 f9943c3 已合入云端 a785455。整合前同一内容树通过默认浏览器调度。合并后 107 项项目测试、132 项验证、15 项 Node 和单上下文下 28 项浏览器测试通过，保留默认并发出现的切换视图读数失败。新增复核测试后项目测试为 112 项。从正式包重建的两份 GLB 和 14 份数据逐字节一致。两份 BLEND 哈希改变，绑定各自哈希后回读受检字段一致。正式发布物保持原样。
 
 ### 正式资产与 SHA-256
 

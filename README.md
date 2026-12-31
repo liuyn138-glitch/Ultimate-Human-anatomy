@@ -26,6 +26,10 @@ python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
 
 ## 后续研究
 
+[双肾端面研究预览](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-renal-ports-v0.2.0-alpha.1) · [离线端面复核页](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/HealthHub-Port-Review.html) · [Blender 试样](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/renal-ports.blend) · [逐件核验](reports/codex/lumen/RELEASE.md)
+
+下载 HTML 后打开，选择右肾静脉的出口，将切面沿轴移动 2 mm，查看原截面面积怎样变化。八个进出口都在短段上，位置待独立标注。四段之间没有连接。
+
 [合成参数估计与时钟实验](reports/codex/r2/README.md)复核 10 组 R2 实验。只测流出无法分开识别两个阻力。对单频输入，流量通道的时间错位可能被解释成参数变化。
 
 [管腔开口与流体端面](reports/codex/lumen/VMR.md)复核三个公开工程的 48 个开口。[截面重建](reports/codex/lumen/CONTOURS.md)逐个隐藏 102 处标注，记录插值误差。独立几何研究不改变 v0.1.0 的波形、阻力或场景。

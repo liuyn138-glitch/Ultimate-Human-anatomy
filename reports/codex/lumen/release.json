@@ -1,0 +1,104 @@
+{
+  "both_replays_sha256": "2de4e7670ed3f25cec199a7b80172fcf694a5c8533e40b375ccc682fba14fdfa",
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1078,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/ATTRIBUTION.txt",
+      "draft_matches": true,
+      "id": 976550276,
+      "public_matches": true,
+      "sha256": "db21e1b77cc187804e1bcf78109401f38db7e48aba15960874bb4c8ed1874f8d"
+    },
+    "HealthHub-Port-Evidence.zip": {
+      "bytes": 1444680,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/HealthHub-Port-Evidence.zip",
+      "draft_matches": true,
+      "id": 976550279,
+      "public_matches": true,
+      "sha256": "f85b6443abac6ed19ede378041bc43bcd73be70169fbc5b4fcd9aa435ef11607"
+    },
+    "HealthHub-Port-Profiles.zip": {
+      "bytes": 24825400,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/HealthHub-Port-Profiles.zip",
+      "draft_matches": true,
+      "id": 976550281,
+      "public_matches": true,
+      "sha256": "7e95619119d6abe605257dfd8c29d8edb86b759f77e4b1e5bfb0292290f3318d"
+    },
+    "HealthHub-Port-Review.html": {
+      "bytes": 8946477,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/HealthHub-Port-Review.html",
+      "draft_matches": true,
+      "id": 976550272,
+      "public_matches": true,
+      "sha256": "c7f4c7426ebbe9943a30a88bb8cdfd73539c529745bd46deb0b808523854ed84"
+    },
+    "HealthHub-Port-Surfaces.zip": {
+      "bytes": 622638,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/HealthHub-Port-Surfaces.zip",
+      "draft_matches": true,
+      "id": 976550400,
+      "public_matches": true,
+      "sha256": "28415bd80b91aa91b7a7c1538650d9eff7dece54ab27ff77e739006b2bf540b5"
+    },
+    "HealthHub-Port-Views.zip": {
+      "bytes": 4320993,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/HealthHub-Port-Views.zip",
+      "draft_matches": true,
+      "id": 976550396,
+      "public_matches": true,
+      "sha256": "014b19da5aed2c318c142928ac6263d2e277cc70b9cc0d237f771488f07c18f2"
+    },
+    "SHA256SUMS": {
+      "bytes": 873,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/SHA256SUMS",
+      "draft_matches": true,
+      "id": 976551596,
+      "public_matches": true,
+      "sha256": "eb1573ad4aaf0b06ecbe76eaa3613afed7ad2b364c22a625bcba74aa1d0c17dc"
+    },
+    "batch.json": {
+      "bytes": 1170,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/batch.json",
+      "draft_matches": true,
+      "id": 976550277,
+      "public_matches": true,
+      "sha256": "088920eb2b5580b119ddf29c2122e506ddd1e4f1a24ecf1e07fb7169230f2ff2"
+    },
+    "renal-ports.blend": {
+      "bytes": 846859,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/renal-ports.blend",
+      "draft_matches": true,
+      "id": 976550854,
+      "public_matches": true,
+      "sha256": "5105dc200bf2391db36fea539a05be9aea329191b1336fe429067e8058e69532"
+    },
+    "renal-ports.glb": {
+      "bytes": 442656,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/renal-ports.glb",
+      "draft_matches": true,
+      "id": 976551306,
+      "public_matches": true,
+      "sha256": "07f8f6da76d1259c37700a0ec0958b3c68d318ddf62c02237f4594708553032d"
+    },
+    "renal-ports.png": {
+      "bytes": 787009,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/renal-ports.png",
+      "draft_matches": true,
+      "id": 976551458,
+      "public_matches": true,
+      "sha256": "9fd3a876d78af876ceeaa4a3e662635a3e3232f702872a7de90d2dbed127c1bc"
+    }
+  },
+  "manifest_sha256": "eb1573ad4aaf0b06ecbe76eaa3613afed7ad2b364c22a625bcba74aa1d0c17dc",
+  "prerelease": true,
+  "public_browser_sha256": "fa274a65f0653df254e7d37793e63fe7734b09972bb916f0b538933e752a6814",
+  "published_utc": "2026-12-31T07:12:08Z",
+  "release": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-renal-ports-v0.2.0-alpha.1",
+  "release_id": 505028846,
+  "schema": "healthhub.receipt.v1",
+  "source_commit": "b580d391ab565bf7a7b6cec24f7fd4386dce738c",
+  "tag": "healthhub-renal-ports-v0.2.0-alpha.1",
+  "total_bytes": 42239833,
+  "verification": "Separate GitHub Releases API draft and anonymous public downloads. Matched asset IDs, names, sizes and SHA-256 digests, including the manifest. The same Blender and VTK checks passed on both. Browser checks repeated on the public HTML."
+}
