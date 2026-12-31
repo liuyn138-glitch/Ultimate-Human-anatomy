@@ -1,0 +1,172 @@
+{
+  "schema": "healthhub.claude.reproduction.v1",
+  "verdict": "PASS",
+  "failed": [],
+  "python": "3.12.14",
+  "system": "Windows AMD64",
+  "inputs": {
+    "examples/renal.csv": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38",
+    "examples/summary.json": "582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01"
+  },
+  "unit_tests": 167,
+  "unit_tests_skipped": 0,
+  "stages": {
+    "atlas": {
+      "status": "INCOMPLETE",
+      "exit": 3,
+      "seconds": 0.4
+    },
+    "audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.3
+    },
+    "convergence": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 1.6
+    },
+    "cross_audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.4
+    },
+    "experiments": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 8.3
+    },
+    "faults": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 24.7
+    },
+    "identifiability": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.3
+    },
+    "r1": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 42.9
+    },
+    "r2": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 115.6
+    },
+    "r3": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 64.0
+    },
+    "svoned": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 38.0
+    },
+    "svzerod": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 2.0
+    },
+    "unit/test_artery": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 19.0,
+      "tests": 11,
+      "skipped": 0
+    },
+    "unit/test_atlas": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 30.7,
+      "tests": 31,
+      "skipped": 0
+    },
+    "unit/test_bayes": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 24.2,
+      "tests": 13,
+      "skipped": 0
+    },
+    "unit/test_boileau": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 2.4,
+      "tests": 5,
+      "skipped": 0
+    },
+    "unit/test_conservation": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 11.7,
+      "tests": 18,
+      "skipped": 0
+    },
+    "unit/test_cross_audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.6,
+      "tests": 2,
+      "skipped": 0
+    },
+    "unit/test_fault_injection": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 25.6,
+      "tests": 12,
+      "skipped": 0
+    },
+    "unit/test_identifiability": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.4,
+      "tests": 5,
+      "skipped": 0
+    },
+    "unit/test_lumen": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 20.9,
+      "tests": 14,
+      "skipped": 0
+    },
+    "unit/test_reference": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.5,
+      "tests": 27,
+      "skipped": 0
+    },
+    "unit/test_regulation": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 42.3,
+      "tests": 20,
+      "skipped": 0
+    },
+    "unit/test_renal_pulse": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 7.2,
+      "tests": 5,
+      "skipped": 0
+    },
+    "unit/test_self_intersection": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 1.1,
+      "tests": 4,
+      "skipped": 0
+    }
+  },
+  "not_run": {
+    "r4": "BLOCKED_ASSET: CT volumes not supplied, see ct_fetch.py",
+    "vmtk": "BLOCKED_TOOL: VMTK or CT volumes not supplied",
+    "viewer": "NOT_RUN: pass --viewer",
+    "scene": "BLOCKED: needs --candidate with renal.blend and --bpy"
+  }
+}

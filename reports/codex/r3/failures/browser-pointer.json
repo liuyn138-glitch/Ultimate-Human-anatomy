@@ -1,0 +1,43 @@
+{
+  "schema": "healthhub.pulse.offline.v1",
+  "status": "FAIL",
+  "page": "b42777a6e5565009c3b75b6254a7eb213a25b4a97d19d01cd93b5997b16b3236",
+  "node": "v24.24.0",
+  "playwright": "1.63.0",
+  "tests": [
+    "file protocol, offline, no resource fetch, Float64 digest verification",
+    "clock affects only observed flow, fixed frame identical pressure canvas",
+    "first and last frame, native slider, pointer steps, keyboard, pause, speed, end and replay",
+    "three separately computed loads and signs of the first pressure echo"
+  ],
+  "screenshots": {
+    "propagation.png": "7c58b65c1274df790af8a05d3f96154465bf2788db685c9bbbb8cb3618dd5bf8"
+  },
+  "downloads": {
+    "high-sync.csv": {
+      "bytes": 326671,
+      "sha256": "31c2a0513171e099237de10cb01721c5ae75119551242305972c1f7353d8d5e0",
+      "rows": 1203
+    },
+    "high-plus5.csv": {
+      "bytes": 321880,
+      "sha256": "3148564420f189df978e478ce146d9abff2a12a3a10d96305d71c82645cd3eb2",
+      "rows": 1203
+    },
+    "low-sync.csv": {
+      "bytes": 327515,
+      "sha256": "46730905a90cfba7bd7da5f2f33e2a8005040c5ec77cbe3c9ecb9279abd00e01",
+      "rows": 1203
+    },
+    "matched-sync.csv": {
+      "bytes": 327560,
+      "sha256": "0b7ebbaee359c0d6857d8eae6a79215d87809709c858f082de22cd9b0e6dc486",
+      "rows": 1203
+    }
+  },
+  "errors": [],
+  "external_requests": [],
+  "layouts": [],
+  "chromium": "159.0.8154.113",
+  "failure": "AssertionError after 4 completed groups"
+}

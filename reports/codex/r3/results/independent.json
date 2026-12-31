@@ -1,0 +1,1583 @@
+{
+  "decisions": {
+    "consistent": 1260,
+    "max_phase_error_deg": 1.3024248346482636e-11,
+    "max_relative_gain_error": 3.4661162828797387e-13,
+    "ode_solves": 105
+  },
+  "inputs_sha256": "5ab4960f98fc7558701cdbff30c4a160064cb4f047acf436200474e12867ee67",
+  "jobs": [
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 2.8899812454315107e-15,
+        "native_trapezoid_prefix_relative": 3.02161874352916e-11,
+        "rk": {
+          "rcr": {
+            "final": 5.538292347431963e-15,
+            "prefix": 4.863359243427158e-15,
+            "separate_prefix": 1.6822192798616872e-14,
+            "step": 7.993518417264239e-17
+          },
+          "total": {
+            "final": 4.7386458587653165e-15,
+            "prefix": 5.626100750918362e-15,
+            "separate_prefix": 2.2508567829135255e-14,
+            "step": 3.1554970030463385e-16
+          },
+          "tube": {
+            "final": 6.811803421975142e-16,
+            "prefix": 1.1522539165666555e-15,
+            "separate_prefix": 1.9309981874468664e-14,
+            "step": 1.88385142324126e-16
+          }
+        },
+        "scale_m3": 7.15e-06
+      },
+      "boundary": {
+        "bc": 1.2532024941590084e-13,
+        "distal": 0.0,
+        "work": 7.374518448842014e-15
+      },
+      "id": "B-400-t4",
+      "n_volumes": 1,
+      "samples": 228573,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -2.3154823243966696e-14,
+        "native_trapezoid_prefix_relative": 1.4796051851748347e-11,
+        "rk": {
+          "rcr": {
+            "final": 2.6675218012393357e-14,
+            "prefix": 2.961796031693517e-14,
+            "separate_prefix": 4.5051479309819895e-14,
+            "step": 3.2770172673635534e-16
+          },
+          "total": {
+            "final": 2.6082435389895728e-14,
+            "prefix": 2.962501725291728e-14,
+            "separate_prefix": 4.889045248409026e-14,
+            "step": 5.584403605514653e-16
+          },
+          "tube": {
+            "final": 4.763431787927385e-16,
+            "prefix": 1.0232557174066235e-15,
+            "separate_prefix": 2.4953325632757384e-14,
+            "step": 9.855073122874507e-17
+          }
+        },
+        "scale_m3": 7.501776881293201e-06
+      },
+      "boundary": {
+        "bc": 1.2510318893097746e-13,
+        "distal": 0.0,
+        "work": 9.224431079083247e-15
+      },
+      "id": "C-pressure-400-t4",
+      "n_volumes": 1,
+      "samples": 327277,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -5.047094888646201e-11,
+        "native_trapezoid_prefix_relative": 1.384932488598429e-10,
+        "rk": {
+          "rcr": {
+            "final": 5.062814382391409e-11,
+            "prefix": 1.424516956358412e-10,
+            "separate_prefix": 1.4244008124855523e-10,
+            "step": 3.2609535450512696e-13
+          },
+          "total": {
+            "final": 5.04442493585525e-11,
+            "prefix": 1.4391807380935383e-10,
+            "separate_prefix": 1.4390431776200092e-10,
+            "step": 7.163874834585199e-13
+          },
+          "tube": {
+            "final": 3.073694053736839e-13,
+            "prefix": 2.188853811713002e-12,
+            "separate_prefix": 2.1841637820952976e-12,
+            "step": 2.8949722561998746e-13
+          }
+        },
+        "scale_m3": 2.510516988498793e-09
+      },
+      "boundary": {
+        "bc": 1.2537295916089188e-13,
+        "distal": 0.0,
+        "work": 3.6839933683186514e-18
+      },
+      "id": "C-small-400-t4",
+      "n_volumes": 1,
+      "samples": 327277,
+      "spectral": [
+        {
+          "hz": 1,
+          "max_gain_error": 1.1538065429750333e-06,
+          "max_phase_deg": 6.452206228598541e-05
+        },
+        {
+          "hz": 2,
+          "max_gain_error": 1.714033681476934e-05,
+          "max_phase_deg": 0.0003413822540968216
+        },
+        {
+          "hz": 7,
+          "max_gain_error": 1.0328654154179162e-08,
+          "max_phase_deg": 6.549943049822768e-07
+        }
+      ],
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 4.073087227349453e-15,
+        "native_trapezoid_prefix_relative": 1.2086543847025477e-10,
+        "rk": {
+          "rcr": {
+            "final": 2.0583492949011847e-15,
+            "prefix": 4.153719260573973e-15,
+            "separate_prefix": 2.2153169389727857e-14,
+            "step": 7.967578640624957e-17
+          },
+          "total": {
+            "final": 1.92507488012341e-15,
+            "prefix": 3.30224383282708e-15,
+            "separate_prefix": 9.003427131654102e-15,
+            "step": 3.270689495474096e-16
+          },
+          "tube": {
+            "final": 1.1106201231481212e-16,
+            "prefix": 1.0217705132962714e-15,
+            "separate_prefix": 2.0731575632098262e-14,
+            "step": 1.899315868478129e-16
+          }
+        },
+        "scale_m3": 7.149999999999999e-06
+      },
+      "boundary": {
+        "bc": 1.2515459145236363e-13,
+        "distal": 0.0,
+        "work": 7.295260901968543e-15
+      },
+      "id": "B-400-t2",
+      "n_volumes": 1,
+      "samples": 114287,
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 2.2382717391502502e-14,
+        "native_trapezoid_prefix_relative": 5.929056954611607e-11,
+        "rk": {
+          "rcr": {
+            "final": 2.0323975628490263e-14,
+            "prefix": 2.4318201394367167e-14,
+            "separate_prefix": 3.0034319539880056e-14,
+            "step": 3.2850674464105476e-16
+          },
+          "total": {
+            "final": 2.07756195313456e-14,
+            "prefix": 2.7179788935114667e-14,
+            "separate_prefix": 3.2179628078442914e-14,
+            "step": 5.19564327356051e-16
+          },
+          "tube": {
+            "final": 4.781074127882692e-16,
+            "prefix": 8.433038498627036e-16,
+            "separate_prefix": 1.671082440564755e-14,
+            "step": 9.962322699262888e-17
+          }
+        },
+        "scale_m3": 7.501776881293169e-06
+      },
+      "boundary": {
+        "bc": 1.251270226495774e-13,
+        "distal": 0.0,
+        "work": 9.12796363809818e-15
+      },
+      "id": "C-pressure-400-t2",
+      "n_volumes": 1,
+      "samples": 163639,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 4.934307832171523e-11,
+        "native_trapezoid_prefix_relative": 2.610811297131639e-10,
+        "rk": {
+          "rcr": {
+            "final": 5.006908816850733e-11,
+            "prefix": 9.31345360613729e-11,
+            "separate_prefix": 9.312918191120627e-11,
+            "step": 3.260764956150163e-13
+          },
+          "total": {
+            "final": 4.9313535208456475e-11,
+            "prefix": 9.224574713371426e-11,
+            "separate_prefix": 9.224813590840399e-11,
+            "step": 7.116325488945088e-13
+          },
+          "tube": {
+            "final": 8.212133746903277e-13,
+            "prefix": 7.460163948887003e-12,
+            "separate_prefix": 7.462882209740825e-12,
+            "step": 2.9334508424597936e-13
+          }
+        },
+        "scale_m3": 2.5105169888196622e-09
+      },
+      "boundary": {
+        "bc": 1.2530663671836213e-13,
+        "distal": 0.0,
+        "work": 3.682785376629774e-18
+      },
+      "id": "C-small-400-t2",
+      "n_volumes": 1,
+      "samples": 163639,
+      "spectral": [
+        {
+          "hz": 1,
+          "max_gain_error": 1.1538245378028833e-06,
+          "max_phase_deg": 6.452897814339178e-05
+        },
+        {
+          "hz": 2,
+          "max_gain_error": 1.7140334225507203e-05,
+          "max_phase_deg": 0.0003413809189756362
+        },
+        {
+          "hz": 7,
+          "max_gain_error": 9.417548074708293e-09,
+          "max_phase_deg": 6.274509101740494e-07
+        }
+      ],
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 5.1577955924323614e-15,
+        "native_trapezoid_prefix_relative": 4.834567149049687e-10,
+        "rk": {
+          "rcr": {
+            "final": 6.263897494555404e-15,
+            "prefix": 6.850675126285328e-15,
+            "separate_prefix": 1.5755997480394678e-14,
+            "step": 7.971736235487003e-17
+          },
+          "total": {
+            "final": 6.130623079777629e-15,
+            "prefix": 7.230137001694268e-15,
+            "separate_prefix": 1.741452353096254e-14,
+            "step": 3.12260681238768e-16
+          },
+          "tube": {
+            "final": 1.6289095139505776e-16,
+            "prefix": 8.637385249399867e-16,
+            "separate_prefix": 4.85711200523445e-15,
+            "step": 1.8058061370809083e-16
+          }
+        },
+        "scale_m3": 7.149999999999999e-06
+      },
+      "boundary": {
+        "bc": 1.2513510228018277e-13,
+        "distal": 0.0,
+        "work": 7.279805680328217e-15
+      },
+      "id": "B-400-t1",
+      "n_volumes": 1,
+      "samples": 57144,
+      "volume_error": 1.1102230246251565e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 7.116610680147934e-15,
+        "native_trapezoid_prefix_relative": 2.3710235068410185e-10,
+        "rk": {
+          "rcr": {
+            "final": 5.645548785691685e-16,
+            "prefix": 1.0670087204957284e-14,
+            "separate_prefix": 2.4275859778474244e-14,
+            "step": 3.161424621518803e-16
+          },
+          "total": {
+            "final": 3.9518841499841795e-16,
+            "prefix": 1.1968563425666372e-14,
+            "separate_prefix": 1.6146269527078217e-14,
+            "step": 5.15461277297109e-16
+          },
+          "tube": {
+            "final": 5.2927019865859545e-17,
+            "prefix": 3.1050518321304267e-16,
+            "separate_prefix": 1.1065275619955701e-14,
+            "step": 9.730853131587719e-17
+          }
+        },
+        "scale_m3": 7.501776881293242e-06
+      },
+      "boundary": {
+        "bc": 1.2474568315197869e-13,
+        "distal": 0.0,
+        "work": 9.185844102689219e-15
+      },
+      "id": "C-pressure-400-t1",
+      "n_volumes": 1,
+      "samples": 81820,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -1.8202995630113726e-11,
+        "native_trapezoid_prefix_relative": 6.78466994900624e-10,
+        "rk": {
+          "rcr": {
+            "final": 1.8637261315419476e-11,
+            "prefix": 5.651820323129796e-11,
+            "separate_prefix": 5.6511489950704276e-11,
+            "step": 3.26064904583384e-13
+          },
+          "total": {
+            "final": 1.8025858552147813e-11,
+            "prefix": 5.574650544918809e-11,
+            "separate_prefix": 5.5750953512403534e-11,
+            "step": 7.261512535293896e-13
+          },
+          "tube": {
+            "final": 5.026568844522999e-13,
+            "prefix": 1.9517473306389574e-12,
+            "separate_prefix": 1.948354652792915e-12,
+            "step": 2.90649019761624e-13
+          }
+        },
+        "scale_m3": 2.510516988760653e-09
+      },
+      "boundary": {
+        "bc": 1.2516435593535306e-13,
+        "distal": 0.0,
+        "work": 3.6636665506911866e-18
+      },
+      "id": "C-small-400-t1",
+      "n_volumes": 1,
+      "samples": 81820,
+      "spectral": [
+        {
+          "hz": 1,
+          "max_gain_error": 1.1538253632537021e-06,
+          "max_phase_deg": 6.45248043578151e-05
+        },
+        {
+          "hz": 2,
+          "max_gain_error": 1.7140365905277122e-05,
+          "max_phase_deg": 0.0003413781630376667
+        },
+        {
+          "hz": 7,
+          "max_gain_error": 6.419638931554061e-09,
+          "max_phase_deg": 4.5473959423183076e-07
+        }
+      ],
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 8.984020201898049e-17,
+        "native_trapezoid_prefix_relative": 3.09401461633964e-08,
+        "rk": {
+          "rcr": {
+            "final": 3.850149760246819e-16,
+            "prefix": 1.1254283914567625e-15,
+            "separate_prefix": 7.107968788147974e-15,
+            "step": 7.548746149522384e-17
+          },
+          "total": {
+            "final": 3.4059017109875707e-16,
+            "prefix": 1.2883193428518202e-15,
+            "separate_prefix": 4.50171356582705e-15,
+            "step": 2.8274537301812577e-16
+          },
+          "tube": {
+            "final": 5.1828939080245644e-17,
+            "prefix": 2.517405612469074e-16,
+            "separate_prefix": 7.937231813431905e-15,
+            "step": 1.7197258469371685e-16
+          }
+        },
+        "scale_m3": 7.150000000000001e-06
+      },
+      "boundary": {
+        "bc": 1.5396446022870285e-15,
+        "distal": 0.0,
+        "work": 8.242784874840876e-17
+      },
+      "id": "B-50-t1",
+      "n_volumes": 1,
+      "samples": 7144,
+      "volume_error": 1.1102230246251565e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 1.8594605171874473e-12,
+        "native_trapezoid_prefix_relative": 1.5175390643358744e-08,
+        "rk": {
+          "rcr": {
+            "final": 6.859341774967143e-15,
+            "prefix": 9.653888424027831e-15,
+            "separate_prefix": 1.1178186596242751e-14,
+            "step": 3.0423388269766296e-16
+          },
+          "total": {
+            "final": 6.9440250067568605e-15,
+            "prefix": 1.0161987814766138e-14,
+            "separate_prefix": 1.0274898790485762e-14,
+            "step": 5.059630136342368e-16
+          },
+          "tube": {
+            "final": 3.5284679912382425e-18,
+            "prefix": 1.6936646357943563e-16,
+            "separate_prefix": 3.161507320149465e-15,
+            "step": 9.478622803025544e-17
+          }
+        },
+        "scale_m3": 7.501776880908552e-06
+      },
+      "boundary": {
+        "bc": 1.8828637693936406e-15,
+        "distal": 0.0,
+        "work": 1.37198138289874e-16
+      },
+      "id": "C-pressure-50-t1",
+      "n_volumes": 1,
+      "samples": 10229,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 1.9250509171884013e-11,
+        "native_trapezoid_prefix_relative": 4.464571558212522e-08,
+        "rk": {
+          "rcr": {
+            "final": 1.9916903162446168e-11,
+            "prefix": 2.429730072163352e-11,
+            "separate_prefix": 2.4294932539834092e-11,
+            "step": 3.260815802983588e-13
+          },
+          "total": {
+            "final": 1.9437459608930387e-11,
+            "prefix": 2.3960910793467186e-11,
+            "separate_prefix": 2.3959672646243786e-11,
+            "step": 6.118688167566356e-13
+          },
+          "tube": {
+            "final": 4.1149732875736997e-13,
+            "prefix": 4.4216528305998046e-13,
+            "separate_prefix": 4.406182425583967e-13,
+            "step": 2.7512281669032674e-13
+          }
+        },
+        "scale_m3": 2.5105169941587433e-09
+      },
+      "boundary": {
+        "bc": 1.241192043157823e-13,
+        "distal": 0.0,
+        "work": 3.618201648347933e-18
+      },
+      "id": "C-small-50-t1",
+      "n_volumes": 1,
+      "samples": 10229,
+      "spectral": [
+        {
+          "hz": 1,
+          "max_gain_error": 1.15376505283038e-06,
+          "max_phase_deg": 6.452374185659508e-05
+        },
+        {
+          "hz": 2,
+          "max_gain_error": 1.714104669447991e-05,
+          "max_phase_deg": 0.00034140907112177853
+        },
+        {
+          "hz": 7,
+          "max_gain_error": 5.06592018334473e-08,
+          "max_phase_deg": 1.1633927637621745e-05
+        }
+      ],
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -5.660475022177777e-16,
+        "native_trapezoid_prefix_relative": 7.73503901157396e-09,
+        "rk": {
+          "rcr": {
+            "final": 6.071390006543061e-16,
+            "prefix": 2.1175823681357505e-15,
+            "separate_prefix": 6.871036495209708e-15,
+            "step": 7.736741743284437e-17
+          },
+          "total": {
+            "final": 3.702067077160403e-16,
+            "prefix": 1.6585260505678606e-15,
+            "separate_prefix": 7.937231813431905e-15,
+            "step": 3.0871768735632924e-16
+          },
+          "tube": {
+            "final": 2.369322929382658e-16,
+            "prefix": 4.0722737848764433e-16,
+            "separate_prefix": 5.330976591110981e-15,
+            "step": 1.6743176804438728e-16
+          }
+        },
+        "scale_m3": 7.150000000000001e-06
+      },
+      "boundary": {
+        "bc": 1.2343954430044896e-13,
+        "distal": 0.0,
+        "work": 5.529006469893265e-15
+      },
+      "id": "B-100-t1",
+      "n_volumes": 1,
+      "samples": 14287,
+      "volume_error": 1.1102230246251565e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 2.4497604695735357e-13,
+        "native_trapezoid_prefix_relative": 3.793898689400716e-09,
+        "rk": {
+          "rcr": {
+            "final": 1.2589573792263325e-14,
+            "prefix": 1.6216838887119464e-14,
+            "separate_prefix": 1.5694625624435895e-14,
+            "step": 3.1823749002588975e-16
+          },
+          "total": {
+            "final": 1.2589573792263325e-14,
+            "prefix": 1.5398234313183057e-14,
+            "separate_prefix": 1.7388290260166387e-14,
+            "step": 5.4849759260168405e-16
+          },
+          "tube": {
+            "final": 2.2935041942183748e-17,
+            "prefix": 2.267040684285086e-16,
+            "separate_prefix": 3.5002402471763507e-15,
+            "step": 9.875575451667461e-17
+          }
+        },
+        "scale_m3": 7.501776881191426e-06
+      },
+      "boundary": {
+        "bc": 1.1590337355140856e-13,
+        "distal": 0.0,
+        "work": 6.313258082244983e-15
+      },
+      "id": "C-pressure-100-t1",
+      "n_volumes": 1,
+      "samples": 20456,
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -7.161828078123173e-13,
+        "native_trapezoid_prefix_relative": 1.1147915200183147e-08,
+        "rk": {
+          "rcr": {
+            "final": 3.4250086541287523e-13,
+            "prefix": 2.6389952180058876e-11,
+            "separate_prefix": 2.638978228875659e-11,
+            "step": 3.2607686307601863e-13
+          },
+          "total": {
+            "final": 7.837652078892515e-13,
+            "prefix": 2.6933859184334333e-11,
+            "separate_prefix": 2.6942194154589015e-11,
+            "step": 6.670921649956024e-13
+          },
+          "tube": {
+            "final": 4.1857098306770694e-13,
+            "prefix": 6.540145869326513e-13,
+            "separate_prefix": 6.567508665437465e-13,
+            "step": 2.8086705403451195e-13
+          }
+        },
+        "scale_m3": 2.5105170047157166e-09
+      },
+      "boundary": {
+        "bc": 1.2508139760379078e-13,
+        "distal": 0.0,
+        "work": 3.6428549519692005e-18
+      },
+      "id": "C-small-100-t1",
+      "n_volumes": 1,
+      "samples": 20456,
+      "spectral": [
+        {
+          "hz": 1,
+          "max_gain_error": 1.1537883672918525e-06,
+          "max_phase_deg": 6.45269499449808e-05
+        },
+        {
+          "hz": 2,
+          "max_gain_error": 1.7140518411284944e-05,
+          "max_phase_deg": 0.00034137826026854894
+        },
+        {
+          "hz": 7,
+          "max_gain_error": 7.355082320970041e-09,
+          "max_phase_deg": 1.5033449014965589e-06
+        }
+      ],
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -4.776154595020726e-15,
+        "native_trapezoid_prefix_relative": 1.9337596309205027e-09,
+        "rk": {
+          "rcr": {
+            "final": 2.428556002617225e-15,
+            "prefix": 5.101448432327036e-15,
+            "separate_prefix": 4.85711200523445e-15,
+            "step": 8.045488353039806e-17
+          },
+          "total": {
+            "final": 2.339706392765375e-15,
+            "prefix": 4.546138370752975e-15,
+            "separate_prefix": 5.094044298172715e-15,
+            "step": 3.097082795234601e-16
+          },
+          "tube": {
+            "final": 8.144547569752888e-17,
+            "prefix": 6.663720738888726e-16,
+            "separate_prefix": 5.567908884049247e-15,
+            "step": 1.7904411125907404e-16
+          }
+        },
+        "scale_m3": 7.15e-06
+      },
+      "boundary": {
+        "bc": 1.2375137105534253e-13,
+        "distal": 0.0,
+        "work": 7.16408966189295e-15
+      },
+      "id": "B-200-t1",
+      "n_volumes": 1,
+      "samples": 28573,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 3.008540479602158e-14,
+        "native_trapezoid_prefix_relative": 9.484429372988977e-10,
+        "rk": {
+          "rcr": {
+            "final": 3.6696067107100537e-16,
+            "prefix": 1.0077304582488379e-14,
+            "separate_prefix": 1.4678426842840214e-14,
+            "step": 3.2059784214540837e-16
+          },
+          "total": {
+            "final": 6.210103664278552e-16,
+            "prefix": 1.1742741474272172e-14,
+            "separate_prefix": 1.85174000171215e-14,
+            "step": 5.503169589036971e-16
+          },
+          "tube": {
+            "final": 9.526863575881871e-17,
+            "prefix": 2.9991977924072556e-16,
+            "separate_prefix": 1.1404008547129706e-14,
+            "step": 1.0019608617603191e-16
+          }
+        },
+        "scale_m3": 7.501776881271861e-06
+      },
+      "boundary": {
+        "bc": 1.2454309654387937e-13,
+        "distal": 0.0,
+        "work": 9.119388754455061e-15
+      },
+      "id": "C-pressure-200-t1",
+      "n_volumes": 1,
+      "samples": 40911,
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 8.350551797295854e-11,
+        "native_trapezoid_prefix_relative": 2.8137006401181436e-09,
+        "rk": {
+          "rcr": {
+            "final": 8.415620284135771e-11,
+            "prefix": 9.106378631737374e-11,
+            "separate_prefix": 9.105711132667554e-11,
+            "step": 3.260655229989693e-13
+          },
+          "total": {
+            "final": 8.360118339787513e-11,
+            "prefix": 9.045556129366028e-11,
+            "separate_prefix": 9.045968501893326e-11,
+            "step": 6.724755999636807e-13
+          },
+          "tube": {
+            "final": 5.901663503972336e-13,
+            "prefix": 8.850731990158259e-13,
+            "separate_prefix": 8.799983398549757e-13,
+            "step": 2.999826982087385e-13
+          }
+        },
+        "scale_m3": 2.5105169885626204e-09
+      },
+      "boundary": {
+        "bc": 1.251216751917177e-13,
+        "distal": 0.0,
+        "work": 3.657759734550564e-18
+      },
+      "id": "C-small-200-t1",
+      "n_volumes": 1,
+      "samples": 40911,
+      "spectral": [
+        {
+          "hz": 1,
+          "max_gain_error": 1.1537872383060588e-06,
+          "max_phase_deg": 6.452673080756427e-05
+        },
+        {
+          "hz": 2,
+          "max_gain_error": 1.7140461209264046e-05,
+          "max_phase_deg": 0.0003413759206514076
+        },
+        {
+          "hz": 7,
+          "max_gain_error": 5.166035599302177e-09,
+          "max_phase_deg": 5.647248696843523e-07
+        }
+      ],
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 1.1460287666738509e-08,
+        "native_trapezoid_prefix_relative": 4.891283368093374e-07,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 1.1460236763219483e-08,
+            "prefix": 1.1557314772847002e-08,
+            "separate_prefix": 1.1557489974921713e-08,
+            "step": 5.8028653737778716e-11
+          },
+          "tube": {
+            "final": 1.1460236763219483e-08,
+            "prefix": 1.1557314772847002e-08,
+            "separate_prefix": 1.1557489974921713e-08,
+            "step": 5.8028653737778716e-11
+          }
+        },
+        "scale_m3": 1.7724538509041532e-08
+      },
+      "boundary": {
+        "bc": 1.3290498292876655e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-dry-6400-t4",
+      "n_volumes": 15,
+      "samples": 60513,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -1.2696297797717715e-08,
+        "native_trapezoid_prefix_relative": 4.405788587499724e-07,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 1.2692031348040563e-08,
+            "prefix": 1.2692532662877927e-08,
+            "separate_prefix": 1.269253098280586e-08,
+            "step": 5.789168466722882e-11
+          },
+          "tube": {
+            "final": 1.2692031348040563e-08,
+            "prefix": 1.2692532662877927e-08,
+            "separate_prefix": 1.269253098280586e-08,
+            "step": 5.789168466722882e-11
+          }
+        },
+        "scale_m3": 1.7724538509041532e-08
+      },
+      "boundary": {
+        "bc": 1.3305876849481653e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-wet-6400-t4",
+      "n_volumes": 15,
+      "samples": 60513,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -8.458362967823474e-10,
+        "native_trapezoid_prefix_relative": 1.9169764037430377e-06,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 8.456517677895107e-10,
+            "prefix": 8.45666250087378e-10,
+            "separate_prefix": 8.455091483384782e-10,
+            "step": 5.656109875536971e-11
+          },
+          "tube": {
+            "final": 8.456517677895107e-10,
+            "prefix": 8.45666250087378e-10,
+            "separate_prefix": 8.455091483384782e-10,
+            "step": 5.656109875536971e-11
+          }
+        },
+        "scale_m3": 1.7724538509041532e-08
+      },
+      "boundary": {
+        "bc": 1.3173398393002363e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-dry-6400-t2",
+      "n_volumes": 15,
+      "samples": 30257,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -1.5434299391686707e-10,
+        "native_trapezoid_prefix_relative": 1.7621846525899437e-06,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 1.369359539039498e-10,
+            "prefix": 2.0751068522571047e-09,
+            "separate_prefix": 2.0751047988356894e-09,
+            "step": 5.700302206074508e-11
+          },
+          "tube": {
+            "final": 1.369359539039498e-10,
+            "prefix": 2.0751068522571047e-09,
+            "separate_prefix": 2.0751047988356894e-09,
+            "step": 5.700302206074508e-11
+          }
+        },
+        "scale_m3": 1.7724538509041532e-08
+      },
+      "boundary": {
+        "bc": 1.3297963878092716e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-wet-6400-t2",
+      "n_volumes": 15,
+      "samples": 30257,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 1.5510068803500305e-10,
+        "native_trapezoid_prefix_relative": 7.66814399778431e-06,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 1.5515316200257463e-10,
+            "prefix": 1.8833363632969283e-10,
+            "separate_prefix": 1.8832002470391983e-10,
+            "step": 5.442925087608577e-11
+          },
+          "tube": {
+            "final": 1.5515316200257463e-10,
+            "prefix": 1.8833363632969283e-10,
+            "separate_prefix": 1.8832002470391983e-10,
+            "step": 5.442925087608577e-11
+          }
+        },
+        "scale_m3": 1.7724538509041536e-08
+      },
+      "boundary": {
+        "bc": 1.3304551159165712e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-dry-6400-t1",
+      "n_volumes": 15,
+      "samples": 15129,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -2.1760368083409239e-10,
+        "native_trapezoid_prefix_relative": 7.048613487762607e-06,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 1.4850082331541438e-10,
+            "prefix": 2.558777759448555e-10,
+            "separate_prefix": 2.5587796261952964e-10,
+            "step": 5.442925087608577e-11
+          },
+          "tube": {
+            "final": 1.4850082331541438e-10,
+            "prefix": 2.558777759448555e-10,
+            "separate_prefix": 2.5587796261952964e-10,
+            "step": 5.442925087608577e-11
+          }
+        },
+        "scale_m3": 1.7724538509041536e-08
+      },
+      "boundary": {
+        "bc": 1.3125703733333425e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-wet-6400-t1",
+      "n_volumes": 15,
+      "samples": 15129,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 1.2025614499913332e-10,
+        "native_trapezoid_prefix_relative": 0.000451519399030674,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 1.7726813729695402e-11,
+            "prefix": 6.184966555775772e-11,
+            "separate_prefix": 6.184961305550563e-11,
+            "step": 5.525147346406324e-11
+          },
+          "tube": {
+            "final": 1.7726813729695402e-11,
+            "prefix": 6.184966555775772e-11,
+            "separate_prefix": 6.184961305550563e-11,
+            "step": 5.525147346406324e-11
+          }
+        },
+        "scale_m3": 1.772453850904153e-08
+      },
+      "boundary": {
+        "bc": 1.0371717964639297e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-dry-800-t1",
+      "n_volumes": 17,
+      "samples": 1892,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -4.210727286926995e-09,
+        "native_trapezoid_prefix_relative": 0.000451519399030674,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 1.711919699914842e-10,
+            "prefix": 1.8075755364305748e-10,
+            "separate_prefix": 1.8075634025767566e-10,
+            "step": 5.316885205752724e-11
+          },
+          "tube": {
+            "final": 1.711919699914842e-10,
+            "prefix": 1.8075755364305748e-10,
+            "separate_prefix": 1.8075634025767566e-10,
+            "step": 5.316885205752724e-11
+          }
+        },
+        "scale_m3": 1.772453850904153e-08
+      },
+      "boundary": {
+        "bc": 1.3144653145220078e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-wet-800-t1",
+      "n_volumes": 17,
+      "samples": 1892,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 3.2460385156763023e-10,
+        "native_trapezoid_prefix_relative": 0.0001128012969698592,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 2.973878765315959e-10,
+            "prefix": 3.238016054243162e-10,
+            "separate_prefix": 3.2379954280033727e-10,
+            "step": 5.0697266169852455e-11
+          },
+          "tube": {
+            "final": 2.973878765315959e-10,
+            "prefix": 3.238016054243162e-10,
+            "separate_prefix": 3.2379954280033727e-10,
+            "step": 5.0697266169852455e-11
+          }
+        },
+        "scale_m3": 1.7724538509041532e-08
+      },
+      "boundary": {
+        "bc": 1.3232881541091516e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-dry-1600-t1",
+      "n_volumes": 17,
+      "samples": 3783,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -1.112217228852112e-09,
+        "native_trapezoid_prefix_relative": 0.0001128012969698592,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 1.702277019622854e-11,
+            "prefix": 5.559183642625215e-11,
+            "separate_prefix": 5.559183642625215e-11,
+            "step": 5.2473350018379716e-11
+          },
+          "tube": {
+            "final": 1.702277019622854e-11,
+            "prefix": 5.559183642625215e-11,
+            "separate_prefix": 5.559183642625215e-11,
+            "step": 5.2473350018379716e-11
+          }
+        },
+        "scale_m3": 1.7724538509041532e-08
+      },
+      "boundary": {
+        "bc": 1.2646951123749868e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-wet-1600-t1",
+      "n_volumes": 17,
+      "samples": 3783,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 4.964589635279426e-10,
+        "native_trapezoid_prefix_relative": 2.9081772596378338e-05,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 4.935346102976038e-10,
+            "prefix": 5.091247775660445e-10,
+            "separate_prefix": 5.091325860435643e-10,
+            "step": 5.2505569963556015e-11
+          },
+          "tube": {
+            "final": 4.935346102976038e-10,
+            "prefix": 5.091247775660445e-10,
+            "separate_prefix": 5.091325860435643e-10,
+            "step": 5.2505569963556015e-11
+          }
+        },
+        "scale_m3": 1.7724538509041532e-08
+      },
+      "boundary": {
+        "bc": 1.3233584184405969e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-dry-3200-t1",
+      "n_volumes": 15,
+      "samples": 7565,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -3.7155167114050853e-10,
+        "native_trapezoid_prefix_relative": 2.8195414097209488e-05,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 9.647953851531468e-11,
+            "prefix": 1.256215085678255e-10,
+            "separate_prefix": 1.256221619291849e-10,
+            "step": 5.4712219255137397e-11
+          },
+          "tube": {
+            "final": 9.647953851531468e-11,
+            "prefix": 1.256215085678255e-10,
+            "separate_prefix": 1.256221619291849e-10,
+            "step": 5.4712219255137397e-11
+          }
+        },
+        "scale_m3": 1.7724538509041532e-08
+      },
+      "boundary": {
+        "bc": 1.2586287754468468e-15,
+        "distal": 0.0,
+        "work": null
+      },
+      "id": "A-wet-3200-t1",
+      "n_volumes": 15,
+      "samples": 7565,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -8.354573731457685e-16,
+        "native_trapezoid_prefix_relative": 1.5116000334212896e-10,
+        "rk": {
+          "rcr": {
+            "final": 9.03501810404587e-16,
+            "prefix": 1.3834871471820238e-14,
+            "separate_prefix": 1.2423149893063071e-14,
+            "step": 2.1857558369536628e-16
+          },
+          "total": {
+            "final": 6.776263578034403e-16,
+            "prefix": 1.1089073001137548e-14,
+            "separate_prefix": 1.2987838524565937e-14,
+            "step": 4.811623458573821e-16
+          },
+          "tube": {
+            "final": 1.341135499819309e-16,
+            "prefix": 2.2234614865425384e-16,
+            "separate_prefix": 6.0986372202309624e-15,
+            "step": 1.0034734806033917e-16
+          }
+        },
+        "scale_m3": 7.5e-06
+      },
+      "boundary": {
+        "bc": 1.2501977091587774e-13,
+        "distal": 0.0,
+        "work": 7.641293186472747e-15
+      },
+      "id": "C-raw-400-t1",
+      "n_volumes": 1,
+      "samples": 81820,
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 8.950955874295168e-15,
+        "native_trapezoid_prefix_relative": 1.511274772769544e-10,
+        "rk": {
+          "rcr": {
+            "final": 8.837377083019867e-15,
+            "prefix": 1.7582992263420517e-14,
+            "separate_prefix": 1.9199413471097475e-14,
+            "step": 2.1891851899098723e-16
+          },
+          "total": {
+            "final": 8.964432025108012e-15,
+            "prefix": 1.8267677229117745e-14,
+            "separate_prefix": 1.840884938699346e-14,
+            "step": 4.467705885975472e-16
+          },
+          "tube": {
+            "final": 1.3058424603503796e-16,
+            "prefix": 1.9278822809902564e-16,
+            "separate_prefix": 9.71264446184931e-15,
+            "step": 1.008178070337287e-16
+          }
+        },
+        "scale_m3": 7.5e-06
+      },
+      "boundary": {
+        "bc": 1.2507935521237754e-13,
+        "distal": 0.0,
+        "work": 7.689526906965282e-15
+      },
+      "id": "C-match-400-t1",
+      "n_volumes": 1,
+      "samples": 81820,
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -5.130969601470575e-10,
+        "native_trapezoid_prefix_relative": 9.880817091951546e-10,
+        "rk": {
+          "rcr": {
+            "final": 5.162378287752879e-10,
+            "prefix": 5.80013987073843e-10,
+            "separate_prefix": 5.8000991072717e-10,
+            "step": 3.2607184082312498e-12
+          },
+          "total": {
+            "final": 5.129360676067296e-10,
+            "prefix": 5.878001293743715e-10,
+            "separate_prefix": 5.878043798757666e-10,
+            "step": 6.671296782085654e-12
+          },
+          "tube": {
+            "final": 2.7244973886148255e-12,
+            "prefix": 3.18794426034355e-11,
+            "separate_prefix": 3.188339386438425e-11,
+            "step": 2.9524305809208273e-12
+          }
+        },
+        "scale_m3": 2.5105162961332114e-10
+      },
+      "boundary": {
+        "bc": 1.2521933139524675e-13,
+        "distal": 0.0,
+        "work": 3.674920165934784e-19
+      },
+      "id": "C-smaller-400-t1",
+      "n_volumes": 1,
+      "samples": 81820,
+      "spectral": [
+        {
+          "hz": 1,
+          "max_gain_error": 1.156367406274228e-07,
+          "max_phase_deg": 6.4702985507555286e-06
+        },
+        {
+          "hz": 2,
+          "max_gain_error": 1.7143920700846138e-06,
+          "max_phase_deg": 3.413283436263074e-05
+        },
+        {
+          "hz": 7,
+          "max_gain_error": 3.0124360783645443e-09,
+          "max_phase_deg": 1.5851527569073888e-07
+        }
+      ],
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 3.802895531252279e-15,
+        "native_trapezoid_prefix_relative": 4.80440819366253e-10,
+        "rk": {
+          "rcr": {
+            "final": 3.465134784222138e-15,
+            "prefix": 7.633662313104753e-15,
+            "separate_prefix": 8.884960985184969e-15,
+            "step": 7.851708279469693e-17
+          },
+          "total": {
+            "final": 3.7613001503949706e-15,
+            "prefix": 8.15195170390721e-15,
+            "separate_prefix": 1.089888547516023e-14,
+            "step": 3.180126233479108e-16
+          },
+          "tube": {
+            "final": 1.7029508554937858e-16,
+            "prefix": 4.738645858765317e-16,
+            "separate_prefix": 8.648028692246704e-15,
+            "step": 1.820231183602266e-16
+          }
+        },
+        "scale_m3": 7.149999999999999e-06
+      },
+      "boundary": {
+        "bc": 1.2510099622886628e-13,
+        "distal": 0.0,
+        "work": 7.304771807593359e-15
+      },
+      "id": "B-no-origin-400-t1",
+      "n_volumes": 1,
+      "samples": 57144,
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 9.300465012658252e-10,
+        "native_trapezoid_prefix_relative": 3.571015537840904e-06,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 9.937764738178965e-13,
+            "prefix": 2.143893177049923e-11,
+            "separate_prefix": 2.1439053303637768e-11,
+            "step": 2.4477207537917532e-11
+          },
+          "tube": {
+            "final": 9.937764738178965e-13,
+            "prefix": 2.143893177049923e-11,
+            "separate_prefix": 2.1439053303637768e-11,
+            "step": 2.4477207537917532e-11
+          }
+        },
+        "scale_m3": 2.6586775480983717e-11
+      },
+      "boundary": {
+        "bc": 1.2503600239977289e-13,
+        "distal": 0.0,
+        "work": 7.8092792279427375e-19
+      },
+      "id": "echo-0-400-t1",
+      "n_volumes": 1,
+      "samples": 3683,
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 3.369527160049819e-10,
+        "native_trapezoid_prefix_relative": 2.6784541193962886e-06,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 2.2480496611356852e-12,
+            "prefix": 1.9253279807047958e-11,
+            "separate_prefix": 1.9252915207632348e-11,
+            "step": 2.4477207537917532e-11
+          },
+          "tube": {
+            "final": 2.2480496611356852e-12,
+            "prefix": 1.9253279807047958e-11,
+            "separate_prefix": 1.9252915207632348e-11,
+            "step": 2.4477207537917532e-11
+          }
+        },
+        "scale_m3": 2.6586775480983717e-11
+      },
+      "boundary": {
+        "bc": 1.2492612348737503e-13,
+        "distal": 0.0,
+        "work": 7.13952629874015e-18
+      },
+      "id": "echo-1-400-t1",
+      "n_volumes": 1,
+      "samples": 3683,
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": -1.634438595915946e-09,
+        "native_trapezoid_prefix_relative": 2.6775583758056747e-06,
+        "rk": {
+          "rcr": {
+            "final": 0.0,
+            "prefix": 0.0,
+            "separate_prefix": 0.0,
+            "step": 0.0
+          },
+          "total": {
+            "final": 1.0663196042106936e-11,
+            "prefix": 1.9751565675050083e-11,
+            "separate_prefix": 1.9750593409941787e-11,
+            "step": 2.5044227694871786e-11
+          },
+          "tube": {
+            "final": 1.0663196042106936e-11,
+            "prefix": 1.9751565675050083e-11,
+            "separate_prefix": 1.9750593409941787e-11,
+            "step": 2.5044227694871786e-11
+          }
+        },
+        "scale_m3": 2.6586775480983717e-11
+      },
+      "boundary": {
+        "bc": 1.247113995173002e-13,
+        "distal": 0.0,
+        "work": 5.622847372972294e-20
+      },
+      "id": "echo-2-400-t1",
+      "n_volumes": 1,
+      "samples": 3683,
+      "volume_error": 0.0
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 6.031183126414687e-09,
+        "native_trapezoid_prefix_relative": 1.3767455380428975e-06,
+        "rk": {
+          "rcr": {
+            "final": 7.836085364858761e-13,
+            "prefix": 1.3956304522073158e-12,
+            "separate_prefix": 1.3963416920861321e-12,
+            "step": 4.3984894748122407e-14
+          },
+          "total": {
+            "final": 7.94810564577233e-13,
+            "prefix": 1.423190997511448e-12,
+            "separate_prefix": 1.4233688074811523e-12,
+            "step": 8.51308396410579e-14
+          },
+          "tube": {
+            "final": 1.378027265206612e-14,
+            "prefix": 4.7119641971580926e-14,
+            "separate_prefix": 4.836431175950948e-14,
+            "step": 3.077397430739756e-14
+          }
+        },
+        "scale_m3": 1.86081942183482e-08
+      },
+      "boundary": {
+        "bc": 1.2206539896149943e-13,
+        "distal": 0.0,
+        "work": 7.636189615550788e-17
+      },
+      "id": "lab-0-240-t1",
+      "n_volumes": 800,
+      "samples": 2456,
+      "volume_error": 3.3306690738754696e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 1.0981389212060245e-08,
+        "native_trapezoid_prefix_relative": 1.376745628903792e-06,
+        "rk": {
+          "rcr": {
+            "final": 3.442401013470969e-13,
+            "prefix": 9.642634657052202e-13,
+            "separate_prefix": 9.633744158566998e-13,
+            "step": 4.401567288985097e-14
+          },
+          "total": {
+            "final": 3.1525707628533203e-13,
+            "prefix": 9.372363503102003e-13,
+            "separate_prefix": 9.356360605828635e-13,
+            "step": 8.231729043492447e-14
+          },
+          "tube": {
+            "final": 2.0881558317122774e-14,
+            "prefix": 4.503593138911125e-14,
+            "separate_prefix": 4.800869182010132e-14,
+            "step": 3.362994384550613e-14
+          }
+        },
+        "scale_m3": 1.86081942183482e-08
+      },
+      "boundary": {
+        "bc": 1.251911223185463e-13,
+        "distal": 0.0,
+        "work": 3.175843729519791e-17
+      },
+      "id": "lab-1-240-t1",
+      "n_volumes": 800,
+      "samples": 2456,
+      "volume_error": 3.3306690738754696e-16
+    },
+    {
+      "balance": {
+        "native_trapezoid_final_relative": 1.2190585021982985e-08,
+        "native_trapezoid_prefix_relative": 1.3767459011308556e-06,
+        "rk": {
+          "rcr": {
+            "final": 5.610793594012212e-13,
+            "prefix": 1.902744485803349e-12,
+            "separate_prefix": 1.9015887210002726e-12,
+            "step": 4.3984390099465715e-14
+          },
+          "total": {
+            "final": 5.825054607505627e-13,
+            "prefix": 1.923192632319318e-12,
+            "separate_prefix": 1.924970732016359e-12,
+            "step": 7.802893401783967e-14
+          },
+          "tube": {
+            "final": 1.5024942439994672e-14,
+            "prefix": 3.456181286123035e-14,
+            "separate_prefix": 3.5917613880223955e-14,
+            "step": 3.2237694170308237e-14
+          }
+        },
+        "scale_m3": 1.86081942183482e-08
+      },
+      "boundary": {
+        "bc": 1.2353840132241886e-13,
+        "distal": 0.0,
+        "work": 5.818192534411893e-17
+      },
+      "id": "lab-2-240-t1",
+      "n_volumes": 800,
+      "samples": 2456,
+      "volume_error": 3.3306690738754696e-16
+    }
+  ],
+  "max_bc": 1.2537295916089188e-13,
+  "max_rk": {
+    "final": 1.2692031348040563e-08,
+    "prefix": 1.2692532662877927e-08,
+    "separate_prefix": 1.269253098280586e-08,
+    "step": 5.8028653737778716e-11
+  },
+  "max_trapezoid_prefix": 0.000451519399030674,
+  "max_volume_error": 4.440892098500626e-16,
+  "samples": 2297971,
+  "schema": "healthhub.r3.ode.v1",
+  "scope": "last stored window per job, RK receipts, not a replay of hidden stages",
+  "volumes": 2613
+}

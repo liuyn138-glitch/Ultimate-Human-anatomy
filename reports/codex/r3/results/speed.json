@@ -1,0 +1,638 @@
+{
+  "columns_relative": [
+    4.055544560082677e-10,
+    4.1300296521874475e-10,
+    2.91660750352824e-09,
+    1.8919835636502155e-11,
+    5.2602863500276956e-09
+  ],
+  "delay_ms": 5.0,
+  "method": "frozen linear pipe, noise per sample, unknowns log Rp Rd C, delay/10 ms, optional log c",
+  "relative_jacobian_difference": 4.1300296521874475e-10,
+  "rows": [
+    {
+      "delay_sd_ms": null,
+      "hz": 60,
+      "layout": "inlet",
+      "n": 4,
+      "precision": false,
+      "rank": 3,
+      "second_mmHg": 0,
+      "singular": [
+        437.3520287844685,
+        155.61265125735142,
+        54.282330604916154
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": null,
+      "hz": 60,
+      "layout": "inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 3,
+      "second_mmHg": 0,
+      "singular": [
+        437.41368775269177,
+        162.21259680211494,
+        86.0638574319427
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": null,
+      "hz": 60,
+      "layout": "duplicate_inlet",
+      "n": 4,
+      "precision": false,
+      "rank": 3,
+      "second_mmHg": 0,
+      "singular": [
+        618.5091706383838,
+        220.069521884981,
+        76.7668081386925,
+        3.799253414385086e-15
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": null,
+      "hz": 60,
+      "layout": "duplicate_inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 3,
+      "second_mmHg": 0,
+      "singular": [
+        618.596369587487,
+        229.4032543853093,
+        121.71267441039781,
+        2.2620009755682735e-14,
+        2.346883217910079e-16
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 5.514080124425352,
+      "hz": 60,
+      "layout": "inlet_terminal",
+      "n": 4,
+      "precision": false,
+      "rank": 4,
+      "second_mmHg": 0,
+      "singular": [
+        618.4757475874743,
+        219.70640655481134,
+        76.4349451103015,
+        1.7668265301803427
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 5.515105292478394,
+      "hz": 60,
+      "layout": "inlet_terminal",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 0,
+      "singular": [
+        618.4982934433547,
+        221.97256062756225,
+        96.98684357640727,
+        44.958626413280385,
+        1.766323129000135
+      ],
+      "speed_sd_m_s": 0.10412828184112259,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 25.572691621985012,
+      "hz": 60,
+      "layout": "inlet",
+      "n": 4,
+      "precision": false,
+      "rank": 4,
+      "second_mmHg": 0.25,
+      "singular": [
+        437.35500664710736,
+        155.63972034747252,
+        54.28667917457212,
+        0.3800021599339669
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 81.12401526225001,
+      "hz": 60,
+      "layout": "inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 0.25,
+      "singular": [
+        437.4167163636156,
+        162.24177305997767,
+        86.0962962954072,
+        1.1969170893105339,
+        0.12106858577768242
+      ],
+      "speed_sd_m_s": 9.51583864315568,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 18.082623659098005,
+      "hz": 60,
+      "layout": "duplicate_inlet",
+      "n": 4,
+      "precision": false,
+      "rank": 4,
+      "second_mmHg": 0.25,
+      "singular": [
+        618.5133819721144,
+        220.10780335935132,
+        76.77295794487694,
+        0.5374042083096862
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 57.36334130901791,
+      "hz": 60,
+      "layout": "duplicate_inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 0.25,
+      "singular": [
+        618.6006526901307,
+        229.44451584487823,
+        121.75854989105727,
+        1.6926963807390873,
+        0.17121683598412904
+      ],
+      "speed_sd_m_s": 6.728714033252352,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 5.308247242422834,
+      "hz": 60,
+      "layout": "inlet_terminal",
+      "n": 4,
+      "precision": false,
+      "rank": 4,
+      "second_mmHg": 0.25,
+      "singular": [
+        618.4798968807985,
+        219.7442225738863,
+        76.44103080132746,
+        1.835315948660712
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 5.308656072119503,
+      "hz": 60,
+      "layout": "inlet_terminal",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 0.25,
+      "singular": [
+        618.5024624238694,
+        222.01096629300397,
+        97.01518281143838,
+        44.986254950895855,
+        1.8350453074701762
+      ],
+      "speed_sd_m_s": 0.10402781558474201,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 1.626983586909812,
+      "hz": 60,
+      "layout": "inlet",
+      "n": 4,
+      "precision": true,
+      "rank": 4,
+      "second_mmHg": 4,
+      "singular": [
+        438.1236782105737,
+        162.37518190449848,
+        55.37757261480979,
+        5.954999419846328
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 5.320942320602811,
+      "hz": 60,
+      "layout": "inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 4,
+      "singular": [
+        438.19921322007156,
+        169.51021155490722,
+        94.28315757568296,
+        17.535996334958988,
+        1.8456358080660058
+      ],
+      "speed_sd_m_s": 0.6210194941143824,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 1.1504511271831415,
+      "hz": 60,
+      "layout": "duplicate_inlet",
+      "n": 4,
+      "precision": true,
+      "rank": 4,
+      "second_mmHg": 4,
+      "singular": [
+        619.6004477221794,
+        229.6331844421401,
+        78.3157142431649,
+        8.421640943470583
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 3.7624743972007266,
+      "hz": 60,
+      "layout": "duplicate_inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 4,
+      "singular": [
+        619.707270357045,
+        239.72364014168232,
+        133.3365201468903,
+        24.799643846623898,
+        2.6101231909683746
+      ],
+      "speed_sd_m_s": 0.439127095537319,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 1.2122723490864156,
+      "hz": 60,
+      "layout": "inlet_terminal",
+      "n": 4,
+      "precision": true,
+      "rank": 4,
+      "second_mmHg": 4,
+      "singular": [
+        619.5507442617422,
+        229.15510722609636,
+        77.9661288598013,
+        8.01231762252547
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 1.2660835772920231,
+      "hz": 60,
+      "layout": "inlet_terminal",
+      "n": 5,
+      "precision": true,
+      "rank": 5,
+      "second_mmHg": 4,
+      "singular": [
+        619.5786763089995,
+        231.56858510490494,
+        104.37489297002433,
+        50.79259593051535,
+        7.708113328617708
+      ],
+      "speed_sd_m_s": 0.09076139332678042,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": null,
+      "hz": 240,
+      "layout": "inlet",
+      "n": 4,
+      "precision": false,
+      "rank": 3,
+      "second_mmHg": 0,
+      "singular": [
+        874.704057568937,
+        311.22530251470283,
+        108.56466120983231
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": null,
+      "hz": 240,
+      "layout": "inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 3,
+      "second_mmHg": 0,
+      "singular": [
+        874.8273755053835,
+        324.4251936042299,
+        172.1277148638854
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": null,
+      "hz": 240,
+      "layout": "duplicate_inlet",
+      "n": 4,
+      "precision": false,
+      "rank": 3,
+      "second_mmHg": 0,
+      "singular": [
+        1237.0183412767676,
+        440.139043769962,
+        153.533616277385,
+        7.598506828770172e-15
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": null,
+      "hz": 240,
+      "layout": "duplicate_inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 3,
+      "second_mmHg": 0,
+      "singular": [
+        1237.192739174974,
+        458.8065087706186,
+        243.42534882079562,
+        4.524001951136547e-14,
+        4.693766435820158e-16
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 2.757040062212676,
+      "hz": 240,
+      "layout": "inlet_terminal",
+      "n": 4,
+      "precision": false,
+      "rank": 4,
+      "second_mmHg": 0,
+      "singular": [
+        1236.9514951749486,
+        439.4128131096227,
+        152.869890220603,
+        3.5336530603606855
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 2.757552646239197,
+      "hz": 240,
+      "layout": "inlet_terminal",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 0,
+      "singular": [
+        1236.9965868867093,
+        443.9451212551245,
+        193.97368715281453,
+        89.91725282656077,
+        3.53264625800027
+      ],
+      "speed_sd_m_s": 0.052064140920561296,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 12.786345810992506,
+      "hz": 240,
+      "layout": "inlet",
+      "n": 4,
+      "precision": false,
+      "rank": 4,
+      "second_mmHg": 0.25,
+      "singular": [
+        874.7100132942147,
+        311.27944069494504,
+        108.57335834914424,
+        0.7600043198679338
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 40.562007631125006,
+      "hz": 240,
+      "layout": "inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 0.25,
+      "singular": [
+        874.8334327272312,
+        324.48354611995535,
+        172.1925925908144,
+        2.3938341786210677,
+        0.24213717155536485
+      ],
+      "speed_sd_m_s": 4.75791932157784,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 9.041311829549002,
+      "hz": 240,
+      "layout": "duplicate_inlet",
+      "n": 4,
+      "precision": false,
+      "rank": 4,
+      "second_mmHg": 0.25,
+      "singular": [
+        1237.0267639442288,
+        440.21560671870265,
+        153.54591588975387,
+        1.0748084166193723
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 28.681670654508956,
+      "hz": 240,
+      "layout": "duplicate_inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 0.25,
+      "singular": [
+        1237.2013053802614,
+        458.88903168975645,
+        243.51709978211454,
+        3.3853927614781747,
+        0.3424336719682581
+      ],
+      "speed_sd_m_s": 3.364357016626176,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 2.654123621211417,
+      "hz": 240,
+      "layout": "inlet_terminal",
+      "n": 4,
+      "precision": false,
+      "rank": 4,
+      "second_mmHg": 0.25,
+      "singular": [
+        1236.959793761597,
+        439.4884451477726,
+        152.88206160265491,
+        3.670631897321424
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 2.6543280360597516,
+      "hz": 240,
+      "layout": "inlet_terminal",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 0.25,
+      "singular": [
+        1237.0049248477387,
+        444.02193258600795,
+        194.03036562287676,
+        89.97250990179171,
+        3.6700906149403525
+      ],
+      "speed_sd_m_s": 0.05201390779237101,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 0.813491793454906,
+      "hz": 240,
+      "layout": "inlet",
+      "n": 4,
+      "precision": true,
+      "rank": 4,
+      "second_mmHg": 4,
+      "singular": [
+        876.2473564211474,
+        324.75036380899695,
+        110.75514522961959,
+        11.909998839692657
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 2.6604711603014053,
+      "hz": 240,
+      "layout": "inlet",
+      "n": 5,
+      "precision": false,
+      "rank": 5,
+      "second_mmHg": 4,
+      "singular": [
+        876.3984264401431,
+        339.02042310981443,
+        188.56631515136593,
+        35.071992669917975,
+        3.6912716161320116
+      ],
+      "speed_sd_m_s": 0.3105097470571912,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 0.5752255635915707,
+      "hz": 240,
+      "layout": "duplicate_inlet",
+      "n": 4,
+      "precision": true,
+      "rank": 4,
+      "second_mmHg": 4,
+      "singular": [
+        1239.2008954443588,
+        459.2663688842802,
+        156.6314284863298,
+        16.843281886941167
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 1.8812371986003633,
+      "hz": 240,
+      "layout": "duplicate_inlet",
+      "n": 5,
+      "precision": true,
+      "rank": 5,
+      "second_mmHg": 4,
+      "singular": [
+        1239.41454071409,
+        479.44728028336465,
+        266.6730402937806,
+        49.599287693247796,
+        5.220246381936749
+      ],
+      "speed_sd_m_s": 0.2195635477686595,
+      "unknown_speed": true
+    },
+    {
+      "delay_sd_ms": 0.6061361745432078,
+      "hz": 240,
+      "layout": "inlet_terminal",
+      "n": 4,
+      "precision": true,
+      "rank": 4,
+      "second_mmHg": 4,
+      "singular": [
+        1239.1014885234845,
+        458.3102144521927,
+        155.9322577196026,
+        16.02463524505094
+      ],
+      "speed_sd_m_s": null,
+      "unknown_speed": false
+    },
+    {
+      "delay_sd_ms": 0.6330417886460116,
+      "hz": 240,
+      "layout": "inlet_terminal",
+      "n": 5,
+      "precision": true,
+      "rank": 5,
+      "second_mmHg": 4,
+      "singular": [
+        1239.157352617999,
+        463.1371702098099,
+        208.74978594004867,
+        101.5851918610307,
+        15.416226657235416
+      ],
+      "speed_sd_m_s": 0.04538069666339021,
+      "unknown_speed": true
+    }
+  ]
+}

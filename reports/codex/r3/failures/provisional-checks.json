@@ -1,0 +1,22 @@
+{
+  "carotid_printed": {
+    "dp": true,
+    "dr": false,
+    "p": true,
+    "q": true
+  },
+  "clinical_validation": false,
+  "local": {
+    "carotid_local": true,
+    "conservation": true,
+    "damping": true,
+    "no_reflection": true,
+    "peak": true,
+    "reflection": true,
+    "registered_matrix": true,
+    "small_signal": true,
+    "transit": true,
+    "two_pressures": true
+  },
+  "paper_table_iv_exact": "NOT_REPRODUCED"
+}

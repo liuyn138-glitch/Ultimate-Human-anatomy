@@ -1,0 +1,21 @@
+{
+  "affected_stage": {
+    "exit": 1,
+    "seconds": 20.8,
+    "skipped": 0,
+    "status": "FAIL",
+    "tests": 31
+  },
+  "failed": [
+    "unit/test_atlas"
+  ],
+  "last_two_summary_lines": [
+    "Ran 31 tests in 20.187s",
+    "",
+    "FAILED (errors=11)"
+  ],
+  "raw_report_sha256": "2e61e944edef188abbc989075d8fbe752d51dfd2c94991b451d69670dc4a36b4",
+  "source_note": "Summary only. Paths and stack omitted. Wrong checkout for the Blender fixture adapter.",
+  "submitted_source": "97da092f48a77b826f2794b58d3b10685c11a30f",
+  "verdict": "FAIL"
+}
