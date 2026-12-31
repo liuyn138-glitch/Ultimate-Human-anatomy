@@ -1,0 +1,1044 @@
+{
+  "archives": {
+    "HealthHub-Port-Profiles.zip": "7e95619119d6abe605257dfd8c29d8edb86b759f77e4b1e5bfb0292290f3318d",
+    "HealthHub-Port-Surfaces.zip": "28415bd80b91aa91b7a7c1538650d9eff7dece54ab27ff77e739006b2bf540b5"
+  },
+  "case_side_steps": 960,
+  "files": {
+    "LRA-boundary.vtp": "cd868c392e6e423bb56413d93b2713e8e7d96871230397994ffaddaff425c109",
+    "LRA.vtu": "0004053d3932eeba1bec13846ff25adc2656bab4edf4c40950c0566f91adb102",
+    "LRV-boundary.vtp": "0a3d7f236145499390396082d12bcd971440368817d8477a58734e28d88358b5",
+    "LRV.vtu": "33bd9e8a7ec6b8c539df25d4d910aefcabbc99c2e94a27d4421b21879e89ea63",
+    "RRA-boundary.vtp": "49fef524f1e0df45cecac07279ccb27d4077b148d6f7e9e3b8e65dcfc2469364",
+    "RRA.vtu": "10e687ef6026f2f7d3ea24fc8712d268a4ae0d1f5a61f1732688b0295551974b",
+    "RRV-boundary.vtp": "207515885a97b7522babd145f53ca76096e0454dd1f460aefd512bc877e3ee67",
+    "RRV.vtu": "eb3eb582de19620442450bcac5debdff01437bebfa53d6dd8021b8fd9ceca4df"
+  },
+  "flux_balance": {
+    "left_rp_x2_L": {
+      "a_out_mean_ml_s": 7.499999999999888,
+      "bed_peak_abs_residual_ml_s": 5.608846720406291e-13,
+      "segment_peak_abs_residual_ml_s": 1.5987211554602254e-14,
+      "storage_peak_abs_ml_s": 3.339980737145902,
+      "v_in_mean_ml_s": -7.500000000000047
+    },
+    "left_rp_x2_R": {
+      "a_out_mean_ml_s": 8.999999999999963,
+      "bed_peak_abs_residual_ml_s": 4.263256414560601e-13,
+      "segment_peak_abs_residual_ml_s": 7.105427357601002e-15,
+      "storage_peak_abs_ml_s": 5.737183328620449,
+      "v_in_mean_ml_s": -9.000000000000009
+    },
+    "symmetric_L": {
+      "a_out_mean_ml_s": 8.999999999999963,
+      "bed_peak_abs_residual_ml_s": 4.156675004196586e-13,
+      "segment_peak_abs_residual_ml_s": 2.3092638912203256e-14,
+      "storage_peak_abs_ml_s": 5.737183328620449,
+      "v_in_mean_ml_s": -9.0
+    },
+    "symmetric_R": {
+      "a_out_mean_ml_s": 8.999999999999963,
+      "bed_peak_abs_residual_ml_s": 4.263256414560601e-13,
+      "segment_peak_abs_residual_ml_s": 7.105427357601002e-15,
+      "storage_peak_abs_ml_s": 5.737183328620449,
+      "v_in_mean_ml_s": -9.000000000000009
+    }
+  },
+  "frame": "BP3D-mm",
+  "linear_scale": 0.85,
+  "numpy": "2.3.5",
+  "ports_sha256": "44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38",
+  "profiles_sha256": "630dec72b62ebbdb8da0cf5366640e8d007e9cb035f843167b21bfea5729f81b",
+  "schema": "healthhub.volume-fixture.v1",
+  "scipy": "1.16.3",
+  "segments": [
+    {
+      "axis": [
+        0.8611385457508333,
+        0.49931562736813057,
+        -0.09552125045302898
+      ],
+      "cap_faces": 1536,
+      "cells": 55296,
+      "fj": "FJ2046",
+      "id": "LRA",
+      "interior_faces": 107520,
+      "layers": 8,
+      "min_shape_q": 0.481237547636033,
+      "points": 10825,
+      "probes": {
+        "boundary_affine_residual": 4.107825191113079e-15,
+        "max_cell_affine_residual": 3.806303664355683e-14,
+        "max_cell_area_closure_mm2": 5.887846720064156e-17,
+        "probes": 12
+      },
+      "projection": {
+        "LRA_IN": {
+          "bbox_pairs": 347186,
+          "centroid_half_l1_relative": 0.012942125172998383,
+          "centroid_max_face_diff_ml_s": 0.0002612745147903173,
+          "centroid_total_ml_s": -1.0000000000000016,
+          "input_ml_s": -1.0000000000000016,
+          "max_source_area_relative": 1.7861268020169518e-12,
+          "max_source_flux_error_ml_s": 9.097133853511186e-19,
+          "max_target_area_relative": 1.8318679906315083e-13,
+          "output_ml_s": -1.0000000000000013,
+          "overlaps_above_1e_14_mm2": 129863,
+          "source_triangles": 98304,
+          "target_triangles": 768,
+          "total_difference_ml_s": 2.220446049250313e-16
+        },
+        "LRA_OUT": {
+          "bbox_pairs": 344161,
+          "centroid_half_l1_relative": 0.013008359856440412,
+          "centroid_max_face_diff_ml_s": 0.00030455455558863007,
+          "centroid_total_ml_s": 0.9999999999999997,
+          "input_ml_s": 0.9999999999999998,
+          "max_source_area_relative": 2.157163336846679e-12,
+          "max_source_flux_error_ml_s": 6.2680438096818225e-19,
+          "max_target_area_relative": 1.5076828674409626e-13,
+          "output_ml_s": 0.9999999999999998,
+          "overlaps_above_1e_14_mm2": 132200,
+          "source_triangles": 98304,
+          "target_triangles": 768,
+          "total_difference_ml_s": 0.0
+        }
+      },
+      "source_volume_mm3": 577.8166177288259,
+      "surface": {
+        "area_closure": 1.2119759230761661e-16,
+        "edges": 9216,
+        "euler": 2,
+        "signed_volume": 577.8166177288266,
+        "surface_area": 406.61227515590247,
+        "triangles": 6144,
+        "vertices": 3074
+      },
+      "trials": [
+        {
+          "layers": 1,
+          "median_mean_ratio": 0.10833279152305494,
+          "min_cell_mm3": 0.06795917496931847,
+          "min_mean_ratio": 0.07165350199684263,
+          "p01_mean_ratio": 0.07587964418978926,
+          "points": 2425,
+          "tetrahedra": 6912,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 2,
+          "median_mean_ratio": 0.25103216942236745,
+          "min_cell_mm3": 0.033979587484660845,
+          "min_mean_ratio": 0.17037042374653116,
+          "p01_mean_ratio": 0.1817198638572854,
+          "points": 3625,
+          "tetrahedra": 13824,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 3,
+          "median_mean_ratio": 0.3788418357751644,
+          "min_cell_mm3": 0.02264355634716059,
+          "min_mean_ratio": 0.2618456275062141,
+          "p01_mean_ratio": 0.2860689254252887,
+          "points": 4825,
+          "tetrahedra": 20736,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 4,
+          "median_mean_ratio": 0.4744503331846386,
+          "min_cell_mm3": 0.016967032571925212,
+          "min_mean_ratio": 0.3394807779859467,
+          "p01_mean_ratio": 0.37722543774200434,
+          "points": 6025,
+          "tetrahedra": 27648,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 5,
+          "median_mean_ratio": 0.5350070798439323,
+          "min_cell_mm3": 0.01344162208047525,
+          "min_mean_ratio": 0.4095380150845311,
+          "p01_mean_ratio": 0.4456901792544898,
+          "points": 7225,
+          "tetrahedra": 34560,
+          "volume_mm3": 577.8166177288266
+        },
+        {
+          "layers": 6,
+          "median_mean_ratio": 0.5726034778296087,
+          "min_cell_mm3": 0.011105494962763585,
+          "min_mean_ratio": 0.44106519912304387,
+          "p01_mean_ratio": 0.49517901653227003,
+          "points": 8425,
+          "tetrahedra": 41472,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 7,
+          "median_mean_ratio": 0.5943794165780782,
+          "min_cell_mm3": 0.009248214913603548,
+          "min_mean_ratio": 0.4586219047147544,
+          "p01_mean_ratio": 0.5150040299411329,
+          "points": 9625,
+          "tetrahedra": 48384,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 8,
+          "median_mean_ratio": 0.6064501975547032,
+          "min_cell_mm3": 0.008192429378792731,
+          "min_mean_ratio": 0.481237547636033,
+          "p01_mean_ratio": 0.512644153735019,
+          "points": 10825,
+          "tetrahedra": 55296,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 9,
+          "median_mean_ratio": 0.6136694573428567,
+          "min_cell_mm3": 0.007140210080058394,
+          "min_mean_ratio": 0.4482306851223401,
+          "p01_mean_ratio": 0.505651459309698,
+          "points": 12025,
+          "tetrahedra": 62208,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 10,
+          "median_mean_ratio": 0.6123224460537473,
+          "min_cell_mm3": 0.00625199896718649,
+          "min_mean_ratio": 0.45347232513796615,
+          "p01_mean_ratio": 0.49292470442734093,
+          "points": 13225,
+          "tetrahedra": 69120,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 11,
+          "median_mean_ratio": 0.6048320085169614,
+          "min_cell_mm3": 0.00574301524151562,
+          "min_mean_ratio": 0.42522445281858695,
+          "p01_mean_ratio": 0.47839024495621163,
+          "points": 14425,
+          "tetrahedra": 76032,
+          "volume_mm3": 577.8166177288266
+        },
+        {
+          "layers": 12,
+          "median_mean_ratio": 0.5957095396061243,
+          "min_cell_mm3": 0.005028781483925547,
+          "min_mean_ratio": 0.4035122772243586,
+          "p01_mean_ratio": 0.4579682531430226,
+          "points": 15625,
+          "tetrahedra": 82944,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 13,
+          "median_mean_ratio": 0.5830246572868749,
+          "min_cell_mm3": 0.0045177545184430816,
+          "min_mean_ratio": 0.3859395147366408,
+          "p01_mean_ratio": 0.44789937608252267,
+          "points": 16825,
+          "tetrahedra": 89856,
+          "volume_mm3": 577.8166177288266
+        },
+        {
+          "layers": 14,
+          "median_mean_ratio": 0.5696012851185996,
+          "min_cell_mm3": 0.0040883493795761255,
+          "min_mean_ratio": 0.36732872140367984,
+          "p01_mean_ratio": 0.4366943730104919,
+          "points": 18025,
+          "tetrahedra": 96768,
+          "volume_mm3": 577.8166177288265
+        },
+        {
+          "layers": 15,
+          "median_mean_ratio": 0.5548171328103642,
+          "min_cell_mm3": 0.0036505830624893264,
+          "min_mean_ratio": 0.34465279195748444,
+          "p01_mean_ratio": 0.41826197932700665,
+          "points": 19225,
+          "tetrahedra": 103680,
+          "volume_mm3": 577.8166177288266
+        },
+        {
+          "layers": 16,
+          "median_mean_ratio": 0.5403504158529416,
+          "min_cell_mm3": 0.003324657907194165,
+          "min_mean_ratio": 0.32753969126456445,
+          "p01_mean_ratio": 0.40165496075649154,
+          "points": 20425,
+          "tetrahedra": 110592,
+          "volume_mm3": 577.8166177288265
+        }
+      ],
+      "unit_flow_ml_s": {
+        "LRA_IN": -1.0000000000000013,
+        "LRA_OUT": 0.9999999999999998
+      },
+      "volume_mm3": 577.8166177288265,
+      "vtk": {
+        "boundary_owner_and_winding_checked": 6144,
+        "interior_cross_check_deg": 7.460698725481052e-14,
+        "max_cell_volume_relative": 9.992007221626409e-16,
+        "max_converted_mean_ratio_difference": 7.771561172376096e-16,
+        "max_interior_deg": 132.3537753978186,
+        "max_minimum_difference_deg": 61.4879717754537,
+        "min_interior_deg": 16.231219649100645,
+        "minima_different_over_1e_8_deg": 16128,
+        "surface_area_mm2": 406.6122751559045,
+        "surface_volume_mm3": 577.8166177288263,
+        "verdict_min_angle_deg": 16.231219649100606,
+        "verdict_min_angle_max_error_deg": 8.526512829121202e-14,
+        "volume_mm3": 577.8166177288266
+      },
+      "wall_faces": 4608
+    },
+    {
+      "axis": [
+        -0.9323355256256357,
+        0.23844898353596825,
+        -0.27183184123099513
+      ],
+      "cap_faces": 768,
+      "cells": 27648,
+      "fj": "FJ2038",
+      "id": "RRA",
+      "interior_faces": 52608,
+      "layers": 4,
+      "min_shape_q": 0.3020450284420366,
+      "points": 6025,
+      "probes": {
+        "boundary_affine_residual": 1.5543122344752192e-15,
+        "max_cell_affine_residual": 9.631305076374722e-14,
+        "max_cell_area_closure_mm2": 1.2177709378935645e-16,
+        "probes": 12
+      },
+      "projection": {
+        "RRA_IN": {
+          "bbox_pairs": 428796,
+          "centroid_half_l1_relative": 0.006568106836038038,
+          "centroid_max_face_diff_ml_s": 0.000274842608331086,
+          "centroid_total_ml_s": -1.0,
+          "input_ml_s": -0.9999999999999998,
+          "max_source_area_relative": 1.748046152272309e-12,
+          "max_source_flux_error_ml_s": 6.505213034913027e-19,
+          "max_target_area_relative": 6.472600233564663e-14,
+          "output_ml_s": -1.0,
+          "overlaps_above_1e_14_mm2": 111397,
+          "source_triangles": 98304,
+          "target_triangles": 384,
+          "total_difference_ml_s": 2.220446049250313e-16
+        },
+        "RRA_OUT": {
+          "bbox_pairs": 427972,
+          "centroid_half_l1_relative": 0.006218510844444051,
+          "centroid_max_face_diff_ml_s": 0.000269693603565181,
+          "centroid_total_ml_s": 0.9999999999999996,
+          "input_ml_s": 0.9999999999999997,
+          "max_source_area_relative": 2.049471703458039e-12,
+          "max_source_flux_error_ml_s": 6.996492144320521e-19,
+          "max_target_area_relative": 1.0857981180834031e-13,
+          "output_ml_s": 0.9999999999999996,
+          "overlaps_above_1e_14_mm2": 112063,
+          "source_triangles": 98304,
+          "target_triangles": 384,
+          "total_difference_ml_s": 1.1102230246251565e-16
+        }
+      },
+      "source_volume_mm3": 516.4443920183472,
+      "surface": {
+        "area_closure": 9.078035345097673e-17,
+        "edges": 8064,
+        "euler": 2,
+        "signed_volume": 516.4443920183467,
+        "surface_area": 426.6988180497881,
+        "triangles": 5376,
+        "vertices": 2690
+      },
+      "trials": [
+        {
+          "layers": 1,
+          "median_mean_ratio": 0.15512414048113093,
+          "min_cell_mm3": 0.05790584949978431,
+          "min_mean_ratio": 0.10046663608599499,
+          "p01_mean_ratio": 0.1094636445928236,
+          "points": 2425,
+          "tetrahedra": 6912,
+          "volume_mm3": 516.4443920183472
+        },
+        {
+          "layers": 2,
+          "median_mean_ratio": 0.30578094651945836,
+          "min_cell_mm3": 0.02895292474989074,
+          "min_mean_ratio": 0.21272773897725017,
+          "p01_mean_ratio": 0.2354661089495564,
+          "points": 3625,
+          "tetrahedra": 13824,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 3,
+          "median_mean_ratio": 0.37855405294590855,
+          "min_cell_mm3": 0.019301949833260525,
+          "min_mean_ratio": 0.2910668943844065,
+          "p01_mean_ratio": 0.3186526478997713,
+          "points": 4825,
+          "tetrahedra": 20736,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 4,
+          "median_mean_ratio": 0.4035155678797825,
+          "min_cell_mm3": 0.013772174447537833,
+          "min_mean_ratio": 0.3020450284420366,
+          "p01_mean_ratio": 0.343978004767958,
+          "points": 6025,
+          "tetrahedra": 27648,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 5,
+          "median_mean_ratio": 0.4151636932932486,
+          "min_cell_mm3": 0.011501299762708986,
+          "min_mean_ratio": 0.2937092085365494,
+          "p01_mean_ratio": 0.33169083276600836,
+          "points": 7225,
+          "tetrahedra": 34560,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 6,
+          "median_mean_ratio": 0.4104108343021554,
+          "min_cell_mm3": 0.009181449631692274,
+          "min_mean_ratio": 0.29010796066597583,
+          "p01_mean_ratio": 0.3161793636633645,
+          "points": 8425,
+          "tetrahedra": 41472,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 7,
+          "median_mean_ratio": 0.39641184943291397,
+          "min_cell_mm3": 0.007664666962618018,
+          "min_mean_ratio": 0.2702901296392131,
+          "p01_mean_ratio": 0.2959373545931641,
+          "points": 9625,
+          "tetrahedra": 48384,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 8,
+          "median_mean_ratio": 0.378879750332528,
+          "min_cell_mm3": 0.006706946325700756,
+          "min_mean_ratio": 0.2449896307851145,
+          "p01_mean_ratio": 0.2780522647777098,
+          "points": 10825,
+          "tetrahedra": 55296,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 9,
+          "median_mean_ratio": 0.3609049677853437,
+          "min_cell_mm3": 0.005427589529448564,
+          "min_mean_ratio": 0.22460351166107562,
+          "p01_mean_ratio": 0.26298673576855197,
+          "points": 12025,
+          "tetrahedra": 62208,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 10,
+          "median_mean_ratio": 0.3438051541628112,
+          "min_cell_mm3": 0.004372619395985804,
+          "min_mean_ratio": 0.19778995931011634,
+          "p01_mean_ratio": 0.24873423518962332,
+          "points": 13225,
+          "tetrahedra": 69120,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 11,
+          "median_mean_ratio": 0.32803901053384343,
+          "min_cell_mm3": 0.004435429695877354,
+          "min_mean_ratio": 0.2036708961807326,
+          "p01_mean_ratio": 0.23559478190164343,
+          "points": 14425,
+          "tetrahedra": 76032,
+          "volume_mm3": 516.4443920183472
+        },
+        {
+          "layers": 12,
+          "median_mean_ratio": 0.3124599067596868,
+          "min_cell_mm3": 0.004168761006069279,
+          "min_mean_ratio": 0.1959514049588307,
+          "p01_mean_ratio": 0.22358635368079607,
+          "points": 15625,
+          "tetrahedra": 82944,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 13,
+          "median_mean_ratio": 0.29969243665014295,
+          "min_cell_mm3": 0.0036848887798738793,
+          "min_mean_ratio": 0.178103384554014,
+          "p01_mean_ratio": 0.21289059751325085,
+          "points": 16825,
+          "tetrahedra": 89856,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 14,
+          "median_mean_ratio": 0.2875170993115898,
+          "min_cell_mm3": 0.0031832123036398528,
+          "min_mean_ratio": 0.16596933641967998,
+          "p01_mean_ratio": 0.20363853356584904,
+          "points": 18025,
+          "tetrahedra": 96768,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 15,
+          "median_mean_ratio": 0.2759452959696457,
+          "min_cell_mm3": 0.002606273254050481,
+          "min_mean_ratio": 0.14075208299934372,
+          "p01_mean_ratio": 0.19523983574476117,
+          "points": 19225,
+          "tetrahedra": 103680,
+          "volume_mm3": 516.4443920183471
+        },
+        {
+          "layers": 16,
+          "median_mean_ratio": 0.2654624033315627,
+          "min_cell_mm3": 0.0023349031305813,
+          "min_mean_ratio": 0.13131292592802127,
+          "p01_mean_ratio": 0.18750779690132194,
+          "points": 20425,
+          "tetrahedra": 110592,
+          "volume_mm3": 516.4443920183471
+        }
+      ],
+      "unit_flow_ml_s": {
+        "RRA_IN": -1.0,
+        "RRA_OUT": 0.9999999999999996
+      },
+      "volume_mm3": 516.4443920183471,
+      "vtk": {
+        "boundary_owner_and_winding_checked": 5376,
+        "interior_cross_check_deg": 1.2967404927621828e-13,
+        "max_cell_volume_relative": 1.7763568394002505e-15,
+        "max_converted_mean_ratio_difference": 5.551115123125783e-16,
+        "max_interior_deg": 137.12669799207617,
+        "max_minimum_difference_deg": 74.60295753801495,
+        "min_interior_deg": 8.083953073408148,
+        "minima_different_over_1e_8_deg": 6912,
+        "surface_area_mm2": 426.6988180497886,
+        "surface_volume_mm3": 516.4443920183527,
+        "verdict_min_angle_deg": 8.083953073408102,
+        "verdict_min_angle_max_error_deg": 1.509903313490213e-13,
+        "volume_mm3": 516.4443920183471
+      },
+      "wall_faces": 4608
+    },
+    {
+      "axis": [
+        -0.4107361192673347,
+        -0.9071612759339739,
+        -0.09140163989258666
+      ],
+      "cap_faces": 1344,
+      "cells": 48384,
+      "fj": "FJ3477",
+      "id": "LRV",
+      "interior_faces": 93792,
+      "layers": 7,
+      "min_shape_q": 0.33731860961353893,
+      "points": 9625,
+      "probes": {
+        "boundary_affine_residual": 2.3314683517128287e-15,
+        "max_cell_affine_residual": 6.114888510584778e-14,
+        "max_cell_area_closure_mm2": 5.93873657494515e-17,
+        "probes": 12
+      },
+      "projection": {
+        "LRV_IN": {
+          "bbox_pairs": 349580,
+          "centroid_half_l1_relative": 0.035807097750014304,
+          "centroid_max_face_diff_ml_s": 0.00037298872925772223,
+          "centroid_total_ml_s": -0.999999999999999,
+          "input_ml_s": -0.9999999999999991,
+          "max_source_area_relative": 2.277733557320971e-12,
+          "max_source_flux_error_ml_s": 6.827085554869661e-19,
+          "max_target_area_relative": 2.2648549702353193e-13,
+          "output_ml_s": -0.999999999999999,
+          "overlaps_above_1e_14_mm2": 141838,
+          "source_triangles": 98304,
+          "target_triangles": 672,
+          "total_difference_ml_s": 1.1102230246251565e-16
+        },
+        "LRV_OUT": {
+          "bbox_pairs": 351481,
+          "centroid_half_l1_relative": 0.034701414504244396,
+          "centroid_max_face_diff_ml_s": 0.00037429706724855525,
+          "centroid_total_ml_s": 0.9999999999999996,
+          "input_ml_s": 0.9999999999999996,
+          "max_source_area_relative": 1.8749446439869644e-12,
+          "max_source_flux_error_ml_s": 5.878408653944844e-19,
+          "max_target_area_relative": 1.3089529460330596e-13,
+          "output_ml_s": 0.9999999999999997,
+          "overlaps_above_1e_14_mm2": 141804,
+          "source_triangles": 98304,
+          "target_triangles": 672,
+          "total_difference_ml_s": 1.1102230246251565e-16
+        }
+      },
+      "source_volume_mm3": 357.28219060005136,
+      "surface": {
+        "area_closure": 1.5586314257109462e-16,
+        "edges": 8928,
+        "euler": 2,
+        "signed_volume": 357.28219060005085,
+        "surface_area": 305.37166530846275,
+        "triangles": 5952,
+        "vertices": 2978
+      },
+      "trials": [
+        {
+          "layers": 1,
+          "median_mean_ratio": 0.11574072372662919,
+          "min_cell_mm3": 0.04140083813038662,
+          "min_mean_ratio": 0.0757305097432477,
+          "p01_mean_ratio": 0.08107476575071988,
+          "points": 2425,
+          "tetrahedra": 6912,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 2,
+          "median_mean_ratio": 0.2598631673448849,
+          "min_cell_mm3": 0.020513557209065194,
+          "min_mean_ratio": 0.17626251187742287,
+          "p01_mean_ratio": 0.18937378329254423,
+          "points": 3625,
+          "tetrahedra": 13824,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 3,
+          "median_mean_ratio": 0.3781529887394232,
+          "min_cell_mm3": 0.013539352787579076,
+          "min_mean_ratio": 0.26699501415937105,
+          "p01_mean_ratio": 0.2867321647153278,
+          "points": 4825,
+          "tetrahedra": 20736,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 4,
+          "median_mean_ratio": 0.4615046782593363,
+          "min_cell_mm3": 0.009987540375418841,
+          "min_mean_ratio": 0.32618972868274987,
+          "p01_mean_ratio": 0.3553899589080204,
+          "points": 6025,
+          "tetrahedra": 27648,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 5,
+          "median_mean_ratio": 0.5087380134947181,
+          "min_cell_mm3": 0.007841107894181779,
+          "min_mean_ratio": 0.3326987354476449,
+          "p01_mean_ratio": 0.38312117076450847,
+          "points": 7225,
+          "tetrahedra": 34560,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 6,
+          "median_mean_ratio": 0.5330329440382293,
+          "min_cell_mm3": 0.006435727963258535,
+          "min_mean_ratio": 0.33526861188732016,
+          "p01_mean_ratio": 0.38575251508503444,
+          "points": 8425,
+          "tetrahedra": 41472,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 7,
+          "median_mean_ratio": 0.5404805601360317,
+          "min_cell_mm3": 0.005263306157901129,
+          "min_mean_ratio": 0.33731860961353893,
+          "p01_mean_ratio": 0.3799657889012826,
+          "points": 9625,
+          "tetrahedra": 48384,
+          "volume_mm3": 357.28219060005125
+        },
+        {
+          "layers": 8,
+          "median_mean_ratio": 0.5374321899138488,
+          "min_cell_mm3": 0.004894580434754989,
+          "min_mean_ratio": 0.3346540862540282,
+          "p01_mean_ratio": 0.36942745617021205,
+          "points": 10825,
+          "tetrahedra": 55296,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 9,
+          "median_mean_ratio": 0.5286002097751272,
+          "min_cell_mm3": 0.003968984039386356,
+          "min_mean_ratio": 0.2951556246288693,
+          "p01_mean_ratio": 0.35848418375027546,
+          "points": 12025,
+          "tetrahedra": 62208,
+          "volume_mm3": 357.28219060005114
+        },
+        {
+          "layers": 10,
+          "median_mean_ratio": 0.5172345727178269,
+          "min_cell_mm3": 0.003704759403444617,
+          "min_mean_ratio": 0.29785356848391936,
+          "p01_mean_ratio": 0.3465556528108003,
+          "points": 13225,
+          "tetrahedra": 69120,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 11,
+          "median_mean_ratio": 0.5044576104386216,
+          "min_cell_mm3": 0.0033353779272413315,
+          "min_mean_ratio": 0.285605209910899,
+          "p01_mean_ratio": 0.3345456150504706,
+          "points": 14425,
+          "tetrahedra": 76032,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 12,
+          "median_mean_ratio": 0.49111645156650946,
+          "min_cell_mm3": 0.0028436424938424443,
+          "min_mean_ratio": 0.261031906038882,
+          "p01_mean_ratio": 0.323556544170039,
+          "points": 15625,
+          "tetrahedra": 82944,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 13,
+          "median_mean_ratio": 0.47554803979482796,
+          "min_cell_mm3": 0.002746652587021132,
+          "min_mean_ratio": 0.26495211772058275,
+          "p01_mean_ratio": 0.3121624869354538,
+          "points": 16825,
+          "tetrahedra": 89856,
+          "volume_mm3": 357.2821906000512
+        },
+        {
+          "layers": 14,
+          "median_mean_ratio": 0.461445591679028,
+          "min_cell_mm3": 0.0025883235503400266,
+          "min_mean_ratio": 0.2581162008223855,
+          "p01_mean_ratio": 0.3013462740858873,
+          "points": 18025,
+          "tetrahedra": 96768,
+          "volume_mm3": 357.28219060005125
+        },
+        {
+          "layers": 15,
+          "median_mean_ratio": 0.44862745477481825,
+          "min_cell_mm3": 0.0023097687425737653,
+          "min_mean_ratio": 0.24528488886051583,
+          "p01_mean_ratio": 0.29164451509160827,
+          "points": 19225,
+          "tetrahedra": 103680,
+          "volume_mm3": 357.28219060005125
+        },
+        {
+          "layers": 16,
+          "median_mean_ratio": 0.436293272330327,
+          "min_cell_mm3": 0.0021200145012865244,
+          "min_mean_ratio": 0.23514137090284828,
+          "p01_mean_ratio": 0.2826872841824713,
+          "points": 20425,
+          "tetrahedra": 110592,
+          "volume_mm3": 357.2821906000512
+        }
+      ],
+      "unit_flow_ml_s": {
+        "LRV_IN": -0.999999999999999,
+        "LRV_OUT": 0.9999999999999997
+      },
+      "volume_mm3": 357.28219060005125,
+      "vtk": {
+        "boundary_owner_and_winding_checked": 5952,
+        "interior_cross_check_deg": 1.0658141036401503e-13,
+        "max_cell_volume_relative": 1.1102230246251565e-15,
+        "max_converted_mean_ratio_difference": 6.661338147750939e-16,
+        "max_interior_deg": 138.07505540761517,
+        "max_minimum_difference_deg": 65.77991698495156,
+        "min_interior_deg": 10.890232913316112,
+        "minima_different_over_1e_8_deg": 13824,
+        "surface_area_mm2": 305.3716653084638,
+        "surface_volume_mm3": 357.2821906000503,
+        "verdict_min_angle_deg": 10.89023291331611,
+        "verdict_min_angle_max_error_deg": 9.947598300641403e-14,
+        "volume_mm3": 357.2821906000512
+      },
+      "wall_faces": 4608
+    },
+    {
+      "axis": [
+        0.6900287773729622,
+        -0.7153509343407777,
+        0.11015138280998193
+      ],
+      "cap_faces": 2304,
+      "cells": 82944,
+      "fj": "FJ3577",
+      "id": "RRV",
+      "interior_faces": 162432,
+      "layers": 12,
+      "min_shape_q": 0.5103176485269656,
+      "points": 15625,
+      "probes": {
+        "boundary_affine_residual": 4.440892098500626e-15,
+        "max_cell_affine_residual": 3.735667969139687e-14,
+        "max_cell_area_closure_mm2": 1.7690777709386487e-17,
+        "probes": 12
+      },
+      "projection": {
+        "RRV_IN": {
+          "bbox_pairs": 335197,
+          "centroid_half_l1_relative": 0.06115728328633551,
+          "centroid_max_face_diff_ml_s": 0.0004588662259841928,
+          "centroid_total_ml_s": -1.0,
+          "input_ml_s": -1.0,
+          "max_source_area_relative": 2.261746345766369e-12,
+          "max_source_flux_error_ml_s": 8.605854744103691e-19,
+          "max_target_area_relative": 2.7067237340361316e-13,
+          "output_ml_s": -1.0,
+          "overlaps_above_1e_14_mm2": 162214,
+          "source_triangles": 98304,
+          "target_triangles": 1152,
+          "total_difference_ml_s": 0.0
+        },
+        "RRV_OUT": {
+          "bbox_pairs": 340325,
+          "centroid_half_l1_relative": 0.059808038216694275,
+          "centroid_max_face_diff_ml_s": 0.0004870018450749067,
+          "centroid_total_ml_s": 0.9999999999999996,
+          "input_ml_s": 0.9999999999999994,
+          "max_source_area_relative": 1.947664252099912e-12,
+          "max_source_flux_error_ml_s": 7.724940478959219e-19,
+          "max_target_area_relative": 2.2437607327674414e-13,
+          "output_ml_s": 0.9999999999999994,
+          "overlaps_above_1e_14_mm2": 162238,
+          "source_triangles": 98304,
+          "target_triangles": 1152,
+          "total_difference_ml_s": 0.0
+        }
+      },
+      "source_volume_mm3": 130.6113889544334,
+      "surface": {
+        "area_closure": 3.3854451328454253e-16,
+        "edges": 10368,
+        "euler": 2,
+        "signed_volume": 130.61138895443344,
+        "surface_area": 148.52332191490837,
+        "triangles": 6912,
+        "vertices": 3458
+      },
+      "trials": [
+        {
+          "layers": 1,
+          "median_mean_ratio": 0.07802720800746929,
+          "min_cell_mm3": 0.014720992345887354,
+          "min_mean_ratio": 0.048684954095680445,
+          "p01_mean_ratio": 0.05395378954984071,
+          "points": 2425,
+          "tetrahedra": 6912,
+          "volume_mm3": 130.6113889544334
+        },
+        {
+          "layers": 2,
+          "median_mean_ratio": 0.18776787153490565,
+          "min_cell_mm3": 0.007329518491044411,
+          "min_mean_ratio": 0.11241201965421393,
+          "p01_mean_ratio": 0.1309957523604812,
+          "points": 3625,
+          "tetrahedra": 13824,
+          "volume_mm3": 130.61138895443338
+        },
+        {
+          "layers": 3,
+          "median_mean_ratio": 0.30186012103485405,
+          "min_cell_mm3": 0.004865693872763965,
+          "min_mean_ratio": 0.1912056652547705,
+          "p01_mean_ratio": 0.21484702096680966,
+          "points": 4825,
+          "tetrahedra": 20736,
+          "volume_mm3": 130.6113889544334
+        },
+        {
+          "layers": 4,
+          "median_mean_ratio": 0.4074628770218991,
+          "min_cell_mm3": 0.0036411469583942997,
+          "min_mean_ratio": 0.23266709756613932,
+          "p01_mean_ratio": 0.29204471380003816,
+          "points": 6025,
+          "tetrahedra": 27648,
+          "volume_mm3": 130.61138895443338
+        },
+        {
+          "layers": 5,
+          "median_mean_ratio": 0.4995103134287636,
+          "min_cell_mm3": 0.002917203237135202,
+          "min_mean_ratio": 0.28848931154718455,
+          "p01_mean_ratio": 0.36993246297911025,
+          "points": 7225,
+          "tetrahedra": 34560,
+          "volume_mm3": 130.6113889544334
+        },
+        {
+          "layers": 6,
+          "median_mean_ratio": 0.5677818051266613,
+          "min_cell_mm3": 0.002392056822717522,
+          "min_mean_ratio": 0.347883872800779,
+          "p01_mean_ratio": 0.4297954232679486,
+          "points": 8425,
+          "tetrahedra": 41472,
+          "volume_mm3": 130.61138895443344
+        },
+        {
+          "layers": 7,
+          "median_mean_ratio": 0.6162114837391621,
+          "min_cell_mm3": 0.0020395314741133356,
+          "min_mean_ratio": 0.3683230404684844,
+          "p01_mean_ratio": 0.47516166994322623,
+          "points": 9625,
+          "tetrahedra": 48384,
+          "volume_mm3": 130.61138895443344
+        },
+        {
+          "layers": 8,
+          "median_mean_ratio": 0.6608528085508951,
+          "min_cell_mm3": 0.001768664327785328,
+          "min_mean_ratio": 0.38176351396710617,
+          "p01_mean_ratio": 0.5188838554392656,
+          "points": 10825,
+          "tetrahedra": 55296,
+          "volume_mm3": 130.6113889544334
+        },
+        {
+          "layers": 9,
+          "median_mean_ratio": 0.6877652038241628,
+          "min_cell_mm3": 0.0015438003360062796,
+          "min_mean_ratio": 0.4616029736096226,
+          "p01_mean_ratio": 0.5386752627346105,
+          "points": 12025,
+          "tetrahedra": 62208,
+          "volume_mm3": 130.61138895443344
+        },
+        {
+          "layers": 10,
+          "median_mean_ratio": 0.7053256894710169,
+          "min_cell_mm3": 0.0013741022534042404,
+          "min_mean_ratio": 0.46082713334725234,
+          "p01_mean_ratio": 0.5548197406550448,
+          "points": 13225,
+          "tetrahedra": 69120,
+          "volume_mm3": 130.61138895443338
+        },
+        {
+          "layers": 11,
+          "median_mean_ratio": 0.7128299214502178,
+          "min_cell_mm3": 0.0012433276858688786,
+          "min_mean_ratio": 0.470501251258122,
+          "p01_mean_ratio": 0.5540701850007345,
+          "points": 14425,
+          "tetrahedra": 76032,
+          "volume_mm3": 130.6113889544334
+        },
+        {
+          "layers": 12,
+          "median_mean_ratio": 0.7140920867460544,
+          "min_cell_mm3": 0.0011487716432844225,
+          "min_mean_ratio": 0.5103176485269656,
+          "p01_mean_ratio": 0.5573275118022794,
+          "points": 15625,
+          "tetrahedra": 82944,
+          "volume_mm3": 130.6113889544334
+        },
+        {
+          "layers": 13,
+          "median_mean_ratio": 0.7141904481075585,
+          "min_cell_mm3": 0.0010310189864201986,
+          "min_mean_ratio": 0.45089288296159286,
+          "p01_mean_ratio": 0.5571045772083157,
+          "points": 16825,
+          "tetrahedra": 89856,
+          "volume_mm3": 130.61138895443344
+        },
+        {
+          "layers": 14,
+          "median_mean_ratio": 0.7156567551627436,
+          "min_cell_mm3": 0.0009443843722914562,
+          "min_mean_ratio": 0.4479347315887079,
+          "p01_mean_ratio": 0.5585461194781769,
+          "points": 18025,
+          "tetrahedra": 96768,
+          "volume_mm3": 130.6113889544334
+        },
+        {
+          "layers": 15,
+          "median_mean_ratio": 0.713384070971379,
+          "min_cell_mm3": 0.0008380381169905124,
+          "min_mean_ratio": 0.4483358660543245,
+          "p01_mean_ratio": 0.546450583151553,
+          "points": 19225,
+          "tetrahedra": 103680,
+          "volume_mm3": 130.61138895443344
+        },
+        {
+          "layers": 16,
+          "median_mean_ratio": 0.7086252931991412,
+          "min_cell_mm3": 0.0007683789723395822,
+          "min_mean_ratio": 0.43671403392349306,
+          "p01_mean_ratio": 0.534317488843428,
+          "points": 20425,
+          "tetrahedra": 110592,
+          "volume_mm3": 130.61138895443344
+        }
+      ],
+      "unit_flow_ml_s": {
+        "RRV_IN": -1.0,
+        "RRV_OUT": 0.9999999999999994
+      },
+      "volume_mm3": 130.6113889544334,
+      "vtk": {
+        "boundary_owner_and_winding_checked": 6912,
+        "interior_cross_check_deg": 5.684341886080802e-14,
+        "max_cell_volume_relative": 8.881784197001252e-16,
+        "max_converted_mean_ratio_difference": 9.992007221626409e-16,
+        "max_interior_deg": 141.6153578653796,
+        "max_minimum_difference_deg": 49.83995604845512,
+        "min_interior_deg": 20.108267448307924,
+        "minima_different_over_1e_8_deg": 28558,
+        "surface_area_mm2": 148.52332191490814,
+        "surface_volume_mm3": 130.6113889544369,
+        "verdict_min_angle_deg": 20.1082674483079,
+        "verdict_min_angle_max_error_deg": 6.394884621840902e-14,
+        "volume_mm3": 130.6113889544334
+      },
+      "wall_faces": 4608
+    }
+  ],
+  "source": "healthhub-renal-ports-v0.2.0-alpha.1",
+  "status": "Synthetic geometry and planar traces. No lumen measurement or 3D flow solution.",
+  "vtk": "9.5.2",
+  "waveform_sha256": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38"
+}
