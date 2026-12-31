@@ -1,0 +1,214 @@
+{
+  "arch": "AMD64",
+  "artifacts": {
+    "independent/independent.json": "25ade94992ddf68410828ebf83f84a71735220bee39186fbbbbdd2c465a3e2c1",
+    "independent/speed.json": "a9fa6223f479d0666c4843c386af87dd935266dcb43bb93eb525f0a72f869a57",
+    "lab/HealthHub-Pulse-Wave.html": "1a95f8afc2608fddeabbc2f1df4aed372f7e52e4c0620650c6475ecfaaffeda4",
+    "lab/lab.json": "42c21598e989871dacb1050cebda2edfa6a9c40a1245d78365a28f2f38530e3a",
+    "origins/B-exploratory.csv": "0f7a7ffce709ca7b4f2b20fabaf574f01ceba84267000dbe3bf11cc9185ed1b3",
+    "origins/agreement.csv": "2a464e4350133a18f7c15711ae77116c7363a343d236ef48b1ba9cb94517259a",
+    "origins/exploratory_ledger.json": "3f61546407f38b7f32c8ef9a89439b2ea88533b306410c85a70b5bfd904fe437",
+    "origins/origins.json": "abb5347ed9698f0dbf552dbc065d2cc15117df9ba6b975b717acdb91e4536099",
+    "origins/printed.csv": "81f78cc424aac5fd6d04a05f340cbdc5ee4014ee7e9ddd81290cd711704b434a",
+    "sensors/precheck.json": "8bc108ccec8b525a0faa8817593f5b0cc4a9a9ebd9d2005ba0907377766a7901",
+    "sensors/sensors.csv": "462a8918ea7534de5eceb0951a7a86b429a8842a4c7fbbf465e564953a139f3b",
+    "sensors/sensors.json": "5a437972ea3f05fcb9330709eaa0791ce3da4470c0b45ccfde796cd4b5380dc0",
+    "sensors/verification.json": "439e8be625287dcf946e2c4c44ecce5a9400b972ccd7f07b63719a97f09dc277",
+    "timing/old-clock.json": "f60cafd101c5484cc24303de2817c4c9b0e232148643e98d7d9b38f8be5da42f",
+    "timing/profiles.json": "5ddaa3e124de7987cc18e7efaca26aea7c3bc380ea3c92f5d24b701c8441efe8",
+    "timing/timing.csv": "0a6306dbaa77439b0eefd96f0d578f12c02cd0ea1dca4849d38781ba66427e4b",
+    "timing/timing.json": "a37dfefc3eb69f41f20eeff0855cba11e3039ed8cb47fd4c3e08e4689ecc3511",
+    "timing/true-vs-observed.csv": "1a7895e2e99f6e8b51ec2ea34b2f134fabda3cd99def4ee0de094cf5d9932708",
+    "waves/A-dry.csv": "3775c8a5b0e52a232f0c369ea912d478f7d883be4d2fcaf06242ed4ef172e54c",
+    "waves/A-external.csv": "0f6ba90329b0182e6d2d29473553e58cd6c5f8a9e9618cac258c3a3983b8cb68",
+    "waves/A-snapshots.csv": "d240b51af1827037894b6ad8d6b4a7f8abf41163e9b9844385132dd81b1e7043",
+    "waves/A-wet.csv": "02e9cfb16b2b7b15e38dc66630845374221d4ae8bb99153c5328f6e24dc01a7b",
+    "waves/A.json": "ac3356885a3d4bded6c202ab383684f73e68ff9bd3dfe331f5f596c18b3b071e",
+    "waves/B-vs-published.csv": "35fd1ec50b822d01aaca16008552bffaed31e2c0567e73676b27c6476702d697",
+    "waves/B.csv": "98c43d49eaf6521ddb9f7883f9d14514021500f199b46c314fa1c1e8cda04cda",
+    "waves/B.json": "9b9636e30ffd5706c4f6c8a7a05c29dff06003c6b1b8647b6554459e4aca40f7",
+    "waves/C-match.csv": "7771615c6968ac1c6f0cb906227418592d8b2d95975a85f47843f5d4f2f1d9d9",
+    "waves/C-pressure.csv": "21eb574e129663db21e01e5f6def107c56a2e25ad19e703c573c7bdbcea8eada",
+    "waves/C-raw.csv": "22714ebcc2c3d26d554b6ade94a44d9ea5fb6c297ab2c2d936ff7dbcd440ea3f",
+    "waves/C.json": "fba7032f2cf67964bb36ad386b30d25ad635f4f894fa640c6d2c0a1e504deead",
+    "waves/checks.json": "5713d54e381fc155c2a3b39dd328671fc6c29f687808ef9e11b38016f9c4f0bf",
+    "waves/common.json": "b2a01b7cff278c72a92840979121993747db4f0ac0a92ebf88312aa3014f5a42",
+    "waves/decision.csv": "352979032b6ebfcacdb553220ec17d2223fffd6f7291de4ee6c51777abce8311",
+    "waves/equal-delay-family.csv": "95370f28a8f58dcac20b7cf9835b5f18b024e526c95dbe1fc736d55499c6d997",
+    "waves/ledgers.csv": "c40c448d4feccbdf0483702dd8c535a7b5d1ec9f48f8d85242d8471017ab0ebb",
+    "waves/manifest.json": "19ff8084ca36b6b9bec12d5b1cd6dc4dab5f09583e7513055805da198d20656f",
+    "waves/phase-budget.csv": "31eb96427fc27603a333de64c99931ab0264986365ff5263c80c07775ad574bf",
+    "waves/phase.json": "cabe70c74d846ff3e49538170bf1d244b0412c453f1e3ae61a44b40c8de2e144",
+    "waves/pressure-clocks.csv": "61e707733fdfdbf3625f79c22d53b23edcec8379363bf6af460c7f5d48b65b72",
+    "waves/sampled.csv": "b6e5647701635ad0e8a815cdd919c415576d2ffe596a1faf862676eac13074b7"
+  },
+  "browser_groups": 14,
+  "end_vcs": {
+    "clean": true,
+    "head": "ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781"
+  },
+  "exact": true,
+  "exploratory_sensors": {
+    "deficient": 8,
+    "designs": 46,
+    "exits_at_bound": 1474,
+    "failed_clean": 0,
+    "failed_trials": 0,
+    "plan_sha256": "96a76050ff21a0129aff3a9469409aa67a0f9a69e1d16204f3945a85d1991a8a",
+    "successful_starts": 58367,
+    "total_starts": 58368,
+    "trials": 19456
+  },
+  "html_sha256": "1a95f8afc2608fddeabbc2f1df4aed372f7e52e4c0620650c6475ecfaaffeda4",
+  "inputs": {
+    "Benchmark1_SinglePulseModel.zip": "da31f4730aa3236e6dd3a686cc92a9bc19887807122b7b31f73c0ae695a2f86e",
+    "Benchmark2_CommonCarotidArtery.zip": "976c9f8575ca68ce68f3edf8c8fbfd2ea2db19158d87f43a12a731905f0c30c1",
+    "Benchmark3_UpperThoracicAorta.zip": "a7017509e77f6f744a9b6bc74ad8e0ec1f5b0944692050daaabc570ea2647c1c",
+    "Data_README_1-6_consolidated.txt": "922dc96ddc0377fa7188550553bea6a953d96d1536e258584a3a491579bbfe29"
+  },
+  "logical_cpus": 32,
+  "math_threads": 1,
+  "numerical": {
+    "carotid_printed": {
+      "dp": true,
+      "dr": false,
+      "p": true,
+      "q": true
+    },
+    "clinical_validation": false,
+    "local": {
+      "carotid_local": true,
+      "conservation": true,
+      "damping": true,
+      "no_reflection": true,
+      "peak": true,
+      "reflection": true,
+      "registered_matrix": true,
+      "small_signal": true,
+      "transit": true,
+      "two_pressures": true
+    },
+    "paper_table_iv_all_within_rounding": false,
+    "paper_table_iv_raw": {
+      "benchmark": "carotid",
+      "compared": 96,
+      "max_abs_pp": 69.27568729056702,
+      "mean_abs_pp": 13.012078392749759,
+      "method": "timestamp",
+      "offset_ms": 0,
+      "within_half_digit": 45,
+      "within_pr20_range": 48
+    }
+  },
+  "outside_registered_analysis": "8bd3ead407fb4db587919501248409de6f1aedd40a6510548ab894a564bad7ff",
+  "python": "3.12.14",
+  "registered_config": "5ab4960f98fc7558701cdbff30c4a160064cb4f047acf436200474e12867ee67",
+  "rows": 43520,
+  "same_as_distributed": true,
+  "sampled_child_tree_peak_RSS_bytes": 906801152,
+  "schema": "healthhub.r3.reproduction.v1",
+  "scope": "registered local numerical checks, supplementary audit and offline page, no release verdict",
+  "seconds": 819.188,
+  "stages": [
+    {
+      "exit": 0,
+      "name": "minimal",
+      "sampled_child_tree_peak_RSS_bytes": 50556928,
+      "seconds": 2.765
+    },
+    {
+      "exit": 0,
+      "name": "tests",
+      "sampled_child_tree_peak_RSS_bytes": 255037440,
+      "seconds": 36.216
+    },
+    {
+      "exit": 0,
+      "name": "solve",
+      "sampled_child_tree_peak_RSS_bytes": 906801152,
+      "seconds": 516.406
+    },
+    {
+      "exit": 0,
+      "name": "waves",
+      "sampled_child_tree_peak_RSS_bytes": 289615872,
+      "seconds": 47.015
+    },
+    {
+      "exit": 0,
+      "name": "timing",
+      "sampled_child_tree_peak_RSS_bytes": 107798528,
+      "seconds": 44.419
+    },
+    {
+      "exit": 0,
+      "name": "origins",
+      "sampled_child_tree_peak_RSS_bytes": 133079040,
+      "seconds": 63.214
+    },
+    {
+      "exit": 0,
+      "name": "independent",
+      "sampled_child_tree_peak_RSS_bytes": 148365312,
+      "seconds": 5.774
+    },
+    {
+      "exit": 0,
+      "name": "sensors",
+      "sampled_child_tree_peak_RSS_bytes": 532516864,
+      "seconds": 57.011
+    },
+    {
+      "exit": 0,
+      "name": "sensor_audit",
+      "sampled_child_tree_peak_RSS_bytes": 34213888,
+      "seconds": 0.966
+    },
+    {
+      "exit": 0,
+      "name": "lab",
+      "sampled_child_tree_peak_RSS_bytes": 118910976,
+      "seconds": 4.762
+    },
+    {
+      "exit": 0,
+      "name": "browser",
+      "sampled_child_tree_peak_RSS_bytes": 885870592,
+      "seconds": 23.005
+    },
+    {
+      "exit": 0,
+      "name": "exports",
+      "sampled_child_tree_peak_RSS_bytes": 116191232,
+      "seconds": 4.15
+    }
+  ],
+  "status": "PASS",
+  "system": "Windows",
+  "tests": {
+    "full": {
+      "count": 201,
+      "passed": 201,
+      "skipped": 0
+    },
+    "minimal": {
+      "count": 201,
+      "passed": 83,
+      "skipped": 118
+    }
+  },
+  "vcs": {
+    "clean": true,
+    "head": "ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781"
+  },
+  "versions": {
+    "Pillow": "13.0.0",
+    "llvmlite": "0.46.0",
+    "numba": "0.63.1",
+    "numpy": "2.3.5",
+    "psutil": "7.2.2",
+    "scipy": "1.16.3",
+    "vtk": "9.5.2"
+  },
+  "workers": 5
+}

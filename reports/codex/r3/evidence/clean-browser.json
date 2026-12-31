@@ -1,0 +1,220 @@
+{
+  "schema": "healthhub.pulse.offline.v1",
+  "status": "PASS",
+  "page": "1a95f8afc2608fddeabbc2f1df4aed372f7e52e4c0620650c6475ecfaaffeda4",
+  "node": "v24.24.0",
+  "playwright": "1.63.0",
+  "tests": [
+    "file protocol, offline, no resource fetch, Float64 digest verification",
+    "clock affects only observed flow, fixed frame identical pressure canvas",
+    "first and last frame, native slider, pointer steps, keyboard, pause, speed, end and replay",
+    "three separately computed loads and signs of the first pressure echo",
+    "time-position crosshair, terminal readouts, propagation map isolated from clock",
+    "spatial probe, time selection, p Q A and SI, 0D overlay contract",
+    "negative fractional offset, full field CSV, reset and return-time control",
+    "guide, 3 cycles, harmonic isolation and length / frequency / load / clock matrix",
+    "one or two pressure stations, independent flow offset, ranks, weak and strong harmonics",
+    "estimated or known speed, collocated and distributed sensors, separate grid and delay checks",
+    "paired noise estimates, six clock stress settings, two timing models and a reserved frequency",
+    "both pulse references, four carotid variables, negative control and published-limit failure",
+    "all four tabs at 340 / 390 / 900 / 1440 CSS px without overflow or unpainted canvases",
+    "changed embedded metadata stops playback and export before use"
+  ],
+  "screenshots": {
+    "propagation.png": "7c58b65c1274df790af8a05d3f96154465bf2788db685c9bbbb8cb3618dd5bf8",
+    "clock-flow.png": "955d8c944a113b1fe1c3a91e4337981757c7c670e261ea01fc07457462976ec9",
+    "models.png": "6c1f6f3a6f4e085c9c2786f7672006e21770786784a01afc17d85e1fbe988cc7",
+    "identifiability.png": "084b3c63ea6f14ac61b81815b389102c925df9e1ab22fdefe07248f3a10e4680",
+    "validation.png": "48633baf8b5f00a0ec1a314c9f6e25728495327a61a2d655e69632a93ba52d8e",
+    "mobile.png": "0c450f0c51e8bb50a073395939c9b27467d4fad3038ebcf1c64c445ccfe71162"
+  },
+  "downloads": {
+    "high-sync.csv": {
+      "bytes": 326671,
+      "sha256": "31c2a0513171e099237de10cb01721c5ae75119551242305972c1f7353d8d5e0",
+      "rows": 1203
+    },
+    "high-plus5.csv": {
+      "bytes": 321880,
+      "sha256": "3148564420f189df978e478ce146d9abff2a12a3a10d96305d71c82645cd3eb2",
+      "rows": 1203
+    },
+    "low-sync.csv": {
+      "bytes": 327515,
+      "sha256": "46730905a90cfba7bd7da5f2f33e2a8005040c5ec77cbe3c9ecb9279abd00e01",
+      "rows": 1203
+    },
+    "matched-sync.csv": {
+      "bytes": 327560,
+      "sha256": "0b7ebbaee359c0d6857d8eae6a79215d87809709c858f082de22cd9b0e6dc486",
+      "rows": 1203
+    },
+    "high-fractional.csv": {
+      "bytes": 321350,
+      "sha256": "0e2cf321a02a8f77a688fb8b8142278ca27f869cd63474b2c6da16e65bde061d",
+      "rows": 1203
+    },
+    "high-field.csv": {
+      "bytes": 8800192,
+      "sha256": "7f0a319c459915d61126bdec7288efaad58343045d180929225a4916cb8075d8",
+      "rows": 32481
+    },
+    "matched-cycle.csv": {
+      "bytes": 310094,
+      "sha256": "143629ae197646eb4336366e8a30e4920ed188821b90d79532b9e67622564681",
+      "rows": 1200
+    },
+    "raw-cycle.csv": {
+      "bytes": 310097,
+      "sha256": "ad7470cdc858df8042a3de60ef30a471a67dc9458e3353f6dd3a38e9088d73c5",
+      "rows": 1200
+    },
+    "pressure-cycle.csv": {
+      "bytes": 310191,
+      "sha256": "000364e5ae84415aa67f279340898f0dae9c59ef47e15231a8e641a3106866fd",
+      "rows": 1200
+    },
+    "single.csv": {
+      "bytes": 7606,
+      "sha256": "c85c99de44973a5d5a2d994a0596c80a50d7e40a8953a7268a947a2e0472ee3c",
+      "rows": 121
+    },
+    "two.csv": {
+      "bytes": 6924,
+      "sha256": "b4df6127decd795ff1451002a1fd8535f2ecdf7c34c8621ec6d91964aec44314",
+      "rows": 121
+    },
+    "design.csv": {
+      "bytes": 2489,
+      "sha256": "6af72e01b52c7247e16fd5bd54910d023849b2f14aaaa6e44df1f1c2df68ff9e",
+      "rows": 36
+    },
+    "trials.csv": {
+      "bytes": 13844,
+      "sha256": "568e04e3e00bf7cbaa01869606ea9749185dcc14cad7b626a9f23870d4061b41",
+      "rows": 46
+    },
+    "benchmark.csv": {
+      "bytes": 314340,
+      "sha256": "46b37d1fd4660d00c402e8fdc7ffe568e0e4c5fb72792d2fc2626ea6519148fc",
+      "rows": 1100
+    }
+  },
+  "errors": [],
+  "external_requests": [],
+  "layouts": [
+    {
+      "viewport": 900,
+      "scrollWidth": 900,
+      "canvases": 6,
+      "painted": true,
+      "tab": 0
+    },
+    {
+      "viewport": 900,
+      "scrollWidth": 900,
+      "canvases": 1,
+      "painted": true,
+      "tab": 1
+    },
+    {
+      "viewport": 900,
+      "scrollWidth": 900,
+      "canvases": 2,
+      "painted": true,
+      "tab": 2
+    },
+    {
+      "viewport": 900,
+      "scrollWidth": 900,
+      "canvases": 2,
+      "painted": true,
+      "tab": 3
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "canvases": 6,
+      "painted": true,
+      "tab": 0
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "canvases": 1,
+      "painted": true,
+      "tab": 1
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "canvases": 2,
+      "painted": true,
+      "tab": 2
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "canvases": 2,
+      "painted": true,
+      "tab": 3
+    },
+    {
+      "viewport": 340,
+      "scrollWidth": 340,
+      "canvases": 6,
+      "painted": true,
+      "tab": 0
+    },
+    {
+      "viewport": 340,
+      "scrollWidth": 340,
+      "canvases": 1,
+      "painted": true,
+      "tab": 1
+    },
+    {
+      "viewport": 340,
+      "scrollWidth": 340,
+      "canvases": 2,
+      "painted": true,
+      "tab": 2
+    },
+    {
+      "viewport": 340,
+      "scrollWidth": 340,
+      "canvases": 2,
+      "painted": true,
+      "tab": 3
+    },
+    {
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "canvases": 6,
+      "painted": true,
+      "tab": 0
+    },
+    {
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "canvases": 1,
+      "painted": true,
+      "tab": 1
+    },
+    {
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "canvases": 2,
+      "painted": true,
+      "tab": 2
+    },
+    {
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "canvases": 2,
+      "painted": true,
+      "tab": 3
+    }
+  ],
+  "chromium": "159.0.8154.113"
+}

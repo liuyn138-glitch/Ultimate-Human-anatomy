@@ -1,0 +1,14 @@
+{
+  "rejected": {
+    "altered_prefix": "ledger prefix",
+    "changed_export": "browser outputs",
+    "changed_physics_under_offset": "physical state changed",
+    "hidden_failed_start": "sensor plan",
+    "missing_stage_with_PASS": "incomplete replay",
+    "omitted_balance": "ledger coverage",
+    "overlooked_clock_ambiguity": "decision ('5', '1', '2', '0', 'p', '5')",
+    "skipped_full_test": "test counts"
+  },
+  "scope": "in-memory evidence controls only",
+  "unmodified_checks": "PASS"
+}
