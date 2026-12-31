@@ -1,0 +1,255 @@
+{
+  "FJ1932": {
+    "boundary_edges": 186,
+    "bounds": [
+      [
+        -0.9028739929199219,
+        -132.7760009765625,
+        948.6909790039062
+      ],
+      [
+        20.054800033569336,
+        -82.4760971069336,
+        1135.9100341796875
+      ]
+    ],
+    "edges": 3498,
+    "faces": 2270,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 186,
+    "signature": "fe2ea9b751cee47d0a83568bc7dc4584e4602e64338a59fca0bb99105bb91883",
+    "vertex_components": 4,
+    "vertices": 1226,
+    "wire_edges": 0
+  },
+  "FJ2038": {
+    "boundary_edges": 54,
+    "bounds": [
+      [
+        -42.34410095214844,
+        -119.56099700927734,
+        1025.1800537109375
+      ],
+      [
+        12.711299896240234,
+        -97.2583999633789,
+        1048.719970703125
+      ]
+    ],
+    "edges": 336,
+    "faces": 206,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 54,
+    "signature": "f984820a362fdcc9417e4b3038d08fbe593a33bbe8226785be27ebaa895dea2a",
+    "vertex_components": 1,
+    "vertices": 124,
+    "wire_edges": 0
+  },
+  "FJ2046": {
+    "boundary_edges": 36,
+    "bounds": [
+      [
+        3.650899887084961,
+        -120.30699920654297,
+        1036.550048828125
+      ],
+      [
+        39.46120071411133,
+        -96.76200103759766,
+        1049.75
+      ]
+    ],
+    "edges": 450,
+    "faces": 288,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 36,
+    "signature": "78f22cfb298c0d5d8dac3610466bd242e4d241ae75479c3f69848ae12f0ee948",
+    "vertex_components": 5,
+    "vertices": 166,
+    "wire_edges": 0
+  },
+  "FJ3145": {
+    "boundary_edges": 10,
+    "bounds": [
+      [
+        32.839900970458984,
+        -100.18499755859375,
+        984.4940185546875
+      ],
+      [
+        90.38300323486328,
+        -59.591400146484375,
+        1090.43994140625
+      ]
+    ],
+    "edges": 4478,
+    "faces": 2982,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 10,
+    "signature": "9c8a1bdb8c23c3544815f05c0aef6578cd4e13847e01a08b927940b33d4a7405",
+    "vertex_components": 1,
+    "vertices": 1497,
+    "wire_edges": 0
+  },
+  "FJ3147": {
+    "boundary_edges": 22,
+    "bounds": [
+      [
+        -87.57540130615234,
+        -111.8550033569336,
+        966.81201171875
+      ],
+      [
+        -30.427600860595703,
+        -64.70010375976562,
+        1071.239990234375
+      ]
+    ],
+    "edges": 3476,
+    "faces": 2310,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 22,
+    "signature": "63cb6ffadb1b96203d909726e95b871c789a53e5bcd96f62283e3b788b624501",
+    "vertex_components": 1,
+    "vertices": 1163,
+    "wire_edges": 0
+  },
+  "FJ3441": {
+    "boundary_edges": 168,
+    "bounds": [
+      [
+        -26.825599670410156,
+        -126.53800201416016,
+        1094.93994140625
+      ],
+      [
+        -3.9695301055908203,
+        -103.552001953125,
+        1190.530029296875
+      ]
+    ],
+    "edges": 2199,
+    "faces": 1410,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 168,
+    "signature": "54fb51fbafb1741ca14b7b5e3e0a39f8b8ca1a1ebde00b000b337981d4832c49",
+    "vertex_components": 10,
+    "vertices": 793,
+    "wire_edges": 0
+  },
+  "FJ3477": {
+    "boundary_edges": 20,
+    "bounds": [
+      [
+        -15.768600463867188,
+        -132.42599487304688,
+        1023.2899780273438
+      ],
+      [
+        31.696500778198242,
+        -89.58059692382812,
+        1039.75
+      ]
+    ],
+    "edges": 988,
+    "faces": 652,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 20,
+    "signature": "f16a1148c81b7cf7d462e415e89bba011055f180ddbac8a4e25763ee3f8c2273",
+    "vertex_components": 1,
+    "vertices": 334,
+    "wire_edges": 0
+  },
+  "FJ3478": {
+    "boundary_edges": 2944,
+    "bounds": [
+      [
+        24.56439971923828,
+        -97.39730072021484,
+        997.5880126953125
+      ],
+      [
+        81.04750061035156,
+        -67.7072982788086,
+        1074.5999755859375
+      ]
+    ],
+    "edges": 7862,
+    "faces": 4260,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 2944,
+    "signature": "7586eee457abdf8ae2642e6c4a1f069c7f48bbb5c4a52316ad2a274973d80813",
+    "vertex_components": 139,
+    "vertices": 3657,
+    "wire_edges": 0
+  },
+  "FJ3577": {
+    "boundary_edges": 12,
+    "bounds": [
+      [
+        -31.353900909423828,
+        -117.2229995727539,
+        1021.0900268554688
+      ],
+      [
+        -8.988929748535156,
+        -92.22949981689453,
+        1033.199951171875
+      ]
+    ],
+    "edges": 504,
+    "faces": 332,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 12,
+    "signature": "71950787ed9dbaf015418223ef22b9cafa37b39715422ac881d9d6ab8142d5ae",
+    "vertex_components": 1,
+    "vertices": 172,
+    "wire_edges": 0
+  },
+  "FJ3578": {
+    "boundary_edges": 2960,
+    "bounds": [
+      [
+        -73.35569763183594,
+        -101.46800231933594,
+        980.8809814453125
+      ],
+      [
+        -23.74530029296875,
+        -78.65709686279297,
+        1058.260009765625
+      ]
+    ],
+    "edges": 8503,
+    "faces": 4682,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 2960,
+    "signature": "6a6d1d4767de19039fab410691ca8219fe92a803bc80b844711a57b3fa9097a9",
+    "vertex_components": 139,
+    "vertices": 3865,
+    "wire_edges": 0
+  },
+  "FJ3659": {
+    "boundary_edges": 244,
+    "bounds": [
+      [
+        -23.79599952697754,
+        -128.7899932861328,
+        950.8920288085938
+      ],
+      [
+        -2.058500051498413,
+        -105.58200073242188,
+        1095.030029296875
+      ]
+    ],
+    "edges": 2627,
+    "faces": 1670,
+    "multi_face_edges": 0,
+    "nonmanifold_edges": 244,
+    "signature": "43b910dc62ed17fb6d4c97dcc13bce6a23141690dfcb7cb988c6a377f992e165",
+    "vertex_components": 14,
+    "vertices": 968,
+    "wire_edges": 0
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "cases": {
+    "constant": {
+      "L": {
+        "amplitude_mmHg": 0.0,
+        "analytical_mean": 7.5,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 4
+        },
+        "cyclic_balance_ml_s": 1.652011860642233e-13,
+        "inlet_range_ml_s": [
+          7.49999999999989,
+          7.49999999999989
+        ],
+        "max_abs_balance_ml_s": 1.652011860642233e-13,
+        "max_pressure_error_mmHg": 4.405364961712621e-13,
+        "max_qin_error_ml_s": 1.1013412404281553e-13,
+        "max_qout_error_ml_s": 5.5067062021407764e-14,
+        "mean_in": 7.49999999999989,
+        "mean_out": 7.500000000000055,
+        "net_volume_ml": -1.652011860642233e-13,
+        "outlet_range_ml_s": [
+          7.500000000000055,
+          7.500000000000055
+        ],
+        "periodic_error_mmHg": 0.0,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 4.405364961712621e-13,
+        "steps": 240,
+        "t0_exact_mmHg": 65.0,
+        "t0_pc_mmHg": 65.00000000000044
+      },
+      "R": {
+        "amplitude_mmHg": 0.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 3.552713678800501e-14,
+        "inlet_range_ml_s": [
+          8.999999999999972,
+          8.999999999999972
+        ],
+        "max_abs_balance_ml_s": 3.552713678800501e-14,
+        "max_pressure_error_mmHg": 5.684341886080802e-14,
+        "max_qin_error_ml_s": 2.842170943040401e-14,
+        "max_qout_error_ml_s": 7.105427357601002e-15,
+        "mean_in": 8.999999999999972,
+        "mean_out": 9.000000000000007,
+        "net_volume_ml": -3.552713678800501e-14,
+        "outlet_range_ml_s": [
+          9.000000000000007,
+          9.000000000000007
+        ],
+        "periodic_error_mmHg": 0.0,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 5.684341886080802e-14,
+        "steps": 240,
+        "t0_exact_mmHg": 77.0,
+        "t0_pc_mmHg": 77.00000000000006
+      }
+    },
+    "left_rp_x2": {
+      "L": {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 7.5,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 4
+        },
+        "cyclic_balance_ml_s": 6.625811010962934e-13,
+        "inlet_range_ml_s": [
+          4.107111177634339,
+          10.892888822365437
+        ],
+        "max_abs_balance_ml_s": 5.679900993982301e-13,
+        "max_pressure_error_mmHg": 0.051921324234371014,
+        "max_qin_error_ml_s": 0.012980331058592753,
+        "max_qout_error_ml_s": 0.006490165529296377,
+        "mean_in": 7.499999999999889,
+        "mean_out": 7.500000000000055,
+        "net_volume_ml": -1.6600424738536882e-13,
+        "outlet_range_ml_s": [
+          6.946219008228574,
+          8.05378099177154
+        ],
+        "periodic_error_mmHg": 7.105427357601002e-15,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.036715254872452294,
+        "steps": 240,
+        "t0_exact_mmHg": 61.012724982250184,
+        "t0_pc_mmHg": 61.05418642814981
+      },
+      "R": {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 4.2099657093785936e-13,
+        "inlet_range_ml_s": [
+          3.1721251390558294,
+          14.8278748609441
+        ],
+        "max_abs_balance_ml_s": 4.2099657093785936e-13,
+        "max_pressure_error_mmHg": 0.07668503343438715,
+        "max_qin_error_ml_s": 0.038342516717193575,
+        "max_qout_error_ml_s": 0.009585629179298394,
+        "mean_in": 8.999999999999966,
+        "mean_out": 9.000000000000009,
+        "net_volume_ml": -4.2995237000316894e-14,
+        "outlet_range_ml_s": [
+          8.048831019006645,
+          9.951168980993373
+        ],
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.05422499187980182,
+        "steps": 240,
+        "t0_exact_mmHg": 71.10407363705967,
+        "t0_pc_mmHg": 71.17941548325635
+      }
+    },
+    "shift_plus_11": {
+      "L": {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 7.5,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 4
+        },
+        "cyclic_balance_ml_s": 6.625811010962934e-13,
+        "inlet_range_ml_s": [
+          4.107111177634339,
+          10.892888822365437
+        ],
+        "max_abs_balance_ml_s": 5.679900993982301e-13,
+        "max_invariance_error_ml_s": 0.0,
+        "max_pressure_error_mmHg": 0.051921324234371014,
+        "max_qin_error_ml_s": 0.012980331058592753,
+        "max_qout_error_ml_s": 0.006490165529296377,
+        "mean_in": 7.499999999999889,
+        "mean_out": 7.500000000000055,
+        "net_volume_ml": -1.6600424738536882e-13,
+        "outlet_range_ml_s": [
+          6.946219008228574,
+          8.05378099177154
+        ],
+        "periodic_error_mmHg": 7.105427357601002e-15,
+        "pv_mmHg": 16.0,
+        "rms_pressure_error_mmHg": 0.036715254872451766,
+        "steps": 240,
+        "t0_exact_mmHg": 72.01272498225018,
+        "t0_pc_mmHg": 72.05418642814982
+      },
+      "R": {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 4.2099657093785936e-13,
+        "inlet_range_ml_s": [
+          3.1721251390558294,
+          14.8278748609441
+        ],
+        "max_abs_balance_ml_s": 4.2099657093785936e-13,
+        "max_invariance_error_ml_s": 0.0,
+        "max_pressure_error_mmHg": 0.07668503343438715,
+        "max_qin_error_ml_s": 0.038342516717193575,
+        "max_qout_error_ml_s": 0.009585629179298394,
+        "mean_in": 8.999999999999966,
+        "mean_out": 9.000000000000009,
+        "net_volume_ml": -4.2995237000316894e-14,
+        "outlet_range_ml_s": [
+          8.048831019006645,
+          9.951168980993373
+        ],
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "pv_mmHg": 16.0,
+        "rms_pressure_error_mmHg": 0.05422499187980182,
+        "steps": 240,
+        "t0_exact_mmHg": 82.10407363705967,
+        "t0_pc_mmHg": 82.17941548325635
+      }
+    },
+    "swapped": {
+      "L": {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 4.2099657093785936e-13,
+        "inlet_range_ml_s": [
+          3.1721251390558294,
+          14.8278748609441
+        ],
+        "max_abs_balance_ml_s": 4.2099657093785936e-13,
+        "max_invariance_error_ml_s": 0.0,
+        "max_pressure_error_mmHg": 0.07668503343438715,
+        "max_qin_error_ml_s": 0.038342516717193575,
+        "max_qout_error_ml_s": 0.009585629179298394,
+        "mean_in": 8.999999999999966,
+        "mean_out": 9.000000000000009,
+        "net_volume_ml": -4.2995237000316894e-14,
+        "outlet_range_ml_s": [
+          8.048831019006645,
+          9.951168980993373
+        ],
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.05422499187980182,
+        "steps": 240,
+        "t0_exact_mmHg": 71.10407363705967,
+        "t0_pc_mmHg": 71.17941548325635
+      },
+      "R": {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 7.5,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 4
+        },
+        "cyclic_balance_ml_s": 6.625811010962934e-13,
+        "inlet_range_ml_s": [
+          4.107111177634339,
+          10.892888822365437
+        ],
+        "max_abs_balance_ml_s": 5.679900993982301e-13,
+        "max_invariance_error_ml_s": 0.0,
+        "max_pressure_error_mmHg": 0.051921324234371014,
+        "max_qin_error_ml_s": 0.012980331058592753,
+        "max_qout_error_ml_s": 0.006490165529296377,
+        "mean_in": 7.499999999999889,
+        "mean_out": 7.500000000000055,
+        "net_volume_ml": -1.6600424738536882e-13,
+        "outlet_range_ml_s": [
+          6.946219008228574,
+          8.05378099177154
+        ],
+        "periodic_error_mmHg": 7.105427357601002e-15,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.036715254872452294,
+        "steps": 240,
+        "t0_exact_mmHg": 61.012724982250184,
+        "t0_pc_mmHg": 61.05418642814981
+      }
+    },
+    "symmetric": {
+      "L": {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 4.2099657093785936e-13,
+        "inlet_range_ml_s": [
+          3.1721251390558294,
+          14.8278748609441
+        ],
+        "max_abs_balance_ml_s": 4.2099657093785936e-13,
+        "max_pressure_error_mmHg": 0.07668503343438715,
+        "max_qin_error_ml_s": 0.038342516717193575,
+        "max_qout_error_ml_s": 0.009585629179298394,
+        "mean_in": 8.999999999999966,
+        "mean_out": 9.000000000000009,
+        "net_volume_ml": -4.2995237000316894e-14,
+        "outlet_range_ml_s": [
+          8.048831019006645,
+          9.951168980993373
+        ],
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.05422499187980182,
+        "steps": 240,
+        "t0_exact_mmHg": 71.10407363705967,
+        "t0_pc_mmHg": 71.17941548325635
+      },
+      "R": {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 4.2099657093785936e-13,
+        "inlet_range_ml_s": [
+          3.1721251390558294,
+          14.8278748609441
+        ],
+        "max_abs_balance_ml_s": 4.2099657093785936e-13,
+        "max_pressure_error_mmHg": 0.07668503343438715,
+        "max_qin_error_ml_s": 0.038342516717193575,
+        "max_qout_error_ml_s": 0.009585629179298394,
+        "mean_in": 8.999999999999966,
+        "mean_out": 9.000000000000009,
+        "net_volume_ml": -4.2995237000316894e-14,
+        "outlet_range_ml_s": [
+          8.048831019006645,
+          9.951168980993373
+        ],
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.05422499187980182,
+        "steps": 240,
+        "t0_exact_mmHg": 71.10407363705967,
+        "t0_pc_mmHg": 71.17941548325635
+      }
+    }
+  },
+  "refinements": {
+    "L": [
+      {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 7.5,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 4
+        },
+        "cyclic_balance_ml_s": 1.9051427102567686e-13,
+        "inlet_range_ml_s": [
+          4.138761279618686,
+          10.861238720381275
+        ],
+        "max_abs_balance_ml_s": 1.151023720780131e-13,
+        "max_pressure_error_mmHg": 0.2045439308362731,
+        "max_qin_error_ml_s": 0.05113598270906827,
+        "max_qout_error_ml_s": 0.025567991354534136,
+        "mean_in": 7.4999999999999805,
+        "mean_out": 7.500000000000011,
+        "net_volume_ml": -3.058294358500764e-14,
+        "outlet_range_ml_s": [
+          6.954528326169652,
+          8.04547167383037
+        ],
+        "periodic_error_mmHg": 0.0,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.14464567783242835,
+        "steps": 60,
+        "t0_exact_mmHg": 61.012724982250184,
+        "t0_pc_mmHg": 61.17670310232362
+      },
+      {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 7.5,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 4
+        },
+        "cyclic_balance_ml_s": 2.8910207561239076e-13,
+        "error_ratio": 1.9800522666802143,
+        "inlet_range_ml_s": [
+          4.118150971120686,
+          10.881849028879406
+        ],
+        "max_abs_balance_ml_s": 2.425837308805967e-13,
+        "max_pressure_error_mmHg": 0.10330228867100288,
+        "max_qin_error_ml_s": 0.02582557216775072,
+        "max_qout_error_ml_s": 0.01291278608387536,
+        "mean_in": 7.500000000000045,
+        "mean_out": 7.499999999999977,
+        "net_volume_ml": 6.864138886915801e-14,
+        "observed_order": 0.9855385130751492,
+        "outlet_range_ml_s": [
+          6.949054145246219,
+          8.050945854753737
+        ],
+        "periodic_error_mmHg": 0.0,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.073054999392523,
+        "steps": 120,
+        "t0_exact_mmHg": 61.012724982250184,
+        "t0_pc_mmHg": 61.09533191821518
+      },
+      {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 7.5,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 4
+        },
+        "cyclic_balance_ml_s": 6.625811010962934e-13,
+        "error_ratio": 1.9895927192592398,
+        "inlet_range_ml_s": [
+          4.107111177634339,
+          10.892888822365437
+        ],
+        "max_abs_balance_ml_s": 5.679900993982301e-13,
+        "max_pressure_error_mmHg": 0.051921324234371014,
+        "max_qin_error_ml_s": 0.012980331058592753,
+        "max_qout_error_ml_s": 0.006490165529296377,
+        "mean_in": 7.499999999999889,
+        "mean_out": 7.500000000000055,
+        "net_volume_ml": -1.6600424738536882e-13,
+        "observed_order": 0.9924731332606378,
+        "outlet_range_ml_s": [
+          6.946219008228574,
+          8.05378099177154
+        ],
+        "periodic_error_mmHg": 7.105427357601002e-15,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.036715254872452294,
+        "steps": 240,
+        "t0_exact_mmHg": 61.012724982250184,
+        "t0_pc_mmHg": 61.05418642814981
+      },
+      {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 7.5,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 4
+        },
+        "cyclic_balance_ml_s": 1.5376588891058418e-12,
+        "error_ratio": 1.9947907966766116,
+        "inlet_range_ml_s": [
+          4.101839080811356,
+          10.898160919189047
+        ],
+        "max_abs_balance_ml_s": 1.0509371151101732e-12,
+        "max_pressure_error_mmHg": 0.026028455876613066,
+        "max_qin_error_ml_s": 0.0065071139691532665,
+        "max_qout_error_ml_s": 0.0032535569845766332,
+        "mean_in": 7.500000000000202,
+        "mean_out": 7.4999999999999,
+        "net_volume_ml": 3.0242660227960037e-13,
+        "observed_order": 0.9962374519999433,
+        "outlet_range_ml_s": [
+          6.94479810927365,
+          8.05520189072615
+        ],
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.01840517008414334,
+        "steps": 480,
+        "t0_exact_mmHg": 61.012724982250184,
+        "t0_pc_mmHg": 61.03349564671169
+      }
+    ],
+    "R": [
+      {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 1.5543122344752192e-13,
+        "inlet_range_ml_s": [
+          3.24566391518794,
+          14.754336084812095
+        ],
+        "max_abs_balance_ml_s": 9.237055564881302e-14,
+        "max_pressure_error_mmHg": 0.30099949364868905,
+        "max_qin_error_ml_s": 0.15049974682434453,
+        "max_qout_error_ml_s": 0.03762493670608613,
+        "mean_in": 9.00000000000002,
+        "mean_out": 8.999999999999996,
+        "net_volume_ml": 2.401042327922672e-14,
+        "outlet_range_ml_s": [
+          8.066224941964496,
+          9.933775058035495
+        ],
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.21287775720066004,
+        "steps": 60,
+        "t0_exact_mmHg": 71.10407363705967,
+        "t0_pc_mmHg": 71.39969325363388
+      },
+      {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 4.476419235288631e-13,
+        "error_ratio": 1.9754210712995905,
+        "inlet_range_ml_s": [
+          3.1968896374855476,
+          14.803110362514374
+        ],
+        "max_abs_balance_ml_s": 2.2870594307278225e-13,
+        "max_pressure_error_mmHg": 0.15237232103162057,
+        "max_qin_error_ml_s": 0.07618616051581029,
+        "max_qout_error_ml_s": 0.01904654012895257,
+        "mean_in": 8.999999999999961,
+        "mean_out": 9.000000000000009,
+        "net_volume_ml": -4.9382720135326964e-14,
+        "observed_order": 0.9821602040379349,
+        "outlet_range_ml_s": [
+          8.055045951187463,
+          9.944954048812557
+        ],
+        "periodic_error_mmHg": 2.842170943040401e-14,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.10776726734966542,
+        "steps": 120,
+        "t0_exact_mmHg": 71.10407363705967,
+        "t0_pc_mmHg": 71.25378169188906
+      },
+      {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 4.2099657093785936e-13,
+        "error_ratio": 1.9869890408536182,
+        "inlet_range_ml_s": [
+          3.1721251390558294,
+          14.8278748609441
+        ],
+        "max_abs_balance_ml_s": 4.2099657093785936e-13,
+        "max_pressure_error_mmHg": 0.07668503343438715,
+        "max_qin_error_ml_s": 0.038342516717193575,
+        "max_qout_error_ml_s": 0.009585629179298394,
+        "mean_in": 8.999999999999966,
+        "mean_out": 9.000000000000009,
+        "net_volume_ml": -4.2995237000316894e-14,
+        "observed_order": 0.9905839154915896,
+        "outlet_range_ml_s": [
+          8.048831019006645,
+          9.951168980993373
+        ],
+        "periodic_error_mmHg": 1.4210854715202004e-14,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.05422499187980182,
+        "steps": 240,
+        "t0_exact_mmHg": 71.10407363705967,
+        "t0_pc_mmHg": 71.17941548325635
+      },
+      {
+        "amplitude_mmHg": 15.0,
+        "analytical_mean": 9.0,
+        "bed": {
+          "c": 0.12,
+          "rd": 8.0,
+          "rp": 2.0
+        },
+        "cyclic_balance_ml_s": 2.9674041002181184e-12,
+        "error_ratio": 1.9936333945631584,
+        "inlet_range_ml_s": [
+          3.1596457101835824,
+          14.840354289816396
+        ],
+        "max_abs_balance_ml_s": 8.162359677044151e-13,
+        "max_pressure_error_mmHg": 0.03846496233636287,
+        "max_qin_error_ml_s": 0.019232481168181437,
+        "max_qout_error_ml_s": 0.004808120292045359,
+        "mean_in": 8.999999999999996,
+        "mean_out": 9.0,
+        "net_volume_ml": -4.5186077102243874e-15,
+        "observed_order": 0.9954001396900181,
+        "outlet_range_ml_s": [
+          8.045788249683017,
+          9.954211750316983
+        ],
+        "periodic_error_mmHg": 4.263256414560601e-14,
+        "pv_mmHg": 5.0,
+        "rms_pressure_error_mmHg": 0.027199026836531946,
+        "steps": 480,
+        "t0_exact_mmHg": 71.10407363705967,
+        "t0_pc_mmHg": 71.141868221346
+      }
+    ]
+  },
+  "schema": "healthhub.experiments.v1",
+  "steady_LR_ml_s": {
+    "left_rp_x2": {
+      "dp_90": [
+        7.5,
+        9.0
+      ],
+      "total_18": [
+        8.181818181818182,
+        9.818181818181817
+      ]
+    },
+    "symmetric": {
+      "dp_90": [
+        9.0,
+        9.0
+      ],
+      "total_18": [
+        9.0,
+        9.0
+      ]
+    }
+  },
+  "synthetic": true,
+  "units": {
+    "c": "mL/mmHg",
+    "flow": "mL/s",
+    "pressure": "mmHg",
+    "rd": "mmHg s/mL",
+    "rp": "mmHg s/mL",
+    "time": "s"
+  }
+}

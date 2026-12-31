@@ -1,0 +1,26 @@
+{
+  "isa_BP3D_4.0_obj_99.zip": {
+    "bytes": 142717267,
+    "first_seen_utc": "2026-12-30T21:10:19.449711+00:00",
+    "sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip"
+  },
+  "isa_element_parts.txt": {
+    "bytes": 1142159,
+    "first_seen_utc": "2026-12-30T21:10:19.523719+00:00",
+    "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt"
+  },
+  "isa_inclusion_relation_list.txt": {
+    "bytes": 207664,
+    "first_seen_utc": "2026-12-30T21:10:19.570218+00:00",
+    "sha256": "26e7d818e03a8c909fe09c561f38d0d513423c87681f9450a803bc38f5b07564",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_inclusion_relation_list.txt"
+  },
+  "isa_parts_list_e.txt": {
+    "bytes": 128086,
+    "first_seen_utc": "2026-12-30T21:10:19.548625+00:00",
+    "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt"
+  }
+}

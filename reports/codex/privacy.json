@@ -1,0 +1,22 @@
+{
+  "files": {
+    "body.blend": {
+      "checked_bytes": 357375177,
+      "sha256": "3bf67d16259b99ba0ed52846f80d6fcdc292af0b54b5bfa61893a638de4f725c"
+    },
+    "body.glb": {
+      "checked_bytes": 147826360,
+      "sha256": "54b5658b4ef0661f374097f2b922ea4e3dddf00033571db8a8aeec69af3ce169"
+    },
+    "renal.blend": {
+      "checked_bytes": 1947983,
+      "sha256": "19a63227f3de533be4ff0a4c1bca92ef612109802d24342c97ca63c973f1075a"
+    },
+    "renal.glb": {
+      "checked_bytes": 473292,
+      "sha256": "328eaeee3e7ed6b7c1364839b98f6e6395b2174973ca7e02bd43568f43bffd54"
+    }
+  },
+  "marker_hits": 0,
+  "method": "decompressed Blender bytes and plain GLB, common path and credential markers"
+}

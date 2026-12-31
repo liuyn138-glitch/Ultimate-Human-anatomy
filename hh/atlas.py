@@ -73,7 +73,7 @@ def members(z):
             continue
         if f.file_size > MAX_OBJ or f.flag_bits & 1 or ".." in path.parts or path.is_absolute():
             raise ValueError("invalid OBJ entry "+path.name)
-        m = re.fullmatch(r"(FJ\d+)(?:[_-].*)?",path.stem.upper())
+        m = re.fullmatch(r"(FJ[0-9]+M?)",path.stem)
         if not m or m[1] in entries:
             raise ValueError("unknown or duplicate mesh ID: "+path.name)
         entries[m[1]] = f.filename
@@ -149,13 +149,22 @@ def acquire(raw,archive=None,offline=False):
 def index(raw, fixture=False):
     with zipfile.ZipFile(raw/ARCHIVE) as z:
         paths=members(z)
-    names={row[0]:row[2] for row in table(raw/PARTS)}
-    pairs=[(row[0],row[2]) for row in table(raw/RELATIONS)]
+    concepts=list(table(raw/PARTS))
+    names={row[0]:row[2] for row in concepts}
+    if len(concepts)!=len(names):
+        raise ValueError("duplicate concept")
+    pairs=[]
+    for parent,pname,child,cname in table(raw/RELATIONS):
+        if names.get(parent)!=pname or names.get(child)!=cname:
+            raise ValueError("inconsistent relation")
+        pairs.append((parent,child))
     by_fj=defaultdict(set)
     by_fma=defaultdict(set)
     for fma,label,fj,*_ in table(raw/ELEMENTS):
-        if not re.fullmatch(r"FJ\d+",fj) or not re.fullmatch(r"FMA\d+",fma):
+        if not re.fullmatch(r"FJ[0-9]+M?",fj) or not re.fullmatch(r"FMA\d+",fma):
             raise ValueError("malformed mapping: "+fj)
+        if names.get(fma)!=label or fma in by_fj[fj]:
+            raise ValueError("inconsistent or duplicate alias "+fj)
         by_fj[fj].add(fma)
         by_fma[fma].add(fj)
         names.setdefault(fma,label)
@@ -165,6 +174,10 @@ def index(raw, fixture=False):
     missing=sorted(set(by_fj)-paths.keys())
     if missing or (not fixture and len(paths)!=EXPECTED):
         raise ValueError(f"coverage failed: {len(paths)} meshes; mapped missing {missing[:10]}")
+    if not fixture:
+        if (set(paths)!=set(by_fj) or set(names)!=set(by_fma) or len(set(pairs))!=len(pairs)
+                or any(not by_fma[c]<=by_fma[p] for p,c in pairs)):
+            raise ValueError("incomplete IS-A or geometry coverage")
     items=[]
     for fj,member in sorted(paths.items()):
         # All aliases retained. The smallest covering concept is an approximate UI label.
@@ -172,9 +185,13 @@ def index(raw, fixture=False):
         focus,role=ROI.get(fj,(None,None))
         label=names[focus] if focus else names[aliases[0]] if aliases else "Unclassified"
         items.append(dict(fj=fj,member=member,name=label,fma=aliases,role=role,focus=focus))
-    return dict(schema="healthhub.atlas.v1",fixture=fixture,mesh_count=len(items),
+    atlas=dict(schema="healthhub.atlas.v1",fixture=fixture,mesh_count=len(items),
                 unmapped=sorted(paths.keys()-set(by_fj)),credit=CREDIT,licence=LICENCE,
                 source_units="unverified_native",concepts=names,isa_edges=pairs,items=items)
+    if fixture:
+        return atlas
+    from .systems import enrich
+    return enrich(raw,atlas)
 
 
 def read_obj(stream):

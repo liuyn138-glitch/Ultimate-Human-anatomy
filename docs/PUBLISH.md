@@ -69,3 +69,22 @@ foreach ($f in $files) {
 以上是单次成功路径。断网或上传遗漏时对照本地和远端的现有文件，使用 gh release upload 补缺，不用 --clobber。核验该批次数据来源、再分发许可、文件清单、摘要和基本测试通过后，使用 gh release edit $tag --repo $repo --draft=false --prerelease=true 公开候选版。独立审查未完成要如实标注。再次查看 URL 与文件清单、确认 isDraft 为 false。若当前 CLI 不支持草稿下载，使用授权的 GitHub Releases API 按草稿发行 ID 拉取校验，不可靠空目录判通过。候选版和正式版分别管理，双方验收通过、版本已集成后再从集成提交生成正式版并复核。
 
 [GitHub 文件限制](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) · [Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) · [CLI](https://cli.github.com/manual/gh_release_create)
+
+## v0.1 候选包的完整验收路径
+
+完成 README 中的 run、verify、deliver、plates 和 privacy 后，检查 41 张原始投影、11 张图版、动画、两个场景及其交换件。批次说明和本机测试摘要应随生产源码提交，目录为 reports/codex。原始四项输入的字节摘要须匹配已审阅的来源锁。以下命令为原核心打包流程增加同一提交的证据、图版和模型。仅在干净的发布提交上使用。
+
+~~~powershell
+$sha = (git rev-parse HEAD).Trim()
+$tag = 'healthhub-v0.1-rc-' + $sha.Substring(0,10)
+$dir = 'dist/' + $tag
+python tools/bundle.py --build build/release-03 --dest $dir --source $sha
+~~~
+
+复用上文的草稿上传流程，指明尚待独立复核。草稿与公开候选版分别回下载到不同的新目录。为每个目录执行以下比较，将目录名称替换为实际批次。
+
+~~~powershell
+python tools/receipt.py $dir $check --out build/download-receipt.json
+~~~
+
+SHA256SUMS 只登记其他文件。receipt.py 另比较清单本身，拒绝空清单、重复文件、缺失文件和额外文件。首次下载官方来源时算得的 SHA-256 是项目复现基线，不代表上游签名。

@@ -1,0 +1,3970 @@
+[
+  {
+    "actual": 11.910292258371818,
+    "clipped": false,
+    "expected": 11.910292258371818,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 1,
+    "linear_rgba": [
+      0.6222809553146362,
+      0.5315890312194824,
+      0.34254172444343567,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 240
+  },
+  {
+    "actual": 12.89648151397705,
+    "clipped": false,
+    "expected": 12.89648148184007,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 2,
+    "linear_rgba": [
+      0.6704946756362915,
+      0.5507649183273315,
+      0.3145996928215027,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 8
+  },
+  {
+    "actual": 13.71237564086914,
+    "clipped": false,
+    "expected": 13.712375767159322,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 3,
+    "linear_rgba": [
+      0.7103828191757202,
+      0.5666295289993286,
+      0.29148268699645996,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 16
+  },
+  {
+    "actual": 14.32231616973877,
+    "clipped": false,
+    "expected": 14.322316618965978,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 4,
+    "linear_rgba": [
+      0.7402021288871765,
+      0.5784894824028015,
+      0.27420103549957275,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 24
+  },
+  {
+    "actual": 14.699646949768066,
+    "clipped": false,
+    "expected": 14.699646695215122,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 5,
+    "linear_rgba": [
+      0.7586494088172913,
+      0.5858264565467834,
+      0.2635100185871124,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 32
+  },
+  {
+    "actual": 14.827875137329102,
+    "clipped": false,
+    "expected": 14.8278748609441,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 6,
+    "linear_rgba": [
+      0.764918327331543,
+      0.5883197784423828,
+      0.25987687706947327,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 40
+  },
+  {
+    "actual": 14.701396942138672,
+    "clipped": false,
+    "expected": 14.701396930003519,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 7,
+    "linear_rgba": [
+      0.758734941482544,
+      0.5858604907989502,
+      0.2634604275226593,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 48
+  },
+  {
+    "actual": 14.325740814208984,
+    "clipped": false,
+    "expected": 14.325740594883968,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 8,
+    "linear_rgba": [
+      0.7403695583343506,
+      0.5785560607910156,
+      0.2741040289402008,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 56
+  },
+  {
+    "actual": 13.717324256896973,
+    "clipped": false,
+    "expected": 13.717323840029245,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 9,
+    "linear_rgba": [
+      0.7106246948242188,
+      0.5667257308959961,
+      0.29134249687194824,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 64
+  },
+  {
+    "actual": 12.902737617492676,
+    "clipped": false,
+    "expected": 12.902737397134004,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 10,
+    "linear_rgba": [
+      0.670800507068634,
+      0.5508865714073181,
+      0.3144224286079407,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 72
+  },
+  {
+    "actual": 11.917582511901855,
+    "clipped": false,
+    "expected": 11.91758260257221,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 11,
+    "linear_rgba": [
+      0.6226373910903931,
+      0.5317307710647583,
+      0.34233516454696655,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 80
+  },
+  {
+    "actual": 10.804915428161621,
+    "clipped": false,
+    "expected": 10.804915448163406,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 12,
+    "linear_rgba": [
+      0.5682402849197388,
+      0.5100955963134766,
+      0.3738607168197632,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 88
+  },
+  {
+    "actual": 9.613365173339844,
+    "clipped": false,
+    "expected": 9.613364827724602,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 13,
+    "linear_rgba": [
+      0.5099866986274719,
+      0.48692652583122253,
+      0.4076213240623474,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 96
+  },
+  {
+    "actual": 8.395007133483887,
+    "clipped": false,
+    "expected": 8.395007221063253,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 14,
+    "linear_rgba": [
+      0.45042258501052856,
+      0.4632362425327301,
+      0.44214147329330444,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 104
+  },
+  {
+    "actual": 7.203090667724609,
+    "clipped": false,
+    "expected": 7.203090701918882,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 15,
+    "linear_rgba": [
+      0.3921510875225067,
+      0.4400601089000702,
+      0.4759124219417572,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 112
+  },
+  {
+    "actual": 6.089707851409912,
+    "clipped": false,
+    "expected": 6.089707741628111,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 16,
+    "linear_rgba": [
+      0.33771905303001404,
+      0.418410986661911,
+      0.5074582695960999,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 120
+  },
+  {
+    "actual": 5.103518486022949,
+    "clipped": false,
+    "expected": 5.103518518159866,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 17,
+    "linear_rgba": [
+      0.28950536251068115,
+      0.3992350697517395,
+      0.5354003310203552,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 128
+  },
+  {
+    "actual": 4.287624359130859,
+    "clipped": false,
+    "expected": 4.287624232840614,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 18,
+    "linear_rgba": [
+      0.24961718916893005,
+      0.38337045907974243,
+      0.558517336845398,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 136
+  },
+  {
+    "actual": 3.6776833534240723,
+    "clipped": false,
+    "expected": 3.677683381033958,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 19,
+    "linear_rgba": [
+      0.21979784965515137,
+      0.37151050567626953,
+      0.5757989883422852,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 144
+  },
+  {
+    "actual": 3.3003532886505127,
+    "clipped": false,
+    "expected": 3.3003533047848137,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 20,
+    "linear_rgba": [
+      0.201350599527359,
+      0.3641735315322876,
+      0.5864899754524231,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 152
+  },
+  {
+    "actual": 3.1721251010894775,
+    "clipped": false,
+    "expected": 3.1721251390558294,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 21,
+    "linear_rgba": [
+      0.1950816661119461,
+      0.36168020963668823,
+      0.5901231169700623,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 160
+  },
+  {
+    "actual": 3.298603057861328,
+    "clipped": false,
+    "expected": 3.2986030699964104,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 22,
+    "linear_rgba": [
+      0.20126503705978394,
+      0.36413949728012085,
+      0.5865395665168762,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 168
+  },
+  {
+    "actual": 3.6742594242095947,
+    "clipped": false,
+    "expected": 3.6742594051159614,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 23,
+    "linear_rgba": [
+      0.21963046491146088,
+      0.3714439272880554,
+      0.5758959650993347,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 176
+  },
+  {
+    "actual": 4.2826762199401855,
+    "clipped": false,
+    "expected": 4.282676159970684,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 24,
+    "linear_rgba": [
+      0.24937528371810913,
+      0.38327425718307495,
+      0.5586575269699097,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 184
+  },
+  {
+    "actual": 5.097262382507324,
+    "clipped": false,
+    "expected": 5.097262602865925,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 25,
+    "linear_rgba": [
+      0.28919950127601624,
+      0.3991134464740753,
+      0.5355775356292725,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 192
+  },
+  {
+    "actual": 6.0824174880981445,
+    "clipped": false,
+    "expected": 6.082417397427726,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 26,
+    "linear_rgba": [
+      0.3373626172542572,
+      0.41826921701431274,
+      0.5076648592948914,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 200
+  },
+  {
+    "actual": 7.195084571838379,
+    "clipped": false,
+    "expected": 7.195084551836537,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 27,
+    "linear_rgba": [
+      0.3917596936225891,
+      0.43990442156791687,
+      0.47613927721977234,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 208
+  },
+  {
+    "actual": 8.386634826660156,
+    "clipped": false,
+    "expected": 8.386635172275327,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 28,
+    "linear_rgba": [
+      0.45001327991485596,
+      0.4630734622478485,
+      0.4423786699771881,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 216
+  },
+  {
+    "actual": 9.604992866516113,
+    "clipped": false,
+    "expected": 9.604992778936676,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 29,
+    "linear_rgba": [
+      0.5095774531364441,
+      0.48676374554634094,
+      0.40785855054855347,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 224
+  },
+  {
+    "actual": 10.79690933227539,
+    "clipped": false,
+    "expected": 10.796909298081047,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 30,
+    "linear_rgba": [
+      0.5678489208221436,
+      0.5099399089813232,
+      0.3740875720977783,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 232
+  },
+  {
+    "actual": 11.910292625427246,
+    "clipped": false,
+    "expected": 11.910292258371818,
+    "field": "qin_ml_s",
+    "fj": "FJ2038",
+    "frame": 31,
+    "linear_rgba": [
+      0.6222809553146362,
+      0.5315890312194824,
+      0.34254172444343567,
+      1.0
+    ],
+    "role": "renal_artery_R",
+    "step": 240
+  },
+  {
+    "actual": 8.48645305633545,
+    "clipped": false,
+    "expected": 8.486453392962543,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 1,
+    "linear_rgba": [
+      0.4548932909965515,
+      0.46501436829566956,
+      0.4395504891872406,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 240
+  },
+  {
+    "actual": 9.139863014221191,
+    "clipped": false,
+    "expected": 9.139863383297776,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 2,
+    "linear_rgba": [
+      0.486837774515152,
+      0.47771957516670227,
+      0.4210371971130371,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 8
+  },
+  {
+    "actual": 9.721603393554688,
+    "clipped": false,
+    "expected": 9.721603474845333,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 3,
+    "linear_rgba": [
+      0.5152783989906311,
+      0.4890311658382416,
+      0.4045545756816864,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 16
+  },
+  {
+    "actual": 10.206249237060547,
+    "clipped": false,
+    "expected": 10.206248834105915,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 4,
+    "linear_rgba": [
+      0.5389721393585205,
+      0.49845483899116516,
+      0.3908229470252991,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 24
+  },
+  {
+    "actual": 10.57261848449707,
+    "clipped": false,
+    "expected": 10.57261813329338,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 5,
+    "linear_rgba": [
+      0.5568835735321045,
+      0.5055786967277527,
+      0.3804425001144409,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 32
+  },
+  {
+    "actual": 10.804698944091797,
+    "clipped": false,
+    "expected": 10.804699275998288,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 6,
+    "linear_rgba": [
+      0.5682297348976135,
+      0.5100913643836975,
+      0.37386685609817505,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 40
+  },
+  {
+    "actual": 10.892349243164062,
+    "clipped": false,
+    "expected": 10.892349202635556,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 7,
+    "linear_rgba": [
+      0.5725148320198059,
+      0.511795699596405,
+      0.3713834285736084,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 48
+  },
+  {
+    "actual": 10.831737518310547,
+    "clipped": false,
+    "expected": 10.831737190820121,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 8,
+    "linear_rgba": [
+      0.5695515871047974,
+      0.5106171369552612,
+      0.37310078740119934,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 56
+  },
+  {
+    "actual": 10.62551212310791,
+    "clipped": false,
+    "expected": 10.62551227631702,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 9,
+    "linear_rgba": [
+      0.55946946144104,
+      0.506607174873352,
+      0.3789438307285309,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 64
+  },
+  {
+    "actual": 10.282687187194824,
+    "clipped": false,
+    "expected": 10.282687477466974,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 10,
+    "linear_rgba": [
+      0.5427091717720032,
+      0.4999411404132843,
+      0.38865718245506287,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 72
+  },
+  {
+    "actual": 9.818245887756348,
+    "clipped": false,
+    "expected": 9.818245883035635,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 11,
+    "linear_rgba": [
+      0.5200031399726868,
+      0.4909103512763977,
+      0.40181636810302734,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 80
+  },
+  {
+    "actual": 9.252486228942871,
+    "clipped": false,
+    "expected": 9.252485819337675,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 12,
+    "linear_rgba": [
+      0.4923437535762787,
+      0.4799094498157501,
+      0.4178462326526642,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 88
+  },
+  {
+    "actual": 8.61013412475586,
+    "clipped": false,
+    "expected": 8.610133715974676,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 13,
+    "linear_rgba": [
+      0.460939884185791,
+      0.46741926670074463,
+      0.43604621291160583,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 96
+  },
+  {
+    "actual": 7.9192633628845215,
+    "clipped": false,
+    "expected": 7.919263442210994,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 14,
+    "linear_rgba": [
+      0.4271639883518219,
+      0.45398569107055664,
+      0.4556208550930023,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 104
+  },
+  {
+    "actual": 7.210069179534912,
+    "clipped": false,
+    "expected": 7.21006934417349,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 15,
+    "linear_rgba": [
+      0.39249226450920105,
+      0.44019579887390137,
+      0.47571471333503723,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 112
+  },
+  {
+    "actual": 6.513546466827393,
+    "clipped": false,
+    "expected": 6.513546607037238,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 16,
+    "linear_rgba": [
+      0.3584400415420532,
+      0.42665228247642517,
+      0.4954495131969452,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 120
+  },
+  {
+    "actual": 5.86013650894165,
+    "clipped": false,
+    "expected": 5.860136616702006,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 17,
+    "linear_rgba": [
+      0.32649555802345276,
+      0.41394710540771484,
+      0.5139628052711487,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 128
+  },
+  {
+    "actual": 5.2783966064453125,
+    "clipped": false,
+    "expected": 5.278396525154445,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 18,
+    "linear_rgba": [
+      0.29805493354797363,
+      0.40263548493385315,
+      0.5304454565048218,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 136
+  },
+  {
+    "actual": 4.793751239776611,
+    "clipped": false,
+    "expected": 4.7937511658938625,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 19,
+    "linear_rgba": [
+      0.27436116337776184,
+      0.39321184158325195,
+      0.5441770553588867,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 144
+  },
+  {
+    "actual": 4.427381992340088,
+    "clipped": false,
+    "expected": 4.4273818667063995,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 20,
+    "linear_rgba": [
+      0.25644978880882263,
+      0.38608798384666443,
+      0.5545575022697449,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 152
+  },
+  {
+    "actual": 4.195300579071045,
+    "clipped": false,
+    "expected": 4.195300724001488,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 21,
+    "linear_rgba": [
+      0.2451035976409912,
+      0.3815752863883972,
+      0.5611331462860107,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 160
+  },
+  {
+    "actual": 4.1076507568359375,
+    "clipped": false,
+    "expected": 4.1076507973642205,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 22,
+    "linear_rgba": [
+      0.24081848561763763,
+      0.3798709809780121,
+      0.5636165738105774,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 168
+  },
+  {
+    "actual": 4.168262958526611,
+    "clipped": false,
+    "expected": 4.168262809179655,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 23,
+    "linear_rgba": [
+      0.24378173053264618,
+      0.3810495436191559,
+      0.5618992447853088,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 176
+  },
+  {
+    "actual": 4.37448787689209,
+    "clipped": false,
+    "expected": 4.374487723682757,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 24,
+    "linear_rgba": [
+      0.2538638412952423,
+      0.3850594758987427,
+      0.5560562014579773,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 184
+  },
+  {
+    "actual": 4.717312335968018,
+    "clipped": false,
+    "expected": 4.7173125225328025,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 25,
+    "linear_rgba": [
+      0.27062416076660156,
+      0.3917255103588104,
+      0.5463427901268005,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 192
+  },
+  {
+    "actual": 5.181754112243652,
+    "clipped": false,
+    "expected": 5.181754116964152,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 26,
+    "linear_rgba": [
+      0.29333019256591797,
+      0.4007563292980194,
+      0.5331836342811584,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 200
+  },
+  {
+    "actual": 5.747514247894287,
+    "clipped": false,
+    "expected": 5.747514180662115,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 27,
+    "linear_rgba": [
+      0.32098957896232605,
+      0.411757230758667,
+      0.5171537399291992,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 208
+  },
+  {
+    "actual": 6.389866352081299,
+    "clipped": false,
+    "expected": 6.389866284025102,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 28,
+    "linear_rgba": [
+      0.3523934483528137,
+      0.4242474138736725,
+      0.49895378947257996,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 216
+  },
+  {
+    "actual": 7.0807366371154785,
+    "clipped": false,
+    "expected": 7.080736557788779,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 29,
+    "linear_rgba": [
+      0.38616934418678284,
+      0.4376809895038605,
+      0.4793791174888611,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 224
+  },
+  {
+    "actual": 7.789930820465088,
+    "clipped": false,
+    "expected": 7.789930655826289,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 30,
+    "linear_rgba": [
+      0.4208410680294037,
+      0.45147088170051575,
+      0.45928528904914856,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 232
+  },
+  {
+    "actual": 8.48645305633545,
+    "clipped": false,
+    "expected": 8.486453392962543,
+    "field": "qin_ml_s",
+    "fj": "FJ2046",
+    "frame": 31,
+    "linear_rgba": [
+      0.4548932909965515,
+      0.46501436829566956,
+      0.4395504891872406,
+      1.0
+    ],
+    "role": "renal_artery_L",
+    "step": 240
+  },
+  {
+    "actual": 8.48645305633545,
+    "clipped": false,
+    "expected": 8.486453392962543,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 1,
+    "linear_rgba": [
+      0.4548932909965515,
+      0.46501436829566956,
+      0.4395504891872406,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 240
+  },
+  {
+    "actual": 9.139863014221191,
+    "clipped": false,
+    "expected": 9.139863383297776,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 2,
+    "linear_rgba": [
+      0.486837774515152,
+      0.47771957516670227,
+      0.4210371971130371,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 8
+  },
+  {
+    "actual": 9.721603393554688,
+    "clipped": false,
+    "expected": 9.721603474845333,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 3,
+    "linear_rgba": [
+      0.5152783989906311,
+      0.4890311658382416,
+      0.4045545756816864,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 16
+  },
+  {
+    "actual": 10.206249237060547,
+    "clipped": false,
+    "expected": 10.206248834105915,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 4,
+    "linear_rgba": [
+      0.5389721393585205,
+      0.49845483899116516,
+      0.3908229470252991,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 24
+  },
+  {
+    "actual": 10.57261848449707,
+    "clipped": false,
+    "expected": 10.57261813329338,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 5,
+    "linear_rgba": [
+      0.5568835735321045,
+      0.5055786967277527,
+      0.3804425001144409,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 32
+  },
+  {
+    "actual": 10.804698944091797,
+    "clipped": false,
+    "expected": 10.804699275998288,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 6,
+    "linear_rgba": [
+      0.5682297348976135,
+      0.5100913643836975,
+      0.37386685609817505,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 40
+  },
+  {
+    "actual": 10.892349243164062,
+    "clipped": false,
+    "expected": 10.892349202635556,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 7,
+    "linear_rgba": [
+      0.5725148320198059,
+      0.511795699596405,
+      0.3713834285736084,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 48
+  },
+  {
+    "actual": 10.831737518310547,
+    "clipped": false,
+    "expected": 10.831737190820121,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 8,
+    "linear_rgba": [
+      0.5695515871047974,
+      0.5106171369552612,
+      0.37310078740119934,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 56
+  },
+  {
+    "actual": 10.62551212310791,
+    "clipped": false,
+    "expected": 10.62551227631702,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 9,
+    "linear_rgba": [
+      0.55946946144104,
+      0.506607174873352,
+      0.3789438307285309,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 64
+  },
+  {
+    "actual": 10.282687187194824,
+    "clipped": false,
+    "expected": 10.282687477466974,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 10,
+    "linear_rgba": [
+      0.5427091717720032,
+      0.4999411404132843,
+      0.38865718245506287,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 72
+  },
+  {
+    "actual": 9.818245887756348,
+    "clipped": false,
+    "expected": 9.818245883035635,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 11,
+    "linear_rgba": [
+      0.5200031399726868,
+      0.4909103512763977,
+      0.40181636810302734,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 80
+  },
+  {
+    "actual": 9.252486228942871,
+    "clipped": false,
+    "expected": 9.252485819337675,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 12,
+    "linear_rgba": [
+      0.4923437535762787,
+      0.4799094498157501,
+      0.4178462326526642,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 88
+  },
+  {
+    "actual": 8.61013412475586,
+    "clipped": false,
+    "expected": 8.610133715974676,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 13,
+    "linear_rgba": [
+      0.460939884185791,
+      0.46741926670074463,
+      0.43604621291160583,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 96
+  },
+  {
+    "actual": 7.9192633628845215,
+    "clipped": false,
+    "expected": 7.919263442210994,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 14,
+    "linear_rgba": [
+      0.4271639883518219,
+      0.45398569107055664,
+      0.4556208550930023,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 104
+  },
+  {
+    "actual": 7.210069179534912,
+    "clipped": false,
+    "expected": 7.21006934417349,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 15,
+    "linear_rgba": [
+      0.39249226450920105,
+      0.44019579887390137,
+      0.47571471333503723,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 112
+  },
+  {
+    "actual": 6.513546466827393,
+    "clipped": false,
+    "expected": 6.513546607037238,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 16,
+    "linear_rgba": [
+      0.3584400415420532,
+      0.42665228247642517,
+      0.4954495131969452,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 120
+  },
+  {
+    "actual": 5.86013650894165,
+    "clipped": false,
+    "expected": 5.860136616702006,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 17,
+    "linear_rgba": [
+      0.32649555802345276,
+      0.41394710540771484,
+      0.5139628052711487,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 128
+  },
+  {
+    "actual": 5.2783966064453125,
+    "clipped": false,
+    "expected": 5.278396525154445,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 18,
+    "linear_rgba": [
+      0.29805493354797363,
+      0.40263548493385315,
+      0.5304454565048218,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 136
+  },
+  {
+    "actual": 4.793751239776611,
+    "clipped": false,
+    "expected": 4.7937511658938625,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 19,
+    "linear_rgba": [
+      0.27436116337776184,
+      0.39321184158325195,
+      0.5441770553588867,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 144
+  },
+  {
+    "actual": 4.427381992340088,
+    "clipped": false,
+    "expected": 4.4273818667063995,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 20,
+    "linear_rgba": [
+      0.25644978880882263,
+      0.38608798384666443,
+      0.5545575022697449,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 152
+  },
+  {
+    "actual": 4.195300579071045,
+    "clipped": false,
+    "expected": 4.195300724001488,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 21,
+    "linear_rgba": [
+      0.2451035976409912,
+      0.3815752863883972,
+      0.5611331462860107,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 160
+  },
+  {
+    "actual": 4.1076507568359375,
+    "clipped": false,
+    "expected": 4.1076507973642205,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 22,
+    "linear_rgba": [
+      0.24081848561763763,
+      0.3798709809780121,
+      0.5636165738105774,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 168
+  },
+  {
+    "actual": 4.168262958526611,
+    "clipped": false,
+    "expected": 4.168262809179655,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 23,
+    "linear_rgba": [
+      0.24378173053264618,
+      0.3810495436191559,
+      0.5618992447853088,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 176
+  },
+  {
+    "actual": 4.37448787689209,
+    "clipped": false,
+    "expected": 4.374487723682757,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 24,
+    "linear_rgba": [
+      0.2538638412952423,
+      0.3850594758987427,
+      0.5560562014579773,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 184
+  },
+  {
+    "actual": 4.717312335968018,
+    "clipped": false,
+    "expected": 4.7173125225328025,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 25,
+    "linear_rgba": [
+      0.27062416076660156,
+      0.3917255103588104,
+      0.5463427901268005,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 192
+  },
+  {
+    "actual": 5.181754112243652,
+    "clipped": false,
+    "expected": 5.181754116964152,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 26,
+    "linear_rgba": [
+      0.29333019256591797,
+      0.4007563292980194,
+      0.5331836342811584,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 200
+  },
+  {
+    "actual": 5.747514247894287,
+    "clipped": false,
+    "expected": 5.747514180662115,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 27,
+    "linear_rgba": [
+      0.32098957896232605,
+      0.411757230758667,
+      0.5171537399291992,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 208
+  },
+  {
+    "actual": 6.389866352081299,
+    "clipped": false,
+    "expected": 6.389866284025102,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 28,
+    "linear_rgba": [
+      0.3523934483528137,
+      0.4242474138736725,
+      0.49895378947257996,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 216
+  },
+  {
+    "actual": 7.0807366371154785,
+    "clipped": false,
+    "expected": 7.080736557788779,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 29,
+    "linear_rgba": [
+      0.38616934418678284,
+      0.4376809895038605,
+      0.4793791174888611,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 224
+  },
+  {
+    "actual": 7.789930820465088,
+    "clipped": false,
+    "expected": 7.789930655826289,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 30,
+    "linear_rgba": [
+      0.4208410680294037,
+      0.45147088170051575,
+      0.45928528904914856,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 232
+  },
+  {
+    "actual": 8.48645305633545,
+    "clipped": false,
+    "expected": 8.486453392962543,
+    "field": "qin_ml_s",
+    "fj": "FJ3145",
+    "frame": 31,
+    "linear_rgba": [
+      0.4548932909965515,
+      0.46501436829566956,
+      0.4395504891872406,
+      1.0
+    ],
+    "role": "kidney_L",
+    "step": 240
+  },
+  {
+    "actual": 11.910292625427246,
+    "clipped": false,
+    "expected": 11.910292258371818,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 1,
+    "linear_rgba": [
+      0.6222809553146362,
+      0.5315890312194824,
+      0.34254172444343567,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 240
+  },
+  {
+    "actual": 12.89648151397705,
+    "clipped": false,
+    "expected": 12.89648148184007,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 2,
+    "linear_rgba": [
+      0.6704946756362915,
+      0.5507649183273315,
+      0.3145996928215027,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 8
+  },
+  {
+    "actual": 13.71237564086914,
+    "clipped": false,
+    "expected": 13.712375767159322,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 3,
+    "linear_rgba": [
+      0.7103828191757202,
+      0.5666295289993286,
+      0.29148268699645996,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 16
+  },
+  {
+    "actual": 14.32231616973877,
+    "clipped": false,
+    "expected": 14.322316618965978,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 4,
+    "linear_rgba": [
+      0.7402021288871765,
+      0.5784894824028015,
+      0.27420103549957275,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 24
+  },
+  {
+    "actual": 14.699646949768066,
+    "clipped": false,
+    "expected": 14.699646695215122,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 5,
+    "linear_rgba": [
+      0.7586494088172913,
+      0.5858264565467834,
+      0.2635100185871124,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 32
+  },
+  {
+    "actual": 14.827875137329102,
+    "clipped": false,
+    "expected": 14.8278748609441,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 6,
+    "linear_rgba": [
+      0.764918327331543,
+      0.5883197784423828,
+      0.25987687706947327,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 40
+  },
+  {
+    "actual": 14.701396942138672,
+    "clipped": false,
+    "expected": 14.701396930003519,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 7,
+    "linear_rgba": [
+      0.758734941482544,
+      0.5858604907989502,
+      0.2634604275226593,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 48
+  },
+  {
+    "actual": 14.325740814208984,
+    "clipped": false,
+    "expected": 14.325740594883968,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 8,
+    "linear_rgba": [
+      0.7403695583343506,
+      0.5785560607910156,
+      0.2741040289402008,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 56
+  },
+  {
+    "actual": 13.717324256896973,
+    "clipped": false,
+    "expected": 13.717323840029245,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 9,
+    "linear_rgba": [
+      0.7106246948242188,
+      0.5667257308959961,
+      0.29134249687194824,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 64
+  },
+  {
+    "actual": 12.902737617492676,
+    "clipped": false,
+    "expected": 12.902737397134004,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 10,
+    "linear_rgba": [
+      0.670800507068634,
+      0.5508865714073181,
+      0.3144224286079407,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 72
+  },
+  {
+    "actual": 11.917582511901855,
+    "clipped": false,
+    "expected": 11.91758260257221,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 11,
+    "linear_rgba": [
+      0.6226373910903931,
+      0.5317307710647583,
+      0.34233516454696655,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 80
+  },
+  {
+    "actual": 10.804915428161621,
+    "clipped": false,
+    "expected": 10.804915448163406,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 12,
+    "linear_rgba": [
+      0.5682402849197388,
+      0.5100955963134766,
+      0.3738607168197632,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 88
+  },
+  {
+    "actual": 9.613365173339844,
+    "clipped": false,
+    "expected": 9.613364827724602,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 13,
+    "linear_rgba": [
+      0.5099866986274719,
+      0.48692652583122253,
+      0.4076213240623474,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 96
+  },
+  {
+    "actual": 8.395007133483887,
+    "clipped": false,
+    "expected": 8.395007221063253,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 14,
+    "linear_rgba": [
+      0.45042258501052856,
+      0.4632362425327301,
+      0.44214147329330444,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 104
+  },
+  {
+    "actual": 7.203090667724609,
+    "clipped": false,
+    "expected": 7.203090701918882,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 15,
+    "linear_rgba": [
+      0.3921510875225067,
+      0.4400601089000702,
+      0.4759124219417572,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 112
+  },
+  {
+    "actual": 6.089707851409912,
+    "clipped": false,
+    "expected": 6.089707741628111,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 16,
+    "linear_rgba": [
+      0.33771905303001404,
+      0.418410986661911,
+      0.5074582695960999,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 120
+  },
+  {
+    "actual": 5.103518486022949,
+    "clipped": false,
+    "expected": 5.103518518159866,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 17,
+    "linear_rgba": [
+      0.28950536251068115,
+      0.3992350697517395,
+      0.5354003310203552,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 128
+  },
+  {
+    "actual": 4.287624359130859,
+    "clipped": false,
+    "expected": 4.287624232840614,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 18,
+    "linear_rgba": [
+      0.24961718916893005,
+      0.38337045907974243,
+      0.558517336845398,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 136
+  },
+  {
+    "actual": 3.6776833534240723,
+    "clipped": false,
+    "expected": 3.677683381033958,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 19,
+    "linear_rgba": [
+      0.21979784965515137,
+      0.37151050567626953,
+      0.5757989883422852,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 144
+  },
+  {
+    "actual": 3.3003532886505127,
+    "clipped": false,
+    "expected": 3.3003533047848137,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 20,
+    "linear_rgba": [
+      0.201350599527359,
+      0.3641735315322876,
+      0.5864899754524231,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 152
+  },
+  {
+    "actual": 3.1721251010894775,
+    "clipped": false,
+    "expected": 3.1721251390558294,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 21,
+    "linear_rgba": [
+      0.1950816661119461,
+      0.36168020963668823,
+      0.5901231169700623,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 160
+  },
+  {
+    "actual": 3.298603057861328,
+    "clipped": false,
+    "expected": 3.2986030699964104,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 22,
+    "linear_rgba": [
+      0.20126503705978394,
+      0.36413949728012085,
+      0.5865395665168762,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 168
+  },
+  {
+    "actual": 3.6742594242095947,
+    "clipped": false,
+    "expected": 3.6742594051159614,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 23,
+    "linear_rgba": [
+      0.21963046491146088,
+      0.3714439272880554,
+      0.5758959650993347,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 176
+  },
+  {
+    "actual": 4.2826762199401855,
+    "clipped": false,
+    "expected": 4.282676159970684,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 24,
+    "linear_rgba": [
+      0.24937528371810913,
+      0.38327425718307495,
+      0.5586575269699097,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 184
+  },
+  {
+    "actual": 5.097262382507324,
+    "clipped": false,
+    "expected": 5.097262602865925,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 25,
+    "linear_rgba": [
+      0.28919950127601624,
+      0.3991134464740753,
+      0.5355775356292725,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 192
+  },
+  {
+    "actual": 6.0824174880981445,
+    "clipped": false,
+    "expected": 6.082417397427726,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 26,
+    "linear_rgba": [
+      0.3373626172542572,
+      0.41826921701431274,
+      0.5076648592948914,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 200
+  },
+  {
+    "actual": 7.195084571838379,
+    "clipped": false,
+    "expected": 7.195084551836537,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 27,
+    "linear_rgba": [
+      0.3917596936225891,
+      0.43990442156791687,
+      0.47613927721977234,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 208
+  },
+  {
+    "actual": 8.386634826660156,
+    "clipped": false,
+    "expected": 8.386635172275327,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 28,
+    "linear_rgba": [
+      0.45001327991485596,
+      0.4630734622478485,
+      0.4423786699771881,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 216
+  },
+  {
+    "actual": 9.604992866516113,
+    "clipped": false,
+    "expected": 9.604992778936676,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 29,
+    "linear_rgba": [
+      0.5095774531364441,
+      0.48676374554634094,
+      0.40785855054855347,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 224
+  },
+  {
+    "actual": 10.79690933227539,
+    "clipped": false,
+    "expected": 10.796909298081047,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 30,
+    "linear_rgba": [
+      0.5678489208221436,
+      0.5099399089813232,
+      0.3740875720977783,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 232
+  },
+  {
+    "actual": 11.910292625427246,
+    "clipped": false,
+    "expected": 11.910292258371818,
+    "field": "qin_ml_s",
+    "fj": "FJ3147",
+    "frame": 31,
+    "linear_rgba": [
+      0.6222809553146362,
+      0.5315890312194824,
+      0.34254172444343567,
+      1.0
+    ],
+    "role": "kidney_R",
+    "step": 240
+  },
+  {
+    "actual": 7.006773471832275,
+    "clipped": false,
+    "expected": 7.0067733035187265,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 1,
+    "linear_rgba": [
+      0.382553368806839,
+      0.43624281883239746,
+      0.48147475719451904,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 240
+  },
+  {
+    "actual": 7.0699028968811035,
+    "clipped": false,
+    "expected": 7.0699027286344105,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 2,
+    "linear_rgba": [
+      0.3856396973133087,
+      0.43747031688690186,
+      0.47968608140945435,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 8
+  },
+  {
+    "actual": 7.151829242706299,
+    "clipped": false,
+    "expected": 7.1518294683444585,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 3,
+    "linear_rgba": [
+      0.3896450102329254,
+      0.43906334042549133,
+      0.47736483812332153,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 16
+  },
+  {
+    "actual": 7.2489728927612305,
+    "clipped": false,
+    "expected": 7.248972930995429,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 4,
+    "linear_rgba": [
+      0.3943942189216614,
+      0.44095224142074585,
+      0.47461244463920593,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 24
+  },
+  {
+    "actual": 7.3570876121521,
+    "clipped": false,
+    "expected": 7.357087481123425,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 5,
+    "linear_rgba": [
+      0.39967983961105347,
+      0.4430544674396515,
+      0.4715491831302643,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 32
+  },
+  {
+    "actual": 7.471447944641113,
+    "clipped": false,
+    "expected": 7.471447994096678,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 6,
+    "linear_rgba": [
+      0.4052707850933075,
+      0.4452781677246094,
+      0.4683089852333069,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 40
+  },
+  {
+    "actual": 7.5870561599731445,
+    "clipped": false,
+    "expected": 7.587056366735635,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 7,
+    "linear_rgba": [
+      0.4109227657318115,
+      0.44752609729766846,
+      0.4650334119796753,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 48
+  },
+  {
+    "actual": 7.698860168457031,
+    "clipped": false,
+    "expected": 7.698859958405452,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 8,
+    "linear_rgba": [
+      0.41638872027397156,
+      0.4497000575065613,
+      0.46186563372612,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 56
+  },
+  {
+    "actual": 7.801972389221191,
+    "clipped": false,
+    "expected": 7.801972415657002,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 9,
+    "linear_rgba": [
+      0.42142975330352783,
+      0.4517050087451935,
+      0.4589441120624542,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 64
+  },
+  {
+    "actual": 7.891887187957764,
+    "clipped": false,
+    "expected": 7.891887229319926,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 10,
+    "linear_rgba": [
+      0.4258255958557129,
+      0.4534533619880676,
+      0.45639652013778687,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 72
+  },
+  {
+    "actual": 7.964674472808838,
+    "clipped": false,
+    "expected": 7.964674690578005,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 11,
+    "linear_rgba": [
+      0.4293840825557709,
+      0.4548686742782593,
+      0.45433422923088074,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 80
+  },
+  {
+    "actual": 8.0171537399292,
+    "clipped": false,
+    "expected": 8.017153638101277,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 12,
+    "linear_rgba": [
+      0.4319497346878052,
+      0.45588910579681396,
+      0.45284730195999146,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 88
+  },
+  {
+    "actual": 8.047030448913574,
+    "clipped": false,
+    "expected": 8.047030490061049,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 13,
+    "linear_rgba": [
+      0.4334103763103485,
+      0.4564700424671173,
+      0.45200079679489136,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 96
+  },
+  {
+    "actual": 8.052999496459961,
+    "clipped": false,
+    "expected": 8.052999484661628,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 14,
+    "linear_rgba": [
+      0.4337022006511688,
+      0.456586092710495,
+      0.4518316686153412,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 104
+  },
+  {
+    "actual": 8.034799575805664,
+    "clipped": false,
+    "expected": 8.034799748196553,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 15,
+    "linear_rgba": [
+      0.4328124225139618,
+      0.4562322199344635,
+      0.4523473381996155,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 112
+  },
+  {
+    "actual": 7.993226528167725,
+    "clipped": false,
+    "expected": 7.993226696481383,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 16,
+    "linear_rgba": [
+      0.43077996373176575,
+      0.45542386174201965,
+      0.45352524518966675,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 120
+  },
+  {
+    "actual": 7.9300971031188965,
+    "clipped": false,
+    "expected": 7.930097271365699,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 17,
+    "linear_rgba": [
+      0.427693635225296,
+      0.45419633388519287,
+      0.45531392097473145,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 128
+  },
+  {
+    "actual": 7.848170757293701,
+    "clipped": false,
+    "expected": 7.8481705316556525,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 18,
+    "linear_rgba": [
+      0.4236883223056793,
+      0.4526033103466034,
+      0.45763516426086426,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 136
+  },
+  {
+    "actual": 7.7510271072387695,
+    "clipped": false,
+    "expected": 7.751027069004682,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 19,
+    "linear_rgba": [
+      0.41893911361694336,
+      0.4507144093513489,
+      0.46038755774497986,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 144
+  },
+  {
+    "actual": 7.6429123878479,
+    "clipped": false,
+    "expected": 7.642912518876687,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 20,
+    "linear_rgba": [
+      0.41365349292755127,
+      0.44861218333244324,
+      0.4634508192539215,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 152
+  },
+  {
+    "actual": 7.528552055358887,
+    "clipped": false,
+    "expected": 7.528552005903434,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 21,
+    "linear_rgba": [
+      0.40806254744529724,
+      0.44638851284980774,
+      0.4666910171508789,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 160
+  },
+  {
+    "actual": 7.4129438400268555,
+    "clipped": false,
+    "expected": 7.412943633264477,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 22,
+    "linear_rgba": [
+      0.4024105668067932,
+      0.44414058327674866,
+      0.4699665904045105,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 168
+  },
+  {
+    "actual": 7.301139831542969,
+    "clipped": false,
+    "expected": 7.30114004159466,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 23,
+    "linear_rgba": [
+      0.3969446122646332,
+      0.44196662306785583,
+      0.4731343686580658,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 176
+  },
+  {
+    "actual": 7.198027610778809,
+    "clipped": false,
+    "expected": 7.19802758434311,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 24,
+    "linear_rgba": [
+      0.3919035792350769,
+      0.43996164202690125,
+      0.47605589032173157,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 184
+  },
+  {
+    "actual": 7.108112812042236,
+    "clipped": false,
+    "expected": 7.108112770680186,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 25,
+    "linear_rgba": [
+      0.38750773668289185,
+      0.4382133185863495,
+      0.4786034822463989,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 192
+  },
+  {
+    "actual": 7.035325527191162,
+    "clipped": false,
+    "expected": 7.0353253094221015,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 26,
+    "linear_rgba": [
+      0.38394924998283386,
+      0.43679800629615784,
+      0.48066577315330505,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 200
+  },
+  {
+    "actual": 6.982846260070801,
+    "clipped": false,
+    "expected": 6.9828463618988295,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 27,
+    "linear_rgba": [
+      0.38138359785079956,
+      0.43577757477760315,
+      0.48215270042419434,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 208
+  },
+  {
+    "actual": 6.952969551086426,
+    "clipped": false,
+    "expected": 6.952969509939062,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 28,
+    "linear_rgba": [
+      0.3799229562282562,
+      0.4351966381072998,
+      0.48299920558929443,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 216
+  },
+  {
+    "actual": 6.947000503540039,
+    "clipped": false,
+    "expected": 6.947000515338486,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 29,
+    "linear_rgba": [
+      0.3796311318874359,
+      0.43508055806159973,
+      0.4831683039665222,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 224
+  },
+  {
+    "actual": 6.965200424194336,
+    "clipped": false,
+    "expected": 6.965200251803557,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 30,
+    "linear_rgba": [
+      0.38052091002464294,
+      0.4354344606399536,
+      0.4826526641845703,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 232
+  },
+  {
+    "actual": 7.006773471832275,
+    "clipped": false,
+    "expected": 7.0067733035187265,
+    "field": "qout_ml_s",
+    "fj": "FJ3477",
+    "frame": 31,
+    "linear_rgba": [
+      0.382553368806839,
+      0.43624281883239746,
+      0.48147475719451904,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 240
+  },
+  {
+    "actual": 7.006773471832275,
+    "clipped": false,
+    "expected": 7.0067733035187265,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 1,
+    "linear_rgba": [
+      0.382553368806839,
+      0.43624281883239746,
+      0.48147475719451904,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 240
+  },
+  {
+    "actual": 7.0699028968811035,
+    "clipped": false,
+    "expected": 7.0699027286344105,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 2,
+    "linear_rgba": [
+      0.3856396973133087,
+      0.43747031688690186,
+      0.47968608140945435,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 8
+  },
+  {
+    "actual": 7.151829242706299,
+    "clipped": false,
+    "expected": 7.1518294683444585,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 3,
+    "linear_rgba": [
+      0.3896450102329254,
+      0.43906334042549133,
+      0.47736483812332153,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 16
+  },
+  {
+    "actual": 7.2489728927612305,
+    "clipped": false,
+    "expected": 7.248972930995429,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 4,
+    "linear_rgba": [
+      0.3943942189216614,
+      0.44095224142074585,
+      0.47461244463920593,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 24
+  },
+  {
+    "actual": 7.3570876121521,
+    "clipped": false,
+    "expected": 7.357087481123425,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 5,
+    "linear_rgba": [
+      0.39967983961105347,
+      0.4430544674396515,
+      0.4715491831302643,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 32
+  },
+  {
+    "actual": 7.471447944641113,
+    "clipped": false,
+    "expected": 7.471447994096678,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 6,
+    "linear_rgba": [
+      0.4052707850933075,
+      0.4452781677246094,
+      0.4683089852333069,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 40
+  },
+  {
+    "actual": 7.5870561599731445,
+    "clipped": false,
+    "expected": 7.587056366735635,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 7,
+    "linear_rgba": [
+      0.4109227657318115,
+      0.44752609729766846,
+      0.4650334119796753,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 48
+  },
+  {
+    "actual": 7.698860168457031,
+    "clipped": false,
+    "expected": 7.698859958405452,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 8,
+    "linear_rgba": [
+      0.41638872027397156,
+      0.4497000575065613,
+      0.46186563372612,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 56
+  },
+  {
+    "actual": 7.801972389221191,
+    "clipped": false,
+    "expected": 7.801972415657002,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 9,
+    "linear_rgba": [
+      0.42142975330352783,
+      0.4517050087451935,
+      0.4589441120624542,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 64
+  },
+  {
+    "actual": 7.891887187957764,
+    "clipped": false,
+    "expected": 7.891887229319926,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 10,
+    "linear_rgba": [
+      0.4258255958557129,
+      0.4534533619880676,
+      0.45639652013778687,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 72
+  },
+  {
+    "actual": 7.964674472808838,
+    "clipped": false,
+    "expected": 7.964674690578005,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 11,
+    "linear_rgba": [
+      0.4293840825557709,
+      0.4548686742782593,
+      0.45433422923088074,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 80
+  },
+  {
+    "actual": 8.0171537399292,
+    "clipped": false,
+    "expected": 8.017153638101277,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 12,
+    "linear_rgba": [
+      0.4319497346878052,
+      0.45588910579681396,
+      0.45284730195999146,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 88
+  },
+  {
+    "actual": 8.047030448913574,
+    "clipped": false,
+    "expected": 8.047030490061049,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 13,
+    "linear_rgba": [
+      0.4334103763103485,
+      0.4564700424671173,
+      0.45200079679489136,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 96
+  },
+  {
+    "actual": 8.052999496459961,
+    "clipped": false,
+    "expected": 8.052999484661628,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 14,
+    "linear_rgba": [
+      0.4337022006511688,
+      0.456586092710495,
+      0.4518316686153412,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 104
+  },
+  {
+    "actual": 8.034799575805664,
+    "clipped": false,
+    "expected": 8.034799748196553,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 15,
+    "linear_rgba": [
+      0.4328124225139618,
+      0.4562322199344635,
+      0.4523473381996155,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 112
+  },
+  {
+    "actual": 7.993226528167725,
+    "clipped": false,
+    "expected": 7.993226696481383,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 16,
+    "linear_rgba": [
+      0.43077996373176575,
+      0.45542386174201965,
+      0.45352524518966675,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 120
+  },
+  {
+    "actual": 7.9300971031188965,
+    "clipped": false,
+    "expected": 7.930097271365699,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 17,
+    "linear_rgba": [
+      0.427693635225296,
+      0.45419633388519287,
+      0.45531392097473145,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 128
+  },
+  {
+    "actual": 7.848170757293701,
+    "clipped": false,
+    "expected": 7.8481705316556525,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 18,
+    "linear_rgba": [
+      0.4236883223056793,
+      0.4526033103466034,
+      0.45763516426086426,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 136
+  },
+  {
+    "actual": 7.7510271072387695,
+    "clipped": false,
+    "expected": 7.751027069004682,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 19,
+    "linear_rgba": [
+      0.41893911361694336,
+      0.4507144093513489,
+      0.46038755774497986,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 144
+  },
+  {
+    "actual": 7.6429123878479,
+    "clipped": false,
+    "expected": 7.642912518876687,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 20,
+    "linear_rgba": [
+      0.41365349292755127,
+      0.44861218333244324,
+      0.4634508192539215,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 152
+  },
+  {
+    "actual": 7.528552055358887,
+    "clipped": false,
+    "expected": 7.528552005903434,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 21,
+    "linear_rgba": [
+      0.40806254744529724,
+      0.44638851284980774,
+      0.4666910171508789,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 160
+  },
+  {
+    "actual": 7.4129438400268555,
+    "clipped": false,
+    "expected": 7.412943633264477,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 22,
+    "linear_rgba": [
+      0.4024105668067932,
+      0.44414058327674866,
+      0.4699665904045105,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 168
+  },
+  {
+    "actual": 7.301139831542969,
+    "clipped": false,
+    "expected": 7.30114004159466,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 23,
+    "linear_rgba": [
+      0.3969446122646332,
+      0.44196662306785583,
+      0.4731343686580658,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 176
+  },
+  {
+    "actual": 7.198027610778809,
+    "clipped": false,
+    "expected": 7.19802758434311,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 24,
+    "linear_rgba": [
+      0.3919035792350769,
+      0.43996164202690125,
+      0.47605589032173157,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 184
+  },
+  {
+    "actual": 7.108112812042236,
+    "clipped": false,
+    "expected": 7.108112770680186,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 25,
+    "linear_rgba": [
+      0.38750773668289185,
+      0.4382133185863495,
+      0.4786034822463989,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 192
+  },
+  {
+    "actual": 7.035325527191162,
+    "clipped": false,
+    "expected": 7.0353253094221015,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 26,
+    "linear_rgba": [
+      0.38394924998283386,
+      0.43679800629615784,
+      0.48066577315330505,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 200
+  },
+  {
+    "actual": 6.982846260070801,
+    "clipped": false,
+    "expected": 6.9828463618988295,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 27,
+    "linear_rgba": [
+      0.38138359785079956,
+      0.43577757477760315,
+      0.48215270042419434,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 208
+  },
+  {
+    "actual": 6.952969551086426,
+    "clipped": false,
+    "expected": 6.952969509939062,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 28,
+    "linear_rgba": [
+      0.3799229562282562,
+      0.4351966381072998,
+      0.48299920558929443,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 216
+  },
+  {
+    "actual": 6.947000503540039,
+    "clipped": false,
+    "expected": 6.947000515338486,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 29,
+    "linear_rgba": [
+      0.3796311318874359,
+      0.43508055806159973,
+      0.4831683039665222,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 224
+  },
+  {
+    "actual": 6.965200424194336,
+    "clipped": false,
+    "expected": 6.965200251803557,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 30,
+    "linear_rgba": [
+      0.38052091002464294,
+      0.4354344606399536,
+      0.4826526641845703,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 232
+  },
+  {
+    "actual": 7.006773471832275,
+    "clipped": false,
+    "expected": 7.0067733035187265,
+    "field": "qout_ml_s",
+    "fj": "FJ3478",
+    "frame": 31,
+    "linear_rgba": [
+      0.382553368806839,
+      0.43624281883239746,
+      0.48147475719451904,
+      1.0
+    ],
+    "role": "renal_vein_L",
+    "step": 240
+  },
+  {
+    "actual": 8.27242660522461,
+    "clipped": false,
+    "expected": 8.272426935407044,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 1,
+    "linear_rgba": [
+      0.44442975521087646,
+      0.4608527421951294,
+      0.4456145763397217,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 240
+  },
+  {
+    "actual": 8.415714263916016,
+    "clipped": false,
+    "expected": 8.415714049823281,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 2,
+    "linear_rgba": [
+      0.4514349102973938,
+      0.46363887190818787,
+      0.4415547549724579,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 8
+  },
+  {
+    "actual": 8.584537506103516,
+    "clipped": false,
+    "expected": 8.584537263977294,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 3,
+    "linear_rgba": [
+      0.4596884846687317,
+      0.4669215679168701,
+      0.4367714524269104,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 16
+  },
+  {
+    "actual": 8.771517753601074,
+    "clipped": false,
+    "expected": 8.771518193306893,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 4,
+    "linear_rgba": [
+      0.46882978081703186,
+      0.470557302236557,
+      0.43147364258766174,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 24
+  },
+  {
+    "actual": 8.968484878540039,
+    "clipped": false,
+    "expected": 8.968484873966334,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 5,
+    "linear_rgba": [
+      0.47845926880836487,
+      0.47438719868659973,
+      0.4258929193019867,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 32
+  },
+  {
+    "actual": 9.166829109191895,
+    "clipped": false,
+    "expected": 9.166828916859798,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 6,
+    "linear_rgba": [
+      0.4881560802459717,
+      0.478243887424469,
+      0.42027318477630615,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 40
+  },
+  {
+    "actual": 9.357881546020508,
+    "clipped": false,
+    "expected": 9.357881735552533,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 7,
+    "linear_rgba": [
+      0.49749642610549927,
+      0.48195880651474,
+      0.4148600101470947,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 48
+  },
+  {
+    "actual": 9.533293724060059,
+    "clipped": false,
+    "expected": 9.53329340509452,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 8,
+    "linear_rgba": [
+      0.5060721039772034,
+      0.48536959290504456,
+      0.4098900258541107,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 56
+  },
+  {
+    "actual": 9.685397148132324,
+    "clipped": false,
+    "expected": 9.6853975938082,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 9,
+    "linear_rgba": [
+      0.5135083198547363,
+      0.48832717537879944,
+      0.40558040142059326,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 64
+  },
+  {
+    "actual": 9.807546615600586,
+    "clipped": false,
+    "expected": 9.807546618769912,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 10,
+    "linear_rgba": [
+      0.5194800496101379,
+      0.4907023012638092,
+      0.402119517326355,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 72
+  },
+  {
+    "actual": 9.894401550292969,
+    "clipped": false,
+    "expected": 9.89440198145277,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 11,
+    "linear_rgba": [
+      0.5237263441085815,
+      0.4923911392688751,
+      0.3996586203575134,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 80
+  },
+  {
+    "actual": 9.942167282104492,
+    "clipped": false,
+    "expected": 9.942167685729263,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 12,
+    "linear_rgba": [
+      0.5260615348815918,
+      0.49331992864608765,
+      0.3983052372932434,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 88
+  },
+  {
+    "actual": 9.948756217956543,
+    "clipped": false,
+    "expected": 9.948756141117236,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 13,
+    "linear_rgba": [
+      0.526383638381958,
+      0.49344804883003235,
+      0.3981185853481293,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 96
+  },
+  {
+    "actual": 9.91387939453125,
+    "clipped": false,
+    "expected": 9.913879400501312,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 14,
+    "linear_rgba": [
+      0.5246785283088684,
+      0.49276986718177795,
+      0.3991067409515381,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 104
+  },
+  {
+    "actual": 9.839061737060547,
+    "clipped": false,
+    "expected": 9.839061744803578,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 15,
+    "linear_rgba": [
+      0.521020770072937,
+      0.491315096616745,
+      0.40122658014297485,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 112
+  },
+  {
+    "actual": 9.72757339477539,
+    "clipped": false,
+    "expected": 9.727573064592974,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 16,
+    "linear_rgba": [
+      0.5155702233314514,
+      0.48914724588394165,
+      0.40438541769981384,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 120
+  },
+  {
+    "actual": 9.584285736083984,
+    "clipped": false,
+    "expected": 9.584285950176735,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 17,
+    "linear_rgba": [
+      0.5085650682449341,
+      0.4863611161708832,
+      0.40844523906707764,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 128
+  },
+  {
+    "actual": 9.415462493896484,
+    "clipped": false,
+    "expected": 9.415462736022722,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 18,
+    "linear_rgba": [
+      0.5003114938735962,
+      0.4830784499645233,
+      0.4132285416126251,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 136
+  },
+  {
+    "actual": 9.228482246398926,
+    "clipped": false,
+    "expected": 9.228481806693123,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 19,
+    "linear_rgba": [
+      0.4911702275276184,
+      0.4794427156448364,
+      0.4185263514518738,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 144
+  },
+  {
+    "actual": 9.031515121459961,
+    "clipped": false,
+    "expected": 9.031515126033684,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 20,
+    "linear_rgba": [
+      0.4815407395362854,
+      0.4756127893924713,
+      0.42410707473754883,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 152
+  },
+  {
+    "actual": 8.833170890808105,
+    "clipped": false,
+    "expected": 8.83317108314022,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 21,
+    "linear_rgba": [
+      0.4718439280986786,
+      0.47175610065460205,
+      0.42972680926322937,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 160
+  },
+  {
+    "actual": 8.642118453979492,
+    "clipped": false,
+    "expected": 8.642118264447484,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 22,
+    "linear_rgba": [
+      0.4625035524368286,
+      0.46804118156433105,
+      0.4351399838924408,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 168
+  },
+  {
+    "actual": 8.466706275939941,
+    "clipped": false,
+    "expected": 8.466706594905498,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 23,
+    "linear_rgba": [
+      0.4539278745651245,
+      0.4646303951740265,
+      0.4401099681854248,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 176
+  },
+  {
+    "actual": 8.314602851867676,
+    "clipped": false,
+    "expected": 8.314602406191817,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 24,
+    "linear_rgba": [
+      0.44649165868759155,
+      0.4616728127002716,
+      0.44441959261894226,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 184
+  },
+  {
+    "actual": 8.192453384399414,
+    "clipped": false,
+    "expected": 8.192453381230106,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 25,
+    "linear_rgba": [
+      0.44051992893218994,
+      0.45929771661758423,
+      0.44788047671318054,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 192
+  },
+  {
+    "actual": 8.105598449707031,
+    "clipped": false,
+    "expected": 8.105598018547246,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 26,
+    "linear_rgba": [
+      0.4362736940383911,
+      0.4576088488101959,
+      0.4503414034843445,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 200
+  },
+  {
+    "actual": 8.057832717895508,
+    "clipped": false,
+    "expected": 8.057832314270753,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 27,
+    "linear_rgba": [
+      0.43393847346305847,
+      0.4566800594329834,
+      0.4516947567462921,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 208
+  },
+  {
+    "actual": 8.051243782043457,
+    "clipped": false,
+    "expected": 8.051243858882781,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 28,
+    "linear_rgba": [
+      0.43361636996269226,
+      0.4565519690513611,
+      0.45188143849372864,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 216
+  },
+  {
+    "actual": 8.08612060546875,
+    "clipped": false,
+    "expected": 8.086120599498706,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 29,
+    "linear_rgba": [
+      0.4353214502334595,
+      0.4572301208972931,
+      0.45089325308799744,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 224
+  },
+  {
+    "actual": 8.160938262939453,
+    "clipped": false,
+    "expected": 8.16093825519644,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 30,
+    "linear_rgba": [
+      0.43897920846939087,
+      0.45868492126464844,
+      0.44877341389656067,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 232
+  },
+  {
+    "actual": 8.27242660522461,
+    "clipped": false,
+    "expected": 8.272426935407044,
+    "field": "qout_ml_s",
+    "fj": "FJ3577",
+    "frame": 31,
+    "linear_rgba": [
+      0.44442975521087646,
+      0.4608527421951294,
+      0.4456145763397217,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 240
+  },
+  {
+    "actual": 8.27242660522461,
+    "clipped": false,
+    "expected": 8.272426935407044,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 1,
+    "linear_rgba": [
+      0.44442975521087646,
+      0.4608527421951294,
+      0.4456145763397217,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 240
+  },
+  {
+    "actual": 8.415714263916016,
+    "clipped": false,
+    "expected": 8.415714049823281,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 2,
+    "linear_rgba": [
+      0.4514349102973938,
+      0.46363887190818787,
+      0.4415547549724579,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 8
+  },
+  {
+    "actual": 8.584537506103516,
+    "clipped": false,
+    "expected": 8.584537263977294,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 3,
+    "linear_rgba": [
+      0.4596884846687317,
+      0.4669215679168701,
+      0.4367714524269104,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 16
+  },
+  {
+    "actual": 8.771517753601074,
+    "clipped": false,
+    "expected": 8.771518193306893,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 4,
+    "linear_rgba": [
+      0.46882978081703186,
+      0.470557302236557,
+      0.43147364258766174,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 24
+  },
+  {
+    "actual": 8.968484878540039,
+    "clipped": false,
+    "expected": 8.968484873966334,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 5,
+    "linear_rgba": [
+      0.47845926880836487,
+      0.47438719868659973,
+      0.4258929193019867,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 32
+  },
+  {
+    "actual": 9.166829109191895,
+    "clipped": false,
+    "expected": 9.166828916859798,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 6,
+    "linear_rgba": [
+      0.4881560802459717,
+      0.478243887424469,
+      0.42027318477630615,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 40
+  },
+  {
+    "actual": 9.357881546020508,
+    "clipped": false,
+    "expected": 9.357881735552533,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 7,
+    "linear_rgba": [
+      0.49749642610549927,
+      0.48195880651474,
+      0.4148600101470947,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 48
+  },
+  {
+    "actual": 9.533293724060059,
+    "clipped": false,
+    "expected": 9.53329340509452,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 8,
+    "linear_rgba": [
+      0.5060721039772034,
+      0.48536959290504456,
+      0.4098900258541107,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 56
+  },
+  {
+    "actual": 9.685397148132324,
+    "clipped": false,
+    "expected": 9.6853975938082,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 9,
+    "linear_rgba": [
+      0.5135083198547363,
+      0.48832717537879944,
+      0.40558040142059326,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 64
+  },
+  {
+    "actual": 9.807546615600586,
+    "clipped": false,
+    "expected": 9.807546618769912,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 10,
+    "linear_rgba": [
+      0.5194800496101379,
+      0.4907023012638092,
+      0.402119517326355,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 72
+  },
+  {
+    "actual": 9.894401550292969,
+    "clipped": false,
+    "expected": 9.89440198145277,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 11,
+    "linear_rgba": [
+      0.5237263441085815,
+      0.4923911392688751,
+      0.3996586203575134,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 80
+  },
+  {
+    "actual": 9.942167282104492,
+    "clipped": false,
+    "expected": 9.942167685729263,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 12,
+    "linear_rgba": [
+      0.5260615348815918,
+      0.49331992864608765,
+      0.3983052372932434,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 88
+  },
+  {
+    "actual": 9.948756217956543,
+    "clipped": false,
+    "expected": 9.948756141117236,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 13,
+    "linear_rgba": [
+      0.526383638381958,
+      0.49344804883003235,
+      0.3981185853481293,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 96
+  },
+  {
+    "actual": 9.91387939453125,
+    "clipped": false,
+    "expected": 9.913879400501312,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 14,
+    "linear_rgba": [
+      0.5246785283088684,
+      0.49276986718177795,
+      0.3991067409515381,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 104
+  },
+  {
+    "actual": 9.839061737060547,
+    "clipped": false,
+    "expected": 9.839061744803578,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 15,
+    "linear_rgba": [
+      0.521020770072937,
+      0.491315096616745,
+      0.40122658014297485,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 112
+  },
+  {
+    "actual": 9.72757339477539,
+    "clipped": false,
+    "expected": 9.727573064592974,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 16,
+    "linear_rgba": [
+      0.5155702233314514,
+      0.48914724588394165,
+      0.40438541769981384,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 120
+  },
+  {
+    "actual": 9.584285736083984,
+    "clipped": false,
+    "expected": 9.584285950176735,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 17,
+    "linear_rgba": [
+      0.5085650682449341,
+      0.4863611161708832,
+      0.40844523906707764,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 128
+  },
+  {
+    "actual": 9.415462493896484,
+    "clipped": false,
+    "expected": 9.415462736022722,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 18,
+    "linear_rgba": [
+      0.5003114938735962,
+      0.4830784499645233,
+      0.4132285416126251,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 136
+  },
+  {
+    "actual": 9.228482246398926,
+    "clipped": false,
+    "expected": 9.228481806693123,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 19,
+    "linear_rgba": [
+      0.4911702275276184,
+      0.4794427156448364,
+      0.4185263514518738,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 144
+  },
+  {
+    "actual": 9.031515121459961,
+    "clipped": false,
+    "expected": 9.031515126033684,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 20,
+    "linear_rgba": [
+      0.4815407395362854,
+      0.4756127893924713,
+      0.42410707473754883,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 152
+  },
+  {
+    "actual": 8.833170890808105,
+    "clipped": false,
+    "expected": 8.83317108314022,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 21,
+    "linear_rgba": [
+      0.4718439280986786,
+      0.47175610065460205,
+      0.42972680926322937,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 160
+  },
+  {
+    "actual": 8.642118453979492,
+    "clipped": false,
+    "expected": 8.642118264447484,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 22,
+    "linear_rgba": [
+      0.4625035524368286,
+      0.46804118156433105,
+      0.4351399838924408,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 168
+  },
+  {
+    "actual": 8.466706275939941,
+    "clipped": false,
+    "expected": 8.466706594905498,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 23,
+    "linear_rgba": [
+      0.4539278745651245,
+      0.4646303951740265,
+      0.4401099681854248,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 176
+  },
+  {
+    "actual": 8.314602851867676,
+    "clipped": false,
+    "expected": 8.314602406191817,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 24,
+    "linear_rgba": [
+      0.44649165868759155,
+      0.4616728127002716,
+      0.44441959261894226,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 184
+  },
+  {
+    "actual": 8.192453384399414,
+    "clipped": false,
+    "expected": 8.192453381230106,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 25,
+    "linear_rgba": [
+      0.44051992893218994,
+      0.45929771661758423,
+      0.44788047671318054,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 192
+  },
+  {
+    "actual": 8.105598449707031,
+    "clipped": false,
+    "expected": 8.105598018547246,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 26,
+    "linear_rgba": [
+      0.4362736940383911,
+      0.4576088488101959,
+      0.4503414034843445,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 200
+  },
+  {
+    "actual": 8.057832717895508,
+    "clipped": false,
+    "expected": 8.057832314270753,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 27,
+    "linear_rgba": [
+      0.43393847346305847,
+      0.4566800594329834,
+      0.4516947567462921,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 208
+  },
+  {
+    "actual": 8.051243782043457,
+    "clipped": false,
+    "expected": 8.051243858882781,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 28,
+    "linear_rgba": [
+      0.43361636996269226,
+      0.4565519690513611,
+      0.45188143849372864,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 216
+  },
+  {
+    "actual": 8.08612060546875,
+    "clipped": false,
+    "expected": 8.086120599498706,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 29,
+    "linear_rgba": [
+      0.4353214502334595,
+      0.4572301208972931,
+      0.45089325308799744,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 224
+  },
+  {
+    "actual": 8.160938262939453,
+    "clipped": false,
+    "expected": 8.16093825519644,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 30,
+    "linear_rgba": [
+      0.43897920846939087,
+      0.45868492126464844,
+      0.44877341389656067,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 232
+  },
+  {
+    "actual": 8.27242660522461,
+    "clipped": false,
+    "expected": 8.272426935407044,
+    "field": "qout_ml_s",
+    "fj": "FJ3578",
+    "frame": 31,
+    "linear_rgba": [
+      0.44442975521087646,
+      0.4608527421951294,
+      0.4456145763397217,
+      1.0
+    ],
+    "role": "renal_vein_R",
+    "step": 240
+  }
+]

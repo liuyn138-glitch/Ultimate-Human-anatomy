@@ -35,15 +35,17 @@ Run HealthHub v0.1 exclusively in this Anthropic-hosted Claude Code cloud sessio
 
 云端可先用 [renal.csv](examples/renal.csv) 和 [summary.json](examples/summary.json) 开始。正式场景发布后，向云端 Claude Code 发送 “Review the published HealthHub candidate”。两方就绪后，向本地 Codex 发送 “继续集成 HealthHub”。没有常驻代理或自动定时任务。
 
-## 初始版本实际验证了什么
+## v0.1 构建方实测
 
-| 模块 | 已有证据 | 还需在目标电脑上完成 |
-|---|---|---|
-| 双肾数值实验 | 已生成 2 工况 × 2 侧 × 240 步，共 960 行。14 项单元测试通过，包括守恒、步长收敛、几何缺件及发布门槛 | 独立求解、误差审计与故障注入 |
-| 三维场景 | 在 Blender 4.3.2 用 11 个目标测试网格和 1 个对照测试网格完成保存、回读与 6 组信号各 30 帧核对 | 用本机 Blender 5.3.x 导入官方图谱，检查实际覆盖、侧别、单位和坐标，导出 .blend、GLB 及静帧 |
-| 数据与发布 | 下载与索引程序、来源锁定、打包程序和发布流程已提供 | 实际下载与版本比对、发布模型、回下载验算、确认 GitHub 资产清单 |
+[候选交接状态与下载校验](docs/STATUS.md) · [生产批次与研究记录](reports/codex/RUN.md) · [检索表](reports/codex/organs.csv) · [波形](examples/renal.svg) · [测试记录](reports/codex/tests.txt)
 
-测试网格是四面体，不含人体几何。全身完整性的判据是选定版本中所有可用 OBJ 的覆盖率。该判据不保证有人体中的每条微血管、全部人群变异或可用于计算的管腔内表面。
+![双肾血流一个合成周期](reports/codex/renal-cycle.webp)
+
+2026-12-30 在 Blender 5.3.1 用官方 IS-A 4.0 构建并回读全身 2,234 个网格、双肾与血管 11 个网格。两份静态 GLB 已导出再导入。图版、原图、逐帧数据和 0D 实验随候选包提供。尚待独立复核，科研教学用途。
+
+[全身正背面](reports/codex/body.png) · [肾区结构与血管](reports/codex/renal.png) · [系统与坐标约定](docs/MODEL.md)
+
+完整性按这一版全部可用 OBJ 的 ID 计算。神经层主要覆盖头部，肺区可检索气管支气管树和肺血管。没有推补缺失结构。分类用于定位与浏览，图谱本身存在开放边界。请勿由空间相邻性推断连通、阻力或血流方向。
 
 ## 复现第一个实验
 
@@ -78,8 +80,12 @@ python tools/smoke.py
 ~~~powershell
 python healthhub.py run --out build/release-01
 python healthhub.py verify --out build/release-01
+python tools/deliver.py --build build/release-01
+python tools/plates.py --build build/release-01
+python tools/privacy.py --build build/release-01
 ~~~
 
+- 图版使用外部 Python 的 Pillow 13.0.0 和系统中文字体。隐私复扫使用本地 Git for Windows 随附的 libzstd。重建与验收详见[批次记录](reports/codex/RUN.md)。
 - 完整运行的核心产物包括 body.blend、renal.blend、atlas.json、sources.lock.json、renal.csv、summary.json 和构建与回读记录。只做肾区时，run 和 verify 都加 --scope renal。
 - 在 renal.blend 中使用实体视图的材质颜色模式，播放 1–30 帧。肾动脉与肾脏显示入口流量，肾静脉显示出口流量，腹主动脉与下腔静脉提供空间参照。
 - 缓存位于 data/raw。发现版本差异时另建 --raw 目录复核。运行被打断后可复用已验证输入，保留失败记录并换新输出目录。正式发布前必须检查覆盖、数值、坐标与许可。

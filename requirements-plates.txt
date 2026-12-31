@@ -1,0 +1,2 @@
+# Only for the external projection typesetting step
+Pillow==13.0.0

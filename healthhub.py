@@ -10,6 +10,8 @@ from pathlib import Path
 
 from hh.atlas import acquire, index, write_json
 from hh.renal import simulate
+from hh.experiments import experiment
+from hh.systems import export_lookup
 
 ROOT=Path(__file__).resolve().parent
 
@@ -79,7 +81,7 @@ def main():
         print("Python",sys.version.split()[0]); locate(a.blender);return
     out=(a.out or ROOT/"build"/a.command).resolve()
     if a.command=="demo":
-        simulate(new_folder(out));print("Synthetic results:",out);return
+        simulate(new_folder(out));experiment(out);print("Synthetic results:",out);return
     raw=a.raw.resolve()
     if a.command=="verify":
         atlas=json.loads((out/"atlas.json").read_text(encoding="utf-8"))
@@ -93,9 +95,11 @@ def main():
     new_folder(out)
     write_json(out/"atlas.json",atlas)
     write_json(out/"sources.lock.json",lock)
+    export_lookup(atlas,out)
     print("FJ mesh count",atlas["mesh_count"],"unmapped",len(atlas["unmapped"]),flush=True)
     if a.command=="index":return
     simulate(out)
+    experiment(out)
     scenes(exe,raw,out,atlas,a.scope)
     print("Verified local outputs:",out)
 
