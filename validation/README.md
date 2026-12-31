@@ -33,6 +33,7 @@ Output directories must be new or empty, so earlier evidence is never overwritte
 | `crosscheck_svzerod.py` | third-party check; needs svZeroDSolver |
 | `identifiability.py` | which measurements determine Rp, Rd and C |
 | `regulation_study.py` | R1: pressure-dependent resistance and autoregulation, eleven experiments |
+| `self_intersection.py` | exact self-intersection count of the source meshes; needs NumPy, about two minutes on four cores |
 | `fixtures.py`, `blend_fixture.py` | synthetic, labelled test assets |
 
 Shared modules: `spec.py` (contract constants), `analytical_reference.py`,

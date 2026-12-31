@@ -46,7 +46,7 @@ python validation/atlas_check.py --candidate <发行目录> --out build/claude/a
 | 按存储的索引 | 2,081 | 1,562,184 |
 | 合并逐位相同的坐标后 | 1 | 12 |
 
-唯一仍有开口的是 FJ3553（盲肠后动脉）。2,215 个网格封闭，另有 18 个含少量非流形边，共 126 条。逐网格数据见 [results/atlas_body_meshes.csv](results/atlas_body_meshes.csv)。自交没有检查。
+唯一仍有开口的是 FJ3553（盲肠后动脉）。2,215 个网格封闭，另有 18 个含少量非流形边，共 126 条。逐网格数据见 [results/atlas_body_meshes.csv](results/atlas_body_meshes.csv)。网格自交见 [REVIEW_PR3.md](REVIEW_PR3.md)。
 
 ## 2. 官方图谱有四对左右标签与位置相反（中，数据来源）
 
@@ -115,6 +115,8 @@ start = b / (-math.expm1(-n * math.log1p(k * (1 / rp + 1 / rd))))
 
 ## 已解决
 
+- 第 2 项的提示部分已由 PR 3 落实：检索表、Blender、GLB 与查看器都标出八个冲突对象。源数据的冲突本身仍在。
+- `regulation.py` 的稳态搜索会漏掉很小或相距很近的解，时间推进接受负步数。由 Codex 在 PR 5 中指出，已修正，见 [REVIEW_PR3.md](REVIEW_PR3.md)。
 - 第 1 项的表述已由 Codex 在 `reports/codex/RECHECK.md` 中更正。
 - 查看器点击播放后，首帧的时间差可能为负。由 Codex 发现并在 `b460565` 修复，合并 PR 3 后生效。
 - main 的导入程序曾拒绝 `FJ1383M` 等 241 个带 M 后缀的编号，场景回读曾跳过每条静脉的第二个网格。PR 1 合并后已修复，云端核对过 `18cbc97`。

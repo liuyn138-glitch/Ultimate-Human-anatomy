@@ -9,7 +9,7 @@
 | 仓库 | liuyn138-glitch/Ultimate-Human-anatomy |
 | 工作分支 | `claude/healthhub-v01`，直接位于主仓库 |
 | 起始基线 | main `034306250338c8127a37b88898e805ab501b0a51` |
-| 已合入的 main | `18cbc97072e8821492605f2e6995369368896422`，含 Codex 的 PR 1 |
+| 已合入的 main | `aca5ab771d13e4b262ff5c427ba51c3d805af4c8`，含 PR 1 至 5 |
 | 被测的发行 | `healthhub-v0.1-rc-e1b9cd577d`，已公开，12 个文件，登记的 11 个摘要全部一致，见 [RECHECK.md](RECHECK.md) |
 | 官方 OBJ 压缩包 | SHA-256 `ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793`，云端直接从 LSDB 下载，与来源锁一致 |
 | 输入 `examples/renal.csv` | SHA-256 `c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38` |
@@ -34,7 +34,7 @@
 
 | 测试 | 通过 | 跳过 |
 |---|---:|---:|
-| Python 单元测试 | 95 | 0（没有 Blender 时跳过 2） |
+| Python 单元测试 | 119 | 0（没有 Blender 时跳过 2） |
 | Node 单元测试 | 15 | 0 |
 | 浏览器测试 | 28 | 0（没有 `renal.glb` 时为 27） |
 | main 自带测试 @ `18cbc97` | 28 | 0 |
@@ -77,8 +77,8 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 
 ## 尚未完成
 
-1. 官方图谱四对左右标签的处理。
-2. 网格自交检查。
+1. 官方图谱四对左右标签的最终判断。提示已由 PR 3 加入。
+2. 不同器官之间的重叠检查。同一网格内的自交已核对，肾区为 0，见 [REVIEW_PR3.md](REVIEW_PR3.md)。
 3. 真实显卡、Firefox、Safari 与真实手机上的查看器测试。
 4. 解剖形态的专业审阅。
 
@@ -93,4 +93,4 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 5. 若重新生成 `renal.glb` 或 `body.glb`，同样更新该文件中的登记摘要，否则界面会显示“来源未核验”。
 6. 完整发行的复核已完成，见 RECHECK.md。
 
-后续研究 R1（压力依赖阻力与自身调节）已完成，在独立分支 `claude/healthhub-r1`，见 [R1.md](R1.md)。该分支另有 16 项单元测试。
+后续研究 R1（压力依赖阻力与自身调节）已完成并合入 main，见 [R1.md](R1.md)。PR 3 的合并后复核见 [REVIEW_PR3.md](REVIEW_PR3.md)。

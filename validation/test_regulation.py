@@ -3,12 +3,13 @@
 from __future__ import annotations
 
 import math
+import random
 import unittest
 from dataclasses import replace
 
 import regulation as reg
 import regulation_study as study
-from spec import CASES, DRIVE, ParameterError
+from spec import CASES, DRIVE, Bed, ParameterError
 
 SYM, LEFT = CASES["symmetric"]["L"], CASES["left_rp_x2"]["L"]
 REST = (72.0, 0.0, 0.0)
@@ -29,6 +30,13 @@ class Parameters(unittest.TestCase):
         for settings in ({"h": 0.0}, {"h": 0.1, "theta": 0.4}, {"h": 0.1, "theta": 1.1}, {"h": 20.0}):
             with self.subTest(settings=settings), self.assertRaises(ParameterError):
                 reg.simulate(SYM, reg.DEFAULT, flat, steps=5, initial=REST, **settings)
+
+    def test_step_counts_must_be_positive_integers(self):
+        """A negative count used to return the initial state as if it were a run."""
+        for steps in (-2, 0, 1.0, True, None):
+            for solver in (reg.simulate, reg.rk4):
+                with self.subTest(steps=steps, solver=solver.__name__), self.assertRaises(ParameterError):
+                    solver(SYM, reg.DEFAULT, flat, 0.1, steps, REST)
 
 
 class Steady(unittest.TestCase):
@@ -62,6 +70,35 @@ class Steady(unittest.TestCase):
         with self.assertRaises(ParameterError):
             reg.steady(SYM, wide, 90)
         self.assertTrue(reg.is_monotone(SYM, replace(wide, gain_m=3.7)))
+
+    def test_states_below_the_former_scan_are_found(self):
+        """Reported by the producer: Rp = 40000 gave no state although x = 0.018 mmHg."""
+        for rp, rd, dp in ((4e4, 8.0, 90.0), (1e9, 1e-3, 90.0), (1e-9, 1e3, 90.0), (2.0, 8.0, 1e-6), (2.0, 8.0, 1e6)):
+            with self.subTest(rp=rp, rd=rd, dp=dp):
+                x, q = reg.steady(Bed(rp, rd, 0.12), reg.OFF, dp)
+                self.assertAlmostEqual(x / (dp * rd / (rp + rd)), 1, delta=1e-12)
+                self.assertAlmostEqual(q / (dp / (rp + rd)), 1, delta=1e-12)
+
+    def test_range_contains_every_state(self):
+        rng = random.Random(2)
+        for _ in range(150):
+            r = replace(reg.DEFAULT, gain_m=rng.uniform(-3, 6), limit_m=rng.uniform(0.1, 4), gain_w=rng.uniform(0, 5), limit_w=rng.uniform(0.1, 2))
+            bed, dp = Bed(10 ** rng.uniform(-3, 5), 10 ** rng.uniform(-2, 3), 0.12), 10 ** rng.uniform(0, 3)
+            low, high = reg.steady_range(bed, r, dp)
+            states = reg.steady_states(bed, r, dp, 300)
+            self.assertEqual(len(states) % 2, 1, (bed, r, dp))
+            for x, q in states:
+                self.assertTrue(low * (1 - 1e-9) <= x <= high * (1 + 1e-9), (bed, r, dp))
+                self.assertAlmostEqual((x + bed.rp * q) / dp, 1, delta=1e-9)
+
+    def test_pair_and_tangent_at_a_fold(self):
+        """Two states closer than the scan step, then exactly one, then none."""
+        wide = replace(reg.DEFAULT, gain_m=4.0, limit_m=3.0, gain_w=0.0)
+        top = reg._extremum(lambda x: -reg.drive_of(SYM, wide, x), 40.0, 80.0)
+        turn = reg.drive_of(SYM, wide, top)
+        for shift, count in ((-1e-9, 3), (0.0, 2), (1e-9, 1)):
+            with self.subTest(shift=shift):
+                self.assertEqual(len(reg.steady_states(SYM, wide, turn * (1 + shift))), count)
 
 
 class Dynamics(unittest.TestCase):
