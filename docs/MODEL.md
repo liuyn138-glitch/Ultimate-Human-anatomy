@@ -66,3 +66,11 @@ v1 原字段不变。atlas.json 的每个 item 增加 primary、header_fma、rep
 每个几何报告的 bounds 为原坐标逐轴最小与最大值，vertex_components 按共享顶点的边图计数，nonmanifold_edges 在此专指关联面数不等于 2 的边，包含边界、孤边和多面边，不检查自交、法向一致性或非流形顶点。没有焊接、平滑顶点、修补、减面或体网格化。曲面明暗使用平滑着色。
 
 experiments.json 中 steady_LR_ml_s 按左、右排列。压力与流量的误差对照解析稳周期解，入口误差为压力误差除以 Rp，出口误差为压力误差除以 Rd。observed_order 为相邻两级最大压力误差比的以 2 为底对数。cyclic_balance_ml_s 用末步回绕重算第一步，区别于求解时用初值直接计算的 max_abs_balance_ml_s。frames.json 保存 8 个着色网格各 31 个样本，含 linear_rgba 和 clipped。着色前的线性 RGB 为 (0.04+0.88u, 0.30+0.35u, 0.68−0.51u)，u 为 q/18 截到 [0,1]。图版受光照和色彩变换影响，勿由截图反算流量。
+
+## 7. 候选版复核补充
+
+几何报告保留原顶点索引统计。[拓扑表](../reports/codex/topology.csv)在每个 FJ 内按原始 OBJ 坐标的双精度数值相等重新编号，距离容差为零，绝不跨 FJ 合并。折叠面单列，不计入面邻接。components 与 euler 只计算仍被面引用的顶点，孤立点另列。boundary_edges 仅一面相邻，multi_face_edges 超过两面，misoriented_pairs 表示恰好两面却以相同方向经过的边。边统计不能判定自交、非流形顶点、壁厚、端面或管腔。逐 FJ 追溯的[源重复清单](../reports/codex/source_duplicates.json)保留全部别名和原物体。禁止直接把重合物体的体积或计数相加。
+
+对非常慢的合成支路，设 $\mu=\Delta t(1/R_p+1/R_d)/C$。当 $n\mu<1$ 时，时间常数超过周期。用 $-\operatorname{expm1}(-n\operatorname{log1p}(\mu))$ 计算周期分母，以稳态压力为原点推进小偏差。先舍入 $a$ 再取对数会损失有效位，直接相减两个很接近的绝对压力也会使储量差失真。压力输出仍恢复原来的参考压，储量用偏差之差计算。演示工况沿用原路径，240 步的误差门槛仅适用于登记参数。若双精度下单步系数已舍入至 1，仍拒绝该组参数。极端顺应性只用于数值压力测试。
+
+v0.1 保留双方约定的线性色标。7.5 和 9 mL/s 的视觉差异较小，比较时应同时查阅数值和曲线。

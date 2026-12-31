@@ -45,7 +45,7 @@ Run HealthHub v0.1 exclusively in this Anthropic-hosted Claude Code cloud sessio
 
 [全身正背面](reports/codex/body.png) · [肾区结构与血管](reports/codex/renal.png) · [系统与坐标约定](docs/MODEL.md)
 
-完整性按这一版全部可用 OBJ 的 ID 计算。神经层主要覆盖头部，肺区可检索气管支气管树和肺血管。没有推补缺失结构。分类用于定位与浏览，图谱本身存在开放边界。请勿由空间相邻性推断连通、阻力或血流方向。
+完整性按这一版全部可用 OBJ 的 ID 计算。神经层主要覆盖头部，肺区可检索气管支气管树和肺血管。没有推补缺失结构。分类用于定位与浏览。已核对 2,234 个 FJ，其中 5 对在官方 OBJ 中共用相同几何，按原 ID 全部保留。肾区 11 个外表面按同坐标归并索引后均无边界边。[全身拓扑审计](reports/codex/RECHECK.md)列出残余问题。请勿由空间相邻性推断连通、阻力或血流方向。
 
 ## 复现第一个实验
 
@@ -83,6 +83,8 @@ python healthhub.py verify --out build/release-01
 python tools/deliver.py --build build/release-01
 python tools/plates.py --build build/release-01
 python tools/privacy.py --build build/release-01
+python tools/topology.py --build build/release-01 --out build/topology-01.csv
+python tools/source_duplicates.py --build build/release-01 --out build/duplicates-01.json
 ~~~
 
 - 图版使用外部 Python 的 Pillow 13.0.0 和系统中文字体。隐私复扫使用本地 Git for Windows 随附的 libzstd。重建与验收详见[批次记录](reports/codex/RUN.md)。
