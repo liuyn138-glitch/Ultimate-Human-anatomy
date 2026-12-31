@@ -6,6 +6,7 @@ Optional prerequisites add stages; without them the stage is recorded as BLOCKED
 never as passed:
 
     --candidate DIR   files of one release (atlas, GLB, .blend, tables, checksums)
+    --sources DIR     official BodyParts3D archive and tables, if the release lacks them
     --experiments F   examples/experiments.json written by the primary
     --bpy PYTHON      interpreter with bpy 5.3 for the .blend inspection
     --svzerod PYTHON  interpreter with svzerod for the third-party cross-check
@@ -53,8 +54,9 @@ def plan(args: argparse.Namespace) -> tuple[dict[str, tuple], dict[str, str]]:
     for module in sorted(p.stem for p in HERE.glob("test_*.py")):
         stages[f"unit/{module}"] = ([sys.executable, "-m", "unittest", "discover", "-s", str(HERE), "-p", f"{module}.py"], environment, normal)
     blocked: dict[str, str] = {}
-    if args.experiments:
-        stages["cross_audit"] = (script("cross_audit.py", "--experiments", args.experiments, "--out", out / "cross_audit"), {}, normal)
+    published = args.experiments or ROOT / "examples/experiments.json"
+    if published.is_file():
+        stages["cross_audit"] = (script("cross_audit.py", "--experiments", published, "--out", out / "cross_audit"), {}, normal)
     else:
         blocked["cross_audit"] = "BLOCKED_ASSET: examples/experiments.json not supplied"
     if args.svzerod:
@@ -92,7 +94,7 @@ def execute(item: tuple[str, tuple]) -> tuple[str, dict]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Reproduce the full verification evidence.")
     parser.add_argument("--out", type=Path, required=True)
-    for name in ("--candidate", "--experiments", "--bpy", "--svzerod"):
+    for name in ("--candidate", "--sources", "--experiments", "--bpy", "--svzerod"):
         parser.add_argument(name, type=Path)
     parser.add_argument("--viewer", action="store_true")
     args = parser.parse_args(argv)
@@ -116,6 +118,7 @@ def main(argv: list[str] | None = None) -> int:
     else:
         blocked["scene"] = "BLOCKED: needs --candidate with renal.blend and --bpy"
     atlas = ["--candidate", args.candidate] if args.candidate else []
+    atlas += ["--sources", args.sources] if args.sources else []
     atlas += ["--scene-report", scene] if scene and scene.is_file() else []
     results["atlas"] = execute(("atlas", (script("atlas_check.py", *atlas, "--out", out / "atlas"), {}, {0: PASS, 3: "INCOMPLETE"})))[1]
 

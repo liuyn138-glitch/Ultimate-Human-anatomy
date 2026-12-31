@@ -14,7 +14,7 @@ python -m unittest discover -s validation -p "test_*.py" -v
 Everything at once, in parallel, with optional prerequisites:
 
 ```bash
-python validation/reproduce.py --out build/claude/full-01 [--candidate DIR] [--experiments FILE] [--bpy PYTHON] [--svzerod PYTHON] [--viewer]
+python validation/reproduce.py --out build/claude/full-01 [--candidate DIR] [--sources DIR] [--experiments FILE] [--bpy PYTHON] [--svzerod PYTHON] [--viewer]
 ```
 
 Output directories must be new or empty, so earlier evidence is never overwritten.
@@ -27,7 +27,7 @@ Output directories must be new or empty, so earlier evidence is never overwritte
 | `convergence.py` | 60, 120, 240, 480 steps; `--with-primary` adds the primary as a black box |
 | `experiments.py` | constant drive, exchange, translation, extremes, rejection |
 | `fault_injection.py` | 42 defects and 6 controls through the real command line |
-| `atlas_check.py` | metadata, official tables, OBJ and GLB geometry, bindings, frames |
+| `atlas_check.py` | metadata, official tables, OBJ and GLB geometry, bindings, frames; `--scope body` audits all 2,234 source meshes |
 | `blend_inspect.py` | read-only `.blend` inspection; needs `pip install bpy==5.3.1` on CPython 3.13 |
 | `cross_audit.py` | recomputes the statistics in `examples/experiments.json` |
 | `crosscheck_svzerod.py` | third-party check; needs svZeroDSolver |

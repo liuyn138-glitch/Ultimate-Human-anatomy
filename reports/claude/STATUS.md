@@ -1,6 +1,6 @@
 # 当前状态
 
-更新日期 2026-12-30。每次恢复工作时先读本文件，再读 [ISSUES.md](ISSUES.md)。
+更新日期 2026-12-31。每次恢复工作时先读本文件，再读 [ISSUES.md](ISSUES.md)。
 
 ## 版本
 
@@ -8,9 +8,10 @@
 |---|---|
 | 仓库 | liuyn138-glitch/Ultimate-Human-anatomy |
 | 工作分支 | `claude/healthhub-v01`，直接位于主仓库 |
-| 基线 | main `034306250338c8127a37b88898e805ab501b0a51` |
-| 被测的 Codex 版本 | `e1b9cd577dc1201eae2b95ef1598a7884b789ba5` |
-| 被测的发行 | `healthhub-v0.1-rc-e1b9cd577d`，**草稿**，11 个登记文件中已上传 7 个 |
+| 起始基线 | main `034306250338c8127a37b88898e805ab501b0a51` |
+| 已合入的 main | `18cbc97072e8821492605f2e6995369368896422`，含 Codex 的 PR 1 |
+| 被测的发行 | `healthhub-v0.1-rc-e1b9cd577d`，**草稿**，11 个登记文件中已上传 8 个 |
+| 官方 OBJ 压缩包 | SHA-256 `ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793`，云端直接从 LSDB 下载，与来源锁一致 |
 | 输入 `examples/renal.csv` | SHA-256 `c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38` |
 | 输入 `examples/summary.json` | SHA-256 `582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01` |
 
@@ -24,7 +25,7 @@
 | M1 | 解析与离散参考解 | 完成 |
 | M2 | 数值核验、收敛、守恒 | 完成 |
 | M3 | 错误注入 | 完成，42 / 42，误报 0 / 6 |
-| M4 | 解剖元数据与几何核查 | 肾区完成；全身几何 BLOCKED_ASSET |
+| M4 | 解剖元数据与几何核查 | 肾区与全身源网格完成；`body.glb`、`body.blend` BLOCKED_ASSET |
 | M5 | 交互查看器与浏览器测试 | 完成，28 / 28，仅 Chromium |
 | M6 | 报告与路线图 | 完成 |
 | M7 | 全量回归与 Pull Request | 见 PR 页面 |
@@ -33,11 +34,10 @@
 
 | 测试 | 通过 | 跳过 |
 |---|---:|---:|
-| Python 单元测试 | 89 | 0（没有 Blender 时跳过 2） |
+| Python 单元测试 | 95 | 0（没有 Blender 时跳过 2） |
 | Node 单元测试 | 15 | 0 |
 | 浏览器测试 | 28 | 0（没有 `renal.glb` 时为 27） |
-| 主仓库 main 自带测试 | 14 | 0 |
-| Codex 分支自带测试 @ `e1b9cd5` | 28 | 0 |
+| main 自带测试 @ `18cbc97` | 28 | 0 |
 
 ## 环境
 
@@ -66,17 +66,19 @@ python -m venv build/claude/bpy && build/claude/bpy/bin/pip install bpy==5.3.1
 python -m venv build/claude/svz && build/claude/svz/bin/pip install git+https://github.com/SimVascular/svZeroDSolver
 ```
 
-发行补齐后，把全部文件下载到一个目录再运行：
+把发行文件下载到一个目录，官方 OBJ 压缩包与三张表下载到另一个目录，再运行：
 
 ```bash
-python validation/reproduce.py --out build/claude/full-03 --candidate <发行目录> --experiments examples/experiments.json --bpy build/claude/bpy/bin/python --svzerod build/claude/svz/bin/python --viewer
-python validation/atlas_check.py --candidate <发行目录> --scope body --out build/claude/atlas-body
+python validation/reproduce.py --out build/claude/full-03 --candidate <发行目录> --sources <官方文件目录> --bpy build/claude/bpy/bin/python --svzerod build/claude/svz/bin/python --viewer
+python validation/atlas_check.py --candidate <发行目录> --sources <官方文件目录> --scope body --out build/claude/atlas-body
 ```
+
+最后一条命令目前以状态 1 结束，原因是官方图谱自身的四对左右标签错误（ISSUES.md 第 2 项），不是程序故障。官方文件地址见 `reports/codex/sources.lock.json`。
 
 ## 尚未完成
 
-1. 全身 GLB、原始 OBJ 压缩包、图集：等待发行上传完整。
-2. 官方源文件的摘要核对：需要上述压缩包。
+1. `body.glb` 与 `body.blend`：等待发行上传完整。
+2. 网格自交检查。
 3. 真实显卡、Firefox、Safari 与真实手机上的查看器测试。
 4. 解剖形态的专业审阅。
 
@@ -86,7 +88,7 @@ python validation/atlas_check.py --candidate <发行目录> --scope body --out b
 
 1. 审查 PR，确认改动只在 `validation/`、`viewer/`、`reports/claude/`。
 2. 在合并后的工作树运行 `python validation/reproduce.py --out <新目录>`，状态应为 PASS。
-3. 处理 ISSUES.md 第 1 项（开口的表述）与第 4 项（一行数值修正）。
+3. 处理 ISSUES.md 第 1 项（开口的表述）、第 2 项（左右标签提示）与第 5 项（一行数值修正）。
 4. 若重新生成 `examples/`，查看器构建会拒绝运行，直到核对新数据并更新 `viewer/src/provenance.json`。
 5. 若重新生成 `renal.glb` 或 `body.glb`，同样更新该文件中的登记摘要，否则界面会显示“来源未核验”。
 6. 发行补齐后请求复核，云端将更新本报告。
