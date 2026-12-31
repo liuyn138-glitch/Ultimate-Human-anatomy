@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light">
+  <title>脉搏波实验室 · HealthHub R3</title>
+  <style>@@STYLE@@</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><defs>
+  <symbol id="ic-wave" viewBox="0 0 32 32"><path d="M2 17h6l3-8 5 16 5-21 3 13h6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-export" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="ic-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.5a1 1 0 0 1 1.5-.87l13 8.5a1.04 1.04 0 0 1 0 1.74l-13 8.5A1 1 0 0 1 6 20.5Z"/></symbol>
+  <symbol id="ic-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+  <symbol id="ic-step" viewBox="0 0 24 24"><path d="M6 5l10 7-10 7zM19 5v14"/></symbol>
+  <symbol id="ic-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2.2c-1.6 1.3-2 1.6-2 2.8m0 3h.01"/></symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="ic-reset" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.4 7M4 4v6h6"/></symbol>
+  <symbol id="ic-close" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">跳到实验区</a>
+<header><div class="wrap bar">
+  <div class="brand"><span><svg aria-hidden="true"><use href="#ic-wave"/></svg></span>HealthHub <b>R3</b></div>
+  <nav aria-label="实验分区">
+    <button data-page="0" class="active" aria-current="page">传播与反射</button><button data-page="1">模型对照</button>
+    <button data-page="2">时钟与辨识</button><button data-page="3">基准复核</button>
+  </nav>
+  <div class="actions">
+    <div class="segment short" id="units" aria-label="脉冲与模型显示单位"></div>
+    <button class="iconBtn" id="guide" aria-label="实验说明" title="实验说明"><svg><use href="#ic-question"/></svg></button>
+    <button id="export" class="btn" disabled><svg><use href="#ic-export"/></svg>导出 CSV</button>
+  </div>
+</div></header>
+<main class="wrap" id="main">
+  <noscript>请用本机支持 JavaScript 的浏览器打开。所有数据都嵌在文件中。</noscript>
+  <div id="fatal" role="alert" hidden></div>
+  <section class="page" id="propagation" aria-label="传播与反射">
+    <div class="intro">
+      <div><h1>脉搏波实验室</h1><p>合成单支肾动脉<span>·</span>80 mm<span>·</span>6 m/s<span>·</span>1D 弹性管与 RCR 耦合</p></div>
+      <div class="introRight"><span class="verified" id="status" role="status">正在核对数值</span>
+        <button class="plain" id="reset"><svg><use href="#ic-reset"/></svg>重置实验</button></div>
+    </div>
+    <div class="stage">
+      <article class="dark">
+        <div class="row top"><div><h2>沿程瞬时分布</h2><div class="sub" id="tubeNote">颜色表示相对压力 · 半径变化放大 15 倍</div></div>
+          <div class="segment night" id="field" aria-label="沿程显示物理量"></div></div>
+        <canvas id="space" aria-label="当前时刻的血管压力着色及沿程剖面，点击选择测点" tabindex="0"></canvas>
+        <div class="row spaceKey">
+          <div class="legend" id="spaceLegend"></div>
+          <span id="probeValue" class="num"></span>
+        </div>
+        <div class="jumps"><span>按参考波速定位</span><button data-fraction=".5">首波到中点</button><button data-fraction="1">抵达末端</button><button data-fraction="1.5">回波到中点</button></div>
+        <div class="transport">
+          <button class="play" id="play" title="播放或暂停 · 空格" aria-label="播放"><svg><use href="#ic-play"/></svg></button>
+          <button class="step flip" id="prev" aria-label="上一帧" title="上一帧 · ←"><svg><use href="#ic-step"/></svg></button>
+          <button class="step" id="next" aria-label="下一帧" title="下一帧 · →"><svg><use href="#ic-step"/></svg></button>
+          <div class="timeline"><input id="time" type="range" min="0" max="400" step="1" aria-label="当前帧">
+            <div class="ticks"><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50 ms</span></div></div>
+          <output id="readTime" for="time" class="num"></output>
+          <select id="speed" aria-label="回放速率" title="1× 用 10 秒回放 50 毫秒">
+            <option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option>
+          </select>
+        </div>
+      </article>
+      <aside class="panel conditions">
+        <div class="row"><h2>末端负载</h2><span class="hint">三元 Windkessel</span></div>
+        <div id="load" class="segment wide" aria-label="选择末端近端阻力"></div>
+        <div class="circuitWrap">
+          <svg class="circuit" viewBox="0 0 312 92" role="img" aria-label="出口流经近端阻力后，注入顺应腔及远端阻力">
+            <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M13 35h46l4-8 7 16 7-16 7 16 7-16 6 8h94l4-8 7 16 7-16 7 16 7-16 6 8h66M145 35v16m-15 0h30m-30 8h30m-15 0v16m-10 0h20m-16 4h12m-9 4h6"/>
+              <path class="flow" d="M18 35h30m-6-5 6 5-6 5"/>
+              <circle cx="12" cy="35" r="3"/><circle cx="295" cy="35" r="3"/>
+            </g>
+            <circle cx="145" cy="35" r="3.3" fill="currentColor"/>
+            <g text-anchor="middle"><text x="78" y="17" class="rp">Rₚ</text><text x="209" y="17">Rd</text>
+              <text x="145" y="17">pc</text><text x="173" y="63">C</text><text x="15" y="60">pʟ</text><text x="294" y="60">pᵥ</text></g>
+          </svg>
+          <div class="loadValues"><div><small>近端 Rₚ / Zc</small><strong id="ratio"></strong></div><div><small>高频反射 Γ∞</small><strong id="reflection"></strong></div></div>
+        </div>
+        <p id="loadCopy" class="note"></p>
+        <div class="rule"></div>
+        <div class="row"><h2><svg><use href="#ic-clock"/></svg>流量时钟偏移</h2><button id="switch" role="switch" aria-checked="false" aria-label="启用流量时钟偏移"><span></span></button></div>
+        <div class="delayLine"><label for="delay">观测延迟 δ</label><output class="num" for="delay" id="readDelay"></output></div>
+        <input id="delay" type="range" min="-10" max="10" step=".05" aria-label="观测延迟毫秒">
+        <div class="ticks"><span>−10 ms</span><span>0</span><span>+10 ms</span></div>
+        <canvas id="offsetChart" aria-label="中点流量真值与观测值"></canvas>
+        <div class="row little"><span>中点流量</span><div id="offsetLegend" class="legend"></div></div>
+      </aside>
+    </div>
+    <article class="panel history">
+      <div class="row historyHeading"><h2>三点同步记录 <span id="stationAxis"></span></h2>
+        <div class="legend" id="timeLegend"></div>
+        <label class="check"><input type="checkbox" checked id="showZero">叠加 0D 对照</label></div>
+      <div class="trio" id="stations"></div>
+      <div class="row bottom"><span id="historyNote"></span><button id="allFields" class="plain"><svg><use href="#ic-export"/></svg>全部 81 个位置</button></div>
+    </article>
+    <article class="panel slab">
+      <div class="row front"><div><h2>压力波往返路径</h2><p class="muted">向右上为前行，向右下为返回。拖动图上十字线，可同时定位时间与测点。</p></div>
+        <div id="mapValue" class="num"></div></div>
+      <div class="split">
+        <div><canvas id="travel" aria-label="压力变化时空图，左右方向键选择时间，上下方向键选择位置" tabindex="0"></canvas>
+          <div class="mapKey"><b>Δp</b><span>−6</span><i></i><span>+8 mmHg</span><span>虚线为静息波速参考</span></div>
+        </div>
+        <section class="soft terminal"><div class="row"><h3>出口与储腔</h3><b id="mapTime" class="num"></b></div>
+          <div id="terminal"></div><p>储腔净流入为 Qʟ − Qd。正值表示储量增加。独立脉冲从静息开始，参考压和远端压力均设为 95 mmHg。</p>
+        </section>
+      </div>
+    </article>
+    <div class="lesson"><b>动手试试</b>在 29 ms 附近暂停，切换低阻与高阻，观察中点回波方向。再打开时钟偏移，比较流量的实线和虚线。<button data-go="2" class="plain">为什么会混淆时差？ →</button></div>
+  </section>
+
+  <section class="page" id="comparison" hidden>
+    <div class="intro"><div><h1>相同均值，不同波形</h1><p>合成周期试验<span>·</span>有黏流体与弹性管<span>·</span>400 个单元<span>·</span>每周期取 1,200 个时刻</p></div>
+      <div class="segment" id="cycleType" aria-label="周期工况"></div></div>
+    <article class="panel slab">
+      <div class="row front"><h2>0D 与 1D 的一个周期</h2><div class="pack"><div class="segment" id="where" aria-label="测点"></div><div class="segment" id="what" aria-label="周期物理量"></div></div></div>
+      <div class="split">
+        <div><div id="cycleLegend" class="legend"></div><canvas id="cyclePlot" aria-label="周期波形对照"></canvas></div>
+        <div class="soft"><div id="cycleRead"></div><div class="rule"></div><div id="tones"></div></div>
+      </div>
+      <p id="cycleCopy" class="note"></p>
+    </article>
+    <article class="panel slab">
+      <div class="row front"><div><h2>什么时候需要传播模型？</h2><p class="muted">独立小扰动模型 · 给定入口流量 · 静息管阻已扣减 · 增益和相位分别判断</p></div>
+        <div class="pack">
+          <label>原 Rₚ <select id="decisionR" aria-label="模型选择原阻力"></select></label>
+          <label>相对时钟 <select id="clockBound" aria-label="相对时钟误差范围"><option value="0">同步</option><option value="5">±5 ms</option></select></label>
+        </div></div>
+      <div class="row decisionHead"><div class="legend decisionKey"><span>0D 够用</span><span>需要 1D</span><span>无法判别</span></div><span id="mapLabel"></span></div>
+      <div class="tableScroll"><table id="grid" aria-label="长度与频率决策表"></table></div>
+      <div id="decisionRead" class="note"></div>
+      <p class="muted">点击格子查看误差。各行是管长，各列是频率（Hz）。若时钟不确定性使合格与超限都成立，且增益仍合格，则无法判别。表格采用上方所选测点及物理量。</p>
+    </article>
+  </section>
+
+  <section class="page" id="clocks" hidden>
+    <div class="intro"><div><h1>毫秒级滞后来自哪里？</h1><p>实验一检验两个压力测点的共同时钟，实验二只改变流量仪的时间戳。两者的观测条件不同。</p></div></div>
+    <article class="panel slab">
+      <div class="row front"><h2><em>01</em> 单点压力能确定波速吗？</h2>
+        <label class="check"><input type="checkbox" id="near" checked>加上 40 mm 共钟测点</label></div>
+      <div class="split">
+        <div><div class="legend" id="commonLegend"></div><canvas id="commonPlot" aria-label="两个共钟测点的高斯脉冲"></canvas></div>
+        <div class="soft"><div class="row"><label for="velocity">假定波速</label><output class="num" id="trialV"></output></div>
+          <input type="range" id="velocity" min="3" max="12" step=".1" value="9" aria-label="替代假设波速">
+          <div class="ticks"><span>3 m/s</span><span>6</span><span>9</span><span>12 m/s</span></div>
+          <div id="commonRead"></div>
+          <button id="known" class="plain">还原真实波速</button></div>
+      </div>
+      <p class="note" id="commonCopy"></p>
+      <p class="muted" id="timeWrap"></p>
+    </article>
+    <article class="panel slab">
+      <div class="row front"><h2><em>02</em> 流量仪晚了，顺应性也会变吗？</h2><div class="pack"><div class="segment" id="fitModel" aria-label="时差反演模型"></div><div class="segment" id="fitLag" aria-label="流量仪延迟"></div></div></div>
+      <div class="row fitOpts"><div class="pack"><span>2 Hz 激励</span><div id="fitAmp" class="segment" aria-label="第二谐波的压力幅值"></div></div>
+        <div class="pack"><span>采样率</span><div id="fitRate" class="segment" aria-label="时差实验采样率"></div></div></div>
+      <div class="split">
+        <div><div class="legend" id="profileLegend"></div><canvas id="profilePlot" aria-label="随假设时差变化的拟合代价与保留频率误差"></canvas></div>
+        <div id="fitRead" class="soft"></div>
+      </div>
+      <p id="fitCopy" class="note"></p>
+      <p class="muted">入口压力已知。仅用均值、1 Hz 及所选 2 Hz 分量估计 Rₚ、Rd、C 与时差。7 Hz 单独预测。每个条件 512 组独立白噪声，流量标准差 0.1 mL/s。曲线对应无噪观测，分位数来自含噪试验。</p>
+    </article>
+    <article class="panel slab"><h2><em>03</em> 网格误差能解释这次延迟吗？</h2>
+      <div id="phaseRead"></div>
+      <div class="tableScroll"><table id="phaseTable"></table></div>
+      <p class="muted">对完整非线性压力驱动解，观测出口 Q。网格差均以 400 格、时间步缩至 1/4 为参考，不能当作总误差上界。与线性参考的差还包含有限振幅与基流效应。</p>
+    </article>
+  </section>
+
+  <section class="page" id="bench" hidden>
+    <div class="intro"><div><h1>数值复核与适用范围</h1><p>先核对传播和守恒，再与公开数据对照。参数和误差门槛均在主实验前登记。</p></div></div>
+    <div class="panel stats" id="totals"></div>
+    <article class="panel slab">
+      <div class="row front"><h2>A · 直管单脉冲</h2><div class="segment" id="viscosity" aria-label="直管黏性"></div></div>
+      <div class="split"><div><div class="legend" id="gridLegend"></div><canvas id="converge" aria-label="随着空间网格加密，压力误差的变化"></canvas></div>
+        <div class="soft" id="convergeRead"></div></div>
+      <div class="tableScroll"><table id="convergeTable"></table></div>
+      <p id="convergeCopy" class="muted"></p>
+    </article>
+    <article class="panel slab">
+      <div class="row front"><h2>B · 颈总动脉与三维参考解</h2><div id="origins" class="segment" aria-label="选择入口波形原点"></div></div>
+      <div class="row fitOpts"><div class="legend" id="refLegend"></div><div id="benchField" class="segment" aria-label="基准输出"></div></div>
+      <div class="split"><canvas id="refPlot" aria-label="颈总动脉基准波形对照"></canvas><div class="soft" id="refRead"></div></div>
+      <div class="tableScroll"><table id="refTable"></table></div>
+      <p class="muted">Boileau 等 2015 · DOI 10.1002/cnm.2732 · 作者数据 10.6084/m9.figshare.1586944.v1，CC0。采用第九周期 1 kHz 数值参考。三维曲线来自已发表的仿真。此算例用于方法核验。</p>
+    </article>
+    <article class="panel slab"><h2>实验边界与数据标识</h2><div class="muted" id="receipt"></div></article>
+  </section>
+  <footer><span>HealthHub R3 &nbsp; / &nbsp; 研究预览 · 仅限参考与合成试验</span><span>一维截面平均量 · 无个体测量 · 不用于临床决策</span></footer>
+</main>
+<dialog id="help"><div class="row front"><h2>如何读这组实验</h2><button class="iconBtn" aria-label="关闭说明" id="close"><svg><use href="#ic-close"/></svg></button></div>
+<div id="guideText"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script id="data" type="application/json" data-sha256="@@HASH@@">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>
