@@ -1,0 +1,3 @@
+# Binary wheels for CPython 3.12, Windows x64, numerical study only.
+numpy==2.3.5 --hash=sha256:86945f2ee6d10cdfd67bcb4069c1662dd711f7e2a4343db5cecec06b87cf31aa
+scipy==1.16.3 --hash=sha256:56edc65510d1331dae01ef9b658d428e33ed48b4f77b1d51caf479a0253f96dc

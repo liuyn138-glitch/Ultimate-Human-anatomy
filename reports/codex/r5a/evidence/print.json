@@ -1,0 +1,25 @@
+{
+  "bookmarks": 8,
+  "embedded_truetype": true,
+  "font": "NotoSansSC-VF.ttf",
+  "font_sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+  "font_subsets": 5,
+  "fonttools": "4.62.1",
+  "page_text_lengths": [
+    745,
+    939,
+    1108,
+    797,
+    917,
+    931,
+    767,
+    990
+  ],
+  "pages": 8,
+  "pypdf": "6.21.4",
+  "render": "Poppler pdftoppm, scale-to 900, 8/8 visually checked",
+  "repeat_bytes_equal": true,
+  "reportlab": "4.4.9",
+  "schema": "healthhub.r5a.report.v1",
+  "sha256": "3c207bdc0296aa2d4cf63b2b8fb988b83ee86916e7f609338b957c7528f14d0c"
+}

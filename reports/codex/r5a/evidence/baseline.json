@@ -1,0 +1,167 @@
+{
+  "clean": {
+    "checkout": "17032bc505f6c038b93f0eb26a30e89f5bce9eb8",
+    "clean_after": true,
+    "clean_before": true,
+    "commands": {
+      "tests": {
+        "command": "python -m unittest discover -s tests -v",
+        "errors": [],
+        "exit": 0,
+        "log_sha256": "04fa51218b9ca05dca29ff0d89bb797e0a2595b063a70ce65ed47c552e6a9520",
+        "passed": 201,
+        "ran": 201,
+        "seconds": 28.955,
+        "skipped": []
+      },
+      "validation": {
+        "command": "python -m unittest discover -s validation -v",
+        "errors": [
+          "ERROR: setUpClass (test_fault_injection.Campaign)"
+        ],
+        "exit": 1,
+        "expected": 167,
+        "log_sha256": "f86b1b75d8a5cff8c97d91b732a41055290e61dd53d99a3affcfe6f68f960215",
+        "passed": 156,
+        "ran": 158,
+        "reason": "PermissionError errno 13 opening directory examples/r3 in test_fault_injection.py:21",
+        "seconds": 145.144,
+        "skipped": [
+          "test_clean_scene (test_atlas.SceneInspection.test_clean_scene) ... skipped 'BLOCKED_TOOL: set HEALTHHUB_BPY to a Python with bpy'",
+          "test_every_scene_fault_is_detected (test_atlas.SceneInspection.test_every_scene_fault_is_detected) ... skipped 'BLOCKED_TOOL: set HEALTHHUB_BPY to a Python with bpy'"
+        ],
+        "unexecuted": 9
+      },
+      "viewer": {
+        "command": "node --test viewer/test/*.test.mjs",
+        "exit": 0,
+        "log_sha256": "56114ef86bc45f2b79bed9d4923c44210a2ddaa0df73c5911a9baefbf96aacb0",
+        "seconds": 0.4,
+        "summary": [
+          "tests 15",
+          "suites 0",
+          "pass 15",
+          "fail 0",
+          "cancelled 0",
+          "skipped 0",
+          "todo 0",
+          "duration_ms 259.4933"
+        ]
+      }
+    },
+    "dependencies": {
+      "llvmlite": "0.46.0",
+      "numba": "0.63.1",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "psutil": "7.2.2",
+      "pydicom": "3.0.1",
+      "scipy": "1.16.3",
+      "vtk": "9.5.2"
+    },
+    "node": "v24.24.0",
+    "python": "3.12.14",
+    "system": "Windows 11 AMD64"
+  },
+  "merged": [
+    {
+      "base": "13543359d8a6a542e168f71dfe03ff4abfd4b856",
+      "head": "37064c6bc8aeaae2ec2bcd7a5eb2016c446acd49",
+      "merge": "60aaeb1f70dbc656b15e9132282b03909855ce3d",
+      "merged": true,
+      "merged_at": "2026-12-31T14:01:09Z",
+      "n": 19,
+      "state": "closed"
+    },
+    {
+      "base": "13543359d8a6a542e168f71dfe03ff4abfd4b856",
+      "head": "97da092f48a77b826f2794b58d3b10685c11a30f",
+      "merge": "97da092f48a77b826f2794b58d3b10685c11a30f",
+      "merged": true,
+      "merged_at": "2026-12-31T14:01:50Z",
+      "n": 20,
+      "state": "closed"
+    },
+    {
+      "base": "13543359d8a6a542e168f71dfe03ff4abfd4b856",
+      "head": "c13bb0775bc8a62d8fbc103c99d6efd1945ce75d",
+      "merge": "c13bb0775bc8a62d8fbc103c99d6efd1945ce75d",
+      "merged": true,
+      "merged_at": "2026-12-31T14:01:50Z",
+      "n": 21,
+      "state": "closed"
+    },
+    {
+      "base": "60aaeb1f70dbc656b15e9132282b03909855ce3d",
+      "head": "5a3c58b968555063b94d55c3038428cd03426f3e",
+      "merge": "17032bc505f6c038b93f0eb26a30e89f5bce9eb8",
+      "merged": true,
+      "merged_at": "2026-12-31T14:01:48Z",
+      "n": 22,
+      "state": "closed"
+    }
+  ],
+  "runner": "raw unittest summary plus terminal ok lines, benchmark CLI stdout excluded",
+  "schema": "healthhub.r5a.baseline.v1",
+  "with_blender": {
+    "checkout": "17032bc505f6c038b93f0eb26a30e89f5bce9eb8",
+    "clean_after": true,
+    "clean_before": true,
+    "commands": {
+      "tests": {
+        "command": "python -m unittest discover -s tests -v",
+        "errors": [],
+        "exit": 0,
+        "log_sha256": "09ef4a073edf6152178a03cb5a1134068aa7c73f42243bf416b5c4b0c22af001",
+        "passed": 201,
+        "ran": 201,
+        "seconds": 13.314,
+        "skipped": []
+      },
+      "validation": {
+        "command": "python -m unittest discover -s validation -v",
+        "errors": [
+          "ERROR: setUpClass (test_fault_injection.Campaign)"
+        ],
+        "exit": 1,
+        "expected": 167,
+        "log_sha256": "1d6a0c303315ee3b9e6a9dddcef897ebf7786386854e5d9e864b905b5f2131f5",
+        "passed": 158,
+        "ran": 158,
+        "reason": "PermissionError errno 13 opening directory examples/r3 in test_fault_injection.py:21",
+        "seconds": 171.821,
+        "skipped": [],
+        "unexecuted": 9
+      },
+      "viewer": {
+        "command": "node --test viewer/test/*.test.mjs",
+        "exit": 0,
+        "log_sha256": "e81de4901c1b1b4a3c68cacb664c9a154ecfb3995a6c080bec8e29941435afc8",
+        "seconds": 0.364,
+        "summary": [
+          "tests 15",
+          "suites 0",
+          "pass 15",
+          "fail 0",
+          "cancelled 0",
+          "skipped 0",
+          "todo 0",
+          "duration_ms 237.5965"
+        ]
+      }
+    },
+    "dependencies": {
+      "llvmlite": "0.46.0",
+      "numba": "0.63.1",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "psutil": "7.2.2",
+      "pydicom": "3.0.1",
+      "scipy": "1.16.3",
+      "vtk": "9.5.2"
+    },
+    "node": "v24.24.0",
+    "python": "3.12.14",
+    "system": "Windows 11 AMD64"
+  }
+}

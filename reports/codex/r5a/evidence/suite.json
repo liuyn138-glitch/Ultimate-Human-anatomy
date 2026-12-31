@@ -1,0 +1,59 @@
+{
+  "python": "3.12.14",
+  "system": "Windows 11 AMD64",
+  "dependencies": {
+    "llvmlite": "0.46.0",
+    "numba": "0.63.1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "psutil": "7.2.2",
+    "pydicom": "3.0.1",
+    "scipy": "1.16.3",
+    "vtk": "9.5.2"
+  },
+  "node": "v24.24.0",
+  "checkout": "8b1a4a2b2792fb69ca886d8d1ebe57b201ea6614",
+  "clean_before": true,
+  "commands": {
+    "tests": {
+      "command": "python -m unittest discover -s tests -v",
+      "exit": 0,
+      "seconds": 42.711,
+      "log_sha256": "9d90cd0512fda76bc1152e082fa5bac9ae3177da03bbfa4fc6fb5532cca0ccd8",
+      "ran": 259,
+      "passed": 259,
+      "skipped": [],
+      "errors": []
+    },
+    "validation": {
+      "command": "python -m unittest discover -s validation -v",
+      "exit": 1,
+      "seconds": 193.542,
+      "log_sha256": "bd37ea8c9358f5179430ac265e71104724c985946b12541c9a5a0a9889886f4c",
+      "ran": 158,
+      "passed": 158,
+      "skipped": [],
+      "errors": [
+        "ERROR: setUpClass (test_fault_injection.Campaign)"
+      ]
+    },
+    "viewer": {
+      "command": "node --test viewer/test/*.test.mjs",
+      "exit": 0,
+      "seconds": 0.391,
+      "log_sha256": "cd15312b1c937a8f8775ef18f30f5d05848d7a4a404b8c12fa495148f1799049",
+      "summary": [
+        "✔ exports round-trip without loss (8.061ms)",
+        "ℹ tests 15",
+        "ℹ suites 0",
+        "ℹ pass 15",
+        "ℹ fail 0",
+        "ℹ cancelled 0",
+        "ℹ skipped 0",
+        "ℹ todo 0",
+        "ℹ duration_ms 264.5344"
+      ]
+    }
+  },
+  "clean_after": true
+}

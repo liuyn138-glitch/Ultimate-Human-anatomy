@@ -1,0 +1,23 @@
+{
+  "schema": "healthhub.r5a.replay.v1",
+  "checkout": "009f43908dec6b262a4c3921f230fc9bd95e6801",
+  "clean_before": true,
+  "clean_after": true,
+  "python": "Python 3.12.14",
+  "workers": 4,
+  "fresh_venv": true,
+  "source": "GitHub shallow clone; pinned reviewed HEAD",
+  "network": "pip --no-index, required hashes, local wheels and Python socket audit",
+  "exit": 0,
+  "elapsed": 100.876,
+  "log_sha256": "858d786b04fb3acefd26081e5af18e5acd7c2815a5656a7227b4b95e2ecc7ab2",
+  "identical": {
+    "fixtures.json": "8bbcd8a02aea9afdfdcd2b45c97f7871b47311b8b36d9134f233ac0acfc7855b",
+    "sweep.json": "bda196c6ac103cf41ba3af1aa5e14f570f3cca454d8318a002477b33bf864323",
+    "synthetic-index.json": "67fd46385ba32dde0d53671d8b685a65b0c21ba2921b2e8aba14b7ddc3e1ec73",
+    "synthetic-metrics.csv": "b470d5ee3d8658aa2d873073493e6cba2140c6bc24ef48b4fa836725f5385ad9",
+    "synthetic-metrics.json": "a0e21f7f964c3fe504bbac74588e9d61905b46da3e43f669ee7a46ee80d11995",
+    "synthetic.json": "71d6b52b43cbffb26cbec28d8369accf2f15d8381c743d9b095417623f7dec27",
+    "HealthHub-Renal-Prediction.html": "9e0a05b38e385d0c6f53447904f9029df9e465266399404c31bb885bc0ae318b"
+  }
+}

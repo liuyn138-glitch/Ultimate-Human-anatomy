@@ -1,0 +1,66 @@
+{
+  "python": "3.12.14",
+  "system": "Windows 11 AMD64",
+  "dependencies": {
+    "llvmlite": "0.46.0",
+    "numba": "0.63.1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "psutil": "7.2.2",
+    "pydicom": "3.0.1",
+    "scipy": "1.16.3",
+    "vtk": "9.5.2"
+  },
+  "node": "v24.24.0",
+  "checkout": "4acaf16088060cae1ff871cd18a5f03d463907b0",
+  "clean_before": true,
+  "commands": {
+    "tests": {
+      "command": "python -m unittest discover -s tests -v",
+      "exit": 0,
+      "seconds": 49.11,
+      "log_sha256": "aff97ba80918317951373f69e03d280f262005dace581a9d636bcd5e110a0e61",
+      "ran": 266,
+      "passed": 266,
+      "skipped": [],
+      "errors": [],
+      "standalone_ok": 0
+    },
+    "validation": {
+      "command": "python -m unittest discover -s validation -v",
+      "exit": 1,
+      "seconds": 211.954,
+      "log_sha256": "c7c79683de75a1b61b2bf511c63a35074bdce55f3d01ea7339ddd27605605f3d",
+      "ran": 158,
+      "passed": 158,
+      "skipped": [],
+      "errors": [
+        "ERROR: setUpClass (test_fault_injection.Campaign)"
+      ],
+      "standalone_ok": 4,
+      "unexecuted": 9,
+      "expected": 167,
+      "reason": "PermissionError errno 13 opening directory examples/r3 in test_fault_injection.py:21",
+      "adapter": "HEALTHHUB_BPY points to this checkout's tools/blender-python.cmd"
+    },
+    "viewer": {
+      "command": "node --test viewer/test/*.test.mjs",
+      "exit": 0,
+      "seconds": 0.421,
+      "log_sha256": "963c541a97d77309adcc5d02835995b9077f1df8732f11d53a77bedf7f1b59dd",
+      "summary": [
+        "✔ exports round-trip without loss (7.3964ms)",
+        "ℹ tests 15",
+        "ℹ suites 0",
+        "ℹ pass 15",
+        "ℹ fail 0",
+        "ℹ cancelled 0",
+        "ℹ skipped 0",
+        "ℹ todo 0",
+        "ℹ duration_ms 283.7332"
+      ]
+    }
+  },
+  "clean_after": true,
+  "review": "Cross-checked distinct test IDs, successes including standalone ok, unittest summary and separator-delimited error blocks against raw logs. Application fixture output is not a unittest failure."
+}

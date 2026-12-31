@@ -1,0 +1,46 @@
+{
+  "schema": "healthhub.r5a.direct_browsers.v1",
+  "checkout": "51c60d58d472f521f9146ad7e86f911c33aeecc1",
+  "input": "this_run",
+  "results": {
+    "chrome": {
+      "browser.json": {
+        "sha256": "c9481ed40b00cad61a4d0303a026101704d128a6b5533b40c70b78a3da0fde63",
+        "reference": "chrome.json",
+        "equal_bytes": true
+      },
+      "check.json": {
+        "sha256": "44a3d11d6fb781360cf552deb590288060a51c4f1d8e17a1cc1799c01261cb79",
+        "reference": "chrome-check.json",
+        "equal_bytes": true
+      }
+    },
+    "edge": {
+      "browser.json": {
+        "sha256": "e90dafb41685ae9905b341f388c1a7883acabac539632b8c347db99ef7673292",
+        "reference": "edge.json",
+        "equal_bytes": false
+      },
+      "check.json": {
+        "sha256": "a867f21f7a85aa8066d3c871bab4426de68f90bf39032cedec1d81c1f558b43d",
+        "reference": "edge-check.json",
+        "equal_bytes": true
+      }
+    }
+  },
+  "changed_edge_screens": [
+    {
+      "name": "narrow",
+      "prev": "695301baa44265d8bcc29ba443103f8951d0277ac09ddca6f32e9e8712876fa6",
+      "current": "0e94b2f34bf0bf504a03fb8671d87cd7f208f50d12c35eda283c02d7dddc25ab",
+      "pixels": 1,
+      "max_channel_difference": 1,
+      "shape": [
+        844,
+        390,
+        3
+      ]
+    }
+  ],
+  "non_screen_fields_equal": true
+}

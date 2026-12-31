@@ -1,0 +1,108 @@
+{
+  "schema": "healthhub.r5a.unit_iterations.v1",
+  "python": "3.12.14",
+  "scope": "local development stages prior to pinned clean checkouts",
+  "runs": [
+    {
+      "run": 1,
+      "log_sha256": "2be43166fc7c549b1fbec6be1877fced04f8354c1be76a829eea093fe8294736",
+      "modules": [
+        "test_r5a_math"
+      ],
+      "ran": 29,
+      "passed": 28,
+      "skipped": 0,
+      "seconds": 5.122,
+      "exit": 1,
+      "failures": [
+        "test_pressure_only (test_r5a_math.Signals.test_pressure_only)\r"
+      ]
+    },
+    {
+      "run": 2,
+      "log_sha256": "356e818499865a55c9f3e2cfb53bc532f759a658afa56e2af06ab149909afc25",
+      "modules": [
+        "test_r5a_math"
+      ],
+      "ran": 30,
+      "passed": 30,
+      "skipped": 0,
+      "seconds": 5.007,
+      "exit": 0,
+      "failures": []
+    },
+    {
+      "run": 3,
+      "log_sha256": "dccf3aeacac87ac21371fa9ec013e822f9d11bd05cb8d9dcf9ef5e81b21c950b",
+      "modules": [
+        "test_r5a_math",
+        "test_r5a_study"
+      ],
+      "ran": 45,
+      "passed": 45,
+      "skipped": 0,
+      "seconds": 6.118,
+      "exit": 0,
+      "failures": []
+    },
+    {
+      "run": 4,
+      "log_sha256": "ac7399e69d93050fd0c30ec98801b6682df29c76257042c81b8be5ef52d81c80",
+      "modules": [
+        "test_r5a_math",
+        "test_r5a_study"
+      ],
+      "ran": 46,
+      "passed": 46,
+      "skipped": 0,
+      "seconds": 7.505,
+      "exit": 0,
+      "failures": []
+    },
+    {
+      "run": 5,
+      "log_sha256": "fbcb108b9cac6543f3fb5be6c87371ea31c3a8b50cc14e4c14faf3dc30561768",
+      "modules": [
+        "test_r5a_lab",
+        "test_r5a_math",
+        "test_r5a_study"
+      ],
+      "ran": 51,
+      "passed": 51,
+      "skipped": 0,
+      "seconds": 9.408,
+      "exit": 0,
+      "failures": []
+    },
+    {
+      "run": 6,
+      "log_sha256": "88fa453e8d283bce7bc192da921f3f2436a7a577da9e9c3d72bcc2304c880246",
+      "modules": [
+        "test_r5a_equivalence"
+      ],
+      "ran": 4,
+      "passed": 4,
+      "skipped": 0,
+      "seconds": 0.123,
+      "exit": 0,
+      "failures": []
+    },
+    {
+      "run": 7,
+      "log_sha256": "1a4e3e22bf372ca298b14a39bef679c0750a7be3875e2b9468a0b88d6e767968",
+      "modules": [
+        "test_r5a_equivalence",
+        "test_r5a_lab",
+        "test_r5a_math",
+        "test_r5a_replay",
+        "test_r5a_study"
+      ],
+      "ran": 58,
+      "passed": 58,
+      "skipped": 0,
+      "seconds": 11.666,
+      "exit": 0,
+      "failures": []
+    }
+  ]
+}
