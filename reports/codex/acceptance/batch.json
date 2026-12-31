@@ -1,0 +1,127 @@
+{
+  "assets": {
+    "atlas.json": "57d1dbe9f611ea67853483edb636eca790355ab469eec5ad02c7e74cfa64ab3b",
+    "bindings.json": "80af7a0184b9f1a7e3adaae9c7ec2a1a6514f3db60336f50375ed86812f1db79",
+    "body.blend": "87ed60395cb7cb5bc0936540f546afe905d8650f7d9dc68608194d90bcc5f8b5",
+    "body.glb": "3ce4807b479eb36dbf214de5dfe18969c92cd27e0b0f7c96c439a4c33882f156",
+    "body_geometry.json": "56ef54684d4c3e31b8423e1c3d6c9ebc6bcad3bbf3bdc27cbba7cd48f63020c1",
+    "experiments.json": "320b6300c78047221f1210edb36f8693bc2baad3b4ce1885303f02f2097fdfb0",
+    "frames.json": "b44b463614de6ce78045ef97d6c8c7e14f283d8f8007b33e33cf29022e9e68a7",
+    "organs.csv": "bff9ac7a93de38d49175ce558e79fcda0052e63c136d8e70c071fe2a03286d8c",
+    "plates/plates.json": "2f130749ea927d09ca62caaedbef6a7a8df3344385b6a4af031525359d2ec63c",
+    "privacy.json": "53f6092c3bc7e4d7a80ac5b3a0945ab0ede87d640ae1d89cf63355d4b3c0d4da",
+    "renal.blend": "2df9fa063dca16d9596a81345bc72f9bd6faac71699d8895f7122a98c1ca5b94",
+    "renal.csv": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38",
+    "renal.glb": "328eaeee3e7ed6b7c1364839b98f6e6395b2174973ca7e02bd43568f43bffd54",
+    "renal.svg": "f3e2de18b7e33860802b98920865a9a7a84be03a71a511a0f8c9141083e03a5e",
+    "renal_geometry.json": "87ae78394bcc6981852a37c1cc02a3ce62e02ffe38943e9252312eccb84d602f",
+    "summary.json": "aeea2284fb2165750ef03c1087bd287ff543b5b15c00ce9ef6bbd73dfa699298"
+  },
+  "batch": "release-04",
+  "chromium": 28,
+  "clinical_use": false,
+  "cloud_scope": "Public release-03 and 0b437f7. No claim of cloud execution on the integrated release-04.",
+  "date_utc": "2026-12-31",
+  "node": 15,
+  "offline_demo_sha256": "92edd32ae5467e55b31afeeb1250ddf236685f180bf5d0a2d5965c0c17e10a10",
+  "overlap": {
+    "body": {
+      "contact": {
+        "objects": 32,
+        "pairs_or_faces": 350
+      },
+      "coplanar": {
+        "objects": 14,
+        "pairs_or_faces": 75
+      },
+      "crossing": {
+        "objects": 240,
+        "pairs_or_faces": 5028
+      },
+      "degenerate": {
+        "objects": 16,
+        "pairs_or_faces": 149
+      },
+      "duplicates": {
+        "objects": 306,
+        "pairs_or_faces": 3090
+      },
+      "faces": {
+        "objects": 2234,
+        "pairs_or_faces": 6681030
+      },
+      "incident_contact": {
+        "objects": 39,
+        "pairs_or_faces": 516
+      },
+      "incident_coplanar": {
+        "objects": 38,
+        "pairs_or_faces": 585
+      },
+      "incident_crossing": {
+        "objects": 228,
+        "pairs_or_faces": 5065
+      },
+      "incident_tested": {
+        "objects": 2234,
+        "pairs_or_faces": 43360712
+      },
+      "sat_checked": {
+        "objects": 1657,
+        "pairs_or_faces": 52117
+      },
+      "tested": {
+        "objects": 2234,
+        "pairs_or_faces": 21637147
+      }
+    },
+    "renal": {
+      "contact": 0,
+      "coplanar": 0,
+      "crossing": 0,
+      "degenerate": 0,
+      "duplicates": 0,
+      "faces": 21062,
+      "incident_contact": 0,
+      "incident_coplanar": 0,
+      "incident_crossing": 0,
+      "incident_tested": 132209,
+      "sat_checked": 25020,
+      "tested": 25020
+    },
+    "sha256": "d0ad59ad4a811c8418a221e0c5b08826e2ee6a8714834fda8dc29dc40708ef30"
+  },
+  "raw_laterality": "FAIL",
+  "reference_pixels": {
+    "plates": {
+      "changed": {
+        "vascular.png": {
+          "max_channel_delta": 12,
+          "pixels_changed": 52,
+          "total_pixels": 3312000
+        }
+      },
+      "files": 11
+    },
+    "raw_views": {
+      "changed": {
+        "arteries.png": {
+          "max_channel_delta": 28,
+          "pixels_changed": 35,
+          "total_pixels": 2250000
+        }
+      },
+      "files": 41
+    }
+  },
+  "reference_review": "f9120139895d579c43e167a93b0e49e343232a4f",
+  "reviewed_source_cautions": 21,
+  "schema": "healthhub.acceptance.build.v1",
+  "source_for_geometry": "8e24a15b1fbaf5aa6f60040e68907877698f0a18",
+  "tests_cloud": 95,
+  "tests_local": 47,
+  "tests_local_replay": 95,
+  "viewer_integration": "a4b991662a203992d6a06f82f59e1fa9dd90475a",
+  "viewer_sha256": "303f6d196a3fc187b9ad912479dbf8415ee32690cd844ae97cbd68ce2c759234",
+  "webp_matches_reference": true
+}

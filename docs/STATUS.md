@@ -1,10 +1,40 @@
-# HealthHub v0.1 · 候选构建交接
+# HealthHub v0.1 · 2026-12-31 交接
 
-主仓库 liuyn138-glitch/Ultimate-Human-anatomy，工作分支 codex/healthhub-v01，基线 034306250338c8127a37b88898e805ab501b0a51。仅使用参考图谱和合成血流。
+**已发布[候选版 healthhub-v0.1-rc-e1b9cd577d](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-v0.1-rc-e1b9cd577d)，尚待完整独立复核。** 全身专项有一项未通过，保留原始记录。未发布正式版。
 
-生产批次 release-03 已在本机完成，尚待独立复核。[研究与复现记录](../reports/codex/RUN.md) · [来源锁](../reports/codex/sources.lock.json) · [本机测试](../reports/codex/tests.txt) · [解剖索引](../reports/codex/organs.csv) · [逐帧读回](../reports/codex/frames.json)
+[本批次数字与复现命令](../reports/codex/RUN.md) · [拓扑勘误与重复源追溯](../reports/codex/RECHECK.md) · [本机集成复测](../reports/codex/integration/README.md) · [中文器官索引](../reports/codex/organs.csv) · [双肾动画](../reports/codex/renal-cycle.webp)
 
-- Blender 5.3.1 生产批次已核对 2,234 个全身网格和 11 个局部网格，两个 GLB 已另行导入核验。看图从 [双肾动画](../reports/codex/renal-cycle.webp) 开始。
-- 本地 28 项单元测试和单独的四面体烟雾测试已通过。图谱原始表面不满足已验证的封闭流体域条件。计算限于合成双支路 RCR 模型。
-- 生产构建提交 ed101c17550636174e1136ce1ccbcc661077cf7f，验收和打包代码随后提交。当前 PR #1 指向本工程分支。截至本次打包前，未见独立托管云端分支、Fork PR 或带被测提交和资产摘要的独立报告。
-- 发布时将源提交、下载位置与 SHA-256 补入本页。独立复核只经 GitHub 交接，须核实来源、测试证据和候选版本后再决定集成与正式发行。
+## 版本和交接边界
+
+- 主仓库 [liuyn138-glitch/Ultimate-Human-anatomy](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy)，初始 main 为 034306250338c8127a37b88898e805ab501b0a51。[PR #1](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/1) 已合入 main，合并提交 18cbc97072e8821492605f2e6995369368896422。
+- Blender 5.3.1 的生产批次为 release-03。几何构建代码 ed101c17550636174e1136ce1ccbcc661077cf7f，候选源码与远端标签均锁定 [e1b9cd577dc1201eae2b95ef1598a7884b789ba5](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/e1b9cd577dc1201eae2b95ef1598a7884b789ba5)。发布后未改原资产。
+- 云端 [PR #2](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/2) 来自主仓库 claude/healthhub-v01，审查版本 eed8c99756cf4bf8ccf99f26556bf9199e20f6af。其[原始状态](../reports/claude/STATUS.md)覆盖候选提交及当时可得的 7 项登记资产，另有 SHA256SUMS。肾区 GLB、场景和示例数据的摘要已与相应记录比对。其余四项大型资产当时缺失。保留云端原文和草稿状态，不能把后来的本机复测计为云端通过。
+- 集成分支 codex/healthhub-v01，[PR #3](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/3) 暂存待复核。5a03187 记录源重复、拓扑与慢支路修正，3f72ec8 同步 main，60368ef 集成已审查的 78 个文件，b460565 修正播放启动时的负帧差并提供离线演示构建和 Windows 验证入口。验证代码和独立原报告与云端提交逐字节相同。查看器变化只涉及时间控制及相应的可重建 HTML。既有波形和静态模型未改。
+- 正式版仍需托管云端按完整发行摘要复测，独立确认 5 对源几何重合、全身警告、极长时间常数修正和浏览器回放。保留所有 FJ，禁止为使测试转绿而删除几何或放宽独立规则。双方验收完成后再从同一集成提交制作正式版。
+
+## 发行文件与回下载
+
+2026-12-31 核验 GitHub Release 504537831，isDraft 为 false，isPrerelease 为 true。补传时仅上传缺件，没有覆盖或删除已有文件。首次整包下载中断后改用官方 Releases API 分段重试。草稿与无登录公开入口各自下载到独立目录，分别以 tools/receipt.py 验证名称集合、长度和 SHA-256。每轮均为 **12 项，516,795,651 字节**，全部一致。[逐项回执与资产 ID](../reports/codex/integration/release.json) · [原始来源锁](../reports/codex/sources.lock.json)。
+
+HealthHub-evidence.zip 是供快速复核的证据包。完整全身复核须取齐全部文件。SHA256SUMS 登记其余 11 项，最后一行给出清单自身的独立摘要。
+
+| 下载 | 字节 | SHA-256 |
+|---|---:|---|
+| [renal.blend](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/renal.blend) | 573,273 | `19a63227f3de533be4ff0a4c1bca92ef612109802d24342c97ca63c973f1075a` |
+| [body.blend](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/body.blend) | 149,401,715 | `3bf67d16259b99ba0ed52846f80d6fcdc292af0b54b5bfa61893a638de4f725c` |
+| [renal.glb](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/renal.glb) | 473,292 | `328eaeee3e7ed6b7c1364839b98f6e6395b2174973ca7e02bd43568f43bffd54` |
+| [body.glb](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/body.glb) | 147,826,360 | `54b5658b4ef0661f374097f2b922ea4e3dddf00033571db8a8aeec69af3ce169` |
+| [renal-cycle.webp](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/renal-cycle.webp) | 821,118 | `78bc5d30c9f275f8528f8e3149ca1d5215fc91522b84a1434e667350c4a30285` |
+| [HealthHub-evidence.zip](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/HealthHub-evidence.zip) | 1,047,221 | `017ccfad09bf4b76bc74d336ccd896b18eddbe34c92b3746e37972a4e66a4bad` |
+| [HealthHub-atlas.zip](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/HealthHub-atlas.zip) | 71,937,745 | `5ddef4e99289dd8569f25e99dbaf719cb7342fa1c9b3ecda5fbc2fad9927d014` |
+| [HealthHub-reports.zip](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/HealthHub-reports.zip) | 513,876 | `2ba703ef366bd5ee687a4eaf300beb545a3e72c59ae66e34999160c37af1811f` |
+| [BodyParts3D-IS-A-inputs.zip](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/BodyParts3D-IS-A-inputs.zip) | 144,197,788 | `d175ee73256c0db3fb48a857d727b455b302090ae38b7a616f7a65989617ff58` |
+| [build.json](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/build.json) | 1,669 | `687373631dc6e781d79a0e19de408c9bc769244df07bc0d1877cf27cd8ea6553` |
+| [ATTRIBUTION.txt](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/ATTRIBUTION.txt) | 678 | `cc3af3b0eb6fd8b785e5c180deaffb13e58d6ba33d58e8f3341608e419ecfb9d` |
+| [SHA256SUMS](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/SHA256SUMS) | 916 | `1f5ba5bc67d614e7edb8c76d1b389e4bc46a3e798a71ac167299c04ab7b491ad` |
+
+## 结果摘要
+
+- 全身 2,234 个 FJ、2,229 种有序几何签名，肾区 8 项结构共 11 个 FJ，缺件 0。肾区逐 FJ 同坐标归并后，全部单分量且无边界边。原始索引统计和复核值并存。全身 G_DUPLICATE 失败来自 5 对上游同几何 OBJ。查阅[完整检查项目](../reports/codex/local-atlas-audit.json)。
+- 压差固定的合成 0D 周期模型，平均入口和出口流量相同。对称组左右 9 / 9 mL/s，左近端阻力翻倍组为 7.5 / 9 mL/s。联合最大瞬时残差低于 6×10⁻¹³ mL/s。不能据此推断实际个体、滤过率或三维流速。
+- 集成版项目单元测试 35 项、验证套件 89 项、Node 15 项、Chromium 28 项均通过。肾区资产审查有 59 项通过、2 项警告、1 项不适用。全身另有 54 项通过、6 项警告、1 项不适用、1 项失败。各套件有重叠，数字不相加。

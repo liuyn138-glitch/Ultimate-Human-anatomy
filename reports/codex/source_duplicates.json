@@ -1,0 +1,84 @@
+{
+  "archive_sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793",
+  "fj_count": 2234,
+  "distinct_indexed_mesh_signatures": 2229,
+  "upstream_duplicates": [
+    {
+      "ids": [
+        "FJ1846",
+        "FJ2013"
+      ],
+      "fma": "FMA50737",
+      "name": "celiac artery",
+      "vertices": 133,
+      "faces": 238,
+      "scene_signature": "1913b12cc2573f6c1693b44f6a05b043994a08afc064b46acf183e016c6b5f19",
+      "source_sha256": [
+        "1fc1be05acedec45e4a2fd52d52aa21968e49bb447e65fe6914828f496813085",
+        "365a819f8535f6352dbdd8abacc4c02063d502ef780c4347aed3cc8528fd851a"
+      ]
+    },
+    {
+      "ids": [
+        "FJ1916",
+        "FJ2386"
+      ],
+      "fma": "FMA70447",
+      "name": "caudate lobe branch of right hepatic artery",
+      "vertices": 214,
+      "faces": 362,
+      "scene_signature": "5e1d1305dda712ee5cff1e3ade775f9895628581ff888e2cf82429030d4f130f",
+      "source_sha256": [
+        "d99c47340f679935b737b67c70acbe829805e41d4d3a8fcef386df5c6ebe57ae",
+        "b54249a708206ee4405f8c5d3c17b29093c5745da6bb606b8501f2dbe3e563f7"
+      ]
+    },
+    {
+      "ids": [
+        "FJ1924",
+        "FJ2394"
+      ],
+      "fma": "FMA71708",
+      "name": "right lobe branch of right hepatic artery",
+      "vertices": 1016,
+      "faces": 1374,
+      "scene_signature": "3b58d7067f067028d9f91de05008ec0204af91a36ee59a193b757725ef794331",
+      "source_sha256": [
+        "f6e431fbf25936cd55024e314aac67b46d36eb629f99f465efb0b1a3ebfabd05",
+        "fd86367918a4f8ce10c15d148702c7fdca4c0b119a6d3ce90426cf396e11161e"
+      ]
+    },
+    {
+      "ids": [
+        "FJ2440",
+        "FJ2769"
+      ],
+      "fma": "FMA9615",
+      "name": "cricoid cartilage",
+      "vertices": 937,
+      "faces": 1702,
+      "scene_signature": "72fb6bc3b0a309250b2fb77b2f630e25aa3842eecb7c57c4fa6915192f86b86d",
+      "source_sha256": [
+        "d5c23cbda7a96c4eef0b6d04579d698249df88ffa0509bea130a910ef003c18f",
+        "cb92b364ab5f06c6940240cc513a8f9df2a57465233d4f06564936b9b4588425"
+      ]
+    },
+    {
+      "ids": [
+        "FJ2772",
+        "FJ3201"
+      ],
+      "fma": "FMA52749",
+      "name": "hyoid bone",
+      "vertices": 687,
+      "faces": 1196,
+      "scene_signature": "990089008a37dd6dc98fba7db84d0cc52b9781b736e8800515bcb0a3df86be6c",
+      "source_sha256": [
+        "fdd9e9908c280b4e9d70044f81bc2e41083bdbdddf5e696ad9e215bbbbee05da",
+        "c7ca539db01e4d17276037663f07981153e450175583d584ff078a4fdc1af34d"
+      ]
+    }
+  ],
+  "renal_affected": false,
+  "scope": "Ordered coordinates and polygon indices. No removal or geometric tolerance."
+}

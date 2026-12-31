@@ -6,6 +6,20 @@
 
 [Codex 完整任务书](prompts/CODEX.md) · [Claude Code 完整任务书](prompts/CLAUDE.md) · [数学模型与文件约定](docs/MODEL.md) · [后续工具路线图](docs/TOOLS.md) · [提交与发布](docs/PUBLISH.md)
 
+## 体验候选版
+
+[下载 12 项资产与校验清单](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-v0.1-rc-e1b9cd577d) · [状态与版本记录](docs/STATUS.md) · [双肾动画](reports/codex/renal-cycle.webp) · [本机复测](reports/codex/integration/README.md)
+
+本机打开 viewer/index.html，选择「载入 GLB / OBJ」并选取 [renal.glb](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/renal.glb) 或 [body.glb](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/body.glb)。在「结构」面板切换系统，选择肾区和工况后播放。默认 1/4 倍速便于观察，选择 1 倍速对应 1 秒周期。未加载模型时显示示意图。也可在项目根目录运行下列命令，用已下载的肾区 GLB 生成打开即显示真实参考网格的离线页面。
+
+~~~powershell
+python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
+~~~
+
+![双肾三维查看器与合成压力、流量和残差](reports/codex/integration/renal-viewer.png)
+
+**验收范围**　肾区回读通过。全身图谱存在 5 对上游几何重复，保留全部编号，专项检查记录为失败。尚待完整云端复核，详见[勘误与对照](reports/codex/RECHECK.md)。
+
 ## 从哪里开始
 
 **本地只运行 Codex。Claude Code 仅在 Anthropic 托管的云端会话中工作。** Codex 使用中文任务书，Claude Code 使用英文任务书，两者可以并行启动。GitHub 负责交换版本、验收记录和经许可的模型文件。
@@ -45,7 +59,7 @@ Run HealthHub v0.1 exclusively in this Anthropic-hosted Claude Code cloud sessio
 
 [全身正背面](reports/codex/body.png) · [肾区结构与血管](reports/codex/renal.png) · [系统与坐标约定](docs/MODEL.md)
 
-完整性按这一版全部可用 OBJ 的 ID 计算。神经层主要覆盖头部，肺区可检索气管支气管树和肺血管。没有推补缺失结构。分类用于定位与浏览，图谱本身存在开放边界。请勿由空间相邻性推断连通、阻力或血流方向。
+完整性按这一版全部可用 OBJ 的 ID 计算。神经层主要覆盖头部，肺区可检索气管支气管树和肺血管。没有推补缺失结构。分类用于定位与浏览。已核对 2,234 个 FJ，其中 5 对在官方 OBJ 中共用相同几何，按原 ID 全部保留。肾区 11 个外表面按同坐标归并索引后均无边界边。[全身拓扑审计](reports/codex/RECHECK.md)列出残余问题。请勿由空间相邻性推断连通、阻力或血流方向。
 
 ## 复现第一个实验
 
@@ -83,6 +97,8 @@ python healthhub.py verify --out build/release-01
 python tools/deliver.py --build build/release-01
 python tools/plates.py --build build/release-01
 python tools/privacy.py --build build/release-01
+python tools/topology.py --build build/release-01 --out build/topology-01.csv
+python tools/source_duplicates.py --build build/release-01 --out build/duplicates-01.json
 ~~~
 
 - 图版使用外部 Python 的 Pillow 13.0.0 和系统中文字体。隐私复扫使用本地 Git for Windows 随附的 libzstd。重建与验收详见[批次记录](reports/codex/RUN.md)。

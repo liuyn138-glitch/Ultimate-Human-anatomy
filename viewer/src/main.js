@@ -182,8 +182,11 @@ function renderSamples() {
 
 let last = 0;
 let carried = 0;
+let pendingTick = null;
 function tick(now) {
   if (!state.playing) return;
+  // A refresh timestamp may predate the click that scheduled this callback.
+  now = Math.max(now, last);
   carried += ((now - last) / 1000) * FRAMES * state.speed;
   last = now;
   const whole = Math.floor(carried);
@@ -192,17 +195,19 @@ function tick(now) {
     state.frame = ((state.frame - 1 + whole) % FRAMES) + 1;
     renderFrame();
   }
-  requestAnimationFrame(tick);
+  pendingTick = requestAnimationFrame(tick);
 }
 
 function play(on) {
+  if (pendingTick !== null) cancelAnimationFrame(pendingTick);
+  pendingTick = null;
   state.playing = on;
   $('play').textContent = on ? '暂停' : '播放';
   $('play').setAttribute('aria-pressed', String(on));
   if (on) {
     last = performance.now();
     carried = 0;
-    requestAnimationFrame(tick);
+    pendingTick = requestAnimationFrame(tick);
   }
 }
 
@@ -236,7 +241,7 @@ function renderList() {
   $('list').replaceChildren(...found.slice(0, LIST_LIMIT).map((e) => {
     const part = e.part ?? e;
     return h('li', { class: e.id === state.selected ? 'picked' : null, 'data-id': e.id },
-      h('button', { type: 'button', class: 'name', onclick: () => select(e.id) }, e.label, h('small', {}, [e.fj ?? '无 FJ 编号', e.known?.fma ?? e.fma?.[0]].filter(Boolean).join(' · '))),
+      h('button', { type: 'button', class: e.sourceCaution ? 'name source-caution' : 'name', onclick: () => select(e.id) }, e.label, h('small', {}, [e.fj ?? '无 FJ 编号', e.known?.fma ?? e.fma?.[0]].filter(Boolean).join(' · '))),
       interactive ? h('button', {
         type: 'button', class: 'eye', 'aria-pressed': String(part.visible), 'aria-label': `显示 ${e.label}`,
         onclick: () => { part.visible = !part.visible; stage.refresh(); renderList(); },
@@ -305,6 +310,16 @@ async function openModels(files) {
       if (/\.glb$/i.test(file.name)) {
         const document = inspectGlb(buffer);
         await stage.addGlb(buffer);
+        // The independently checked release-03 predates the source annotations.
+        // Only an exact match to a registered whole-body file enables the overlay.
+        if (PROVENANCE.assets.some((a) => a.sha256 === digest && a.name === 'body.glb')) {
+          for (const part of stage.parts) {
+            if (Object.hasOwn(PROVENANCE.sourceWarnings, part.fj)) {
+              part.label = PROVENANCE.sourceWarnings[part.fj];
+              part.sourceCaution = true;
+            }
+          }
+        }
         loaded.push({ name: file.name, digest, credit: String(document.asset?.copyright ?? '') });
       } else if (/\.obj$/i.test(file.name)) {
         const parsed = parseObj(new TextDecoder().decode(buffer));
@@ -359,9 +374,19 @@ function renderModel() {
     const missing = STRUCTURES.flatMap((k) => k.fj).filter((fj) => !stage.parts.some((p) => p.fj === fj));
     note.textContent = [
       state.model.files.map((f) => f.name).join('、'),
-      registered.length ? `摘要与 ${registered[0].build} 的登记值一致` : fixture ? '测试夹具' : '来源未核验，摘要不在登记清单中',
+      registered.length === state.model.files.length && registered.length
+        ? `摘要与 ${registered.map((a) => a.build).join('、')} 的登记值一致` : fixture ? '测试夹具' : '来源未核验，摘要不在登记清单中',
       missing.length ? `缺少肾区部件 ${missing.join('、')}` : '肾区 11 个部件齐全',
     ].join('。') + '。';
+    if (registered.some((a) => a.name === 'body.glb')) {
+      note.append(h('button', { type: 'button', class: 'source-alert', onclick: () => {
+        const search = $('search');
+        search.value = '侧别冲突';
+        search.dispatchEvent(new Event('input'));
+        search.focus();
+        search.select();
+      } }, '查看 4 对侧别冲突 · 保留源标注，位置待核'));
+    }
   }
   // Attribution travels with the picture, not only with the page footer.
   const credit = asset ? [...new Set(state.model.files.map((f) => f.credit.split('|')[0].trim().slice(0, 120)))].filter(Boolean).join('；') : '';

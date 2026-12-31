@@ -1,0 +1,40 @@
+test_cache_lock_blocks_changed_bytes (test_atlas.SourceContract.test_cache_lock_blocks_changed_bytes) ... ok
+test_full_suffix_is_identity (test_atlas.SourceContract.test_full_suffix_is_identity) ... ok
+test_liver_segments_are_not_veins (test_atlas.SourceContract.test_liver_segments_are_not_veins) ... ok
+test_missing_archive (test_atlas.SourceContract.test_missing_archive) ... ok
+test_missing_faces_and_nonfinite (test_atlas.SourceContract.test_missing_faces_and_nonfinite) ... ok
+test_wrong_side_in_map_and_duplicate_alias (test_atlas.SourceContract.test_wrong_side_in_map_and_duplicate_alias) ... ok
+test_bad_archive (test_core.Geometry.test_bad_archive) ... ok
+test_index_coverage_and_fixture_guard (test_core.Geometry.test_index_coverage_and_fixture_guard) ... ok
+test_missing_piece (test_core.Geometry.test_missing_piece) ... ok
+test_obj_indices (test_core.Geometry.test_obj_indices) ... ok
+test_preserve_output (test_core.Geometry.test_preserve_output) ... ok
+test_release_rejects_fake_or_partial (test_core.Geometry.test_release_rejects_fake_or_partial) ... ok
+test_release_rejects_non_synthetic (test_core.Geometry.test_release_rejects_non_synthetic) ... ok
+test_baseline (test_core.Hemodynamics.test_baseline) ... ok
+test_csv (test_core.Hemodynamics.test_csv) ... ok
+test_first_order (test_core.Hemodynamics.test_first_order) ... ok
+test_invalid (test_core.Hemodynamics.test_invalid) ... ok
+test_parallel (test_core.Hemodynamics.test_parallel) ... ok
+test_periodic_and_volume_balance (test_core.Hemodynamics.test_periodic_and_volume_balance) ... ok
+test_reference_shift (test_core.Hemodynamics.test_reference_shift) ... ok
+test_chunked_redaction (test_delivery.PublicEvidence.test_chunked_redaction) ... ok
+test_empty_and_altered_receipts (test_delivery.PublicEvidence.test_empty_and_altered_receipts) ... ok
+test_unlisted_duplicate_and_escape (test_delivery.PublicEvidence.test_unlisted_duplicate_and_escape) ... ok
+test_only_two_pinned_scripts (test_demo.Demo.test_only_two_pinned_scripts) ... ok
+test_rejects_unregistered_model_and_tampered_viewer (test_demo.Demo.test_rejects_unregistered_model_and_tampered_viewer) ... ok
+test_initial_condition (test_experiments.Experiments.test_initial_condition) ... ok
+test_signal_mapping (test_experiments.Experiments.test_signal_mapping) ... ok
+test_swap_refinement_and_dc (test_experiments.Experiments.test_swap_refinement_and_dc) ... ok
+test_tampered_signal_table (test_experiments.Experiments.test_tampered_signal_table) ... ok
+test_units_and_parameters (test_experiments.Experiments.test_units_and_parameters) ... ok
+test_long_relaxation_dc (test_followup.SlowBed.test_long_relaxation_dc) ... ok
+test_long_relaxation_sine (test_followup.SlowBed.test_long_relaxation_sine) ... ok
+test_duplicate_positions_and_exact_comparison (test_followup.Topology.test_duplicate_positions_and_exact_comparison) ... ok
+test_only_confirmed_source_pairs (test_followup.Topology.test_only_confirmed_source_pairs) ... ok
+test_real_opening_collapse_and_orientation (test_followup.Topology.test_real_opening_collapse_and_orientation) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.698s
+
+OK

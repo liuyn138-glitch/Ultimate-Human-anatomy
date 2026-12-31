@@ -47,28 +47,37 @@ def cycle(bed, n=240, mean=90., amplitude=15., period=1., pv=5.):
     dt = period / n
     rp, rd, c = bed.rp, bed.rd, bed.c
     k = dt / c
-    a = 1 / (1 + k * (1 / rp + 1 / rd))
+    mu = k * (1 / rp + 1 / rd)
+    a = 1 / (1 + mu)
     if not 0 < a < 1:
         raise ValueError("ill-conditioned parameters")
     pressure = [mean + amplitude * math.sin(math.tau * i / n) for i in range(1, n+1)]
-    # x = Pc - Pv. One cycle is x -> a**n*x + b.
+    # For relaxation times longer than the period, evolve departures from
+    # equilibrium. This avoids differencing two nearly identical O(1)
+    # pressures in storage. Use the unrounded step ratio for log(a).
+    slow = n * mu < 1.
+    center = mean if slow else 0.
+    equilibrium = (mean / (rp + rd)) * rd if slow else 0.
+    log_a = -math.log1p(mu) if slow else math.log(a)
+    # y = Pc - Pv - equilibrium. One cycle is y -> a**n*y + b.
     b = 0.
     for dp in pressure:
-        b = a * (b + k * dp / rp)
-    start = b / (-math.expm1(n * math.log(a)))
-    x = start
+        b = a * (b + k * (dp - center) / rp)
+    start = b / (-math.expm1(n * log_a))
+    y = start
     rows = []
     for i, dp in enumerate(pressure, 1):
-        prev, x = x, a * (x + k * dp / rp)
+        prev, y = y, a * (y + k * (dp - center) / rp)
+        x = equilibrium + y
         qi = (dp - x) / rp
         qo = x / rd
-        storage = c * (x - prev) / dt
+        storage = c * (y - prev) / dt
         rows.append(dict(step=i, time_s=i*dt, pa_mmHg=pv+dp, pv_mmHg=pv,
                          pc_mmHg=pv+x, qin_ml_s=qi, qout_ml_s=qo,
                          storage_ml_s=storage, balance_ml_s=qi-qo-storage))
     avg = lambda key: math.fsum(row[key] for row in rows) / n
     stats = dict(bed=asdict(bed), mean_in=avg("qin_ml_s"), mean_out=avg("qout_ml_s"),
-                 analytical_mean=mean/(rp+rd), periodic_error_mmHg=abs(x-start),
+                 analytical_mean=mean/(rp+rd), periodic_error_mmHg=abs(y-start),
                  max_abs_balance_ml_s=max(abs(r["balance_ml_s"]) for r in rows))
     return rows, stats
 

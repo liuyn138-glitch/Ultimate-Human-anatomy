@@ -1,0 +1,330 @@
+{
+  "clinical_use": false,
+  "cloud_mesh_table_sha256": "f49b4cc77e95f5066da367c01fe27ed677f0770e5cafc545f368fa8a37ed3731",
+  "duplicate_groups": 5,
+  "geometry_identical_to_reference": true,
+  "items": 2234,
+  "matching_topology_fields": 15638,
+  "metadata_safeguards": "PASS",
+  "primary_exceptions": [
+    {
+      "concept": "ascending lumbar vein",
+      "left": [
+        "FJ3493"
+      ],
+      "left_x_mm": -17.388885259628296,
+      "result": "laterality_conflict",
+      "right": [
+        "FJ3589"
+      ],
+      "right_x_mm": 18.515400409698486
+    },
+    {
+      "concept": "brachium of superior colliculus",
+      "left": [
+        "FJ1735"
+      ],
+      "left_x_mm": -10.85328483581543,
+      "result": "laterality_conflict",
+      "right": [
+        "FJ1736"
+      ],
+      "right_x_mm": 9.51333498954773
+    },
+    {
+      "concept": "flexor pollicis brevis",
+      "left": [
+        "FJ1469"
+      ],
+      "left_x_mm": -278.6320037841797,
+      "result": "laterality_conflict",
+      "right": [
+        "FJ1469M"
+      ],
+      "right_x_mm": 278.6320037841797
+    },
+    {
+      "concept": "middle pharyngeal constrictor",
+      "left": [
+        "FJ2754"
+      ],
+      "left_x_mm": -9.814526960253716,
+      "result": "laterality_conflict",
+      "right": [
+        "FJ2742"
+      ],
+      "right_x_mm": 8.49381822347641
+    },
+    {
+      "concept": "oblique arytenoid",
+      "left": [
+        "FJ2780"
+      ],
+      "left_x_mm": -0.8207948207855225,
+      "result": "laterality_uncertain",
+      "right": [
+        "FJ2798"
+      ],
+      "right_x_mm": -0.4983100891113281
+    }
+  ],
+  "primary_pairs": 636,
+  "raw_laterality_check": "FAIL",
+  "schema": "healthhub.source-exceptions.v1",
+  "scope": "Primary concept only. Original labels retained. No anatomical relabeling or repair.",
+  "source_sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793",
+  "witnesses": {
+    "FJ1469": {
+      "faces": 714,
+      "kind": "laterality_conflict",
+      "related_fj": "FJ1469M",
+      "unique_positions": 381,
+      "x_midpoint_mm": -278.632,
+      "x_positive": 0,
+      "x_range_mm": [
+        -301.25,
+        -256.014
+      ]
+    },
+    "FJ1469M": {
+      "faces": 714,
+      "kind": "laterality_conflict",
+      "related_fj": "FJ1469",
+      "unique_positions": 381,
+      "x_midpoint_mm": 278.632,
+      "x_positive": 381,
+      "x_range_mm": [
+        256.014,
+        301.25
+      ]
+    },
+    "FJ1735": {
+      "faces": 282,
+      "kind": "laterality_conflict",
+      "related_fj": "FJ1736",
+      "unique_positions": 143,
+      "x_midpoint_mm": -10.853285,
+      "x_positive": 0,
+      "x_range_mm": [
+        -18.3783,
+        -3.32827
+      ]
+    },
+    "FJ1736": {
+      "faces": 266,
+      "kind": "laterality_conflict",
+      "related_fj": "FJ1735",
+      "unique_positions": 135,
+      "x_midpoint_mm": 9.513335,
+      "x_positive": 135,
+      "x_range_mm": [
+        2.00987,
+        17.0168
+      ]
+    },
+    "FJ1846": {
+      "faces": 238,
+      "kind": "coincident_source",
+      "related_fj": "FJ2013",
+      "unique_positions": 121,
+      "x_midpoint_mm": 6.672185,
+      "x_positive": 121,
+      "x_range_mm": [
+        1.10407,
+        12.2403
+      ]
+    },
+    "FJ1916": {
+      "faces": 362,
+      "kind": "coincident_source",
+      "related_fj": "FJ2386",
+      "unique_positions": 183,
+      "x_midpoint_mm": -24.76265,
+      "x_positive": 0,
+      "x_range_mm": [
+        -33.0129,
+        -16.5124
+      ]
+    },
+    "FJ1924": {
+      "faces": 1374,
+      "kind": "coincident_source",
+      "related_fj": "FJ2394",
+      "unique_positions": 697,
+      "x_midpoint_mm": -68.6194,
+      "x_positive": 0,
+      "x_range_mm": [
+        -91.9306,
+        -45.3082
+      ]
+    },
+    "FJ2013": {
+      "faces": 238,
+      "kind": "coincident_source",
+      "related_fj": "FJ1846",
+      "unique_positions": 121,
+      "x_midpoint_mm": 6.672185,
+      "x_positive": 121,
+      "x_range_mm": [
+        1.10407,
+        12.2403
+      ]
+    },
+    "FJ2386": {
+      "faces": 362,
+      "kind": "coincident_source",
+      "related_fj": "FJ1916",
+      "unique_positions": 183,
+      "x_midpoint_mm": -24.76265,
+      "x_positive": 0,
+      "x_range_mm": [
+        -33.0129,
+        -16.5124
+      ]
+    },
+    "FJ2394": {
+      "faces": 1374,
+      "kind": "coincident_source",
+      "related_fj": "FJ1924",
+      "unique_positions": 697,
+      "x_midpoint_mm": -68.6194,
+      "x_positive": 0,
+      "x_range_mm": [
+        -91.9306,
+        -45.3082
+      ]
+    },
+    "FJ2440": {
+      "faces": 1702,
+      "kind": "coincident_source",
+      "related_fj": "FJ2769",
+      "unique_positions": 851,
+      "x_midpoint_mm": -0.6529999999999996,
+      "x_positive": 419,
+      "x_range_mm": [
+        -12.1665,
+        10.8605
+      ]
+    },
+    "FJ2742": {
+      "faces": 5904,
+      "kind": "laterality_conflict",
+      "related_fj": "FJ2754",
+      "unique_positions": 2954,
+      "x_midpoint_mm": 8.493818000000001,
+      "x_positive": 2601,
+      "x_range_mm": [
+        -0.662964,
+        17.6506
+      ]
+    },
+    "FJ2754": {
+      "faces": 5912,
+      "kind": "laterality_conflict",
+      "related_fj": "FJ2742",
+      "unique_positions": 2958,
+      "x_midpoint_mm": -9.814527,
+      "x_positive": 0,
+      "x_range_mm": [
+        -19.2071,
+        -0.421954
+      ]
+    },
+    "FJ2769": {
+      "faces": 1702,
+      "kind": "coincident_source",
+      "related_fj": "FJ2440",
+      "unique_positions": 851,
+      "x_midpoint_mm": -0.6529999999999996,
+      "x_positive": 419,
+      "x_range_mm": [
+        -12.1665,
+        10.8605
+      ]
+    },
+    "FJ2772": {
+      "faces": 1196,
+      "kind": "coincident_source",
+      "related_fj": "FJ3201",
+      "unique_positions": 600,
+      "x_midpoint_mm": -0.6208500000000008,
+      "x_positive": 284,
+      "x_range_mm": [
+        -19.5242,
+        18.2825
+      ]
+    },
+    "FJ2780": {
+      "faces": 6304,
+      "kind": "laterality_uncertain",
+      "related_fj": "FJ2798",
+      "unique_positions": 3152,
+      "x_midpoint_mm": -0.8207950000000004,
+      "x_positive": 1669,
+      "x_range_mm": [
+        -7.29724,
+        5.65565
+      ]
+    },
+    "FJ2798": {
+      "faces": 6084,
+      "kind": "laterality_uncertain",
+      "related_fj": "FJ2780",
+      "unique_positions": 3042,
+      "x_midpoint_mm": -0.49831000000000003,
+      "x_positive": 1265,
+      "x_range_mm": [
+        -6.96925,
+        5.97263
+      ]
+    },
+    "FJ3201": {
+      "faces": 1196,
+      "kind": "coincident_source",
+      "related_fj": "FJ2772",
+      "unique_positions": 600,
+      "x_midpoint_mm": -0.6208500000000008,
+      "x_positive": 284,
+      "x_range_mm": [
+        -19.5242,
+        18.2825
+      ]
+    },
+    "FJ3493": {
+      "faces": 1772,
+      "kind": "laterality_conflict",
+      "related_fj": "FJ3589",
+      "unique_positions": 888,
+      "x_midpoint_mm": -17.388885000000002,
+      "x_positive": 0,
+      "x_range_mm": [
+        -27.5776,
+        -7.20017
+      ]
+    },
+    "FJ3553": {
+      "faces": 90,
+      "kind": "source_boundary",
+      "related_fj": null,
+      "unique_positions": 52,
+      "x_midpoint_mm": -63.78515,
+      "x_positive": 0,
+      "x_range_mm": [
+        -69.2367,
+        -58.3336
+      ]
+    },
+    "FJ3589": {
+      "faces": 7884,
+      "kind": "laterality_conflict",
+      "related_fj": "FJ3493",
+      "unique_positions": 3944,
+      "x_midpoint_mm": 18.5154,
+      "x_positive": 3944,
+      "x_range_mm": [
+        11.803,
+        25.2278
+      ]
+    }
+  }
+}

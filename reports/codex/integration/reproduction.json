@@ -1,0 +1,101 @@
+{
+  "schema": "healthhub.claude.reproduction.v1",
+  "verdict": "PASS",
+  "failed": [],
+  "python": "3.12.14",
+  "system": "Windows AMD64",
+  "inputs": {
+    "examples/renal.csv": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38",
+    "examples/summary.json": "582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01"
+  },
+  "unit_tests": 89,
+  "unit_tests_skipped": 0,
+  "stages": {
+    "atlas": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 33.4
+    },
+    "audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.3
+    },
+    "convergence": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 1.7
+    },
+    "cross_audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.4
+    },
+    "experiments": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 9.4
+    },
+    "faults": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 28.7
+    },
+    "identifiability": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.3
+    },
+    "scene": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 1.9
+    },
+    "unit/test_atlas": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 32.8,
+      "tests": 25,
+      "skipped": 0
+    },
+    "unit/test_conservation": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 13.0,
+      "tests": 18,
+      "skipped": 0
+    },
+    "unit/test_cross_audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.5,
+      "tests": 2,
+      "skipped": 0
+    },
+    "unit/test_fault_injection": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 27.5,
+      "tests": 12,
+      "skipped": 0
+    },
+    "unit/test_identifiability": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.4,
+      "tests": 5,
+      "skipped": 0
+    },
+    "unit/test_reference": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.7,
+      "tests": 27,
+      "skipped": 0
+    }
+  },
+  "not_run": {
+    "svzerod": "BLOCKED_TOOL: svZeroDSolver not supplied",
+    "viewer": "NOT_RUN: pass --viewer"
+  }
+}
