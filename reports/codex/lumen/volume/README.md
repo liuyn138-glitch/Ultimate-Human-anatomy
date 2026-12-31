@@ -2,6 +2,8 @@
 
 **研究预览，2026-12-31 UTC。** 在[四个独立人工短段](../PORTS.md)上保留原壁，生成体网格，并将八个端面的合成通量分配到对应的外表面。这项试验能检出某片通量错配，不能确认真实管腔、分支连接、边界条件或患者血流。全身与肾区正式版均未改变。
 
+[体网格研究预览](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-renal-mesh-v0.2.0-alpha.1) · [离线检查页](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/HealthHub-Mesh-Review.html) · [四段网格 ZIP](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/HealthHub-Tetrahedra.zip) · [下载核验和复现](RELEASE.md)
+
 [逐面 CSV](face-flux.csv) · [字段说明](FORMAT.txt) · [原始计算](volumes.json) · [第二套算法](audit.json) · [浏览器实测](browser.json) · [本机项目回归](tests.txt) · [输入包与回执](../RELEASE.md) · [两端试切](../pairs/README.md)
 
 ![右肾静脉入口的相同通量在不同三角面上分配](map.png)
