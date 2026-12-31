@@ -50,6 +50,7 @@ def plan(args: argparse.Namespace) -> tuple[dict[str, tuple], dict[str, str]]:
         "faults": (script("fault_injection.py", "--out", out / "faults"), {}, normal),
         "identifiability": (script("identifiability.py", "--out", out / "identifiability"), {}, normal),
         "r1": (script("regulation_study.py", "--out", out / "r1"), {}, normal),
+        "r2": (script("bayes_study.py", "--out", out / "r2"), {}, normal),
     }
     environment = {"HEALTHHUB_BPY": str(args.bpy)} if args.bpy else {}
     for module in sorted(p.stem for p in HERE.glob("test_*.py")):

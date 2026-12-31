@@ -115,6 +115,7 @@ start = b / (-math.expm1(-n * math.log1p(k * (1 / rp + 1 / rd))))
 
 ## 已解决
 
+- 发行比较工具写死单元测试数量、README 链接到旧检索表，两项均由 PR 9 解决。
 - 第 2 项的提示部分已由 PR 3 落实：检索表、Blender、GLB 与查看器都标出八个冲突对象。源数据的冲突本身仍在。
 - `regulation.py` 的稳态搜索会漏掉很小或相距很近的解，时间推进接受负步数。由 Codex 在 PR 5 中指出，已修正，见 [REVIEW_PR3.md](REVIEW_PR3.md)。
 - 第 1 项的表述已由 Codex 在 `reports/codex/RECHECK.md` 中更正。
