@@ -1,0 +1,654 @@
+{
+  "schema": "healthhub.claude.experiments.v1",
+  "verdict": "PASS",
+  "with_primary": true,
+  "findings": [
+    "tiny_rp"
+  ],
+  "dynamic": [
+    {
+      "id": "sym",
+      "title": "左右对称",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 0.192,
+      "in_contract": true,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 1.4210854715202004e-13,
+      "primary_mean_error_ml_s": 3.375077994860476e-14,
+      "primary_self_reported_periodic_error_mmHg": 1.4210854715202004e-14
+    },
+    {
+      "id": "left_rp_x2",
+      "title": "左侧近端阻力加倍（左支）",
+      "bed": {
+        "rp": 4.0,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 0.31999999999999995,
+      "in_contract": true,
+      "analytical_mean_ml_s": 7.5,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 4.689582056016661e-13,
+      "primary_mean_error_ml_s": 1.1102230246251565e-13,
+      "primary_self_reported_periodic_error_mmHg": 7.105427357601002e-15
+    },
+    {
+      "id": "constant_drive_sym",
+      "title": "恒定驱动压，对称支",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 0.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 0.192,
+      "in_contract": true,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 0.0,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 5.684341886080802e-14,
+      "primary_mean_error_ml_s": 2.842170943040401e-14,
+      "primary_self_reported_periodic_error_mmHg": 0.0
+    },
+    {
+      "id": "constant_drive_rp_x2",
+      "title": "恒定驱动压，Rp 加倍支",
+      "bed": {
+        "rp": 4.0,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 0.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 0.31999999999999995,
+      "in_contract": true,
+      "analytical_mean_ml_s": 7.5,
+      "reference_error_mmHg": 0.0,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 4.405364961712621e-13,
+      "primary_mean_error_ml_s": 1.1013412404281553e-13,
+      "primary_self_reported_periodic_error_mmHg": 0.0
+    },
+    {
+      "id": "translated_reference",
+      "title": "压力零点平移 +11 mmHg",
+      "bed": {
+        "rp": 4.0,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 16.0
+      },
+      "steps": 240,
+      "tau_s": 0.31999999999999995,
+      "in_contract": true,
+      "analytical_mean_ml_s": 7.5,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 4.689582056016661e-13,
+      "primary_mean_error_ml_s": 1.1102230246251565e-13,
+      "primary_self_reported_periodic_error_mmHg": 7.105427357601002e-15
+    },
+    {
+      "id": "steps_60",
+      "title": "60 步",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 60,
+      "tau_s": 0.192,
+      "in_contract": true,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 5.684341886080802e-14,
+      "primary_mean_error_ml_s": 1.9539925233402755e-14,
+      "primary_self_reported_periodic_error_mmHg": 1.4210854715202004e-14
+    },
+    {
+      "id": "steps_120",
+      "title": "120 步",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 120,
+      "tau_s": 0.192,
+      "in_contract": true,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 1.2789769243681803e-13,
+      "primary_mean_error_ml_s": 3.907985046680551e-14,
+      "primary_self_reported_periodic_error_mmHg": 2.842170943040401e-14
+    },
+    {
+      "id": "steps_480",
+      "title": "480 步",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 480,
+      "tau_s": 0.192,
+      "in_contract": true,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 8.526512829121202e-14,
+      "primary_mean_error_ml_s": 3.552713678800501e-15,
+      "primary_self_reported_periodic_error_mmHg": 4.263256414560601e-14
+    },
+    {
+      "id": "steps_960",
+      "title": "960 步",
+      "bed": {
+        "rp": 4.0,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 960,
+      "tau_s": 0.31999999999999995,
+      "in_contract": true,
+      "analytical_mean_ml_s": 7.5,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 1.0231815394945443e-12,
+      "primary_mean_error_ml_s": 2.3003821070233244e-13,
+      "primary_self_reported_periodic_error_mmHg": 2.1316282072803006e-14
+    },
+    {
+      "id": "other_bed",
+      "title": "另一组常规参数 (1.5, 12, 0.08)",
+      "bed": {
+        "rp": 1.5,
+        "rd": 12.0,
+        "c": 0.08
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 0.10666666666666666,
+      "in_contract": true,
+      "analytical_mean_ml_s": 6.666666666666667,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 1.5631940186722204e-13,
+      "primary_mean_error_ml_s": 7.904787935331115e-14,
+      "primary_self_reported_periodic_error_mmHg": 1.4210854715202004e-14
+    },
+    {
+      "id": "stiff_small_c",
+      "title": "τ≈1e-7 s（刚性）",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 6e-08
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 9.6e-08,
+      "in_contract": false,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 2.842170943040401e-14,
+      "primary_mean_error_ml_s": 3.552713678800501e-15,
+      "primary_self_reported_periodic_error_mmHg": 0.0
+    },
+    {
+      "id": "tiny_rp",
+      "title": "Rp=1e-6",
+      "bed": {
+        "rp": 1e-06,
+        "rd": 8.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 1.1999998500000187e-07,
+      "in_contract": false,
+      "analytical_mean_ml_s": 11.249998593750178,
+      "reference_error_mmHg": 2.842170943040401e-14,
+      "reference_mean_error_ml_s": 1.4580612273107363e-08,
+      "reference_status": "PASS",
+      "primary_status": "FINDING",
+      "primary_error_mmHg": 2.842170943040401e-14,
+      "primary_mean_error_ml_s": 6.172522049041618e-09,
+      "primary_self_reported_periodic_error_mmHg": 0.0
+    },
+    {
+      "id": "huge_rd",
+      "title": "Rd=1e9",
+      "bed": {
+        "rp": 2.0,
+        "rd": 1000000000.0,
+        "c": 0.12
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 0.23999999952,
+      "in_contract": false,
+      "analytical_mean_ml_s": 8.999999982e-08,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 6.100238641896865e-16,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 2.1316282072803006e-13,
+      "primary_mean_error_ml_s": 8.540145699999296e-14,
+      "primary_self_reported_periodic_error_mmHg": 1.4210854715202004e-14
+    },
+    {
+      "id": "slow_c_1e4",
+      "title": "C=1e4，τ=1.6e4 s",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 10000.0
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 16000.0,
+      "in_contract": false,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 1.4210854715202004e-14,
+      "primary_mean_error_ml_s": 3.552713678800501e-15,
+      "primary_self_reported_periodic_error_mmHg": 4.472333961502706e-19
+    },
+    {
+      "id": "slow_c_1e7",
+      "title": "C=1e7，τ=1.6e7 s",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 10000000.0
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 16000000.0,
+      "in_contract": false,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 5.684341886080802e-14,
+      "primary_mean_error_ml_s": 2.1316282072803006e-14,
+      "primary_self_reported_periodic_error_mmHg": 2.779326858178173e-21
+    },
+    {
+      "id": "slow_c_1e10",
+      "title": "C=1e10，τ=1.6e10 s",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 10000000000.0
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 16000000000.0,
+      "in_contract": false,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 2.842170943040401e-14,
+      "primary_mean_error_ml_s": 7.105427357601002e-15,
+      "primary_self_reported_periodic_error_mmHg": 1.0081263715490025e-24
+    },
+    {
+      "id": "slow_c_1e13",
+      "title": "C=1e13，τ=1.6e13 s",
+      "bed": {
+        "rp": 2.0,
+        "rd": 8.0,
+        "c": 10000000000000.0
+      },
+      "drive": {
+        "mean": 90.0,
+        "amplitude": 15.0,
+        "pv": 5.0
+      },
+      "steps": 240,
+      "tau_s": 16000000000000.0,
+      "in_contract": false,
+      "analytical_mean_ml_s": 9.0,
+      "reference_error_mmHg": 1.4210854715202004e-14,
+      "reference_mean_error_ml_s": 0.0,
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_error_mmHg": 2.842170943040401e-14,
+      "primary_mean_error_ml_s": 8.881784197001252e-15,
+      "primary_self_reported_periodic_error_mmHg": 7.194411455615628e-28
+    }
+  ],
+  "steady": [
+    {
+      "arrangement": "left_rp_x2",
+      "condition": "fixed_pressure_90mmHg",
+      "left_ml_s": 7.5,
+      "right_ml_s": 9.0,
+      "dp_mmHg": 90.0,
+      "primary_status": "PASS",
+      "primary_error_ml_s": 0.0
+    },
+    {
+      "arrangement": "left_rp_x2",
+      "condition": "fixed_total_18ml_s",
+      "left_ml_s": 8.181818181818182,
+      "right_ml_s": 9.818181818181817,
+      "dp_mmHg": 98.18181818181817,
+      "primary_status": "PASS",
+      "primary_error_ml_s": 0.0
+    },
+    {
+      "arrangement": "exchanged",
+      "condition": "fixed_pressure_90mmHg",
+      "left_ml_s": 9.0,
+      "right_ml_s": 7.5,
+      "dp_mmHg": 90.0,
+      "primary_status": "PASS",
+      "primary_error_ml_s": 0.0
+    },
+    {
+      "arrangement": "exchanged",
+      "condition": "fixed_total_18ml_s",
+      "left_ml_s": 9.818181818181817,
+      "right_ml_s": 8.181818181818182,
+      "dp_mmHg": 98.18181818181817,
+      "primary_status": "PASS",
+      "primary_error_ml_s": 0.0
+    },
+    {
+      "arrangement": "symmetric",
+      "condition": "fixed_pressure_90mmHg",
+      "left_ml_s": 9.0,
+      "right_ml_s": 9.0,
+      "dp_mmHg": 90.0,
+      "primary_status": "PASS",
+      "primary_error_ml_s": 0.0
+    },
+    {
+      "arrangement": "symmetric",
+      "condition": "fixed_total_18ml_s",
+      "left_ml_s": 9.0,
+      "right_ml_s": 9.0,
+      "dp_mmHg": 90.0,
+      "primary_status": "PASS",
+      "primary_error_ml_s": 0.0
+    }
+  ],
+  "rejection": [
+    {
+      "parameter": "rp",
+      "value": "0.0",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "rp",
+      "value": "-1.0",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "rp",
+      "value": "nan",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "rp",
+      "value": "inf",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "rp",
+      "value": "-inf",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "rd",
+      "value": "0.0",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "rd",
+      "value": "-1.0",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "rd",
+      "value": "nan",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "rd",
+      "value": "inf",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "rd",
+      "value": "-inf",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "c",
+      "value": "0.0",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "c",
+      "value": "-1.0",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "c",
+      "value": "nan",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "c",
+      "value": "inf",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "c",
+      "value": "-inf",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "R and C must be finite and positive"
+    },
+    {
+      "parameter": "period",
+      "value": "0.0",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "invalid pressure/period"
+    },
+    {
+      "parameter": "period",
+      "value": "-1.0",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "invalid pressure/period"
+    },
+    {
+      "parameter": "period",
+      "value": "nan",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "invalid pressure/period"
+    },
+    {
+      "parameter": "period",
+      "value": "inf",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "invalid pressure/period"
+    },
+    {
+      "parameter": "period",
+      "value": "-inf",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "invalid pressure/period"
+    },
+    {
+      "parameter": "n",
+      "value": "0",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "invalid steps per cycle"
+    },
+    {
+      "parameter": "n",
+      "value": "-1",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "invalid steps per cycle"
+    },
+    {
+      "parameter": "n",
+      "value": "2.5",
+      "reference_status": "PASS",
+      "primary_status": "PASS",
+      "primary_message": "invalid steps per cycle"
+    }
+  ]
+}

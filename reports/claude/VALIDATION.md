@@ -2,6 +2,8 @@
 
 核验方：云端 Claude Code。被测数据为合成教学工况，本报告不评价生理真实性，不用于诊疗。
 
+> 2026-12-31 更新：发行已补齐，下文标为 BLOCKED_ASSET 的全身模型已复核通过，见 [RECHECK.md](RECHECK.md)。
+
 ## 结论
 
 | 对象 | 版本 | 结论 |
@@ -11,7 +13,7 @@
 | Codex 发布的实验统计 `experiments.json` | `18cbc97` | **通过**，284 个数值，最大差 3.6e-11 |
 | 肾区模型 `renal.glb`、`renal.blend`、索引、官方源文件、逐帧数据 | 草稿发行 `healthhub-v0.1-rc-e1b9cd577d` | **通过已具备的检查**，52 项通过，0 项失败 |
 | 官方 BodyParts3D 全部 2,234 个源网格 | LSDB 压缩包，摘要与来源锁一致 | **1 项失败**：官方图谱有 4 对左右标签与位置相反，均在肾区之外 |
-| 全身模型 `body.glb`、`body.blend` | 同一发行，尚未上传 | **BLOCKED_ASSET**，9 项 |
+| 全身模型 `body.glb`、`body.blend` | 同一发行，尚未上传 | 当时 **BLOCKED_ASSET**，9 项；后来**通过**，见 RECHECK.md |
 
 最重要的三个发现：
 

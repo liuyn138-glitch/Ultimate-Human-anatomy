@@ -1,0 +1,24 @@
+{
+  "loadMs": 988,
+  "parts": 2234,
+  "renalParts": 11,
+  "renalRoles": 8,
+  "hiddenAtStart": 4,
+  "triangles": 6448770,
+  "drawCalls": 2230,
+  "softwareRenderMs": 59,
+  "heapMiB": 613,
+  "searchHits": 2,
+  "layers": [
+    "其他 79",
+    "骨骼与软骨 285",
+    "神经 145",
+    "肌肉与肌腱 437",
+    "内脏 250",
+    "动脉 639",
+    "静脉 395",
+    "皮肤与毛发 4"
+  ],
+  "note": "body.glb。摘要与 release-03 的登记值一致。肾区 11 个部件齐全。",
+  "errors": []
+}
