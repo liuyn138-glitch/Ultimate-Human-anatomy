@@ -1,10 +1,11 @@
 """Seed-paired one-factor experiments. All optimizer starts are kept."""
 from concurrent.futures import ProcessPoolExecutor
 from itertools import groupby
+import sys
 
 import numpy as np
 
-from hh.r5a import CFG, Unavailable
+from hh.r5a import CFG, Unavailable, no_network
 from hh.r5a.analysis import forecast, invalid
 from hh.r5a.score import score
 from hh.r5a.synthetic import challenge
@@ -33,6 +34,8 @@ def one(job):
                   for model, pred in obj.predictions.items()}
         out.update(status="OK" if "RCR" in scores and "delay" in scores else "FAILED",
                    fit=obj.report(), scores=scores)
+        if out["status"] == "FAILED":
+            out["reason"] = "no finite converged start for one or more models"
     except Unavailable as exc:
         out.update(invalid(exc))
     return out
@@ -41,7 +44,8 @@ def one(job):
 def run(workers):
     if workers == 1:
         return list(map(one, jobs()))
-    with ProcessPoolExecutor(max_workers=workers) as pool:
+    with ProcessPoolExecutor(max_workers=workers, initializer=sys.addaudithook,
+                             initargs=(no_network,)) as pool:
         return list(pool.map(one, jobs(), chunksize=2))
 
 

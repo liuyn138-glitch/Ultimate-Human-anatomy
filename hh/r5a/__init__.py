@@ -18,6 +18,13 @@ def require(ok, reason):
         raise Unavailable(reason)
 
 
+def no_network(event, args):
+    """Reject Python socket and HTTP requests in study processes, including workers."""
+    if event in ("socket.connect", "socket.getaddrinfo", "socket.gethostbyname", "socket.sendto",
+                 "urllib.Request", "http.client.connect"):
+        raise Unavailable("offline run attempted a network request")
+
+
 def strict_load(payload):
     def pairs(items):
         out = {}

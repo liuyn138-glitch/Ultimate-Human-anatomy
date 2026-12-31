@@ -3,7 +3,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from . import CFG, CHANNELS, MODELS, require
+from . import CFG, CHANNELS, require
 from .fit import M, N, Trained, validate_matrix
 
 A = CFG["assessment"]
