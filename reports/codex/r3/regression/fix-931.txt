@@ -1,0 +1,32 @@
+test_coverage_and_checks (tests.test_volume.PinnedSummary.test_coverage_and_checks) ... ok
+test_connectivity_and_zero_wall_moment (tests.test_volume.Solid.test_connectivity_and_zero_wall_moment) ... ok
+test_cycle_volume_and_last_seam (tests.test_volume.Solid.test_cycle_volume_and_last_seam) ... ok
+test_invalid_inputs_and_inversion (tests.test_volume.Solid.test_invalid_inputs_and_inversion) ... ok
+test_missing_cell_nonmanifold_and_reversed_boundary (tests.test_volume.Solid.test_missing_cell_nonmanifold_and_reversed_boundary) ... ok
+test_polydata_and_unstructured_roundtrip (tests.test_volume.Solid.test_polydata_and_unstructured_roundtrip) ... ok
+test_regular_tet_and_permutation (tests.test_volume.Solid.test_regular_tet_and_permutation) ... ok
+test_identical_mesh_and_tangential_contact (tests.test_volume.Trace.test_identical_mesh_and_tangential_contact) ... ok
+test_invalid_coverage_and_orientation (tests.test_volume.Trace.test_invalid_coverage_and_orientation) ... ok
+test_nonmatching_linear_field_both_signs (tests.test_volume.Trace.test_nonmatching_linear_field_both_signs) ... ok
+test_oblique_projection_independent_audit_and_wrong_local_allocation (tests.test_volume.Trace.test_oblique_projection_independent_audit_and_wrong_local_allocation) ... ok
+test_rotated_fans_random_interior_points (tests.test_volume.Trace.test_rotated_fans_random_interior_points) ... ok
+test_uniform_flow_cannot_hide_duplicate_triangle_or_winding_twice (tests.test_volume.Trace.test_uniform_flow_cannot_hide_duplicate_triangle_or_winding_twice) ... ok
+test_cannot_hide_or_replace_failure (tests.test_acceptance.ReleaseComparison.test_cannot_hide_or_replace_failure) ... ok
+test_frozen_cloud_suite (tests.test_acceptance.ReleaseComparison.test_frozen_cloud_suite) ... ok
+test_metadata_only (tests.test_acceptance.ReleaseComparison.test_metadata_only) ... ok
+test_r2_browser_evidence_preserves_coverage (tests.test_acceptance.ReleaseComparison.test_r2_browser_evidence_preserves_coverage) ... ok
+test_r2_browser_rejects_forged_total_and_case_substitution (tests.test_acceptance.ReleaseComparison.test_r2_browser_rejects_forged_total_and_case_substitution) ... ok
+test_receipt_rejects_replacement_of_both_asset_and_manifest (tests.test_acceptance.ReleaseComparison.test_receipt_rejects_replacement_of_both_asset_and_manifest) ... ok
+test_suite_modules_cannot_compensate_for_omissions (tests.test_acceptance.ReleaseComparison.test_suite_modules_cannot_compensate_for_omissions) ... ok
+test_wrong_scene_report (tests.test_acceptance.ReleaseComparison.test_wrong_scene_report) ... ok
+test_body_exception_cannot_hide_a_new_failure (tests.test_r3_regression.Evidence.test_body_exception_cannot_hide_a_new_failure) ... ok
+test_hidden_omission_or_skip_or_digest (tests.test_r3_regression.Evidence.test_hidden_omission_or_skip_or_digest) ... ok
+test_wrong_scope_before_reading_files (tests.test_r3_regression.Evidence.test_wrong_scope_before_reading_files) ... ok
+test_both_calibrations_and_orientation (tests.test_r3_regression.Verdict.test_both_calibrations_and_orientation) ... ok
+test_convention_is_fixed_and_both_probes_required (tests.test_r3_regression.Verdict.test_convention_is_fixed_and_both_probes_required) ... ok
+test_zero_nan_and_corrupted_fields_rejected (tests.test_r3_regression.Verdict.test_zero_nan_and_corrupted_fields_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.482s
+
+OK
