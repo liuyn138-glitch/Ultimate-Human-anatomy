@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-<!--R5A_HASH-->'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>HealthHub · 逐搏流量实验台 | R5A</title>
+<link rel="icon" href="data:,">
+<style><!--R5A_CSS--></style>
+</head>
+<body>
+<a class="skip" href="#main">跳至实验内容</a>
+<header><div class="wrap top">
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#006c63"/><path d="M5 19H11L15 9L20 27L24 15L26 19H31" stroke="white" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>HealthHub <span>R5A</span></div>
+  <nav aria-label="实验章节">
+    <button data-view="lab" aria-current="page">逐搏实验</button>
+    <button data-view="contrast">扰动与反例</button>
+    <button data-view="record">开发记录</button>
+    <button data-view="method">方法与验收</button>
+  </nav>
+  <div class="tools"><span class="offline"><i></i>离线实验台</span>
+    <button class="primary" id="download"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V16M7 11L12 16L17 11M4 16V20H20V16"/></svg>导出 CSV</button>
+  </div>
+</div></header>
+<noscript>请在启用 JavaScript 的浏览器中打开此本地文件。实验无需网络。</noscript>
+<main class="wrap" id="main">
+<section id="lab">
+  <div class="title">
+    <div><div class="overline"><b></b>合成实验 <span>01 / 04</span></div>
+      <h1>逐搏流量实验台</h1>
+      <p>只用同一搏的腹主动脉压力，能跟上两列肾动脉流量的变化吗？</p>
+    </div>
+    <div class="seg" role="group" aria-label="合成情景" id="cases">
+      <button data-case="high" aria-pressed="true">高变异</button><button data-case="low" aria-pressed="false">低变异</button><button data-case="independent" aria-pressed="false">独立扰动</button>
+    </div>
+  </div>
+  <div class="grid">
+    <article class="panel signals">
+      <div class="row">
+        <h2>同步波形 <small id="stage">测试段</small></h2>
+        <div class="player"><button id="prev" title="上一搏" aria-label="上一搏"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5L8 12L15 19"/></svg></button>
+          <button id="play" title="按顺序播放完整心搏" aria-label="播放"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4L19 12L6 20Z" fill="currentColor"/></svg></button>
+          <button id="next" title="下一搏" aria-label="下一搏"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L16 12L9 19"/></svg></button>
+          <output for="beat" id="nbeat">第 101 搏</output>
+        </div>
+      </div>
+      <div id="ribbon">
+        <svg id="timeline" aria-hidden="true" width="100%" height="36"></svg>
+        <input class="hit" type="range" min="1" max="200" step="1" value="101" id="beat" aria-label="当前心搏">
+      </div>
+      <div class="sequence"><button id="train" title="跳至训练段末搏">训练 1–100 搏</button><span>锁定参数</span><button id="test" title="跳至测试段首搏">测试 101–200 搏</button></div>
+      <div class="legendRow">
+        <div class="legend"><span><i class="stroke true"></i>合成真值</span><span><i class="stroke pred"></i>模型</span><span><i class="stroke temp"></i>固定模板</span></div>
+        <label class="check"><input id="residual" type="checkbox">减去模板</label>
+      </div>
+      <div id="scope" class="scope">
+        <svg id="wave" role="img" aria-label="一搏压力、column 3 和 column 4 的合成流量，横轴为毫秒"></svg>
+        <input class="hit" id="cursor" type="range" min="0" max="309" value="46" aria-label="读取搏内时间，毫秒">
+      </div>
+      <div class="footrow"><span id="pairInfo"></span><span>拖动读数线 · 时间 ms</span></div>
+      <div id="readings" class="minor"></div>
+    </article>
+    <aside>
+      <article class="panel controls">
+        <div class="row"><h2>实验设置</h2><button class="link" id="reset"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 2 8M4 4V10H10"/></svg>恢复初始</button></div>
+        <label class="field">预测模型<select id="model">
+          <option value="RCR">RCR · 三元件合同模型</option>
+          <option value="R">R · 纯电阻</option>
+          <option value="template">固定模板 · 训练平均搏</option>
+          <option value="delay">RCR + 拟合时延</option>
+          <option value="split">静动态阻力分离 + 时延</option>
+          <option value="inertia">阻力分离 + 时延 + 惯性</option>
+          <option value="free">自由复传递函数</option>
+        </select></label>
+        <label class="field">压力与测试流量的配对<select id="pairing">
+          <option value="paired">正确配对</option>
+          <option value="shuffle">整搏乱序</option>
+          <option value="phase">逐搏随机相移</option>
+          <option value="block">10 搏残差分块错配</option>
+        </select></label>
+        <div class="row offset"><label for="delay">测试流量时差</label><output id="lag" for="delay">0 ms</output></div>
+        <input type="range" id="delay" min="-30" max="30" step="1" value="0">
+        <div class="ends"><span>−30 ms</span><button id="zero">归零</button><span>+30 ms</span></div>
+        <p class="note">正值使流量晚于压力。仅移动测试目标，模型锁定。</p>
+      </article>
+      <article class="panel numbers">
+        <div class="row"><h2>测试段评分</h2><span class="live"><i></i>实时重算</span></div>
+        <div class="kpis">
+          <div><span>模型误差 E</span><strong id="e"></strong></div>
+          <div><span>模板误差</span><strong id="et"></strong></div>
+          <div><span>中心化技能 S<sub>c</sub></span><b id="sc"></b></div>
+          <div><span>相邻差技能 S<sub>Δ</sub></span><b id="sd"></b></div>
+        </div>
+        <div id="finding" role="status"></div>
+      </article>
+    </aside>
+  </div>
+  <div class="strip"><strong>动手试一试</strong><button data-preset="late">流量晚 8 ms</button><button data-preset="shuffle">打乱低变异心搏</button><button data-preset="break">切断逐搏联系</button><button data-preset="baseline">回到理想 RCR</button></div>
+  <article class="panel wide">
+    <div class="row"><h2>锁定预测的横向比较</h2><small>100 测试搏 · 实时</small></div>
+    <p class="note">每列先算误差，再等权平均。选择模型名称可切换上方曲线。各行共用同一配对、时差和训练频带。</p>
+    <div class="scroll" id="comparison" tabindex="0"></div>
+    <div class="explain" id="explain"></div>
+  </article>
+  <details class="panel wide"><summary>如何读图和复算</summary>
+    <p>压力条的高度表示该搏第一谐波幅值。点击时间轴选一搏，拖动竖线读取同步值。实线表示合成真值，橙色虚线为模型，灰色点线为训练模板。完全重合时沿同一条线交替可见。减去模板只改变流量绘图，压力和评分保持不变。训练搏展示拟合，右栏始终只评后 100 搏。</p>
+    <p>压力与流量均为合成信号。Python 已生成 200 搏的直流与十次复谐波，并用前半段拟合参数、确定频带。此页用锁定的系数实时计算后半段预测、目标变换、逆变换与各项误差。播放只是依次查看已求解的心搏，速度与真实心率无关。每搏 310 ms，绝对时差按单搏循环移动，不模拟跨搏采样。分块按钮固定使用 199 次置换中的第 1 次。</p>
+    <p>CSV 导出当前配对与时差下所有模型、两列和等权的测试评分，含选择的搏号和读数时间。E 用比值存储，0.2 表示 20%。中心化技能满分 1，0 表示与常量预测相当，负值表示更差。数值极小时以科学计数显示。更多反例与限制见其他章节。</p>
+  </details>
+</section>
+<section id="contrast" hidden>
+  <div class="title"><div><div class="overline"><b></b>合成实验 <span>02 / 04</span></div><h1>扰动与反例</h1><p>从测量偏差到参数多解，检查哪些观察会让判断失效。</p></div><small>单因素 · 每档 8 个配对种子</small></div>
+  <article class="panel wide">
+    <div class="row"><h2>六类扰动</h2><small>预计算 · column 3</small></div>
+    <div id="factors" class="chips" role="group" aria-label="扰动因素"></div>
+    <div class="dual"><div><div class="legend"><span><i class="stroke true"></i>合同 RCR</span><span><i class="stroke pred"></i>加时延</span></div>
+      <svg id="experiment" role="img" aria-label="各扰动档位下两种模型的留出误差中位数"></svg></div>
+      <div><h3 id="factorName"></h3><p id="factorText"></p><p class="note">纵轴为测试 E 中位数，横轴为等距档位。下表另列加时延模型的参数相对真值偏差、收敛和有效组数。此处的真值只属于合成系统。</p></div>
+    </div>
+    <div class="scroll" id="perturbations" tabindex="0"></div>
+    <p class="note" id="startCount"></p>
+  </article>
+  <article class="panel wide">
+    <div class="row"><h2>不同的参数，同一个基频</h2><span class="live"><i></i>解析重算</span></div>
+    <p>固定总阻力 80 和周期 310 ms，只观察直流和基频。改变近端阻力，按等幅条件解出顺应性，再用时差抵消相位差。两组参数能在已知频率给出相同解。第二谐波是假设额外激励。</p>
+    <div class="dual">
+      <div><div class="row"><label for="rp">近端阻力 R<sub>p</sub></label><output id="rpValue" for="rp"></output></div>
+        <input id="rp" type="range" min="4.5" max="40" value="4.5" step="0.5">
+        <div class="ends"><span>4.5</span><button id="truth">回到真值 18</button><span>40</span></div>
+        <p id="equivalent"></p></div>
+      <div class="scroll" id="solution"></div>
+    </div>
+    <p class="note">单个非零频率提供两个实约束。已知静态总阻力时，含时差模型仍有三个未知数。增加同一频率的心搏数不能增加矩阵的秩。</p>
+  </article>
+  <div class="grid even">
+    <article class="panel wide" id="permutation"></article><article class="panel wide" id="memory"></article>
+    <article class="panel wide" id="jitter"></article><article class="panel wide" id="clock"></article>
+  </div>
+</section>
+<section id="record" hidden>
+  <div class="title"><div><div class="overline caution"><b></b>单只开发动物 <span>03 / 04</span></div><h1>716 基线记录</h1><p>许可待澄清，原始记录访问已暂停。此处只读展示暂停前的汇总，两种分段来自同一条记录。</p></div>
+  <div class="seg" role="group" id="splits" aria-label="分段方式"><button data-split="archive" aria-pressed="true">归档标记</button><button data-split="pressure" aria-pressed="false">仅压力分段</button></div></div>
+  <article class="panel wide"><div class="row"><h2>单只开发动物 · 条件重建</h2><small>716 / 段 1</small></div>
+    <p class="message" id="result"></p><div id="meta" class="note"></div>
+    <div class="scroll" id="recordScores" tabindex="0"></div>
+    <p id="criterion"></p><div id="discrepancy" class="explain"></div>
+  </article>
+  <article class="panel wide"><h2>逐搏追踪与训练频带</h2><div id="band" class="scroll"></div><p id="marks"></p>
+  <p class="note">归档标记的生成依据未完全核实。仅压力分段通过 8 ms 上升沿定位，使用完整搏的压力与时序。两种结果都是已知节拍的整搏条件重建，不是提前预报未来。</p></article>
+  <article class="panel wide"><div class="row"><h2>校正共同搏形后</h2><small>事后探索</small></div>
+    <div class="scroll" id="post"></div><p id="postText"></p><p class="note">见过开发结果后增加的比较。300 ms 固定窗与已分搏的谐波评分口径不同，不能混排。任何补充模型均不替换原合同结果。</p></article>
+  <p class="minor">来源为 Pellegrino 等的归档记录，DOI 10.6084/m9.figshare.29737739.v1。流量从 mL/min 除以 60 转为 mL/s。column 3 和 column 4 保留原列名，侧别与神经状态未确认。此页不含动物波形、逐搏时标或可逆频谱。</p>
+</section>
+<section id="method" hidden>
+  <div class="title"><div><div class="overline"><b></b>研究边界 <span>04 / 04</span></div><h1>方法与验收</h1><p>R5A 候选协议 1.0.0，尚未获批。开发记录不能充当独立确认。</p></div></div>
+  <div class="grid even">
+    <article class="panel wide"><h2>误差和逐搏技能</h2>
+      <p>令 Y 为测试流量谐波矩阵，Ŷ 为锁定预测，T 为训练平均搏，J 为逐频减去测试行均值，Δ 为相邻搏一阶差。下列范数均为 Frobenius 范数，排除直流。</p>
+      <div class="formula">E = ‖Ŷ − Y‖ / ‖Y‖<br>S<sub>T</sub> = 1 − ‖Ŷ − Y‖² / ‖Y − T‖²<br>S<sub>c</sub> = 1 − ‖J(Ŷ − Y)‖² / ‖JY‖²<br>S<sub>Δ</sub> = 1 − ‖Δ(Ŷ − Y)‖² / ‖ΔY‖²</div>
+      <p>先逐列算比值，再取等权平均。测试均值只用于评分。任一列 ‖JY‖ / ‖Y‖ 低于 2% 即标记为变化太弱。只有两列分别优于模板，中心化和相邻差技能均正，且中心化技能高于 199 次块错配的第 95 百分位，才支持同时有两种增益。</p>
+    </article>
+    <article class="panel wide"><h2>锁定与单位</h2>
+      <p>完整搏按时间前半训练、后半测试，样本区间左闭右开，不跨界去趋势。每搏取均值与前十次复谐波，正号逆变换。只用训练中位周期。压力和流量的训练功率占比分别至少 0.01%，平方相干至少 0.5，同列所有模型共用掩码。</p>
+      <div class="formula">R = P̄ / Q̄ = R<sub>p</sub> + R<sub>d</sub><br>Z = R<sub>p</sub> + R<sub>d</sub> / (1 + iωR<sub>d</sub>C)<br>Q̂ = P / Z · exp(−iωδ)</div>
+      <p>主模型 δ 固定为零。压力用 mmHg，流量用 mL/s，阻力用 mmHg·s/mL，顺应性用 mL/mmHg，惯性用 mmHg·s²/mL，公式中的时间用 s。自由传递函数只保证训练段逐频最优。</p>
+    </article>
+  </div>
+  <article class="panel wide"><div class="row"><h2>失败示例</h2><small>合成故障注入 · 已运行</small></div><div class="scroll" id="failures"></div><p class="note">无效值导出为 CSV 空字段，JSON 记为 null。每个非正常状态都带原因。能捕获预期错误不代表模型有效。</p></article>
+  <article class="panel wide"><h2>工程验收与确认条件</h2>
+    <div class="scroll" id="status"></div>
+    <p>候选判据 D = max(E<sub>RCR</sub> − 1.6 E<sub>free</sub>, E<sub>RCR</sub> − 0.5 E<sub>R</sub>)。D ≤ 0 满足工程界，严格方向要求 D &lt; 0。它没有比较模板。</p>
+    <p>只有事先锁定单侧检验、各动物独立且零假设下每只严格成功概率至多一半时，5/5 的概率上界才是 1/32。4/4 为 1/16，任一缺失都不能声称达到单侧 5%。心搏与两列流量都不能增加动物数。其余五只持续封存。</p>
+    <p class="note" id="provenance"></p>
+  </article>
+</section>
+<footer>HealthHub · R5A<span>计算研究用途 · 无诊疗含义 · 本页不访问网络</span></footer>
+<div id="toast" role="status"></div>
+</main>
+<script type="application/json" id="study"><!--R5A_DATA--></script>
+<script><!--R5A_JS--></script>
+</body>
+</html>
