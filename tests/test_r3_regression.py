@@ -91,6 +91,17 @@ class Evidence(unittest.TestCase):
         check_suite(fixture(), "r4", complete=True)
         with self.assertRaises(ValueError):
             check_suite(fixture(), "r3")
+        with self.assertRaises(ValueError):
+            check_suite(fixture(), "r5-pilot")
+        pilot = fixture()
+        pilot["stages"]["unit/test_renal_pulse"] = dict(status="PASS", exit=0, tests=5, skipped=0)
+        pilot["unit_tests"] += 5
+        check_suite(pilot, "r5-pilot", complete=True)
+        with self.assertRaises(ValueError):
+            check_suite(pilot, "r4")
+        pilot["stages"]["unit/test_renal_pulse"]["skipped"] = 1
+        with self.assertRaises(ValueError):
+            check_suite(pilot, "r5-pilot")
         for key in ("r3", "r4", "vmtk", "svoned", "unit/test_lumen"):
             x = fixture()
             del x["stages"][key]
