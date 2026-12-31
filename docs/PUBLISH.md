@@ -88,3 +88,40 @@ python tools/receipt.py $dir $check --out build/download-receipt.json
 ~~~
 
 SHA256SUMS 只登记其他文件。receipt.py 另比较清单本身，拒绝空清单、重复文件、缺失文件和额外文件。首次下载官方来源时算得的 SHA-256 是项目复现基线，不代表上游签名。
+
+## v0.1.0 的整合与复验
+
+[验收批次](../reports/codex/acceptance/RUN.md)给出 release-04 的实测值。[云端复核](../reports/claude/RECHECK.md)对应公开候选与集成基线。原始侧别审计的失败保留在报告和查看器中。正式包的发布范围是参考图谱与合成教学软件，不能宣称原数据无误。
+
+上文 release-03 示例仅适用于其候选提交。在当前提交运行带 --source 的打包时要求当前受审批次。新的 Blender 序列化可能改变字节摘要。独立复现几何可直接 run、verify 和 deliver。新发行须重新检查、更新批次记录及查看器登记，不能借用旧回执。
+
+以下是 0.1.0 受审批次的复核步骤。先按上文获取完整公开候选版，各次下载使用独立空目录。用本机可信 Blender 设置当前进程的 BLENDER_EXE。将变量指定为相应目录。工作树需要包含已审查的云端提交和本机集成，保持干净。已下载正式包的复核者可以直接从 receipt 步骤开始，不必重新打包。
+
+~~~powershell
+$rc = 'build/receipt-public'
+$b = 'build/release-04'
+$sha = (git rev-parse HEAD).Trim()
+$dest = 'dist/healthhub-v0.1.0'
+python tools/bundle.py --build $b --dest $dest --source $sha --reviewed-rc $rc
+if ($LASTEXITCODE) {throw 'Review batch and packaging evidence'}
+~~~
+
+先检查全部 14 个文件和压缩包成员，再按本仓库流程创建草稿。正式版以 healthhub-v0.1.0 为标签，保持草稿直至逐文件下载对比和测试达标。公开后重新匿名下载。不要执行下载包内的脚本。脚本来自已审阅的 Git 提交，Blender 批处理禁用自动执行。下面以 $assets 为回下载目录。
+
+~~~powershell
+$assets = 'build/download-formal'
+python tools/receipt.py $dest $assets --out build/verified-formal.json
+if ($LASTEXITCODE) {throw 'Mismatch'}
+python validation/reproduce.py --out build/formal-suite --candidate (Resolve-Path $assets).Path --bpy (Resolve-Path tools/blender-python.cmd).Path --experiments (Resolve-Path examples/experiments.json).Path
+if ($LASTEXITCODE) {throw 'Review integrated suite'}
+& $env:BLENDER_EXE --background --factory-startup --disable-autoexec --python-exit-code 1 --python validation/blend_inspect.py -- --blend "$assets/body.blend" --scope body --csv examples/renal.csv --out build/formal-body.json
+if ($LASTEXITCODE) {throw 'Body inspection failed'}
+python tools/review_body.py --candidate $assets --scene-report build/formal-body.json --out build/formal-audit
+if ($LASTEXITCODE -ne 1) {throw 'Check the source discrepancy and the complete audit'}
+python tools/compare_release.py --rc $rc --build $b --packaged $assets --body build/formal-audit --renal build/formal-suite --body-scene build/formal-body.json --out build/formal-comparison.json
+if ($LASTEXITCODE) {throw 'Unexpected difference'}
+~~~
+
+compare_release 逐条匹配所有检查，要求唯一失败为原始 G_PAIRS，项目、范围、对象、计数、哈希和证据都一致。退出码 1 本身不能作为验收依据。若本地没有生产批次，可用正式包中 HealthHub-reports.zip 的顶层证据和四个同批场景文件组成 $b，不要混入其他版本。CLI 对已核验输入读写，使用新的输出目录。无需网络的查看器测试参照 viewer/README.md，安装的 Playwright 与 Chrome 可分别通过 NODE_PATH 和 HH_CHROMIUM 指定给 tools/check-viewer.cjs。
+
+R1 独立复算不改变 v0.1 的流量合同。数值与反例见 [R1 复核](../reports/codex/acceptance/R1.md)。

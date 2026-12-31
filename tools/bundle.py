@@ -12,6 +12,9 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from healthhub import ROOT, new_folder
 from hh.atlas import CREDIT, LICENCE, FILES, EXPECTED, ROI, sha, write_json, index
 from hh.experiments import validate_wave
+from tools.audit_source import reconcile
+from tools.compare_release import CLOUD_COMMIT, EXTENSION_COMMIT, compare_files
+from tools.offline_demo import assemble
 from tools.receipt import verify
 from tools.privacy import scan
 
@@ -84,7 +87,91 @@ def extras(raw, build, obj, source):
     return more+["plates/plates.json"]
 
 
-def package(raw,build,dest,source=None):
+def reviewed_evidence(raw, build):
+    """Require the exact reviewed input, both witness tables and a matching batch."""
+    home = ROOT / "reports/codex/acceptance"
+    audit = reconcile(raw, build, ROOT/"reports/claude/results/atlas_body_meshes.csv")
+    recorded = read(home / "source-exceptions.json")
+    if recorded.pop("geometry_identical_to_reference") is not True:
+        raise ValueError("reference comparison absent")
+    if audit.pop("geometry_identical_to_reference") is not None or audit != recorded:
+        raise ValueError("source warnings changed after audit")
+    if sha(home / "organs.csv") != sha(build / "organs.csv"):
+        raise ValueError("unreviewed lookup")
+    batch = read(home / "batch.json")
+    for name in ("body.glb", "body.blend", "renal.glb", "renal.blend", "renal.csv",
+                 "body_geometry.json", "renal_geometry.json", "atlas.json", "frames.json",
+                 "organs.csv", "plates/plates.json", "privacy.json"):
+        if batch["assets"][name] != sha(build/name):
+            raise ValueError("review required for " + name)
+    if (sha(home/"self-overlap.csv") != batch["overlap"]["sha256"] or
+            sha(ROOT/"viewer/index.html") != batch["viewer_sha256"]):
+        raise ValueError("check scene evidence before release")
+    warnings = {i["fj"]: i["zh"] for i in read(build/"atlas.json")["items"] if i.get("source_warning")}
+    if read(ROOT/"viewer/src/provenance.json")["sourceWarnings"] != warnings:
+        raise ValueError("viewer and atlas cautions differ")
+    return home
+
+
+def add_review(z, home):
+    for record in ["RUN.md", "tests.txt", "source-exceptions.json", "batch.json", "viewer-check.json",
+                   "viewer-rc.json", "browser.json", "preflight.json", "self-overlap.csv", "cautions.png",
+                   "r1-independent.json", "R1.md", "integrated-tests.txt"]:
+        file = home / record
+        if file.is_symlink() or not file.is_file():
+            raise ValueError("missing review record")
+        scan([file.read_bytes()])
+        z.write(file, record)
+
+
+def check_review(build, rc, home):
+    # The cloud review covered the earlier RC. Only this documented delta is allowed.
+    proof = read(home/"preflight.json")
+    if any(proof[k] != v for k, v in compare_files(rc, build).items()):
+        raise ValueError("reviewed candidate differs")
+    if not proof["preflight"] or proof["raw_laterality"] != "FAIL":
+        raise ValueError("expected original audit result")
+    if (proof["local_replay"]["body"]["failed"] != ["G_PAIRS"] or
+            proof["local_replay"]["renal"]["failed"] or proof["local_replay"]["local_tests"] != 95):
+        raise ValueError("local comparison incomplete")
+    for n in ("viewer-check.json", "viewer-rc.json"):
+        view = read(home/n)
+        if view["problems"] or view["meshes"] != EXPECTED or view["warnings"] != {
+                "侧别冲突":8, "跨中线待核":2, "同形重复":10, "表面有边界":1}:
+            raise ValueError("warning regression")
+    if read(home/"browser.json")["passed"] != 28 or read(home/"browser.json")["failed"]:
+        raise ValueError("browser regression")
+    subprocess.run(["git","merge-base","--is-ancestor",CLOUD_COMMIT,"HEAD"],cwd=ROOT,check=True)
+    if (read(home/"r1-independent.json")["source_sha256"] != sha(ROOT/"reports/claude/results/r1.json") or
+            read(home/"r1-independent.json")["synthetic"] is not True):
+        raise ValueError("changed R1 data")
+    subprocess.run(["git","merge-base","--is-ancestor",EXTENSION_COMMIT,"HEAD"],cwd=ROOT,check=True)
+    subprocess.run(["git","diff","--quiet",EXTENSION_COMMIT,"HEAD","--","reports/claude","validation"],
+                   cwd=ROOT,check=True)
+
+
+def review_archive(dest, notice):
+    # Use only the reviewed, tracked cloud report tree, never local scratch data.
+    folder = "reports/claude/"
+    records = subprocess.check_output(["git","ls-tree","-r","--name-only",EXTENSION_COMMIT,folder],
+                                      cwd=ROOT,text=True).splitlines()
+    if len(records) != 47 or folder+"RECHECK.md" not in records:
+        raise ValueError("cloud report inventory drift")
+    with zipfile.ZipFile(dest/"HealthHub-independent-review.zip","w",zipfile.ZIP_DEFLATED) as z:
+        for name in records:
+            path = ROOT/name
+            if (not name.startswith(folder) or path.is_symlink() or not path.is_file()
+                    or (path.suffix not in {".json",".csv",".md",".webp"} and name != folder+"results/r1.svg")):
+                raise ValueError("unexpected review file")
+            scan([path.read_bytes()])
+            z.write(path,name)
+        z.writestr("ATTRIBUTION.txt",notice)
+
+
+def package(raw,build,dest,source=None,reviewed_rc=None):
+    if reviewed_rc is not None and not source:
+        raise ValueError("formal packaging requires a clean integration commit")
+
     obj=read(build/"atlas.json")
     if obj.get("fixture") is not False or obj.get("mesh_count")!=EXPECTED:
         raise ValueError("only complete, non-fixture builds may be staged")
@@ -109,6 +196,9 @@ def package(raw,build,dest,source=None):
         assets += [scope+".blend",scope+"_build.json",scope+"_verified.json"]
     if source:
         assets += extras(raw,build,obj,source)
+        home = reviewed_evidence(raw, build)
+        if reviewed_rc is not None:
+            check_review(build, reviewed_rc, home)
     for name in assets:
         p=build/name
         if p.is_symlink() or not p.is_file(): raise ValueError("check source "+name)
@@ -121,6 +211,7 @@ orthographic projections and a rotation and metric scaling for glTF.
 Synthetic experiments only. No patient measurements. No clinical use.
 """
     if source:
+        notice += "Atlas cautions: original laterality conflicts retained. See source-exceptions.json and RUN.md.\n"
         notice += "Source https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/"+source+"\n"
     (dest/"ATTRIBUTION.txt").write_text(notice,encoding="utf-8")
     for scope in ("body","renal"):
@@ -135,10 +226,7 @@ Synthetic experiments only. No patient measurements. No clinical use.
                 scan([(build/name).read_bytes()])
                 z.write(build/name,name)
         if source:
-            for record in ["RUN.md","tests.txt"]:
-                file = ROOT/"reports"/"codex"/record
-                scan([file.read_bytes()])
-                z.write(file,record)
+            add_review(z, home)
         z.writestr("ATTRIBUTION.txt",notice)
     if source:
         for path in ["body.glb","renal.glb","plates/renal-cycle.webp"]:
@@ -155,12 +243,25 @@ Synthetic experiments only. No patient measurements. No clinical use.
                     z.write(build/name,name)
             for name in FILES[1:]:
                 z.write(raw/name,"metadata/"+name)
-            z.write(ROOT/"reports/codex/tests.txt","tests.txt")
-            z.write(ROOT/"reports/codex/RUN.md","RUN.md")
+            add_review(z, home)
             z.writestr("ATTRIBUTION.txt",notice)
+        tag, review = "healthhub-v0.1-rc-"+source[:10], "pending"
+        if reviewed_rc is not None:
+            review_archive(dest, notice)
+            page = assemble(ROOT/"viewer", (build/"renal.glb").read_bytes()).encode("utf-8")
+            scan([page])
+            demo = dest/"HealthHub-Renal-3D.html"
+            demo.write_bytes(page)
+            if sha(demo) != read(home/"batch.json")["offline_demo_sha256"]:
+                raise ValueError("untested HTML")
+            tag = "healthhub-v0.1.0"
+            review = dict(cloud_commit=CLOUD_COMMIT, r1_commit=EXTENSION_COMMIT,
+                          candidate=read(reviewed_rc/"build.json")["tag"],
+                          scope="RC assets and 0b437f7; local integration verified the warning layer and final binaries",
+                          raw_laterality="FAIL: four source pairs retained and flagged", clinical_use=False)
         write_json(dest/"build.json",dict(source_commit=source,
-            tag="healthhub-v0.1-rc-"+source[:10], synthetic=True, fixture=False,
-            independent_review="pending", blender=read(build/"body_build.json")["blender"],
+            tag=tag, synthetic=True, fixture=False,
+            independent_review=review, blender=read(build/"body_build.json")["blender"],
             files={p.name:dict(bytes=p.stat().st_size,sha256=sha(p)) for p in dest.iterdir()}))
     files=sorted(dest.iterdir())
     if any(p.stat().st_size>=2*1024**3 for p in files):
@@ -176,5 +277,6 @@ if __name__=="__main__":
     p.add_argument("--build",type=Path,default=ROOT/"build/run")
     p.add_argument("--dest",type=Path,default=ROOT/"dist/v0.1")
     p.add_argument("--source", help="Exact clean release commit. Include verified GLBs, plates and evidence.")
+    p.add_argument("--reviewed-rc", type=Path, help="Stage v0.1.0 from the validated public candidate and documented integration checks.")
     a=p.parse_args()
-    package(a.raw,a.build,a.dest,a.source)
+    package(a.raw,a.build,a.dest,a.source,a.reviewed_rc)
