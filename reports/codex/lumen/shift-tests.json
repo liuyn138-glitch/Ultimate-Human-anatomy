@@ -1,0 +1,721 @@
+{
+  "ports_sha256": "44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38",
+  "tests": [
+    {
+      "direction": [
+        0.29167899376255196,
+        -0.27156320391783806,
+        0.9171569063554742
+      ],
+      "gap_mm": 0.5234027625482328,
+      "id": "LRA",
+      "other": "FJ2046",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5181687349227505,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {
+            "crossing": 30
+          },
+          "shift_mm": 0.5286367901737151,
+          "state": "intersect"
+        }
+      ],
+      "scope": "nearest_source"
+    },
+    {
+      "direction": [
+        -0.1387357200976432,
+        0.1509282435656311,
+        -0.9787609847471352
+      ],
+      "gap_mm": 0.18391781003477287,
+      "id": "LRA",
+      "other": "FJ3477",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.18207863193442514,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 8
+          },
+          "shift_mm": 0.1857569881351206,
+          "state": "intersect"
+        },
+        {
+          "hits": {
+            "crossing": 14
+          },
+          "shift_mm": 0.2,
+          "state": "intersect"
+        },
+        {
+          "hits": {
+            "crossing": 50
+          },
+          "shift_mm": 0.5,
+          "state": "intersect"
+        }
+      ],
+      "scope": "nearest_neighbor"
+    },
+    {
+      "direction": [
+        0.10694504983157602,
+        0.9730074509938539,
+        0.2044975712006499
+      ],
+      "gap_mm": 0.37779199639011235,
+      "id": "RRA",
+      "other": "FJ2038",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.3740140764262112,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {
+            "crossing": 12
+          },
+          "shift_mm": 0.3815699163540135,
+          "state": "intersect"
+        },
+        {
+          "hits": {
+            "crossing": 191
+          },
+          "shift_mm": 0.5,
+          "state": "intersect"
+        }
+      ],
+      "scope": "nearest_source"
+    },
+    {
+      "direction": [
+        0.32508642617499706,
+        0.14411758822165052,
+        -0.9346383986772334
+      ],
+      "gap_mm": 2.1604929278554788,
+      "id": "RRA",
+      "other": "FJ3577",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 2.138887998576924,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 16
+          },
+          "shift_mm": 2.1820978571340337,
+          "state": "intersect"
+        }
+      ],
+      "scope": "nearest_neighbor"
+    },
+    {
+      "direction": [
+        -0.8754619208777923,
+        0.48004061660266484,
+        0.05592344324788445
+      ],
+      "gap_mm": 0.3989794879139732,
+      "id": "LRV",
+      "other": "FJ3477",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.39498969303483344,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {
+            "crossing": 6
+          },
+          "shift_mm": 0.40296928279311295,
+          "state": "intersect"
+        },
+        {
+          "hits": {
+            "crossing": 250
+          },
+          "shift_mm": 0.5,
+          "state": "intersect"
+        }
+      ],
+      "scope": "nearest_source"
+    },
+    {
+      "direction": [
+        0.13803240241284503,
+        -0.15357417027998488,
+        0.9784487876771849
+      ],
+      "gap_mm": 0.06415814848179105,
+      "id": "LRV",
+      "other": "FJ2046",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.06351656699697314,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 7
+          },
+          "shift_mm": 0.06479972996660896,
+          "state": "intersect"
+        },
+        {
+          "hits": {
+            "crossing": 10
+          },
+          "shift_mm": 0.1,
+          "state": "intersect"
+        },
+        {
+          "hits": {
+            "crossing": 18
+          },
+          "shift_mm": 0.2,
+          "state": "intersect"
+        },
+        {
+          "hits": {
+            "crossing": 40
+          },
+          "shift_mm": 0.5,
+          "state": "intersect"
+        }
+      ],
+      "scope": "nearest_neighbor"
+    },
+    {
+      "direction": [
+        0.3761290965507097,
+        0.7847305892416097,
+        0.4926710921461323
+      ],
+      "gap_mm": 0.35616857022572457,
+      "id": "RRV",
+      "other": "FJ3577",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.35260688452346733,
+          "state": "first_inside_second"
+        },
+        {
+          "hits": {
+            "crossing": 20
+          },
+          "shift_mm": 0.3597302559279818,
+          "state": "intersect"
+        },
+        {
+          "hits": {
+            "crossing": 239
+          },
+          "shift_mm": 0.5,
+          "state": "intersect"
+        }
+      ],
+      "scope": "nearest_source"
+    },
+    {
+      "direction": [
+        -0.6900287773729574,
+        0.7153509343407649,
+        -0.11015138281009447
+      ],
+      "gap_mm": 1.3591075603731626,
+      "id": "RRV",
+      "other": "FJ3578",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 1.345516484769431,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 20
+          },
+          "shift_mm": 1.3726986359768942,
+          "state": "intersect"
+        }
+      ],
+      "scope": "nearest_neighbor"
+    },
+    {
+      "direction": [
+        -0.9740813451014082,
+        0.13157870635925525,
+        -0.18399069856450873
+      ],
+      "gap_mm": 35.315153417036825,
+      "id": "LRA",
+      "other": "RRA",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 34.96200188286646,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 75
+          },
+          "shift_mm": 35.66830495120719,
+          "state": "intersect"
+        }
+      ],
+      "scope": "between_proxies"
+    },
+    {
+      "direction": [
+        -0.10176258083596396,
+        0.06497174360037394,
+        -0.9926847685318492
+      ],
+      "gap_mm": 0.7381302713415484,
+      "id": "LRA",
+      "other": "LRV",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.7307489686281329,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 7
+          },
+          "shift_mm": 0.7455115740549639,
+          "state": "intersect"
+        }
+      ],
+      "scope": "between_proxies"
+    },
+    {
+      "direction": [
+        -0.932893904685474,
+        0.06626274414805808,
+        -0.354003123345909
+      ],
+      "gap_mm": 39.023647073529396,
+      "id": "LRA",
+      "other": "RRV",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 38.6334106027941,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 26
+          },
+          "shift_mm": 39.41388354426469,
+          "state": "intersect"
+        }
+      ],
+      "scope": "between_proxies"
+    },
+    {
+      "direction": [
+        0.9326400329152899,
+        -0.3608076913857844,
+        0.0006155003067163056
+      ],
+      "gap_mm": 36.491469327175984,
+      "id": "RRA",
+      "other": "LRV",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 36.12655463390423,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 34
+          },
+          "shift_mm": 36.85638402044774,
+          "state": "intersect"
+        }
+      ],
+      "scope": "between_proxies"
+    },
+    {
+      "direction": [
+        0.3057652510015131,
+        0.030561042329580037,
+        -0.9516163270834057
+      ],
+      "gap_mm": 2.739568162516442,
+      "id": "RRA",
+      "other": "RRV",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 2.7121724808912773,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 18
+          },
+          "shift_mm": 2.7669638441416065,
+          "state": "intersect"
+        }
+      ],
+      "scope": "between_proxies"
+    },
+    {
+      "direction": [
+        -0.9194720860926953,
+        0.3613487820452082,
+        -0.15491333257919335
+      ],
+      "gap_mm": 38.806723241039364,
+      "id": "LRV",
+      "other": "RRV",
+      "results": [
+        {
+          "hits": {},
+          "shift_mm": 0.0,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.05,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.1,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.2,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 0.5,
+          "state": "separate"
+        },
+        {
+          "hits": {},
+          "shift_mm": 38.41865600862897,
+          "state": "separate"
+        },
+        {
+          "hits": {
+            "crossing": 22
+          },
+          "shift_mm": 39.19479047344976,
+          "state": "intersect"
+        }
+      ],
+      "scope": "between_proxies"
+    }
+  ]
+}

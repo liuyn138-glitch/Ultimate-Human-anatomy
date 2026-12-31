@@ -1,0 +1,25 @@
+{
+  "all_fj_pairs": 55,
+  "excluded": "Zero-area triangles. Surface tests do not rule out containment.",
+  "fj_count": 11,
+  "fj_pairs_with_box_candidates": 16,
+  "fj_pairs_with_hits": 13,
+  "fj_with_hits": 11,
+  "inference": "No connectivity or physiologic meaning inferred.",
+  "schema": "healthhub.atlas.cross.v1",
+  "scope": "renal",
+  "source_sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793",
+  "table_sha256": "28ad110fa71a0f608ad17553bb1f7320f8c68c6431e9a5a3072edd35bd15fbba",
+  "triangle_pairs": {
+    "candidates": 9069,
+    "contact": 2,
+    "coplanar": 0,
+    "crossing": 942,
+    "degenerate_pairs": 0,
+    "edge_contact": 0,
+    "identical_triangles": 0,
+    "sat_checked": 9069,
+    "tested": 9069
+  },
+  "units_per_mm": 1000000000000
+}

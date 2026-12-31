@@ -1,0 +1,84 @@
+{
+  "schema": "healthhub.trunk-guides.v1",
+  "frame": "BP3D-mm",
+  "source": "BodyParts3D IS-A 4.0",
+  "method": "Manual trial stations in expected local flow order. Parallel plane origins, not centerline truth. Trims are in mm.",
+  "segments": {
+    "LRA": {
+      "fj": "FJ2046",
+      "planes": [
+        [
+          19.65,
+          -110.5,
+          1042.22
+        ],
+        [
+          31.55,
+          -103.6,
+          1040.9
+        ]
+      ],
+      "trim_mm": [
+        0,
+        0
+      ]
+    },
+    "RRA": {
+      "fj": "FJ2038",
+      "planes": [
+        [
+          -17.25,
+          -105.5,
+          1035.1
+        ],
+        [
+          -36.8,
+          -100.5,
+          1029.4
+        ]
+      ],
+      "trim_mm": [
+        0,
+        0
+      ]
+    },
+    "LRV": {
+      "fj": "FJ3477",
+      "planes": [
+        [
+          23.71,
+          -108.25,
+          1034.25
+        ],
+        [
+          16.52,
+          -124.13,
+          1032.65
+        ]
+      ],
+      "trim_mm": [
+        0,
+        4.5
+      ]
+    },
+    "RRV": {
+      "fj": "FJ3577",
+      "planes": [
+        [
+          -25.6,
+          -101.8,
+          1024.4
+        ],
+        [
+          -20.15,
+          -107.45,
+          1025.27
+        ]
+      ],
+      "trim_mm": [
+        1.75,
+        0
+      ]
+    }
+  }
+}

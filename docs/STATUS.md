@@ -1,5 +1,9 @@
 # HealthHub v0.1 · 工程验收与发行记录
 
+## 下一阶段研究，独立于 v0.1.0
+
+2026-12-31，codex/renal-trunks 的 79e64fa 完成两种算法的[跨结构检查](../reports/codex/lumen/CROSS.md)。77651e8 完成[局部截取与入口、出口候选](../reports/codex/lumen/PORTS.md)。本机 92 项测试通过，VTK 复核 8 个 PolyData、100 个常规截面和 112 个扰动截面。ports.json 的 SHA-256 为 `44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38`。假设缩放比例 0.85，四段之间未自动连接。需要独立标注者复核端面选择，尚无真实管腔内径或流体边界测量。
+
 ## 已发布 HealthHub v0.1.0
 
 [正式版下载](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-v0.1.0) · [离线双肾 3D](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1.0/HealthHub-Renal-3D.html) · [工程验收与数值核对](../reports/codex/acceptance/RELEASE.md) · [逐件回执](../reports/codex/acceptance/release.json)

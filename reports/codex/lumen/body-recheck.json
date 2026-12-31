@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793",
+  "candidates": 42409528,
+  "classification_checked": false,
+  "clinical_use": false,
+  "different_rows": 0,
+  "excluded_zero_area": 594,
+  "hits": 2332401,
+  "mesh_boxes_overlap": 59230,
+  "method": "independent Fraction parsing, per-FJ interval sweep, determinant edge test",
+  "rows": 16776,
+  "schema": "healthhub.cross.replay.v1",
+  "scope": "body",
+  "table_sha256": "10a10d2e628525834ee6299bbc1edc01bcb8228a925d892f228a35622af32319",
+  "triangles": 6681030
+}
