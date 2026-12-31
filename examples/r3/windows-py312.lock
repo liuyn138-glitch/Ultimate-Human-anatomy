@@ -1,0 +1,5 @@
+# Reviewed Windows x64 binary subset. Use --no-deps --only-binary=:all: --require-hashes.
+-r ../../research/renal_lumen/windows-py312-volume.lock
+llvmlite==0.46.0 --hash=sha256:398b39db462c39563a97b912d4f2866cd37cba60537975a09679b28fbbc0fb38
+numba==0.63.1 --hash=sha256:bbad8c63e4fc7eb3cdb2c2da52178e180419f7969f9a685f283b313a70b92af3
+psutil==7.2.2 --hash=sha256:eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988

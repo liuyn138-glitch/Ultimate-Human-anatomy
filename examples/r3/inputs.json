@@ -1,0 +1,111 @@
+{
+  "date_utc": "2026-12-31",
+  "files": [
+    {
+      "name": "Data_README_1-6_consolidated.txt",
+      "url": "https://ndownloader.figshare.com/files/2382481",
+      "sha256": "922dc96ddc0377fa7188550553bea6a953d96d1536e258584a3a491579bbfe29",
+      "bytes": 5142,
+      "rights": "CC0 1.0",
+      "units": "unit and column definitions",
+      "reference": "10.6084/m9.figshare.1586944.v1",
+      "role": "input"
+    },
+    {
+      "name": "Benchmark1_SinglePulseModel.zip",
+      "url": "https://ndownloader.figshare.com/files/2386679",
+      "sha256": "da31f4730aa3236e6dd3a686cc92a9bc19887807122b7b31f73c0ae695a2f86e",
+      "bytes": 976099,
+      "rights": "CC0 1.0",
+      "units": "x m, p kPa (eight times in s)",
+      "reference": "10.6084/m9.figshare.1586944.v1",
+      "role": "input",
+      "members": {
+        "Benchmark1_SinglePulseModel/NumData/DCG_inviscid.txt": "c4c7af73d2c8d60c4529cf3b52bf6ab608f85152ba04c6a0aa92d0fe8d3568f4",
+        "Benchmark1_SinglePulseModel/NumData/DCG_viscous.txt": "5d8b517f335bfff9dc5559add0bca60fe3903e40e31f2afa2fe6828bf0a0f147",
+        "Benchmark1_SinglePulseModel/NumData/FEM_inviscid.txt": "ecb49051d8941c2225e1e407f7eb283fff64b43bc5912c540067aa187f9de915",
+        "Benchmark1_SinglePulseModel/NumData/FEM_viscous.txt": "e8f48ac4ad9d9e14cfa1f2c3fa23f36279d1e52709b3b4d921f1cccecf5cdbd1",
+        "Benchmark1_SinglePulseModel/NumData/FVM_inviscid.txt": "b9bde8e113497909ef6dacf3c4d77e5dc8aba1574be2ca701cfe351fae486cfb",
+        "Benchmark1_SinglePulseModel/NumData/FVM_viscous.txt": "fd3e1cd5ad0cddeddd1c081c8699f9adbb28c2765346ffc547c06bce99160673",
+        "Benchmark1_SinglePulseModel/NumData/LCG_inviscid.txt": "55f02fc6ee2d206165041fa35e4dc27c5c8b146de487cfeb3299dd83eb58e06b",
+        "Benchmark1_SinglePulseModel/NumData/LCG_viscous.txt": "44beaee01923a821a223b6b7ca171bb0cfc7f832d21f923da52c112402733486",
+        "Benchmark1_SinglePulseModel/NumData/McC_inviscid.txt": "8f38f73976ed0d536f96bc6810adaf10faa54013624400d3923c34a0c26ae5cc",
+        "Benchmark1_SinglePulseModel/NumData/McC_viscous.txt": "7847b70a684d00da22288f8a10e4650dfa690ce5eabdd562fa0e10f7584652de",
+        "Benchmark1_SinglePulseModel/NumData/STM_inviscid.txt": "b88bf30eadf2c18b42a4cf7fe694db337a29b88cc1a642e459735df46568f207",
+        "Benchmark1_SinglePulseModel/NumData/STM_viscous.txt": "13a78f33bbc9737b1f5e79c55a3ffffbe9a052c8f372fb18cfbe3763a876db6d",
+        "Benchmark1_SinglePulseModel/README.txt": "269607c8c8a1af0e235ab11a139e2e27fc386a1d5ca47c135f45a027b69d86a7"
+      }
+    },
+    {
+      "name": "Benchmark2_CommonCarotidArtery.zip",
+      "url": "https://ndownloader.figshare.com/files/2386680",
+      "sha256": "976c9f8575ca68ce68f3edf8c8fbfd2ea2db19158d87f43a12a731905f0c30c1",
+      "bytes": 1404501,
+      "rights": "CC0 1.0",
+      "units": "t s, p kPa, q mL/s, dr mm, dp kPa. Inflow mL/s",
+      "reference": "10.6084/m9.figshare.1586944.v1",
+      "role": "input",
+      "members": {
+        "Benchmark2_CommonCarotidArtery/inflow.txt": "76024b19a6e1f1803625c8c38a7d1cb4d6425be62d36a446be534a2d5fe5b782",
+        "Benchmark2_CommonCarotidArtery/NumData/3D.txt": "db27317eedf06e93877ec1b7830becf350afd8cdd7498deb1d4dbe6c25c7f75e",
+        "Benchmark2_CommonCarotidArtery/NumData/DCG.txt": "a0920f15911fc84916ab3b6f1c8cb1802f0fd1e2ed1871b8bb56dc6c22ace364",
+        "Benchmark2_CommonCarotidArtery/NumData/FEM.txt": "2a6978f0d9eb88e9c592425bbf16b762ae150a718172b9fea8a8629b4222e31a",
+        "Benchmark2_CommonCarotidArtery/NumData/FVM.txt": "8b84bcdbc91051950f2c88fd9bab665e61acbfc495d60845f3a9828e8b6e86fb",
+        "Benchmark2_CommonCarotidArtery/NumData/LCG.txt": "7169712606c42de6f20b9567f7033978c651966751d0bc3831ae60c97b747177",
+        "Benchmark2_CommonCarotidArtery/NumData/McC.txt": "05b4767f1ae9fdea38c981056d8f8efae49c282b4b3d08d66ff8ad05df8e4bc6",
+        "Benchmark2_CommonCarotidArtery/NumData/STM.txt": "be46bb488c6142de5d51afb9cb14af1deab4aafaf103a943f1472a768781d3ca",
+        "Benchmark2_CommonCarotidArtery/README.txt": "363b85c4e00ee9d6a5958451d98d8d77a50cac7c51fc18df3a51a3dfa2c65133"
+      }
+    },
+    {
+      "name": "boileau.pdf",
+      "url": "https://pure.tue.nl/ws/files/7992398/446840234316664.pdf",
+      "sha256": "37e50f972336227be2105058d2e7002036488402a881b429e8d46b8da53ccbf0",
+      "bytes": 2576135,
+      "rights": "Wiley, consult only. No redistribution assumed",
+      "units": "Tables II and III, SI with listed prefixes. Table IV percent",
+      "reference": "10.1002/cnm.2732",
+      "role": "reading"
+    },
+    {
+      "name": "verdict931.cpp",
+      "url": "https://raw.githubusercontent.com/Kitware/VTK/v9.3.1/ThirdParty/verdict/vtkverdict/V_TetMetric.cpp",
+      "sha256": "03d7fd53a3270028d603cf3b264e3503eb2674616c642e8e998019f830cc935b",
+      "bytes": 54140,
+      "rights": "Verdict copyright and license in VTK source. Consult only",
+      "units": "dimensionless",
+      "reference": "Kitware VTK v9.3.1",
+      "role": "reading"
+    },
+    {
+      "name": "verdict952.cpp",
+      "url": "https://raw.githubusercontent.com/Kitware/VTK/v9.5.2/ThirdParty/verdict/vtkverdict/V_TetMetric.cpp",
+      "sha256": "8e192f3cc71839f58764c35d05535d4b71f0503740f5e0d49c46319da202c568",
+      "bytes": 56226,
+      "rights": "Verdict copyright and license in VTK source. Consult only",
+      "units": "dimensionless",
+      "reference": "Kitware VTK v9.5.2",
+      "role": "reading"
+    },
+    {
+      "name": "fig.json",
+      "url": "https://api.figshare.com/v2/articles/1586944",
+      "sha256": "7832fa278dfb88d6ac85a8b77593f0292c210a2b04e8b87acf1c1c01077ff32c",
+      "bytes": 8557,
+      "rights": "Figshare public metadata, consult only",
+      "units": "bytes",
+      "reference": "10.6084/m9.figshare.1586944.v1",
+      "role": "mutable metadata snapshot"
+    },
+    {
+      "name": "crossref.json",
+      "url": "https://api.crossref.org/works/10.1002/cnm.2732",
+      "sha256": "eba8887d134089e21cf4ec4dcc49a6f2bcec1679a7ce153f2bb430edd66c4fcc",
+      "bytes": 14017,
+      "rights": "Crossref public metadata, consult only",
+      "units": "n/a",
+      "reference": "10.1002/cnm.2732",
+      "role": "mutable metadata snapshot"
+    }
+  ]
+}
