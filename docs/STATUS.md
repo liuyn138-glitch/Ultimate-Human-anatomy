@@ -2,6 +2,17 @@
 
 ## 下一阶段研究，独立于 v0.1.0
 
+### R3 单根弹性管与时钟偏差研究
+
+2026-12-31 UTC。[草稿 PR #19](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/19) 基于 13543359d8a6a542e168f71dfe03ff4abfd4b856。实际数值、浏览器和双传感器复算使用 [ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781)。仅提交研究增量，没有合并、发行、调整权限或改动正式场景。
+
+[中文实验台](../examples/r3/HealthHub-Pulse-Wave.html) · [R3 结果](../reports/codex/r3/README.md) · [数学模型](r3/MODEL.md) · [复算与环境](../reports/codex/r3/REPRODUCE.md) · [失败保留](../reports/codex/r3/failures/README.md) · [英文交接](r3/HANDOFF.md)
+
+- 两套 Windows VTK 9.3.1、9.5.2 环境各通过 201 项单测，无跳过。最小环境 83 通过、118 跳过。两版分别识别 Q 与 Q 的 3/2 次幂，沿用原阈值。旧 G_PAIRS 四对冲突仍在。
+- [全新检出的 12 个阶段](../reports/codex/r3/evidence/replay.json)全部执行。40 个主批工况加一项独立探索，14 组离线浏览器检查。相同环境的 40 份原始归档、38 份估计和 14 份下载均与工作批次相同。
+- 颈总动脉半径变化 RMS 1.1089%，未达到论文正文所述 1%。按原时间戳复算表 IV 为 45/96。未用其他起点替换。未知波速与分立时钟的结果只适用于合成研究。
+- [云端复核记录](../reports/codex/r3/CLOUD.md)分别列出草稿 #20、#21 和 R5 计划分支的代码范围、测试结果和待处理问题。对本地受测提交的外部签署尚未取得。
+
 ### 体网格与端面标记
 
 [体网格研究预览](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-renal-mesh-v0.2.0-alpha.1) · [离线检查页](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/HealthHub-Mesh-Review.html) · [四段网格 ZIP](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/HealthHub-Tetrahedra.zip) · [下载复验](../reports/codex/lumen/volume/RELEASE.md) · [逐件回执](../reports/codex/lumen/volume/release.json)

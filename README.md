@@ -6,6 +6,14 @@
 
 [Codex 完整任务书](prompts/CODEX.md) · [Claude Code 完整任务书](prompts/CLAUDE.md) · [数学模型与文件约定](docs/MODEL.md) · [后续工具路线图](docs/TOOLS.md) · [提交与发布](docs/PUBLISH.md)
 
+## R3 研究预览 · 脉搏波实验室
+
+[下载中文离线实验台](https://raw.githubusercontent.com/liuyn138-glitch/Ultimate-Human-anatomy/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781/examples/r3/HealthHub-Pulse-Wave.html) · [研究报告](reports/codex/r3/README.md) · [方程与边界](docs/r3/MODEL.md) · [一条命令复算](reports/codex/r3/REPRODUCE.md) · [草稿 PR #19](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/19)
+
+把 [HealthHub-Pulse-Wave.html](examples/r3/HealthHub-Pulse-Wave.html) 保存到本机后双击打开。点击「回波到中点」，在约 29 ms 处切换末端阻力。再给流量仪加 5 ms 延迟，比较物理波与观测曲线。模型对照页展示了两种均流相同、出口谐波却明显不同的情形。
+
+单根一维弹性管与三元 Windkessel 双向耦合。页面使用预计算的合成场和公开数值基准。压力波、截面积和流量均来自计算。结果不涉及个体诊断或三维流场。研究分支保留[未复现项和首次失败](reports/codex/r3/failures/README.md)，原正式版和研究预览的资产保持不变。
+
 ## 打开三维模型
 
 [正式版 14 项资产与校验清单](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-v0.1.0) · [状态与版本记录](docs/STATUS.md) · [双肾动画](reports/codex/renal-cycle.webp) · [本机复测](reports/codex/integration/README.md)
