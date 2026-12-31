@@ -1,0 +1,135 @@
+{
+  "compared": "working solver batch 02, first and second clean clones",
+  "exports_match": true,
+  "raw_bytes": 174829419,
+  "raw_sha256": {
+    "A-dry-1600-t1": "2661244209a269e44ad7744f1e5547a5bac16b783e658e25f150772f629bb6a3",
+    "A-dry-3200-t1": "e551755ad882c36bf87928f57536454bc2daa98d838ca772043cbcb0a7ba60db",
+    "A-dry-6400-t1": "cccae166f7359ba11cfe2de8f445d97d0ac63b459cd046b25f2b684764387fc4",
+    "A-dry-6400-t2": "7b1d4c18239840367fc7cfa5c8d735beba00e80a5f6b05e7f169393fdd866d98",
+    "A-dry-6400-t4": "2c4acfd0553e15aabdc0e542c154a4ed7c7757f18376282e0acf437ccc1d3609",
+    "A-dry-800-t1": "a42dbb99a85df7338d503ffe3f76395da7aa13835856bdd4d2f127fdabed6f3d",
+    "A-wet-1600-t1": "119ecbee052359e064be5184eb6db8f65b6b999913e740bde1351aa648b612be",
+    "A-wet-3200-t1": "ab862fcb7f2ee2902408021e2025a6bfec0a33d0d277a28ffc7a98c8f3fe8fd1",
+    "A-wet-6400-t1": "39ba7a2e1039826d1e7a78be92eaef7b4734df1e55bf83c51e2265690318ce50",
+    "A-wet-6400-t2": "f618136b5e64823b48165f91d08e4a207058032dbfc3855b818ddafa83a82a2b",
+    "A-wet-6400-t4": "81bc997cf5f63820445b29e426772c6d5b014a69e68ff829d9b0a127231f1aa2",
+    "A-wet-800-t1": "97ce16196bc102701e08f121c2525191a1be040688d82ba65dbe556286ec6f89",
+    "B-100-t1": "0e0e1672486b7c205c2ebb875c601fec912d4be59e22d1e85a6f4912ce287fe0",
+    "B-200-t1": "2b0c32a9a2192483ed10cac3b71cc76a64d669226b69259380cc93cc4eaa5994",
+    "B-400-t1": "56a78a5c05ea4a0a3f2102099af620003cecf7e42909176d8795f80db813a399",
+    "B-400-t2": "3559ea83fdcc030484d170330401ad4a12b26f45b49cb14acadfb12b3731be03",
+    "B-400-t4": "b7a1e83680c66b946fd571615a7e89ea66e0674a1a39cb18bcaba80bfba62310",
+    "B-50-t1": "a35ced6f806a7810132c0432c0da1780d56b1fc215e0c2fc1d154cbfb253f9d8",
+    "B-no-origin-400-t1": "15528a5ba6f729383ae5e278e18fbf611e0b4ddce5d75cf2a22cd588352cff5b",
+    "C-match-400-t1": "b5bee9ddb2ad45fd7dc172ca3704bb418e82a9558effd76719e63488e425aaeb",
+    "C-pressure-100-t1": "8964d53876c4c38dbafc8dfa854f16b2f7e6f0d8046b2f5e58b102a45d6c11c7",
+    "C-pressure-200-t1": "1725148f23234211994616e84c56b326260433f9cf36a5a9592c26068a62a8a8",
+    "C-pressure-400-t1": "1236d0e7c3d8cff16ed0b9c8b4155799421d3dac95009a3d5138541a68041c3f",
+    "C-pressure-400-t2": "7f3be11143a87f8ed7a0b80db5b4f53473e6417941057e8218afab75b89dc385",
+    "C-pressure-400-t4": "6d182cc67dc84c7475c093eddb9871c79743b369b5d94e78727889d29511bec5",
+    "C-pressure-50-t1": "88f61305f30da76128118fe0ff9d2c97416c7561cf3a86e05e1c0075616a8d57",
+    "C-raw-400-t1": "eaee9a07294bea47e5bb00ff59988bd39e38b7ae33a193c9dd78efb88b9015a5",
+    "C-small-100-t1": "2ec2fdb5be5f4a9c7ee2dea9c246e1ed7119840b4ab1945bb66f22f69b2b2740",
+    "C-small-200-t1": "c48330b9a891a1b1a2f0fac2e25680e97df383a8e1bd2d824e8e03f2846f0a45",
+    "C-small-400-t1": "79c0a237d9017961d6a3b51241b19cd3355fab81c2692c01d82bf551c7c7bd2a",
+    "C-small-400-t2": "aeeefa195f7a5c5167ce1863495cf8ccc8a0c39af9e88dbee60d34fcc188f012",
+    "C-small-400-t4": "553efb7afebd594e9b03f1c479faf7ef6c8e8bdfb0bf7a462d65eabef76e4543",
+    "C-small-50-t1": "abd03caea0bd9a5d3462216fef271bd41404c6a097d3bfa92b36cdc5d8a73291",
+    "C-smaller-400-t1": "3ef34ed5603b25602611c382300ca67e2921e6bee97b485c6dc46df13b70e2fe",
+    "echo-0-400-t1": "675cc56fe18939342c772549d4809af15952801442a96457b8c65a902f1d0b1d",
+    "echo-1-400-t1": "d806d69e54de95db7fdbd830cb279c7f58f824d36e9b420be99c3335695f6adf",
+    "echo-2-400-t1": "98049112b962dde02ecb8f32a5cbbfa57c1a4ab20781668d986e3f322ff10478",
+    "lab-0-240-t1": "7fbf472f60fbe09db33823d259e80108cedc2b9925ef63cf1c3da148bd924325",
+    "lab-1-240-t1": "a7c7942d56359b08a5b7f8cf6f24886b0fcd545ed3dc90f5d7b3a2a61d61a797",
+    "lab-2-240-t1": "2df2cbb9d928b3a24ab9db28079cf5b34270a6c94fef0dfc2c79247759b51782"
+  },
+  "reference_source": "e2bb5b2835dd862b7f87a9fd64b85867058b58dd",
+  "same_raw": 40,
+  "screenshots": {
+    "clock-flow.png": {
+      "box_inclusive_xy": null,
+      "changed_pixels": 0,
+      "fresh_sha256": "955d8c944a113b1fe1c3a91e4337981757c7c670e261ea01fc07457462976ec9",
+      "local_sha256": "955d8c944a113b1fe1c3a91e4337981757c7c670e261ea01fc07457462976ec9",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0,
+      "shape": [
+        1674,
+        1440,
+        3
+      ]
+    },
+    "identifiability.png": {
+      "box_inclusive_xy": null,
+      "changed_pixels": 0,
+      "fresh_sha256": "45f19b2080bc4f1fb4787c248b1f7172ef94ccdbcc3bf9243a6c29f27bc4504e",
+      "local_sha256": "45f19b2080bc4f1fb4787c248b1f7172ef94ccdbcc3bf9243a6c29f27bc4504e",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0,
+      "shape": [
+        2490,
+        1440,
+        3
+      ]
+    },
+    "mobile.png": {
+      "box_inclusive_xy": [
+        10,
+        255,
+        379,
+        2349
+      ],
+      "changed_pixels": 33098,
+      "fresh_sha256": "32cf7efcce0800cd36acffe65a23e522d4d3eb44977d9177da36dc340201aca2",
+      "local_sha256": "0c450f0c51e8bb50a073395939c9b27467d4fad3038ebcf1c64c445ccfe71162",
+      "max_abs_channel": 2,
+      "mean_abs_channel": 0.010373116397212783,
+      "shape": [
+        2988,
+        390,
+        3
+      ]
+    },
+    "models.png": {
+      "box_inclusive_xy": null,
+      "changed_pixels": 0,
+      "fresh_sha256": "6c1f6f3a6f4e085c9c2786f7672006e21770786784a01afc17d85e1fbe988cc7",
+      "local_sha256": "6c1f6f3a6f4e085c9c2786f7672006e21770786784a01afc17d85e1fbe988cc7",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0,
+      "shape": [
+        1369,
+        1440,
+        3
+      ]
+    },
+    "propagation.png": {
+      "box_inclusive_xy": null,
+      "changed_pixels": 0,
+      "fresh_sha256": "7c58b65c1274df790af8a05d3f96154465bf2788db685c9bbbb8cb3618dd5bf8",
+      "local_sha256": "7c58b65c1274df790af8a05d3f96154465bf2788db685c9bbbb8cb3618dd5bf8",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0,
+      "shape": [
+        1674,
+        1440,
+        3
+      ]
+    },
+    "validation.png": {
+      "box_inclusive_xy": null,
+      "changed_pixels": 0,
+      "fresh_sha256": "48633baf8b5f00a0ec1a314c9f6e25728495327a61a2d655e69632a93ba52d8e",
+      "local_sha256": "48633baf8b5f00a0ec1a314c9f6e25728495327a61a2d655e69632a93ba52d8e",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0,
+      "shape": [
+        2118,
+        1440,
+        3
+      ]
+    }
+  },
+  "second_replay_same_lightweight": 36
+}
