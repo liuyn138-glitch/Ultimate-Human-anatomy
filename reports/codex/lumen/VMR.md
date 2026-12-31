@@ -4,9 +4,9 @@
 
 ## 参照与许可
 
-[SimVascular Vascular Model Repository](https://www.vascularmodel.com/) 提供研究模型。[模型制作说明](https://simvascular.github.io/documentation/modeling.html)区分壁面和封口。使用公开目录的三个项目 [0028](https://doi.org/10.25740/yf229sh3846)、[0029](https://doi.org/10.25740/ff136vw5791)、[0030](https://doi.org/10.25740/ph191xd6718) 作为血管表面和边界标签的外部参照。引用 Wilson、Ortiz 与 Johnson，[The Vascular Model Repository](https://doi.org/10.1115/1.4025983)，2013。原始项目许可随每个本地目录保存，亦见 [LICENSE.vmr](../../research/renal_lumen/LICENSE.vmr)。
+[SimVascular Vascular Model Repository](https://www.vascularmodel.com/) 提供研究模型。[模型制作说明](https://simvascular.github.io/documentation/modeling.html)区分壁面和封口。使用公开目录的三个项目 [0028](https://doi.org/10.25740/yf229sh3846)、[0029](https://doi.org/10.25740/ff136vw5791)、[0030](https://doi.org/10.25740/ph191xd6718) 作为血管表面和边界标签的外部参照。引用 Wilson、Ortiz 与 Johnson，[The Vascular Model Repository](https://doi.org/10.1115/1.4025983)，2013。原始项目许可随每个本地目录保存，亦见 [LICENSE.vmr](../../../research/renal_lumen/LICENSE.vmr)。
 
-只把许可、筛选规则、公开路径与字节锁、算法和汇总误差放入 Git。研究用的原始端面、路径、轮廓、坐标、个体模型均保留在被忽略的本地 build 目录。没有获取或处理医学影像体数据或人口学表格。ZIP 只按目录与明确的成员范围读取。每轮先校验许可，核验 ZIP 大小、成员路径、解压界限、CRC 与 SHA-256。[字节锁](../../research/renal_lumen/vmr.lock.json)是本项目首次采集后独立重取的基线，上游未提供签名。取数程序没有执行归档脚本。
+只把许可、筛选规则、公开路径与字节锁、算法和汇总误差放入 Git。研究用的原始端面、路径、轮廓、坐标、个体模型均保留在被忽略的本地 build 目录。没有获取或处理医学影像体数据或人口学表格。ZIP 只按目录与明确的成员范围读取。每轮先校验许可，核验 ZIP 大小、成员路径、解压界限、CRC 与 SHA-256。[字节锁](../../../research/renal_lumen/vmr.lock.json)是本项目首次采集后独立重取的基线，上游未提供签名。取数程序没有执行归档脚本。
 
 ## 从开放壁面独立找出边界
 
