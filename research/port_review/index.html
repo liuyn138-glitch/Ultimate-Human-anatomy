@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '{{JS_HASH}}'; style-src '{{CSS_HASH}}'; img-src data:; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双肾血管端面复核 · HealthHub</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header class="mast">
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 38 38" width="37" height="37">
+    <rect width="38" height="38" rx="11" fill="#08645d"/>
+    <path fill="#e7f7ef" d="M14 7C5 7 3 23 9 28c5 4 10-2 6-7-3-5 1-5 2-8 1-4-1-6-3-6Z"/>
+    <path fill="#92e6c8" d="M24 10c9 0 11 16 5 20-5 4-10-2-6-7 3-5-1-5-2-8-1-3 1-5 3-5Z"/>
+  </svg>HealthHub</div>
+  <div class="crumb">双肾血管<span>/</span>端面复核</div>
+  <div class="spacer"></div>
+  <button class="plain" id="help">方法与限制</button>
+  <button class="outlined" id="open" title="读取同一批次的复核单">读取记录</button>
+  <input hidden type="file" id="upload" accept=".json,application/json">
+  <button class="primary" id="save"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 12v5h14v-5"/></svg>导出复核单</button>
+</header>
+<main>
+  <section class="heading">
+    <div><div class="eyebrow">RENAL GEOMETRY <span> / </span> 研究预览</div>
+      <h1>双肾血管的八个候选端面</h1></div>
+    <p class="brief">BodyParts3D 参考表面 <span>·</span> 0.85 线性缩放<br>四段互不相连。未测得真实管腔或生理边界条件。</p>
+  </section>
+  <div class="workspace">
+    <aside class="rail" aria-label="端面列表">
+      <div class="rail-head"><b>端面</b><span id="counter">0 / 8 已记录</span></div>
+      <div id="choices"></div>
+      <div class="rail-key">
+        <span><i class="disk incoming"></i>入口 IN</span><span><i class="disk outgoing"></i>出口 OUT</span>
+      </div>
+    </aside>
+    <section class="visual" aria-label="三维查看器">
+      <div class="tabs" role="group" aria-label="视图">
+        <button data-mode="atlas">解剖定位</button>
+        <button data-mode="section">端面检查</button>
+        <button data-mode="flow">通量试验</button>
+      </div>
+      <div id="stage" class="stage">
+        <canvas id="scene" aria-label="交互式三维模型，支持拖动旋转和滚轮缩放" tabindex="0"></canvas>
+        <img id="still" hidden alt="当前视图的 Blender 渲染图">
+        <svg id="leaders" aria-hidden="true"></svg>
+        <div id="pins"></div>
+        <div class="model-tag" id="tag"></div>
+        <div class="tools" aria-label="视角控制">
+          <button title="放大" aria-label="放大" id="zin">+</button>
+          <button title="缩小" aria-label="缩小" id="zout">−</button>
+          <button title="重置视角" aria-label="重置视角" id="home"><svg viewBox="0 0 20 20"><path d="M3 8V3h5M3 12v5h5M12 3h5v5m0 4v5h-5"/><circle cx="10" cy="10" r="2.7"/></svg></button>
+        </div>
+        <svg id="axes" viewBox="0 0 100 100" aria-label="解剖方向"></svg>
+        <div id="scale"><span id="scale-text"></span><i></i></div>
+        <div id="fallback" hidden>当前使用离线静态渲染。交互旋转需要 WebGL 2。</div>
+      </div>
+      <div class="layers">
+        <div id="atlas-layers"><label><input id="kidneys" type="checkbox" checked>肾脏</label>
+          <label><input id="vessels" type="checkbox" checked>参考血管</label><label><input id="labels" type="checkbox" checked>端面定位</label></div>
+        <div id="section-layers" hidden><label><input id="shell" type="checkbox">原壁</label>
+          <label><input id="normals" type="checkbox" checked>外法向</label><label><input id="wire" type="checkbox">三角网格</label></div>
+        <div id="flow-key" hidden><span>0</span><i></i><span>1,400 mm/s</span><b>二维模板</b></div>
+        <span class="orbit-help">拖动旋转 · 滚轮缩放</span>
+      </div>
+      <div id="under">
+        <div id="note"><div class="note-symbol" aria-hidden="true">i</div>
+          <div><strong id="explain"></strong><p id="detail"></p></div></div>
+        <div id="player" hidden>
+          <div class="timing"><button id="play">播放</button>
+            <input id="time" aria-label="周期时刻" type="range" min="0" max="239" value="0" step="1">
+            <output id="moment" for="time"></output>
+            <select id="speed" aria-label="播放倍率"><option value=".25">0.25×</option><option value="1">1×</option></select>
+          </div>
+          <svg id="wave" viewBox="0 0 520 104" aria-label="所选端面外向通量曲线"></svg>
+        </div>
+      </div>
+    </section>
+    <section class="inspector" aria-label="端面数据及复核意见">
+      <div class="eyebrow idline"><span id="port-id"></span><span id="ref"></span></div>
+      <h2 id="caption"></h2>
+      <div id="slice-panel">
+        <svg id="slice" viewBox="0 0 286 171" aria-label="原截面、候选面与试切面轮廓比较"></svg>
+        <div class="legend"><span><i class="line"></i>原截面</span><span><i class="line scaled"></i>候选面</span>
+          <span id="trial-key" hidden><i class="line dashed"></i>试切</span></div>
+        <div class="numbers">
+          <div>候选面积<output id="area"></output></div>
+          <div>原面积<output id="source-area"></output></div>
+        </div>
+        <div id="trial-box">
+          <div class="bar"><b>试切原表面</b><select id="how" aria-label="试切方式">
+            <option value="shift_mm">沿轴平移</option>
+            <option value="tilt_u_deg">向 U 倾斜</option>
+            <option value="tilt_v_deg">向 V 倾斜</option>
+          </select></div>
+          <div class="bar"><input type="range" min="-3" max="3" step="1" value="0" id="amount" aria-label="试切偏移"><output id="shift"></output></div>
+          <div class="bar delta"><span id="trial-area"></span><b id="delta"></b></div>
+        </div>
+      </div>
+      <div id="flow-panel" hidden>
+        <label for="scenario">合成工况</label>
+        <select id="scenario"><option value="symmetric">对称</option><option value="left_rp_x2">左肾近端阻力加倍</option></select>
+        <div class="flow-tile"><span>外向通量 · mL/s</span><output id="signed"></output><span id="mean"></span></div>
+        <div id="peak"></div>
+        <p>颜色由二维端面模板和合成流量计算。只在端面上定义，不代表三维速度解。</p>
+        <p id="flux-note"></p>
+      </div>
+      <div id="decision">
+        <div class="bar"><b>复核记录</b><button class="plain small" id="next">下一个 →</button></div>
+        <select id="verdict" aria-label="复核判断">
+          <option value="pending">尚未判断</option><option value="retain">保留当前候选</option>
+          <option value="revise">需要调整</option><option value="unknown">证据不足</option></select>
+        <select id="reason" aria-label="需复核的因素">
+          <option value="none">未指定因素</option><option value="area">面积变化</option><option value="clearance">与邻近结构交叠</option>
+          <option value="branch">分支位置</option><option value="orientation">侧别或方向</option><option value="resolution">图谱信息不足</option></select>
+        <p id="storage">仅保存在本页内存中。关闭前请导出。</p>
+      </div>
+    </section>
+  </div>
+  <div class="foot"><span>BodyParts3D, © The Database Center for Life Science · CC BY 4.0 · 截取、缩放与标注</span><span>仅用于工程研究与教学</span></div>
+</main>
+<dialog id="modal">
+  <div class="bar"><h2>方法与限制</h2><button id="close" aria-label="关闭说明">×</button></div>
+  <p>本页包含 BodyParts3D IS-A 4.0 的 11 件局部参考网格。L 和 R 指人体自身左右。RA 为肾动脉，RV 为肾静脉。FJ 标记几何对象，FMA 标记解剖概念。</p>
+  <h3>端面如何产生</h3>
+  <p>人工选取四个局部窗口，各取 25 个平面，每环重采样 96 点，绕原截面面积质心缩至 85%。线性比例是试验假设，未知真实内壁。四段不连通。端面中心的标记透过参考结构显示。</p>
+  <p>动脉约定方向从主动脉侧至肾侧，静脉相反。IN 的外法向逆着该方向，OUT 顺着该方向。试切平移沿约定正轴。倾角定义为轴朝当前截面基向量 U 或 V 偏转，图中为各自局部平面的正交展开。试切只展示原表面的一处替代截面，不会修改候选。</p>
+  <h3>如何检查</h3>
+  <p>左肾静脉候选与原左肾动脉最近约 0.064 mm。右肾静脉出口沿轴移动 ±2 mm，原截面面积变化约 −13.7% 至 +19.2%。优先复查这两处。</p>
+  <p>通量试验在每个端面独立求解 −Δφ=1，边界 φ=0。按 v0.1.0 合成时序归一化，入口外向通量为负，出口为正。颜色为模板速度大小，屏幕采用嵌套网格抽样。真实压力、速度、组织运动与临床结果均未知。</p>
+  <h3>离线记录</h3>
+  <p>所有操作只在本地进行。复核单记录选择、试切位置和批次摘要，不收集姓名或医疗信息。读取同批次文件会替换本页记录。多人比较请保留各自独立导出的文件。技术复算不能替代解剖标注复核。</p>
+  <p id="digest"></p>
+  <p>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. https://creativecommons.org/licenses/by/4.0/</p>
+</dialog>
+<div id="toast" hidden role="status"></div>
+<noscript>请启用 JavaScript，或使用同批次静态图版。</noscript>
+<script>{{JS}}</script>
+</body>
+</html>
