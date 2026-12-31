@@ -1,0 +1,47 @@
+HealthHub · 双肾人工短段体网格 / Synthetic renal segments
+=======================================================
+
+用途与范围
+四段独立的工程试样。BodyParts3D IS-A 4.0 表面在截面内以面积质心为中心缩放至 85%。
+未测量内壁，未推断分支连接，没有患者输入、真实边界值、三维速度场或压力解。
+本包只验证几何、单元邻接、边界标记及二维模板的数值传递，不能据此开展临床判断。
+归属、变更及源提交见 ATTRIBUTION.txt。请先核对同一预发行的 SHA256SUMS 和仓库回执。
+
+打开文件
+用支持 VTK XML 的工具分别打开同前缀的 .vtu 和 -boundary.vtp，保持原有坐标。
+LRA 左肾动脉 FJ2046    RRA 右肾动脉 FJ2038
+LRV 左肾静脉 FJ3477    RRV 右肾静脉 FJ3577
+每一段都是单独网格。所有 ID 从 0 开始，以所属文件及段名为作用范围。
+坐标单位 mm，+X 向解剖左，+Y 向后，+Z 向上。四段之间没有单元连接。
+动脉名义方向由主动脉侧至肾侧，静脉由肾侧至腔静脉侧。
+IN、OUT 仅表示本段约定的端面。此处的人工截取面不是实际解剖开口。
+
+VTU
+VTK_TETRA 的四个节点按正向排列。PointData 中 ProxyPointID 为同段原代理表面节点号，
+-1 表示建体网格时新增。CellData 中 Volume_mm3 是四面体体积，ShapeQ 的范围为 (0,1]，
+计算式为 12 (3V)^(2/3) / 六条棱长平方和。以下数组每个体单元有四个分量。
+第 j 项总是指局部顶点 j 的对面，不能直接当作任一软件的面顺序。
+  NeighborCellID    内邻四面体 ID，边界为 -1
+  BoundaryFaceID    本段 -boundary.vtp 面 ID，内部为 -1
+  BoundaryZone      内部 -1，壁 0，IN 1，OUT 2
+
+VTP
+所有三角面绕序对应体域的外法向。PointData 的 VolumePointID 指向本段 VTU 的点 ID。
+ProxyPointID 对照端面研究预览内的同段 -proxy.vtp。CellData 字段如下。
+  Zone                         壁 0，IN 1，OUT 2
+  OwnerCellID                  相邻四面体的 VTU 单元 ID
+  OppositeLocalVertex          该面的对顶点在相邻四面体中的局部编号 0 至 3
+  ProxyWallFaceID              原代理壁三角面 ID，重剖分的端面为 -1
+  SignedFlux_mL_s_at_1mL_s     以 1 mL/s 输入的逐面外向积分通量，单位 mL/s
+合成模板在入口为负，出口为正，壁上置零。它是面积积分量，不是法向速度。
+输入为 Q mL/s 时按 Q 的数值等比缩放。没有对四面体内部赋流速。
+如用单元局部顶点 a,b,c,d 标号 0,1,2,3，四个向外三角面依次为
+(b,c,d) (a,d,c) (a,b,d) (a,c,b)。
+
+证据
+ports.json 记录原代理表面的几何定义、方向和数据来源。ring_indices 指原代理点号。
+volumes.json 记录 16 种分层、两个波形工况、正向体积、内二面角、通量与文件摘要。
+audit.json 记录逐单元邻接复核和另一套逐面交叠积分。
+face-flux.csv 共 5,952 行。前四列为端口、VTP 面号、VTU 单元号、局部对顶点。
+其余依次为面面积、交叠积分、质心对照法、Q 和单元体积。流量按 1 mL/s 输入。
+打开同批次的 HealthHub-Mesh-Review.html 可离线选择各面并改变波形相位。

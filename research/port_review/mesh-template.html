@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HealthHub · 双肾端面与体网格</title>
+<style>
+__CSS__
+</style>
+</head>
+<body>
+<header><div class="wrap brand"><strong>HealthHub</strong><span>双肾血管研究</span><b>离线复核　/　体网格</b></div></header>
+<main class="wrap">
+  <div class="top">
+    <div><h1>端面流量如何分配到三角面</h1>
+      <p>同一组通量，用交叠区域积分和按质心整片分配，哪些位置会有差异？</p>
+    </div>
+    <div class="badge">人工管腔 · 合成流量 · 无三维流场</div>
+  </div>
+  <nav>
+    <div class="tabs" id="segments" role="group" aria-label="选择血管">
+      <button data-s="LRA">左肾动脉</button><button data-s="RRA">右肾动脉</button>
+      <button data-s="LRV">左肾静脉</button><button data-s="RRV">右肾静脉</button>
+    </div>
+    <div class="tabs" id="ends" role="group" aria-label="选择端面"><button data-e="0">入口 IN</button><button data-e="1">出口 OUT</button></div>
+    <span id="ref" class="code"></span>
+  </nav>
+  <section class="workbench">
+    <div class="maps">
+      <section>
+        <div class="title"><span class="prefix">A</span><div><h2>交叠积分</h2><p>面平均法向速率 / 整面平均速率</p></div></div>
+        <svg class="map" id="exact" viewBox="0 0 372 326" aria-label="交叠积分的速率图，点选三角面"></svg>
+        <div class="ramp green"></div><div class="ticks"><span>0</span><span>1 倍</span><span>2.1 倍</span></div>
+      </section>
+      <section>
+        <div class="title"><span class="prefix amber">B</span><div><h2>质心法分配差异</h2><p>速率差（质心法 − A）/ 整面平均速率</p></div></div>
+        <svg class="map" id="delta" viewBox="0 0 372 326" aria-label="质心法差异图，点选三角面"></svg>
+        <div class="ramp diff"></div><div class="ticks"><span>少分 50%</span><span>0</span><span>多分 50%</span></div>
+      </section>
+      <div class="mapnote">点选任一图中的三角面，两图会同步标出位置。比例尺为 1 mm，沿本段出口朝入口观察。色标按整面均值归一化。</div>
+    </div>
+    <aside>
+      <div class="score"><div><span>重新分配比例</span><strong id="half"></strong></div>
+        <p id="summary"></p></div>
+      <div class="face">
+        <div class="finder">
+          <label for="id">边界面 ID</label>
+          <button id="prev" aria-label="上一面">−</button>
+          <input id="id" type="number" step="1" aria-describedby="range">
+          <button id="next" aria-label="下一面">+</button>
+        </div>
+        <div class="range"><span id="range"></span><button class="text" id="worst">跳到流量差最大处</button></div>
+        <div id="facevals"></div>
+        <div class="divider"></div>
+        <div id="cellvals"></div>
+      </div>
+    </aside>
+  </section>
+  <section class="pulse">
+    <div class="options"><label for="mode">流量输入</label><select id="mode">
+      <option value="-1">单位流量　1 mL/s</option>
+      <option value="0">合成周期　对称</option>
+      <option value="1">合成周期　左侧近端阻力加倍</option>
+    </select></div>
+    <div class="spark">
+      <svg viewBox="0 0 480 42" preserveAspectRatio="none" aria-label="端面流量大小随相位变化" id="trace"></svg>
+      <input type="range" min="0" max="239" step="1" value="0" id="phase" aria-label="周期相位">
+      <sub>流量绝对值　0 至 18 mL/s</sub>
+    </div>
+    <div class="current"><span id="instant"></span><b id="flowout"></b></div>
+  </section>
+  <section class="quality">
+    <div><h2>四面体形状</h2><p id="geometry"></p></div>
+    <div class="bars">
+      <div id="levels"></div>
+      <p>1 到 16 层各自最小的 Q，深色为入选网格</p>
+    </div>
+    <div class="metric"><span>全段最小 Q</span><b id="minq"></b></div>
+    <div class="metric"><span>最小内二面角</span><b id="angle"></b></div>
+  </section>
+  <details><summary>读图方法、数据来源和使用限制</summary>
+    <div id="methods">
+      <p>基于 BodyParts3D IS-A 4.0 的四段独立试样。原截面向质心缩放至 85%。端口位置与符号为工程约定，入口外向通量为负，出口为正。图示为端面的局部二维坐标，不能用来判断人体左右或分支连接。</p>
+      <p>每个端面的输入有 98,304 个平面三角形。A 将源三角形与目标面相交，对相交范围内的分片线性法向速度积分。B 以源三角形的质心指派整片流量，显示它与 A 的速率差。重新分配比例为两组逐面流量绝对差之和除以两倍端面总流量绝对值。整面守恒不能保证逐面一致。</p>
+      <p>点击三角面，或输入 VTP 中从 0 开始的边界面编号。相邻四面体 ID 对应同名 VTU 的单元序号。对顶点编号为四面体内从 0 到 3 的局部位置。Q 为按体积和六条棱长计算的形状指标，正四面体等于 1。这里只比较同一原壁的 16 个取样方案。</p>
+      <p>合成周期来自 v0.1.0，每秒 240 步。相位零使用第 240 步。动脉端取同侧流入，静脉端取同侧流出，模板随流量同比缩放。两图为相对速率，颜色不随幅值变化。此处没有模拟人体局部压降、内壁剪切或三维流动。</p>
+      <p class="code" id="origin"></p>
+      <p>BodyParts3D, © The Database Center for Life Science, CC BY 4.0 International. 参考出处 https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html 。本项目进行了裁剪、缩放、分层、重新剖分与数值比较。教学研究用途，未经临床或独立解剖评定。</p>
+    </div>
+  </details>
+  <footer>HealthHub　·　参考解剖与合成数据　·　单位 mm、mm²、mm³、mL/s</footer>
+</main>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+__JS__
+</script>
+</body>
+</html>
