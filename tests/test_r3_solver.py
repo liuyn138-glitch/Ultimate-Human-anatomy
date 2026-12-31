@@ -33,6 +33,9 @@ class Solver(unittest.TestCase):
         w = solve(self.t, self.load, "p", lambda t: np.full_like(t, self.t.pref),
                   self.start, .005, 9.)
         self.assertEqual(pc, w.pc)
+        self.assertEqual(w.diagnostics["closure"], 0.)
+        self.assertEqual(w.diagnostics["max_cell_mach"], 0.)
+        self.assertEqual(w.diagnostics["volume"]["total"]["m3"]["prefix"], 0.)
         self.assertLess(abs(w.trace[:, 1:6:2]).max(), 1e-16)
         self.assertLess(abs(w.state[0]/y[0]-1).max(), 1e-13)
         self.pulse()

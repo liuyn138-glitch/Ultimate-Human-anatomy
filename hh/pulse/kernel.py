@@ -29,8 +29,8 @@ def ends(y, drive, pc, constants, flags, diagnostic):
     # A rounded reconstruction of c from A is independently checked below.
     # Stop the internal iteration strictly inside its external acceptance budget.
     target_tol = tolerance/8
-    a = (11*y[0, 0]-7*y[0, 1]+2*y[0, 2])/6
-    q = (11*y[1, 0]-7*y[1, 1]+2*y[1, 2])/6
+    a = y[0, 0]+(5*(y[0, 0]-y[0, 1])+2*(y[0, 2]-y[0, 1]))/6
+    q = y[1, 0]+(5*(y[1, 0]-y[1, 1])+2*(y[1, 2]-y[1, 1]))/6
     u, c = state(a, q, ad, cd, limit)
     back = u-4*(c-cd)
     if inlet == 1:  # pressure
@@ -62,8 +62,8 @@ def ends(y, drive, pc, constants, flags, diagnostic):
     if inlet == 1:
         mismatch = max(mismatch, abs(pref+2*rho*(cl*cl-cd*cd)-drive)/(rho*cd**2))
 
-    a = (11*y[0, n-1]-7*y[0, n-2]+2*y[0, n-3])/6
-    q = (11*y[1, n-1]-7*y[1, n-2]+2*y[1, n-3])/6
+    a = y[0, n-1]+(5*(y[0, n-1]-y[0, n-2])+2*(y[0, n-3]-y[0, n-2]))/6
+    q = y[1, n-1]+(5*(y[1, n-1]-y[1, n-2])+2*(y[1, n-3]-y[1, n-2]))/6
     u, c = state(a, q, ad, cd, limit)
     forward = u+4*(c-cd)
     if outlet == 0:  # zero incoming characteristic perturbation
@@ -107,13 +107,13 @@ def reconstruct(y, i, left, right):
     """Third-order face traces from averages. Use boundary point constraints at the ends."""
     a, b = y[i-1], y[i]
     if i == 1:
-        minus = -.5*left+1.25*a+.25*b
+        minus = a + .5*(a-left) + .25*(b-a)
     else:
-        minus = (-y[i-2]+5*a+2*b)/6
+        minus = a + ((a-y[i-2])+2*(b-a))/6
     if i == len(y)-1:
-        plus = -.5*right+1.25*b+.25*a
+        plus = b + .5*(b-right) + .25*(a-b)
     else:
-        plus = (2*a+5*b-y[i+1])/6
+        plus = b + ((b-y[i+1])+2*(a-b))/6
     return minus, plus
 
 
@@ -135,8 +135,8 @@ def rhs(y, step, drive, pc, constants, flags, diagnostic):
             up, cp = state(ap, qp, ad, cd, limit)
             signal = max(abs(um)+cm, abs(up)+cp)
             mass_next = .5*(qm+qp-signal*(ap-am))
-            moment_next = .5*(qm*um+qp*up + potential*(am*math.sqrt(am)+ap*math.sqrt(ap))
-                              - signal*(qp-qm))
+            moment_next = .5*((qm*um+potential*am*math.sqrt(am))+
+                              (qp*up+potential*ap*math.sqrt(ap))-signal*(qp-qm))
             speed = max(speed, signal)
         else:
             mass_next, moment_next = qr, qr**2/ar+potential*ar*math.sqrt(ar)
@@ -164,7 +164,7 @@ def observe(trace, i, y, pc, dx, al, ql, ar, qr, qd):
     trace[i, 0], trace[i, 1] = al, ql
     for j in range(2):
         f = y[j]
-        trace[i, 2+j] = (7*(f[m-1]+f[m])-f[m-2]-f[m+1])/12
+        trace[i, 2+j] = .5*(f[m-1]+f[m])+((f[m-1]-f[m-2])+(f[m]-f[m+1]))/12
     trace[i, 4], trace[i, 5], trace[i, 6] = ar, qr, pc
     # Independent volume from cell averages. Pairwise cancellation is important
     # when the net inflow is tiny relative to the static tube volume.
