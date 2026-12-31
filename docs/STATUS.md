@@ -2,6 +2,10 @@
 
 ## 下一阶段研究，独立于 v0.1.0
 
+[研究预览 healthhub-renal-ports-v0.2.0-alpha.1](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-renal-ports-v0.2.0-alpha.1) · [下载离线端面复核页](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-ports-v0.2.0-alpha.1/HealthHub-Port-Review.html) · [操作与限制](../reports/codex/lumen/REVIEW.md) · [逐件回执](../reports/codex/lumen/release.json) · [模型复验](../reports/codex/lumen/RELEASE.md)
+
+2026-12-31 07:12:08 UTC，GitHub Release 505028846 已公开，保留为预发行。[PR 13](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/13) 引入场景、端面通量和离线页。[PR 14](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/14) 固定打包证据，标签指向 [b580d391ab565bf7a7b6cec24f7fd4386dce738c](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/b580d391ab565bf7a7b6cec24f7fd4386dce738c)。SHA256SUMS 的 SHA-256 为 `eb1573ad4aaf0b06ecbe76eaa3613afed7ad2b364c22a625bcba74aa1d0c17dc`。本机 107 项项目测试通过。11 件、42,239,833 字节，草稿和匿名公开回下载均逐件相同。两轮 VTK 复切、Blender 重新导出和 GLB 回导通过。公开 HTML 另经 10 组浏览器检查。复核单只使用合成测试，真实端面与双人复标结果未知。
+
 2026-12-31，codex/renal-trunks 的 79e64fa 完成两种算法的[跨结构检查](../reports/codex/lumen/CROSS.md)。77651e8 完成[局部截取与入口、出口候选](../reports/codex/lumen/PORTS.md)。本机 92 项测试通过，VTK 复核 8 个 PolyData、100 个常规截面和 112 个扰动截面。ports.json 的 SHA-256 为 `44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38`。假设缩放比例 0.85，四段之间未自动连接。需要独立标注者复核端面选择，尚无真实管腔内径或流体边界测量。
 
 ## 已发布 HealthHub v0.1.0
