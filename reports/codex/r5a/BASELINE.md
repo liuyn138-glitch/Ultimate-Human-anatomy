@@ -1,5 +1,7 @@
 # R5A 起点和验收边界
 
+> 这里记录启动时的范围。[当前访问规则](../../../docs/r5/ACCESS.md)自收到许可暂停消息后生效。所有归档原始记录和标记均暂停访问，包括 716 段 1。只保留此前的统计汇总。
+
 2026-12-31 UTC。[原始主线](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/17032bc505f6c038b93f0eb26a30e89f5bce9eb8)与[逐命令记录](evidence/baseline.json)。远端核对 #19、#20、#21、#22 均已合入。起始检查没有开放的 PR。原本地 v0.1 与 R3 工作树均保留。新本地分支 `codex/healthhub-r5a` 和只读复算工作树分别从相同基线建立。相比 37064c6 增量为 39 文件，均在云端归属范围。与已审查的 5a3c58b 比较，validation、viewer 和 reports/claude 无变化。未启动本地 Claude Code。
 
 ## 状态矩阵
