@@ -66,7 +66,25 @@ async function test(browser, html, model, out) {
   assert.equal(state.renderer.mode, 'asset');
   assert.equal(new Set(state.parts.map(p => p.fj)).size, 2234);
   assert.equal(state.parts.filter(p => p.role).length, 11);
-  assert.match(await page.textContent('#model-note'), /摘要与 release-03 的登记值一致/);
+  const provenance = await page.textContent('#model-note');
+  const version = /摘要与 (release-0[34]) 的登记值一致/.exec(provenance)?.[1];
+  assert.ok(version, 'body GLB is not registered');
+  const warnings = {};
+  if (version === 'release-04') {
+    for (const [label, n] of Object.entries({'侧别冲突': 8, '跨中线待核': 2, '同形重复': 10, '表面有边界': 1})) {
+      await page.fill('#search', label);
+      warnings[label] = await page.locator('#list li').count();
+      assert.equal(warnings[label], n, label);
+    }
+    for (const query of ['FJ1469', 'flexor pollicis brevis']) {
+      await page.fill('#search', query);
+      const list = await page.textContent('#list');
+      assert.match(list, /【侧别冲突】源标左侧拇短屈肌/);
+      assert.match(list, /【侧别冲突】源标右侧拇短屈肌/);
+    }
+    await page.screenshot({path: join(out, 'cautions.png')});
+    await page.fill('#search', '');
+  }
   await page.screenshot({path: join(out, 'body.png')});
   await page.fill('#search', 'FJ3145');
   assert.equal(await page.locator('#list li').count(), 1);
@@ -78,7 +96,7 @@ async function test(browser, html, model, out) {
   assert.equal(hidden, 437);
   await layer.check();
   assert.deepEqual(problems, []);
-  const result = {browser: browser.version(), frames, meshes: state.parts.length, muscleToggle: hidden,
+  const result = {browser: browser.version(), frames, version, warnings, meshes: state.parts.length, muscleToggle: hidden,
     regionMeshes: state.parts.filter(p => p.role).length, problems};
   writeFileSync(join(out, 'result.json'), JSON.stringify(result, null, 2) + '\n', {flag: 'wx'});
   console.log(result);

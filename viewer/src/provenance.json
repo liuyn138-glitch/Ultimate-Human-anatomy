@@ -7,6 +7,7 @@
   },
   "assets": [
     { "sha256": "328eaeee3e7ed6b7c1364839b98f6e6395b2174973ca7e02bd43568f43bffd54", "name": "renal.glb", "build": "release-03", "commit": "e1b9cd577dc1201eae2b95ef1598a7884b789ba5" },
-    { "sha256": "54b5658b4ef0661f374097f2b922ea4e3dddf00033571db8a8aeec69af3ce169", "name": "body.glb", "build": "release-03", "commit": "e1b9cd577dc1201eae2b95ef1598a7884b789ba5" }
+    { "sha256": "54b5658b4ef0661f374097f2b922ea4e3dddf00033571db8a8aeec69af3ce169", "name": "body.glb", "build": "release-03", "commit": "e1b9cd577dc1201eae2b95ef1598a7884b789ba5" },
+    { "sha256": "3ce4807b479eb36dbf214de5dfe18969c92cd27e0b0f7c96c439a4c33882f156", "name": "body.glb", "build": "release-04", "commit": "8e24a15b1fbaf5aa6f60040e68907877698f0a18" }
   ]
 }
