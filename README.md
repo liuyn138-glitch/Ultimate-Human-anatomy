@@ -32,6 +32,8 @@ python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
 
 [全身原始表面交叠](reports/codex/lumen/CROSS.md)解释为什么不能直接把图谱当成流体域。[双肾局部端面试验](reports/codex/lumen/PORTS.md)保留四段几何假设、八个候选标注、逐截面复核和失败样例。左肾静脉候选距原左肾动脉最近约 0.064 mm，需优先复核。
 
+[Blender 场景与端面图版](reports/codex/lumen/SCENE.md) · [二维通量模板与守恒试验](reports/codex/lumen/PROFILES.md) · [离线复核页与双人比较](reports/codex/lumen/REVIEW.md)。八处端面均为待复核的研究假设。
+
 ## 从哪里开始
 
 **本地只运行 Codex。Claude Code 仅在 Anthropic 托管的云端会话中工作。** Codex 使用中文任务书，Claude Code 使用英文任务书，两者可以并行启动。GitHub 负责交换版本、验收记录和经许可的模型文件。

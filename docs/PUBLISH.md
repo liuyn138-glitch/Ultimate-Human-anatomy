@@ -150,3 +150,26 @@ if ($LASTEXITCODE) {throw 'Unexpected suite or audit discrepancy'}
 ~~~
 
 通过检出的独立复核源码核对正式版时，按[固定提交与步骤](../reports/codex/r2/README.md)运行 tools/review_formal.py。该工具额外检查正式版的云端场景与两份审计，也检查详细拓扑表。复验报告已随源码推送，原有大文件不变。
+
+## 双肾端面研究预览
+
+该批次独立于 v0.1.0，标签为 healthhub-renal-ports-v0.2.0-alpha.1。只允许在主仓库作为预发行单独打包。不得覆盖正式包或将预览设为最新稳定发行。原始 BodyParts3D 输入使用 v0.1.0 同一来源锁。保留原始图谱、合成控制、几何候选、已知交叠、验证结果和未知项的区分。不得添加真实读者的复核单。
+
+用 [局部试样](../reports/codex/lumen/PORTS.md)、[剖面](../reports/codex/lumen/PROFILES.md)、[场景](../reports/codex/lumen/SCENE.md)与[复核页](../reports/codex/lumen/REVIEW.md)说明分别生成四类产物。在受信任的 Blender 5.3.1、Python 与 VTK 环境操作。预览发行按已核查的固定资产摘要打包，独立重建的二进制字节可能不同。工具会拒绝混批。制作新版本时另建批次与新版本号，并重新审查。
+
+~~~powershell
+$sha = (git rev-parse HEAD).Trim()
+$tag = 'healthhub-renal-ports-v0.2.0-alpha.1'
+$dir = 'dist/' + $tag
+python tools/bundle_ports.py --ports build/ports --fields build/flux --studio build/studio-gpu --app build/HealthHub-Port-Review.html --dest $dir --source $sha
+~~~
+
+检查来源提交与实际标签、逐件授权和 SHA256SUMS，自查上文流程后再创建独立草稿。打包器读取 4 份固定清单，拒绝归档中多余文件、符号链接、个人路径与未清理的 PNG。渲染原件保留在本地 views，公开图像只读 public-views。草稿和公开回下载分别使用全新目录。以独立可信来源取得清单本身的 SHA-256 为 $digest，源提交为 $sha。$assets 指下载目录。
+
+~~~powershell
+python tools/receipt.py $dir $assets --out build/port-receipt.json
+python tools/verify_port_download.py --assets $assets --manifest $digest --source $sha --out build/port-replay --blender-check
+node tools/check-ports.cjs "$assets/HealthHub-Port-Review.html" build/port-browser
+~~~
+
+verify_port_download 仅用于锁定的受审版本与其相同数值环境。先核验清单及每个文件，再打开模型，重新读取 VTP、复切原图谱、重开 Blender 并比较重新导出的 GLB。浏览器测试应在字节比对通过之后单独执行。跨平台复现如末位不同，记录差异并另做数值对比，不用验收工具的错误结果声称通过。
