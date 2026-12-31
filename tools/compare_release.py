@@ -19,6 +19,7 @@ from tools.receipt import verify
 CLOUD = ROOT / "reports/claude/results/recheck"
 RECEIPT = ROOT / "reports/codex/integration/release.json"
 HOME = ROOT / "reports/codex/acceptance"
+EXTENSION_COMMIT = "5382bd7a2a01b680b9788a8e6ee3e1b8eccd99e3"
 CLOUD_COMMIT = "f9120139895d579c43e167a93b0e49e343232a4f"
 
 
@@ -162,7 +163,11 @@ def audit_set(folder, body_dir, renal_dir, body_scene, preflight):
     suite = read(renal_dir/"reproduction.json")
     reference = read(CLOUD/"reproduction.json")
     for obj in [suite, reference]:
-        require(obj["unit_tests"] == 95 and obj["unit_tests_skipped"] == 0
+        has_r1 = "r1" in obj["stages"]
+        if has_r1:
+            require(obj is suite and obj["stages"]["unit/test_regulation"]["tests"] == 16 and
+                    obj["stages"]["r1"]["status"] == "PASS", "R1 regression")
+        require(obj["unit_tests"] == (111 if has_r1 else 95) and obj["unit_tests_skipped"] == 0
                 and obj["verdict"] == "PASS" and not obj["failed"], "incomplete regression")
         require(all(s["status"] == "PASS" or
                     (preflight and stage == "atlas" and s["status"] == "INCOMPLETE" and obj is suite)
@@ -171,6 +176,8 @@ def audit_set(folder, body_dir, renal_dir, body_scene, preflight):
                 "benchmark mismatch")
     require(not reference["not_run"] and read(CLOUD/"browser.json")["passed"] == 28
             and not read(CLOUD/"body-viewer.json")["errors"], "cloud coverage")
+    if not preflight:
+        require("r1" in suite["stages"] and suite["unit_tests"] == 111, "missing integrated R1 suite")
     result["local_tests"] = suite["unit_tests"]
     result["local_script_omissions"] = suite["not_run"]
     return result

@@ -6,7 +6,7 @@
 
 [Codex 完整任务书](prompts/CODEX.md) · [Claude Code 完整任务书](prompts/CLAUDE.md) · [数学模型与文件约定](docs/MODEL.md) · [后续工具路线图](docs/TOOLS.md) · [提交与发布](docs/PUBLISH.md)
 
-## 体验候选版
+## 打开三维模型
 
 [下载 12 项资产与校验清单](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-v0.1-rc-e1b9cd577d) · [状态与版本记录](docs/STATUS.md) · [双肾动画](reports/codex/renal-cycle.webp) · [本机复测](reports/codex/integration/README.md)
 
@@ -18,7 +18,9 @@ python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
 
 ![双肾三维查看器与合成压力、流量和残差](reports/codex/integration/renal-viewer.png)
 
-**验收范围**　肾区回读通过。全身图谱存在 5 对上游几何重复，保留全部编号，专项检查记录为失败。尚待完整云端复核，详见[勘误与对照](reports/codex/RECHECK.md)。
+**验收范围**　[独立复核](reports/claude/RECHECK.md)已覆盖完整公开候选。[整合报告](reports/codex/acceptance/RUN.md)记录新批次的警示和自交筛查。全身四对原始侧别标注与位置冲突，原始检查仍失败。载入已登记的全身模型后，可在结构栏一键定位这八个对象。图谱保留五对同形结构，勿重复计量。肾区不受这几组问题影响。
+
+[中文结构检索与警示](reports/codex/acceptance/organs.csv) · [R1 调节模型独立复算](reports/codex/acceptance/R1.md) · [整合测试](reports/codex/acceptance/integrated-tests.txt)。R1 使用另一组合成方程，查看器默认播放的 v1 参数和波形不变。
 
 ## 从哪里开始
 
@@ -55,7 +57,7 @@ Run HealthHub v0.1 exclusively in this Anthropic-hosted Claude Code cloud sessio
 
 ![双肾血流一个合成周期](reports/codex/renal-cycle.webp)
 
-2026-12-30 在 Blender 5.3.1 用官方 IS-A 4.0 构建并回读全身 2,234 个网格、双肾与血管 11 个网格。两份静态 GLB 已导出再导入。图版、原图、逐帧数据和 0D 实验随候选包提供。尚待独立复核，科研教学用途。
+2026-12-30 在 Blender 5.3.1 用官方 IS-A 4.0 构建并回读全身 2,234 个网格、双肾与血管 11 个网格。两份静态 GLB 已导出再导入。图版、原图、逐帧数据和 0D 实验随候选包提供。独立复核结果与当前批次的差异见 [整合记录](docs/STATUS.md)。
 
 [全身正背面](reports/codex/body.png) · [肾区结构与血管](reports/codex/renal.png) · [系统与坐标约定](docs/MODEL.md)
 
@@ -84,7 +86,7 @@ python healthhub.py demo --out build/demo-01
 程序自动寻找本机 Blender 5.3.x。若安装在自定义位置，可在当前 PowerShell 会话中按实际安装位置指定路径。
 
 ~~~powershell
-$env:BLENDER_EXE = 'C:\Program Files\Blender Foundation\Blender 5.3\blender.exe'
+$env:BLENDER_EXE = Join-Path $env:ProgramFiles "Blender Foundation\Blender 5.3\blender.exe"
 python healthhub.py probe
 python tools/smoke.py
 ~~~

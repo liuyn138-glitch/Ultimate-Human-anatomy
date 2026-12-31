@@ -1,0 +1,50 @@
+{
+  "common_dp_mmHg": 99.71777097283001,
+  "fields": 4234,
+  "fields_different": 113,
+  "fixed_dp_90_LR_ml_s": [
+    8.49568466236191,
+    9.0
+  ],
+  "fixed_total_18_LR_ml_s": [
+    8.793298719045712,
+    9.206701280954285
+  ],
+  "max_difference_field": "/experiments/7/rows/0/measured_period_s",
+  "max_limit_cycle_relative_differences": {
+    "peak_to_peak_ml_s": 0.0001705871706138007,
+    "period_s": 2.222865075962588e-05
+  },
+  "max_replay_abs_difference": 8.681620755623953e-08,
+  "pressure_only_fold": {
+    "dp_mmHg": 87.96436833062165,
+    "flow_ml_s": 17.000106395426,
+    "gain": 3.8139240424134004,
+    "grid_minus_exact": 1.0283758474560756e-05,
+    "x_mmHg": 53.96415553976965
+  },
+  "pulse_300s_240_steps_per_s": {
+    "left_rp_x2": {
+      "max_abs_mass_residual_ml_s": 5.064837438339964e-13,
+      "max_phase_drift_ml_s": 2.4414056554178387e-08,
+      "mean_drift_ml_s": 2.132586682061325e-08,
+      "mean_ml_s": 8.48948181469094,
+      "peak_to_peak_ml_s": 1.3072325421681246
+    },
+    "symmetric": {
+      "max_abs_mass_residual_ml_s": 7.767120280277595e-13,
+      "max_phase_drift_ml_s": 2.8457414202875952e-08,
+      "mean_drift_ml_s": 5.788518819827004e-09,
+      "mean_ml_s": 8.999912756452886,
+      "peak_to_peak_ml_s": 1.882829045351313
+    }
+  },
+  "schema": "healthhub.codex.r1.review.v1",
+  "source_sha256": "a8d2d91aac089bc2a564e0dcc5431b818f85d1e061776e8d15d320c8ce88eb4b",
+  "symmetric_linear_boundary": {
+    "delay_s": 22.11018476052036,
+    "gain": 2.224299171014234,
+    "period_s": 30.21283682700643
+  },
+  "synthetic": true
+}
