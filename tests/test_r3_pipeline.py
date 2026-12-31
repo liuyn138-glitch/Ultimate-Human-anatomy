@@ -39,4 +39,4 @@ class Pipeline(unittest.TestCase):
 
     def test_complete_workflow(self):
         self.assertEqual(STAGES, ("minimal", "tests", "solve", "waves", "timing", "origins",
-                                  "independent", "lab", "browser", "exports"))
+                                  "independent", "sensors", "sensor_audit", "lab", "browser", "exports"))

@@ -16,6 +16,7 @@ from hh.pulse.cases import case_key, load_window, read, write
 from hh.pulse.physics import CONFIG, ML, protocol, require
 from hh.pulse.solver import pressure
 from .metrics import digest
+from .sensor_trials import checked_results
 
 HERE = Path(__file__).resolve().parent
 PAGE = "HealthHub-Pulse-Wave.html"
@@ -91,11 +92,12 @@ def check_design(speed, cfg):
                 row["precision"] == (sd is not None and sd <= clock["max_sd_ms"]), "inconsistent design")
 
 
-def payload(raw, waves, clocks, origins, independent):
+def payload(raw, waves, clocks, origins, independent, sensors):
     cfg = protocol()
     manifest = read(waves/"manifest.json")
     speed = read(independent/"speed.json")
     check_design(speed, cfg)
+    sensor_results = checked_results(sensors, independent)
     cross = read(independent/"independent.json")
     require(cross["inputs_sha256"] == sha(CONFIG) and len(speed["rows"]) == 36 and
             cross["decisions"]["consistent"] == len(rows(waves/"decision.csv")), "supplementary design")
@@ -154,7 +156,7 @@ def payload(raw, waves, clocks, origins, independent):
                             aux=["p0D_Pa", "Q0D_m3_s", "Pc0D_Pa", "Pc_Pa", "Qd_m3_s"]),
                 pulses=pulses, cycle=cycle, models=[branch["nonlinear"][s] for s in database],
                 decision=decisions, properties=branch["units"], echoes=branch["echoes"],
-                design=speed, design_sha256=sha(independent/"speed.json"), fit=fit,
+                design=speed, design_sha256=sha(independent/"speed.json"), fit=fit, sensors=sensor_results,
                 common=read(waves/"common.json"), samples=timings["n_datasets"],
                 phase=phase, budget=rows(waves/"phase-budget.csv"),
                 a=snapshots, b=pack(np.column_stack((trace, alt[:, 1:]))), origin=origin,
@@ -171,8 +173,8 @@ class FileOnly(HTMLParser):
                         "external resource "+tag+" "+key)
 
 
-def build(raw, waves, clocks, origins, independent, out):
-    data = payload(raw, waves, clocks, origins, independent)
+def build(raw, waves, clocks, origins, independent, sensors, out):
+    data = payload(raw, waves, clocks, origins, independent, sensors)
     text = json.dumps(data, separators=(",", ":"), ensure_ascii=False, allow_nan=False).replace("<", r"\u003c")
     page = (HERE/"lab.html").read_text("utf-8")
     for key, name in (("STYLE", "lab.css"), ("SCRIPT", "lab.js")):
@@ -195,6 +197,6 @@ def build(raw, waves, clocks, origins, independent, out):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    for key in ("raw", "waves", "clocks", "origins", "independent", "out"):
+    for key in ("raw", "waves", "clocks", "origins", "independent", "sensors", "out"):
         parser.add_argument("--"+key, required=True, type=Path)
     build(**vars(parser.parse_args()))

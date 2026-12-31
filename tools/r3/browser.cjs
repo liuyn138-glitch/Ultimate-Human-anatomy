@@ -204,8 +204,32 @@ async function main(){
     assert.match(await text("#designRead"),/60 Hz/);
     await group("freeC",1);await group("jointRate",1);
     assert.match(await text("#designTable"),/0\.633 ms/);
-    await download("design","#designExport");await shot("identifiability");
+    await download("design","#designExport");
     ok("estimated or known speed, collocated and distributed sensors, separate grid and delay checks");
+    await group("designMode",1);
+    assert.match(await text("#designTable"),/触边/);
+    await group("jointRate",0);assert.match(await text("#designRead"),/60 Hz/);
+    await group("jointRate",1);
+    const seen=new Set();
+    for(let a=0;a<2;a++){
+      await group("skewAmp",a);
+      for(let d=0;d<3;d++){
+        await group("skew",d);await active();
+        const detail=await text("#skewRead");
+        assert.match(detail,/真实钟差/);
+        assert.ok(!/NaN|undefined|Infinity/.test(detail));
+        seen.add(detail);
+        assert.equal(await at("#skewTable tbody tr").count(),2);
+        const correct=await at("#skewPlot").evaluate(node=>Array.from(node.querySelectorAll(".errTrack")).every(t=>{
+          const segment=t.firstElementChild.getBoundingClientRect(), box=t.getBoundingClientRect();
+          return segment.width>0&&segment.left>=box.left-.1&&segment.right<=box.right+.1;
+        }));
+        assert.ok(correct);
+      }
+    }
+    assert.equal(seen.size,6);
+    await download("trials","#trialExport");await shot("identifiability");
+    ok("paired noise estimates, six clock stress settings, two timing models and a reserved frequency");
     await nav(3);await group("viscosity",1);
     assert.match(await text("#convergeCopy"),/直管/);
     await group("viscosity",0);
@@ -247,7 +271,7 @@ async function main(){
     await p.waitForFunction(()=>document.body.dataset.ready);
     assert.equal(await p.locator("body").getAttribute("data-ready"),"failed");
     assert.match(await text("#fatal"),/数据摘要不符/);
-    for(const el of ["#export","#allFields","#play","#designExport"])assert.equal(await at(el).isDisabled(),true);
+    for(const el of ["#export","#allFields","#play","#designExport","#trialExport"])assert.equal(await at(el).isDisabled(),true);
     assert.deepEqual(report.errors,[]);assert.deepEqual(report.external_requests,[]);
     // Remove only our own deliberately invalid scratch artifact.
     fs.unlinkSync(bad);

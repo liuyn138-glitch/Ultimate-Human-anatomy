@@ -26,6 +26,13 @@ class PortableArtifact(unittest.TestCase):
         self.assertEqual(doc["config_sha256"], hashlib.sha256((root/"study.json").read_bytes()).hexdigest())
         self.assertEqual(doc["config"], json.loads((root/"study.json").read_text("utf-8")))
         self.assertEqual(len(doc["pulses"]), 3)
+        cases = doc["sensors"]["table"]
+        self.assertEqual(len({r["key"] for r in cases}), len(cases))
+        self.assertEqual(len(cases), 46)
+        self.assertEqual(sum(r["trials"] for r in cases), doc["sensors"]["total"])
+        self.assertEqual(sum(r["trials"]-r["successful"] for r in cases), doc["sensors"]["failures"])
+        self.assertEqual(sum(r["edge_count"] for r in cases), doc["sensors"]["edges"])
+        self.assertEqual(doc["sensors"]["plan_sha256"], hashlib.sha256((root/"sensors.json").read_bytes()).hexdigest())
         for obj in doc["pulses"]:
             self.assertEqual(obj["field"]["shape"], [401, 81, 3])
             for arr in (obj["field"], obj["aux"]):

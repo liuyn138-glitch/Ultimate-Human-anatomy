@@ -20,7 +20,7 @@ const labels = ["压力", "流量", "面积"], place = ["入口","中点","出�
 const pos = [0,.5,1], keys = ["in","mid","out"];
 const hasLayout = () => $("main").clientWidth>0 && document.documentElement.clientWidth>1;
 const state = {page:0, unit:0, frame:156, field:0, probe:mid, load:2, clock:false, lag:5, zero:true,
-  playing:false, speed:1, freeC:1, jointRate:1, where:2, what:1, cycleType:0, freq:0, length:80, hz:7, rp:4, bound:0,
+  playing:false, speed:1, freeC:1, jointRate:1, designMode:0, skew:2, skewAmp:1, where:2, what:1, cycleType:0, freq:0, length:80, hz:7, rp:4, bound:0,
   fitModel:0, fitLag:1, fitAmp:0, fitRate:1, near:true, velocity:9, viscosity:0, origins:1, benchField:0};
 const axes = new Map(), sets = {}, plotData = [];
 const number = (x,n=2) => Math.abs(x) < .5*10**-n ? (0).toFixed(n) : x.toFixed(n).replace("-","−");
@@ -76,7 +76,7 @@ function fail(error){
   pause();
   $("fatal").hidden=false;
   text("fatal","数据或渲染检查失败，已停止演示。"+String(error.message||error));
-  $("export").disabled=$("play").disabled=$("allFields").disabled=$("designExport").disabled=true;
+  $("export").disabled=$("play").disabled=$("allFields").disabled=$("designExport").disabled=$("trialExport").disabled=true;
   document.body.dataset.ready="failed";
 }
 const flatten = o => o.shape.reduce((v,n)=>v*n,1);
@@ -582,7 +582,7 @@ function clocks(){
     "完全匹配的无黏线性管，单点曲线只含 x/c + δ。拖动波速时，80 mm 的两条曲线始终重合。再加一个共钟测点，检查同样的假设能否解释两处数据。");
   const wrap=c.trials[0].cross_spectrum.at(-1);
   text("timeWrap",`互谱相位有整周歧义。${wrap.Hz} Hz 的周期为 ${wrap.period_ms} ms，真实 ${number(wrap.true_ms,3)} ms 可读成 ${signed(wrap.signed_apparent_ms,3)} ms。上图是解析反例的压力波形，时间从激励前 20 ms 开始截取。`);
-  fit(); phase(); design();
+  fit(); phase(); design(); skewPlot();
 }
 const selectFit=()=>data.fit.find(r=>r.model===["0D","1D"][state.fitModel] &&
   r.rate===cfg.clock.rates_Hz[state.fitRate] && r.lag===cfg.clock.delays_ms[state.fitLag] &&
@@ -650,17 +650,53 @@ function design(){
   const layouts=["inlet","duplicate_inlet","inlet_terminal"];
   const names=["一个入口测点","入口同址双测","入口与出口各一"];
   const extract=(l,a)=>selected.find(r=>r.layout===l&&r.second_mmHg===a);
+  const observed=state.designMode===1;
+  const runs=data.sensors.table.filter(r=>r.hz===hz&&r.unknown_speed===Boolean(state.freeC)&&!r.separate&&r.extra_ms===0);
+  const trial=r=>runs.find(t=>r.layout===t.layout&&r.second_mmHg===t.second_mmHg);
+  const sd=r=>observed?trial(r).lag1_sd_ms:r.delay_sd_ms;
   const show=r=>{
-    const body=r.delay_sd_ms==null?"欠秩":number(r.delay_sd_ms,3)+" ms";
-    const style=r.delay_sd_ms==null?"rankDef":r.precision?"ok":"wideBound";
-    return '<b class="'+style+'">'+body+'</b><small>'+r.rank+' / '+r.n+'</small>';
+    const t=trial(r),v=sd(r);
+    const body=r.rank<r.n?"欠秩":v==null?"无有效估计":number(v,3)+" ms";
+    const style=v==null?"rankDef":v<=cfg.clock.max_sd_ms?"ok":"wideBound";
+    const label=observed&&t.trials?"触边 "+t.edge_count+" · 失败 "+(t.trials-t.successful):r.rank+" / "+r.n;
+    return '<b class="'+style+'">'+body+'</b><small>'+label+'</small>';
   };
   table("designTable",["流量通道","无二次谐波","0.25 mmHg","4 mmHg"],layouts.map((l,i)=>
     [names[i],...cfg.clock.second_mmHg.map(a=>show(extract(l,a)))]));
-  const estimates=layouts.map(l=>number(extract(l,4).delay_sd_ms,3)+" ms");
+  const estimates=layouts.map(l=>sd(extract(l,4))).map(v=>v==null?"无有效估计":number(v,3)+" ms");
   text("designRead",(state.freeC?"同时估计波速，未知量有五个。":"固定波速 6 m/s，未知量有四个。")+
-    "在 "+hz+" Hz 采样、4 mmHg 二次谐波下，单个入口测点给出 "+estimates[0]+"。再加一个独立通道，同址时为 "+
-    estimates[1]+"，放在出口时为 "+estimates[2]+"。后两项的样本总数相同。局部下界只反映模型内的信息量。");
+    (observed?data.sensors.samples+" 次含噪估计的样本标准差。":"局部标准差下界，旁列矩阵秩与未知数个数。")+
+    "在 "+hz+" Hz 采样、4 mmHg 二次谐波下，单个入口测点为 "+estimates[0]+"。再加一个独立通道，同址时为 "+
+    estimates[1]+"，放在出口时为 "+estimates[2]+"。后两项的样本总数相同。"+
+    (observed?"触边可能压缩标准差，需同时考察偏差。":"下界只反映模型内的信息量。"));
+}
+
+function skewPlot(){
+  const s=data.sensors, amp=cfg.clock.second_mmHg[state.skewAmp+1], skew=state.skew-1;
+  const all=s.table.filter(r=>r.layout==="inlet_terminal"&&r.unknown_speed&&r.hz===240&&r.second_mmHg===amp);
+  const pair=[false,true].map(mode=>all.find(r=>r.extra_ms===skew&&r.separate===mode));
+  const names=["强制共钟","分别估计"];
+  const base=data.design.delay_ms;
+  text("skewInfo","探索试验 · 入口流量计晚 "+base+" ms，出口晚 "+(base+skew)+" ms，压力已知。两端各放一台流量计，均按 240 Hz 采一周期，同时估计波速。各设置共用 "+s.samples+" 组配对噪声，2 Hz 幅值 "+amp+" mmHg。");
+  text("skewFailures","全表 "+s.total.toLocaleString("en-US")+" 次含噪反演 · "+s.edges.toLocaleString("en-US")+" 次触边 · "+s.failed_starts+" 个初值未收敛 · "+s.failures+" 次反演全部初值失败");
+  if(pair.some(r=>r.lag1_sd_ms==null)){
+    text("skewPlot","没有足够的有效试验。");text("skewTable","");text("skewRead","请检查导出的失败记录。");return;
+  }
+  const span=Math.max(1,Math.ceil(Math.max(...all.flatMap(r=>[Math.abs(r.lag1_p025_ms-base),Math.abs(r.lag1_p975_ms-base),Math.abs(r.lag1_bias_ms)]))));
+  const toPercent=t=>50+50*t/span;
+  const tracks=pair.map((r,i)=>{
+    const left=toPercent(r.lag1_p025_ms-base), right=toPercent(r.lag1_p975_ms-base);
+    const avg=toPercent(r.lag1_bias_ms);
+    return '<div class="errRow"><span>'+names[i]+'</span><div class="errTrack"><div style="left:'+left+'%;width:'+(right-left)+'%"></div><i style="left:'+avg+'%"></i></div><strong>'+signed(r.lag1_bias_ms,3)+' ms</strong></div>';
+  }).join("");
+  html("skewPlot",tracks+'<div class="errRow"><div class="ticks"><span>−'+span+' ms</span><span>0</span><span>+'+span+' ms</span></div></div>');
+  table("skewTable",["时钟假设","入口时差均值","中间 95% 区间 / ms","标准差 / ms","波速均值","7 Hz 误差中位数","触边 / 失败"],
+    pair.map((r,i)=>[names[i],number(r.lag1_bias_ms+base,3)+" ms",number(r.lag1_p025_ms,2)+" 至 "+number(r.lag1_p975_ms,2),
+      number(r.lag1_sd_ms,3),number(cfg.renal.c_d_m_s+r.c_bias_m_s,3)+" m/s",number(100*r.holdout_median,2)+"%",r.edge_count+" / "+(r.trials-r.successful)]));
+  const [u,v]=pair;
+  text("skewRead","真实钟差 "+signed(skew,1)+" ms。分别估计后，出口减入口的平均估计为 "+signed(v.estimated_separation_ms,3)+
+    " ms，标准差 "+number(v.separation_sd_ms,3)+" ms。入口时差的均方根误差从 "+number(u.lag1_rmse_ms,3)+" 变为 "+
+    number(v.lag1_rmse_ms,3)+" ms。横条给出重复试验的分位区间。7 Hz 全程留作预测。");
 }
 
 const fieldNames=["中点压力","中点流量","半径变化","全段压降"];
@@ -777,6 +813,15 @@ function exportTable(all){
       series:"full_cycle_without_harmonic_filter",selected_Hz:toneHz[state.freq]});
     rows.push(["t_s",...keys.flatMap(k=>["p_Pa","Q_m3_s","A_m2"].map(t=>k+"_"+t)),"zero_p_Pa","zero_Q_m3_s"]);
     for(let j=0;j<src.shape[0];j++)rows.push(src.a.slice(j*12,j*12+12));
+  }else if(state.page===2&&all==="trials"){
+    name="paired-trials";
+    const s=data.sensors, keys=Object.keys(s.table[0]);
+    Object.assign(meta,{source:"exploratory_paired_repeated_fits",seed:s.seed,samples:s.samples,
+      plan_sha256:s.plan_sha256,table_sha256:s.csv_sha256,heldout_Hz:cfg.clock.holdout_Hz,
+      noise_sd_mL_s:cfg.clock.noise_q_ml_s,inlet_flow_lag_ms:data.design.delay_ms,
+      starts:s.starts,failed_starts:s.failed_starts,failed_trials:s.failures,exits_at_bound:s.edges,
+      missing:"rank_deficient_fixed_parameter_misspecified_bound_or_unavailable",holdout:"relative_L2_fraction"});
+    rows.push(keys,...s.table.map(r=>keys.map(k=>r[k])));
   }else if(state.page===2&&all){
     name="sensor-design";
     Object.assign(meta,{design_sha256:data.design_sha256,source:"exploratory_spatial_ODE",
@@ -827,6 +872,9 @@ function bind(){
     ["units","unit",["常用","SI"]],
     ["freeC","freeC",["已知波速","估计波速"],design],
     ["jointRate","jointRate",["60 Hz","240 Hz"],design],
+    ["designMode","designMode",["理论下界","含噪标准差"],design],
+    ["skewAmp","skewAmp",["0.25 mmHg","4 mmHg"],skewPlot],
+    ["skew","skew",["出口早 1 ms","共钟","出口晚 1 ms"],skewPlot],
     ["load","load",["低阻","匹配","高阻"]],
     ["field","field",["压力 p","流量 Q","面积 A"]],
     ["cycleType","cycleType",["静态匹配","重复计阻","压力驱动"]],
@@ -889,6 +937,7 @@ function bind(){
   $("guide").onclick=guide;$("close").onclick=()=>$("help").close();
   $("export").onclick=()=>exportFile(false);$("allFields").onclick=()=>exportFile(true);
   $("designExport").onclick=()=>exportFile(true);
+  $("trialExport").onclick=()=>exportFile("trials");
   document.addEventListener("keydown",e=>{
     if(e.altKey||e.ctrlKey||e.metaKey||$("help").open||state.page!==0)return;
     if(e.target.matches("input:not(#time),select,textarea,[contenteditable]"))return;
@@ -934,7 +983,7 @@ await init().catch(fail);
 launch().catch(err=>{
   $("fatal").hidden=false;
   $("fatal").textContent="数据读取失败，已停止演示。"+String(err.message||err);
-  $("export").disabled=$("play").disabled=$("allFields").disabled=$("designExport").disabled=true;
+  $("export").disabled=$("play").disabled=$("allFields").disabled=$("designExport").disabled=$("trialExport").disabled=true;
   document.body.dataset.ready="failed";
 });
 })();

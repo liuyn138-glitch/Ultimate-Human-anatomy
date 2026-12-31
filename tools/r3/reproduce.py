@@ -19,8 +19,8 @@ EX = ROOT/"examples/r3"
 PAGE = "HealthHub-Pulse-Wave.html"
 MODULES = ("numpy", "scipy", "Pillow", "vtk", "numba", "llvmlite", "psutil")
 LIMITS = ("MKL_NUM_THREADS", "OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS")
-STAGES = ("minimal", "tests", "solve", "waves", "timing", "origins", "independent",
-          "lab", "browser", "exports")
+STAGES = ("minimal", "tests", "solve", "waves", "timing", "origins", "independent", "sensors",
+          "sensor_audit", "lab", "browser", "exports")
 
 
 class Blocked(Exception):
@@ -135,6 +135,16 @@ def evidence(out, report, exact):
     checks = read(out/"waves/checks.json")
     clock = read(out/"timing/timing.json")
     independent = read(out/"independent/independent.json")
+    sensors = read(out/"sensors/sensors.json")
+    demand(sensors["designs"] == len(sensors["rows"]) == 46 and sensors["exploratory"] and
+           sensors["trials"] == (sensors["designs"]-sensors["deficient"])*sensors["repeats"], "sensor trials")
+    report["exploratory_sensors"] = {k: sensors[k] for k in ("plan_sha256", "designs", "trials", "deficient",
+                                     "failed_trials", "failed_clean", "exits_at_bound", "total_starts",
+                                     "successful_starts")}
+    survey = read(out/"sensors/verification.json")
+    demand(survey["checked_noisy"]+sensors["failed_trials"] == sensors["trials"] and
+           survey["checked_clean"]+sensors["failed_clean"]+sensors["deficient"] == sensors["designs"],
+           "sensor objective verification")
     browser = read(out/"browser/browser.json")
     export = read(out/"exports.json")
     result = digest(out/"lab"/PAGE)
@@ -152,7 +162,7 @@ def evidence(out, report, exact):
            and browser["status"] == export["status"] == "PASS" and export["unchanged"], "HTML evidence")
     if exact:
         demand(report["same_as_distributed"], "different HTML bytes")
-    folders = ("waves", "timing", "origins", "independent", "lab")
+    folders = ("waves", "timing", "origins", "independent", "sensors", "lab")
     made = [f for name in folders for f in sorted((out/name).iterdir()) if f.suffix in {".csv", ".json", ".html"}]
     report["artifacts"] = {f.relative_to(out).as_posix(): digest(f) for f in made}
 
@@ -196,10 +206,14 @@ def replay(args, out, report):
         "origins": [py, "-m", "tools.r3.origins", "--raw", raw, "--data", data, "--out", out/"origins"],
         "independent": [py, "-m", "tools.r3.independent", "--raw", raw, "--waves", out/"waves",
                         "--out", out/"independent"],
+        "sensors": [py, "-m", "tools.r3.sensor_trials", "--independent", out/"independent",
+                    "--workers", str(args.workers), "--out", out/"sensors"],
+        "sensor_audit": [py, "-m", "tools.r3.sensor_audit", "--sensors", out/"sensors",
+                         "--out", out/"sensors/verification.json"],
         "browser": [node, "tools/r3/browser.cjs", out/"lab"/PAGE, out/"browser"],
     }
     src = ["--raw", raw, "--waves", out/"waves", "--clocks", out/"timing", "--origins", out/"origins",
-           "--independent", out/"independent"]
+           "--independent", out/"independent", "--sensors", out/"sensors"]
     commands["lab"] = [py, "-m", "tools.r3.lab", *src, "--out", out/"lab"]
     commands["exports"] = [py, "-m", "tools.r3.exports", *src, "--web", out/"browser", "--lab", out/"lab",
                            "--out", out/"exports.json"]

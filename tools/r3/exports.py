@@ -113,12 +113,12 @@ def pulse(path, raw, case, delta, count):
 
 def check_browser(audit):
     require(audit["schema"] == "healthhub.pulse.offline.v1" and
-            len(audit["tests"]) == len(set(audit["tests"])) == 13 and
+            len(audit["tests"]) == len(set(audit["tests"])) == 14 and
             len(audit["layouts"]) == 16, "incomplete browser coverage")
     required = ("file protocol", "clock affects", "first and last frame", "three separately",
                 "time-position crosshair", "spatial probe", "negative fractional", "guide, 3 cycles",
                 "one or two pressure", "estimated or known speed", "both pulse references",
-                "all four tabs", "changed embedded metadata")
+                "paired noise estimates", "all four tabs", "changed embedded metadata")
     require(all(sum(test.startswith(prefix) for test in audit["tests"]) == 1 for prefix in required),
             "wrong browser checks")
     require({(row["viewport"], row["tab"]) for row in audit["layouts"]
@@ -126,11 +126,11 @@ def check_browser(audit):
             {(w, p) for w in (340, 390, 900, 1440) for p in range(4)}, "layout coverage")
     require(set(audit["screenshots"]) == {name+".png" for name in (
         "propagation", "clock-flow", "models", "mobile", "identifiability", "validation")}, "screenshots")
-    require(len(audit["downloads"]) == 13 and all(Path(k).name == k and k.endswith(".csv")
+    require(len(audit["downloads"]) == 14 and all(Path(k).name == k and k.endswith(".csv")
             for k in audit["downloads"]), "download scope")
 
 
-def verify(web, raw, waves, clocks, origins, lab, independent):
+def verify(web, raw, waves, clocks, origins, lab, independent, sensors):
     audit = read(web/"browser.json")
     check_browser(audit)
     require(audit["status"] == "PASS" and not audit["errors"] and not audit["external_requests"] and
@@ -179,6 +179,24 @@ def verify(web, raw, waves, clocks, origins, lab, independent):
                 [ref["hz"], ref["second_mmHg"], ref["layout"], str(ref["unknown_speed"]).lower(),
                  ref["rank"], ref["n"], ref["delay_sd_ms"], ref["speed_sd_m_s"]], "speed design")
     results["design"] = dict(rows=len(rows), exact=True)
+    meta, keys, rows = exported(web/"trials.csv")
+    settings, ref = read(CFG.with_name("sensors.json")), sensors/"sensors.csv"
+    require(meta["plan_sha256"] == digest(CFG.with_name("sensors.json")) and
+            meta["table_sha256"] == digest(ref) and meta["source"] == "exploratory_paired_repeated_fits" and
+            int(meta["seed"]) == settings["seed"] and int(meta["heldout_Hz"]) == read(CFG)["clock"]["holdout_Hz"]
+            and len(rows) == 46, "clock skew export metadata")
+    with ref.open(encoding="utf8", newline="") as stream:
+        expected = csv.reader(stream)
+        require(keys == next(expected), "paired trial header")
+        for rendered, original in zip(rows, expected, strict=True):
+            for key, item, value in zip(keys, rendered, original, strict=True):
+                if key in {"key", "layout", "status"} or not value:
+                    require(value == item, "sensor label or missing value")
+                elif key in {"unknown_speed", "separate"}:
+                    require(value.lower() == item, "wrong observation model")
+                else:
+                    require(float(item) == float(value) and np.isfinite(float(value)), "sensor trial value")
+    results["trials"] = dict(rows=len(rows), exact=True)
     require({k+".csv" for k in results} == set(audit["downloads"]), "coverage mismatch")
     require(all(r["rows"] == audit["downloads"][k+".csv"]["rows"] for k, r in results.items()), "row count")
     return dict(status="PASS", html=audit["page"], rows=sum(r["rows"] for r in results.values()),
@@ -187,7 +205,7 @@ def verify(web, raw, waves, clocks, origins, lab, independent):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    for key in ("web", "raw", "waves", "clocks", "origins", "lab", "independent", "out"):
+    for key in ("web", "raw", "waves", "clocks", "origins", "lab", "independent", "sensors", "out"):
         parser.add_argument("--"+key, required=True, type=Path)
     args = vars(parser.parse_args())
     output = args.pop("out")

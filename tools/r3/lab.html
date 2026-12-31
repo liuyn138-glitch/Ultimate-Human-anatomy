@@ -173,11 +173,28 @@
       <div class="row front"><h2><em>04</em> 波速也未知时，传感器放在哪里？</h2>
         <div class="pack"><div class="segment" id="freeC" aria-label="是否估计波速"></div>
         <div class="segment" id="jointRate" aria-label="测点设计的采样率"></div></div></div>
-      <p class="muted">补充探索 · 相同流量时钟 +5 ms，入口压力已知。下表是时差的局部标准差下界和灵敏度矩阵秩。列标题是 2 Hz 压力幅值，均另含均值和 1 Hz。</p>
+      <div class="row gapSensor"><p class="muted">流量时钟共用 +5 ms，入口压力已知。均含直流与 1 Hz，列标题为 2 Hz 压力幅值。</p>
+      <div class="segment" id="designMode" aria-label="比较局部精度下界和含噪试验"></div></div>
       <div class="tableScroll"><table id="designTable"></table></div>
       <p class="note" id="designRead"></p>
-      <div class="row bottom"><span>独立同方差噪声 · 下界小于 2 ms 仍需实验确认 · 空白估计表示欠秩或参数固定</span>
-      <button class="plain" id="designExport"><svg><use href="#ic-export"/></svg>导出 36 种测点设计</button></div>
+      <div class="row bottom"><span>独立同方差噪声 · 2 ms 为标准差目标 · 触边样本仍计入统计</span>
+      <button class="plain" id="designExport"><svg><use href="#ic-export"/></svg>导出 36 组理论下界</button></div>
+    </article>
+
+    <article class="panel slab differential">
+      <div class="row front"><h2><em>05</em> 两台流量计真的同步吗？</h2>
+        <div class="pack"><div class="segment" id="skewAmp" aria-label="时钟错位试验的二次幅值"></div>
+          <div class="segment" id="skew" aria-label="出口相对入口的时钟偏移"></div></div></div>
+      <p class="muted" id="skewInfo"></p>
+      <div class="intervalBox">
+        <div class="row intervalHeader"><strong>入口时差估计误差</strong>
+          <span>竖线为零误差 · 圆点为均值 · 横条为中间 95% 试验</span></div>
+        <div id="skewPlot" aria-live="polite"></div>
+      </div>
+      <div class="tableScroll"><table id="skewTable"></table></div>
+      <p class="note" id="skewRead"></p>
+      <div class="row bottom"><span id="skewFailures"></span>
+        <button class="plain" id="trialExport"><svg><use href="#ic-export"/></svg>导出 46 组含噪试验汇总</button></div>
     </article>
   </section>
 
