@@ -30,6 +30,8 @@ python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
 
 下载 HTML 后打开，选择右肾静脉的出口，将切面沿轴移动 2 mm，查看原截面面积怎样变化。八个进出口都在短段上，位置待独立标注。四段之间没有连接。
 
+**进出口一起移动**　下载[离线配对表](reports/codex/lumen/pairs/paired-ends.html)后在浏览器中打开，或直接看[截图](reports/codex/lumen/pairs/overview.png)和[数值复核](reports/codex/lumen/pairs/README.md)。将右肾静脉入口沿约定轴移 −2 mm，15 种出口选择都出现穿插。切换到左肾静脉，可以查看 165 个小间距组合。数据来自同一套人工试样。
+
 [合成参数估计与时钟实验](reports/codex/r2/README.md)复核 10 组 R2 实验。只测流出无法分开识别两个阻力。对单频输入，流量通道的时间错位可能被解释成参数变化。
 
 [管腔开口与流体端面](reports/codex/lumen/VMR.md)复核三个公开工程的 48 个开口。[截面重建](reports/codex/lumen/CONTOURS.md)逐个隐藏 102 处标注，记录插值误差。独立几何研究不改变 v0.1.0 的波形、阻力或场景。
