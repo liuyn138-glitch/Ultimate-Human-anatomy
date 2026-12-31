@@ -11,6 +11,7 @@ FOLDER = Path(__file__).resolve().parent
 DATA = ROOT/"reports/codex/r5a/data"
 OUTPUT = ROOT/"examples/r5a/HealthHub-Renal-Prediction.html"
 APPROVED = {
+    "ambiguity": "a7dc471667b57315e71bb93bb7b0386a1f8bc023b9dc2fa70d31817aabd68d58",
     "fixtures": "8bbcd8a02aea9afdfdcd2b45c97f7871b47311b8b36d9134f233ac0acfc7855b",
     "development-metrics": "6f9bf470c69208d359bc39855c043186d4ce24200f19d45959d68c20194bd9c3",
     "synthetic": "71d6b52b43cbffb26cbec28d8369accf2f15d8381c743d9b095417623f7dec27",
@@ -56,11 +57,13 @@ def payload():
         summary[key] = dict(channels=columns, equal=src["equal"], split=src["partition"], anchored=post_E,
                             interval=src["paired_resampling"]["durations_beats"]["30"])
     synth = reviewed("synthetic", "synthetic")
+    wideband = reviewed("ambiguity", "synthetic")
     data = reviewed("fixtures", "synthetic")
     return dict(sha=CONFIG_HASH, plan=PLAN, columns=COLUMNS, channels=CHANNELS, models=CFG["models"],
                 weak=CFG["assessment"]["beat_signal_floor"], eps=CFG["mask"]["relative_norm_floor"],
                 cases=data["cases"], pair=data["pairing"], row=synth["row_fixture"]["errors"],
                 truth=CFG["synthetic"]["truth"], one_tone=synth["one_tone"]["examples"],
+                wideband=wideband["lowpass"], transfer_points=wideband["transfer_points"],
                 state=synth["state"], clock=synth["common_clock"]["rows"], sweep=synth["sweep"],
                 noise={ch: synth["phase_only"][ch]["rotate_template"]["S_c"] for ch in CHANNELS},
                 failures={k: {key: row[key] for key in ("value", "reason", "status")}
@@ -71,7 +74,7 @@ def payload():
 def render():
     template, css = [(FOLDER/f).read_text(encoding="utf8") for f in ("lab.html", "lab.css")]
     js = "\n".join((FOLDER/f).read_text(encoding="utf8")
-                   for f in ("math.js", "charts.js", "tables.js", "summary.js", "lab.js"))
+                   for f in ("math.js", "charts.js", "tables.js", "instrument.js", "summary.js", "lab.js"))
     data = encode(payload()).decode().replace("<", "\\u003c")
     require("</script" not in js.lower() and "</style" not in css.lower(), "unsafe resource")
     code_hash = b64encode(sha256(js.encode()).digest()).decode()

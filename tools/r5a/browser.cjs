@@ -16,7 +16,7 @@ async function layout(p,view) {
   await frame(p);
   const result=await p.evaluate(()=>{
     const width=document.documentElement.scrollWidth, pairs=[], clipped=[];
-    for(const id of ["wave","experiment"]) {
+    for(const id of ["wave","experiment","frequency"]) {
       const root=document.getElementById(id);
       const bounds=root.getBoundingClientRect();
       if(!bounds.width) continue;
@@ -153,10 +153,12 @@ async function run() {
       root.factors.push(key);
     }
     await p.locator("[data-factor=lowpass_hz]").click();
-    for(const rp of [4.5,9,18,36,40]) {
+    for(const [rp,fc] of [[4.5,5],[9,10],[18,20],[36,40],[40,100]]) {
       await p.locator("#rp").fill(String(rp));
-      await csv("tone"+rp,{page:"contrast",rp});
+      await p.locator("#cutoff").fill(String(fc));
+      await csv("tone"+rp,{page:"contrast",rp,fc});
     }
+    await p.locator("#fcReset").click();assert.equal(await p.locator("#cutoff").inputValue(),"20");
     await p.locator("#truth").click();assert.equal(await p.locator("#rp").inputValue(),"18");
     await go(p,"record");
     assert.equal(await p.locator("#record svg, #record canvas, #record img").count(),0);

@@ -37,7 +37,7 @@ function switchPage(name) {
     if (on) b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");
   });
   if(name==="lab") drawWave();
-  if(name==="contrast") { showSweep();showTone(); }
+  if(name==="contrast") { showSweep();showTone();showInstrument(); }
   if(name==="record") showRecord();
   window.scrollTo(0,0);
 }
@@ -82,6 +82,8 @@ function csvRows() {
     }
     const units={Rp:"mmHg s/mL",Rd:"mmHg s/mL",C:"mL/mmHg",delay_ms:"ms"};
     for(const [k,v] of Object.entries(ui.tone)) put("one_tone","column 3","analytic","delay",k,v,units[k]||"1");
+    Object.assign(units,{L:"mmHg s^2/mL",frequency_hz:"Hz"});
+    for(const [k,v] of Object.entries(ui.instrument)) put("instrument","column 3","analytic","inertia",k,v,units[k]||"1");
   } else {
     for(const [k,v] of Object.entries(D.failures)) put("invalid","system",k,"diagnostic","E",null,"1",v.status,v.reason);
   }
@@ -138,12 +140,14 @@ el("play").onclick=()=>{
 };
 el("truth").onclick=()=>{el("rp").value=D.truth[0].rp;showTone();};
 el("rp").oninput=showTone;
+el("fcReset").onclick=()=>{el("cutoff").value=20;showInstrument();};
+el("cutoff").oninput=showInstrument;
 el("download").onclick=download;
 document.addEventListener("visibilitychange",()=>{if(document.hidden)stop();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")stop();});
 const observer=new ResizeObserver(()=>{
   if(ui.view==="lab") drawWave();
-  if(ui.view==="contrast") showSweep();
+  if(ui.view==="contrast") { showSweep();showInstrument(); }
 });
 observer.observe(el("scope"));observer.observe(el("experiment"));
 const horizontal=new ResizeObserver(entries=>{

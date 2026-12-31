@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-from hh.r5a import CHANNELS, MODELS, require, encode, strict_load
+from hh.r5a import CFG, CHANNELS, MODELS, require, encode, strict_load
 from hh.r5a.analysis import spectral_locks
 from hh.r5a.score import pairing, score
 from hh.r5a.synthetic import example, state_solution
@@ -125,8 +125,11 @@ def run(folder, html=OUTPUT):
                 n_live += 1
             require(not expected, "omitted live metric")
         else:
-            solution = {}
+            solution, instrument = {}, {}
             for row in rows:
+                if row["subject"] == "instrument":
+                    instrument[row["metric"]] = row["value"]
+                    continue
                 if row["subject"] == "one_tone":
                     solution[row["metric"]] = row["value"]
                     continue
@@ -138,6 +141,10 @@ def run(folder, html=OUTPUT):
                 n_historical += len(rows)
                 recorded.add(export["split"])
             if view == "contrast":
+                wideband = reviewed("ambiguity", "synthetic")
+                same = next(r for r in wideband["lowpass"] if r["frequency_hz"] == export["fc"])
+                require(all(abs(instrument[k]-same[k]) < 1.e-12 for k in ("Rp", "Rd", "C", "L", "frequency_hz"))
+                        and instrument["relative_max"] < 1.e-12, "different wideband solution")
                 require(solution["Rp"] == export["rp"], "tone slider")
                 p, _, t, _ = signals("high")
                 base = CFG["synthetic"]["truth"][0]

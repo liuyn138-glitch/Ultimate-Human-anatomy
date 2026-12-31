@@ -132,6 +132,21 @@
     </div>
     <p class="note">单个非零频率提供两个实约束。已知静态总阻力时，含时差模型仍有三个未知数。增加同一频率的心搏数不能增加矩阵的秩。</p>
   </article>
+  <article class="panel wide">
+    <div class="row"><h2>同一响应，来自仪器还是血管？</h2><span class="live"><i></i>全频等价 · 解析重算</span></div>
+    <p>上一个反例可以靠第二谐波拆分。这里的两种解释对任意频率都给出同一响应。改变流量计的截止频率，观察省去仪器模型时，哪些拟合参数会跟着改变。</p>
+    <div class="dual">
+      <div>
+        <div class="row"><label for="cutoff">一阶低通截止频率</label><output id="fc" for="cutoff"></output></div>
+        <input type="range" id="cutoff" min="5" max="100" step="1" value="20">
+        <div class="ends"><span>5 Hz</span><button id="fcReset">恢复 20 Hz</button><span>100 Hz</span></div>
+        <div class="legend"><span><i class="stroke true"></i>RCR 经仪器低通</span><span><i class="stroke pred"></i>含惯性，无仪器</span></div>
+        <svg id="frequency" role="img" aria-label="无量纲导纳幅值，横轴为零至十次谐波"></svg>
+      </div>
+      <div><div class="scroll" id="inertial"></div><div id="maximum" class="explain"></div></div>
+    </div>
+    <p class="note" id="aliasText"></p>
+  </article>
   <div class="grid even">
     <article class="panel wide" id="permutation"></article><article class="panel wide" id="memory"></article>
     <article class="panel wide" id="jitter"></article><article class="panel wide" id="clock"></article>
