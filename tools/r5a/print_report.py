@@ -145,7 +145,7 @@ class Book:
         self.stroke([(X, 48), (R, 48)])
         self.stroke([(X, 792), (R, 792)])
         self.text(X, 811, "Ultimate Human anatomy     /     2026-12-31 UTC     /     候选协议，待审", 8.4, GRAY)
-        self.text(R, 811, f"{self.page:02d}    /    08", 9, TEAL, BOLD, True)
+        self.text(R, 811, f"{self.page:02d}    /    09", 9, TEAL, BOLD, True)
         self.c.bookmarkPage("p"+str(self.page))
         self.c.addOutlineEntry(title, "p"+str(self.page))
         self.text(X, 96, title, 23, INK, BOLD, maxw=SPAN)
@@ -171,7 +171,7 @@ class Book:
         self.text(X, 774, caption, 8.2, GRAY, maxw=SPAN)
 
     def finish(self):
-        require(self.page == 8, "wrong number of report pages")
+        require(self.page == 9, "wrong number of report pages")
         self.c.save()
 
 
@@ -220,10 +220,13 @@ def main():
     fonts(args.font)
     buffer = BytesIO()
     book = Book(buffer)
+    receipt = strict_load((DATA.parent/"evidence/final-replay.json").read_bytes())
+    suite = strict_load((DATA.parent/"evidence/final-suite.json").read_bytes())
+    require(receipt["checkout"] == suite["checkout"] and receipt["receipt"]["complete"], "inconsistent versions")
     compose(book, synthetic_trace, pct, reviewed("fixtures", "synthetic"),
             reviewed("synthetic", "synthetic"), reviewed("ambiguity", "synthetic"),
             reviewed("development", "development"), reviewed("development-metrics", "development"),
-            strict_load((DATA.parent/"evidence/direct-suite.json").read_bytes()))
+            suite, reviewed("phase-control", "synthetic"), len(receipt["receipt"]["identical"]))
     book.finish()
     with args.out.open("xb") as fp:
         fp.write(buffer.getvalue())

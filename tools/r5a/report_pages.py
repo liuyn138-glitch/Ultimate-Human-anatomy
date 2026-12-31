@@ -1,9 +1,9 @@
 """Chinese research brief, intended to accompany the complete Markdown derivations."""
 from hh.r5a import CHANNELS
-from .print_report import BOLD, GRAY, INK, PALE, SPAN, TEAL, X
+from .print_report import BLUE, BOLD, GRAY, INK, LINE, PALE, SPAN, TEAL, X
 
 
-def compose(b, trace, pct, fixture, synth, extra, dev, frozen, suite):
+def compose(b, trace, pct, fixture, synth, extra, dev, frozen, suite, phase, replay_files):
     a = dev["splits"]["archive"]
     p = dev["splits"]["pressure"]
     v = a["equal"]["values"]
@@ -158,6 +158,41 @@ def compose(b, trace, pct, fixture, synth, extra, dev, frozen, suite):
     b.box(655, "合成正反对照", "已知有储存的系统用增广矩阵指数给出独立参考。连续递推误差接近机器舍入，逐搏重置误差约 19.84%。无记忆真值下纯电阻误差为零。")
     b.source("补充设计    docs/r5/EXPLORATION.md      |      仅展示暂停前汇总    data/supplement.json")
 
+    b.head("追加反例    /    合成相位对照", "通过严格判据，也可能只学到了时钟",
+           "A 组重复同一物理搏形。B 组还改变了压力与流量的幅值。两组的时间原点和流量噪声完全配对。每组只需要一次参考搏形，不需要跨搏内部状态。")
+    sub = phase["summary"]
+    selected = [r for r in sub if r["noise_fraction"] == .1]
+    b.h2(170, "同为 10% 噪声，按压力基频对齐后，判断改变了")
+    for j, row in enumerate(selected):
+        x = X+263*j
+        b.rect(x, 193, 246, 119, "#f2f6f8", 7)
+        b.text(x+13, 215, ("A    物理搏形恒定", "B    压力幅值也变化")[j], 11, INK, BOLD)
+        for h, (key, label, col) in enumerate((("S_c", "原技能", BLUE), ("aligned_S_c", "对齐后", TEAL))):
+            val = row[key]["median"]
+            y = 241+22*h
+            b.text(x+13, y, label, 9.5, GRAY)
+            b.rect(x+55, y-8, 132, 9, LINE, 2)
+            if val > 1.e-12:
+                b.rect(x+55, y-8, 132*val, 9, col, 2)
+            b.text(x+232, y, f"{val:.3f}" if abs(val) > 1.e-12 else "≈ 0", 10.5, col, BOLD, True)
+        b.text(x+13, 293, f"严格 D 和逐搏条件同时满足    {row['joint']} / {row['scored']} 组", 9, GRAY)
+    b.para(335, "先用每搏的压力基频把预测和真值旋转到共同时间原点，再评分。总误差 E 严格不变，中心化技能却能分开这两种情况。表内先对两列等权，再取八个种子的中位数。")
+    rows = []
+    for r in sub:
+        if not r["noise_fraction"]:
+            continue
+        rows.append(["恒定" if r["condition"] == "clock_only" else "幅值变",
+                     f"{100*r['noise_fraction']:.0f}%", pct(r["E"]["RCR"]["median"]),
+                     pct(r["E"]["phase_reference"]["median"]), f"{r['D']['median']:.4f}",
+                     f"{r['S_c']['median']:.3f}", "≈ 0" if abs(r["aligned_S_c"]["median"]) < 1.e-12
+                     else f"{r['aligned_S_c']['median']:.3f}"])
+    b.table(381, ["搏形", "噪声", "合同 E", "相位模板 E", "D", "原技能", "对齐后"], rows,
+            [1, .8, 1, 1.3, 1.1, 1, 1], [1, 4], h=25, size=9.5)
+    block = [r for r in sub if r["condition"] == "clock_only" and r["noise_fraction"]]
+    b.para(580, f"A 组有噪声的 {sum(r['scored'] for r in block)} 个组合中，{sum(r['joint'] for r in block)} 个同时过关。即使改变比较对象，只用压力相位的模板也与自由传递函数严格等价。无噪声时解析平局，对齐后没有变异的技能不可评估。")
+    b.box(649, "不能把这个比例推广到动物", "这项设计在看过主结果后提出，只能作为反例。若相位本身就是有用信号，对齐也可能把它消掉。需要独立同步、仪器校准和历史压力增量的对照。没有在 716 上补跑这项分析。", True, h=102)
+    b.source("补充设计    docs/r5/PHASE_CONTROL.md      |      推导与 64 次试验    reports/codex/r5a/PHASE.md")
+
     b.head("工程复核    /    交付与边界", "可以复核的成果与尚未通过的条件",
            "留存失败、区分作者和受测版本。独立算法核对由同一工程负责人完成，不能代替外部复核或人工解剖审阅。")
     c = suite["commands"]
@@ -165,7 +200,7 @@ def compose(b, trace, pct, fixture, synth, extra, dev, frozen, suite):
         ["工程测试", f"{c['tests']['passed']} / {c['tests']['ran']}", "无跳过，退出 0"],
         ["验证方测试", f"{c['validation']['passed']} 项通过", "类初始化失败，9 项未运行，退出 1"],
         ["查看器测试", "15 / 15", "无跳过，退出 0"],
-        ["离线重建", "10 / 10", "合成文件和实验台逐字节一致"],
+        ["离线重建", f"{replay_files} / 13", "合成文件和实验台逐字节一致"],
         ["Chrome 和 Edge", "各 22 份 CSV", "各 25 组布局，外部请求为 0"],
         ["R4 数值 / 人工", "通过 / 待审", "左右、连接与端点仍需人工核验"]],
         [1.15, 1.05, 2.35], [3], h=26)

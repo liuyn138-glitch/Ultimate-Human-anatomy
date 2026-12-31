@@ -1,0 +1,43 @@
+{
+  "schema": "healthhub.r5a.full_replay.v1",
+  "checkout": "4acaf16088060cae1ff871cd18a5f03d463907b0",
+  "clean_before": true,
+  "clean_after": true,
+  "python": "Python 3.12.14",
+  "workers": 4,
+  "fresh_venv": true,
+  "network": "pip --no-index and wheel hashes with Python socket audit",
+  "exit": 0,
+  "elapsed": 127.825,
+  "log_sha256": "6da754b7966c5dc5f0639ef0b4c49e5b6635e5595be74252c34d9d8ee61d245e",
+  "receipt": {
+    "base_rows": 4628,
+    "complete": true,
+    "config_sha256": "b17fa049318c95df3a433625bfb5e67989e5be056cf9c3a38cc622d14fab251e",
+    "external_record_read": false,
+    "identical": {
+      "HealthHub-Renal-Prediction.html": "e1aa0907acbd262fed5b389250353712a99ec376d12a240b90ebcad6f5b76fac",
+      "ambiguity-metrics.csv": "1ea472c533608d00863e8425bbd70ac7a6a3940a481a2c6df48e02dd2ea9a4a7",
+      "ambiguity-metrics.json": "5077d5eadebccd3cb5a19dc7c077c2e82d1247285453e6bedcf541a76e7dfe84",
+      "ambiguity.json": "a7dc471667b57315e71bb93bb7b0386a1f8bc023b9dc2fa70d31817aabd68d58",
+      "fixtures.json": "8bbcd8a02aea9afdfdcd2b45c97f7871b47311b8b36d9134f233ac0acfc7855b",
+      "phase-control-metrics.csv": "51cda5ca61b611f5c59f5eb4043ea5602c45a879cb34b96f83bf760aa99a3e83",
+      "phase-control-metrics.json": "facaf0859198a78e516cbff9a039d462291d5733730add20fdebbb20499cf02d",
+      "phase-control.json": "92f9be2220a07730079c86ee7ac133f3f454c4400f0a11fba167460baa13484e",
+      "sweep.json": "bda196c6ac103cf41ba3af1aa5e14f570f3cca454d8318a002477b33bf864323",
+      "synthetic-index.json": "67fd46385ba32dde0d53671d8b685a65b0c21ba2921b2e8aba14b7ddc3e1ec73",
+      "synthetic-metrics.csv": "b470d5ee3d8658aa2d873073493e6cba2140c6bc24ef48b4fa836725f5385ad9",
+      "synthetic-metrics.json": "a0e21f7f964c3fe504bbac74588e9d61905b46da3e43f669ee7a46ee80d11995",
+      "synthetic.json": "71d6b52b43cbffb26cbec28d8369accf2f15d8381c743d9b095417623f7dec27"
+    },
+    "mismatched": {},
+    "page_inputs": {
+      "development": "frozen_aggregates",
+      "synthetic": "this_run"
+    },
+    "phase_rows": 4736,
+    "schema": "healthhub.r5a.exact.v1",
+    "supplement_rows": 137,
+    "workers": 4
+  }
+}

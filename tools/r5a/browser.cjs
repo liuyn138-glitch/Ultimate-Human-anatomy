@@ -191,8 +191,13 @@ async function run() {
           assert.equal(await p.locator("#phaseBars").evaluate(el=>[...el.querySelectorAll("div,b,small")]
             .filter(n=>n.scrollWidth>n.clientWidth+1&&n.clientWidth).length),0);
           if(w===390) {
-            await p.locator("#phaseBars").evaluate(e=>e.scrollIntoView({block:"center"}));
+            // A larger-than-viewport clip can capture fixed content at negative
+            // screen coordinates. Fit the entire panel within a taller viewport.
+            assert.equal(await p.locator(".skip").evaluate(e=>e.getBoundingClientRect().bottom<0),true);
+            await p.setViewportSize({width:w,height:1380});
+            await p.locator("#phaseStudy").evaluate(e=>e.scrollIntoView({block:"center"}));
             await frame(p);await capture("phasephone",p.locator("#phaseStudy"));
+            await p.setViewportSize({width:w,height:h});
           }
         }
         if (name==="lab"&&w<=390) {

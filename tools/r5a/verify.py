@@ -144,8 +144,10 @@ def evidence():
             "missing full replay evidence")
     for name, digest in digests.items():
         require(Path(name).name == name, "wrong output path")
-        path = OUTPUT if name == OUTPUT.name else DATA/name
-        require(sha256(path.read_bytes()).hexdigest() == digest, "different exact replay")
+        # The historical HTML predates the phase panel. Its two offline
+        # runs are compared to each other below. All nine earlier data files persist.
+        if name != OUTPUT.name:
+            require(sha256((DATA/name).read_bytes()).hexdigest() == digest, "different historical data")
     fresh = strict_load((folder/"direct-replay.json").read_bytes())
     r = fresh["receipt"]
     require(fresh["clean_before"] and fresh["clean_after"] and fresh["fresh_venv"] and
@@ -173,12 +175,45 @@ def evidence():
     access = strict_load((ROOT/"examples/r5a/access.json").read_bytes())
     require(all(access[k] is False for k in ("confirmation_fetch", "confirmation_read", "development_fetch",
                                             "development_read")), "records must stay closed")
-    pdf = strict_load((folder/"print.json").read_bytes())
+    suite_results(folder, fresh["checkout"], "direct-suite.json", "case-inventory.json")
+    latest = strict_load((folder/"final-replay.json").read_bytes())
+    result = latest["receipt"]
+    require(latest["clean_before"] and latest["clean_after"] and latest["fresh_venv"] and latest["exit"] == 0
+            and result["complete"] and not result["mismatched"] and result["external_record_read"] is False
+            and result["page_inputs"] == r["page_inputs"] and result["config_sha256"] == CONFIG_HASH,
+            "incomplete final replay")
+    files = result["identical"]
+    require(set(files) == set(digests) | {"phase-control.json", "phase-control-metrics.json",
+                                         "phase-control-metrics.csv"} and len(files) == 13, "final file list")
+    for name, digest in files.items():
+        path = OUTPUT if name == OUTPUT.name else DATA/name
+        require(sha256(path.read_bytes()).hexdigest() == digest, "different final replay")
+    for k in ("chrome", "edge"):
+        browser = strict_load((folder/("final-"+k+".json")).read_bytes())
+        check = strict_load((folder/("final-"+k+"-check.json")).read_bytes())
+        require(browser["html_sha256"] == check["page"] == files[OUTPUT.name] and
+                browser["offline"] and not browser["errors"] and not browser["external"] and
+                check["status"] == "OK" and check["downloads"] == len(browser["files"]) == 22 and
+                check["live_metrics"] == 2352 and check["waveform_readouts"] == 84 and
+                check["phase_metrics"] == 100 and check["records"] == 5352 and
+                check["historical_table_lookups"] == 740 and len(browser["geometry"]) == 25 and
+                check["max_scaled_difference"] < 1.e-10, "final browser evidence")
+        require({d["name"] for d in browser["screens"]} ==
+                {"lab", "offset", "narrow", "contrast", "phase", "phasephone"}, "missing view")
+        if k == "chrome":
+            for image in browser["screens"]:
+                png = (REPORT/"figures/final"/(image["name"]+".png")).read_bytes()
+                require(sha256(png).hexdigest() == image["sha256"], "changed final screenshot")
+    pdf = strict_load((folder/"final-print.json").read_bytes())
     require(pdf["sha256"] == sha256((REPORT/"HealthHub-R5A.pdf").read_bytes()).hexdigest() and
-            pdf["embedded_truetype"] and pdf["pages"] == pdf["bookmarks"] == 8, "report")
-    cases = strict_load((folder/"case-inventory.json").read_bytes())
-    suite = strict_load((folder/"direct-suite.json").read_bytes())
-    require(cases["checkout"] == suite["checkout"] == fresh["checkout"] and
+            pdf["embedded_truetype"] and pdf["pages"] == pdf["bookmarks"] == 9, "report")
+    return suite_results(folder, latest["checkout"], "final-suite.json", "final-inventory.json")
+
+
+def suite_results(folder, checkout, suite_name, cases_name):
+    cases = strict_load((folder/cases_name).read_bytes())
+    suite = strict_load((folder/suite_name).read_bytes())
+    require(cases["checkout"] == suite["checkout"] == checkout and
             suite["clean_before"] and suite["clean_after"], "inconsistent test evidence")
     table = {}
     for key in ("tests", "validation", "viewer"):

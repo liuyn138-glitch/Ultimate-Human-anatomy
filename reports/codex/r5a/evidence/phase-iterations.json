@@ -1,0 +1,75 @@
+{
+  "schema": "healthhub.r5a.unit_iterations.v1",
+  "python": "3.12.14",
+  "scope": "local direct page and phase control stages",
+  "runs": [
+    {
+      "run": 8,
+      "log_sha256": "8ec796af77a3142308581c5379b59169aa676f4474d52296444b9d3ee61f730c",
+      "modules": [
+        "test_r5a_equivalence",
+        "test_r5a_lab",
+        "test_r5a_math",
+        "test_r5a_replay",
+        "test_r5a_study"
+      ],
+      "ran": 60,
+      "passed": 60,
+      "skipped": 0,
+      "seconds": 11.129,
+      "exit": 0,
+      "failures": []
+    },
+    {
+      "run": 9,
+      "log_sha256": "f293d57ceb39d136125303b9328c163c163f4504c2ed2d99707d3b09e4b26d1a",
+      "modules": [
+        "test_r5a_phase"
+      ],
+      "ran": 5,
+      "passed": 5,
+      "skipped": 0,
+      "seconds": 1.557,
+      "exit": 0,
+      "failures": []
+    },
+    {
+      "run": 10,
+      "log_sha256": "8cd7dd0bc012b62f6b4c154e5edc5d86edbb5f8ac01e793c8de536f628672304",
+      "modules": [
+        "test_r5a_equivalence",
+        "test_r5a_lab",
+        "test_r5a_math",
+        "test_r5a_phase",
+        "test_r5a_replay",
+        "test_r5a_study"
+      ],
+      "ran": 65,
+      "passed": 64,
+      "skipped": 0,
+      "seconds": 14.128,
+      "exit": 1,
+      "failures": [
+        "test_closed_mathematical_experiments (test_r5a_replay.Replay.test_closed_mathematical_experiments)\r"
+      ]
+    },
+    {
+      "run": 11,
+      "log_sha256": "44ed1bbdf24b6ec8f25b57814b4ca5159ecffee35052923f4710558527b527bb",
+      "modules": [
+        "test_r5a_equivalence",
+        "test_r5a_lab",
+        "test_r5a_math",
+        "test_r5a_phase",
+        "test_r5a_replay",
+        "test_r5a_study"
+      ],
+      "ran": 65,
+      "passed": 65,
+      "skipped": 0,
+      "seconds": 12.7,
+      "exit": 0,
+      "failures": []
+    }
+  ]
+}
