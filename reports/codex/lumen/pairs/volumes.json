@@ -1,0 +1,7206 @@
+{
+  "ports_sha256": "44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38",
+  "rows": [
+    {
+      "inlet": 0,
+      "outlet": 0,
+      "q4_mm3": 800.2794737077185,
+      "q8_mm3": 800.2794737077187,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 1,
+      "q4_mm3": 691.9411114263904,
+      "q8_mm3": 691.941111426391,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 2,
+      "q4_mm3": 746.6016374172304,
+      "q8_mm3": 746.6016374172318,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 3,
+      "q4_mm3": 773.5571740268235,
+      "q8_mm3": 773.5571740268246,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 4,
+      "q4_mm3": 826.7686003725969,
+      "q8_mm3": 826.7686003725976,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 5,
+      "q4_mm3": 853.0231782554778,
+      "q8_mm3": 853.0231782554783,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 6,
+      "q4_mm3": 904.8219961288107,
+      "q8_mm3": 904.821996128811,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 7,
+      "q4_mm3": 800.1139623830012,
+      "q8_mm3": 800.1139623830004,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 8,
+      "q4_mm3": 800.2381000646405,
+      "q8_mm3": 800.23810006464,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 9,
+      "q4_mm3": 800.2368724880363,
+      "q8_mm3": 800.2368724880362,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 10,
+      "q4_mm3": 800.1039587044352,
+      "q8_mm3": 800.1039587044361,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 11,
+      "q4_mm3": 800.1871790515323,
+      "q8_mm3": 800.1871790515312,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 12,
+      "q4_mm3": 800.2573742575569,
+      "q8_mm3": 800.257374257555,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 13,
+      "q4_mm3": 800.2586301026264,
+      "q8_mm3": 800.2586301026265,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 14,
+      "q4_mm3": 800.1974690036662,
+      "q8_mm3": 800.1974690036674,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 0,
+      "q4_mm3": 928.1154833015555,
+      "q8_mm3": 928.1154833015567,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 1,
+      "q4_mm3": 819.7771210202274,
+      "q8_mm3": 819.7771210202278,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 2,
+      "q4_mm3": 874.4376470110677,
+      "q8_mm3": 874.4376470110689,
+      "sections": 216,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 3,
+      "q4_mm3": 901.3931836206609,
+      "q8_mm3": 901.393183620662,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 4,
+      "q4_mm3": 954.6046099664344,
+      "q8_mm3": 954.604609966435,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 5,
+      "q4_mm3": 980.8591878493148,
+      "q8_mm3": 980.859187849316,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 6,
+      "q4_mm3": 1032.6580057226483,
+      "q8_mm3": 1032.658005722649,
+      "sections": 252,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 7,
+      "q4_mm3": 927.9499719768372,
+      "q8_mm3": 927.9499719768374,
+      "sections": 216,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 8,
+      "q4_mm3": 928.0741096584778,
+      "q8_mm3": 928.0741096584775,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 9,
+      "q4_mm3": 928.0728820818747,
+      "q8_mm3": 928.0728820818738,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 10,
+      "q4_mm3": 927.9399682982739,
+      "q8_mm3": 927.9399682982714,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 11,
+      "q4_mm3": 928.02318864537,
+      "q8_mm3": 928.0231886453696,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 12,
+      "q4_mm3": 928.0933838513919,
+      "q8_mm3": 928.0933838513928,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 13,
+      "q4_mm3": 928.0946396964634,
+      "q8_mm3": 928.0946396964629,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 14,
+      "q4_mm3": 928.0334785975027,
+      "q8_mm3": 928.0334785975027,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 0,
+      "q4_mm3": 863.163168442564,
+      "q8_mm3": 863.1631684425644,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 1,
+      "q4_mm3": 754.8248061612359,
+      "q8_mm3": 754.8248061612362,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 2,
+      "q4_mm3": 809.4853321520761,
+      "q8_mm3": 809.4853321520766,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 3,
+      "q4_mm3": 836.4408687616693,
+      "q8_mm3": 836.4408687616701,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 4,
+      "q4_mm3": 889.6522951074425,
+      "q8_mm3": 889.6522951074434,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 5,
+      "q4_mm3": 915.9068729903232,
+      "q8_mm3": 915.9068729903238,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 6,
+      "q4_mm3": 967.7056908636571,
+      "q8_mm3": 967.7056908636567,
+      "sections": 228,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 7,
+      "q4_mm3": 862.9976571178443,
+      "q8_mm3": 862.9976571178461,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 8,
+      "q4_mm3": 863.1217947994858,
+      "q8_mm3": 863.1217947994857,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 9,
+      "q4_mm3": 863.1205672228809,
+      "q8_mm3": 863.1205672228817,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 10,
+      "q4_mm3": 862.9876534392821,
+      "q8_mm3": 862.9876534392813,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 11,
+      "q4_mm3": 863.0708737863769,
+      "q8_mm3": 863.0708737863769,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 12,
+      "q4_mm3": 863.1410689923997,
+      "q8_mm3": 863.1410689924002,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 13,
+      "q4_mm3": 863.1423248374707,
+      "q8_mm3": 863.142324837472,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 14,
+      "q4_mm3": 863.0811637385126,
+      "q8_mm3": 863.0811637385113,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 0,
+      "q4_mm3": 831.5329649211111,
+      "q8_mm3": 831.532964921112,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 1,
+      "q4_mm3": 723.1946026397832,
+      "q8_mm3": 723.194602639784,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 2,
+      "q4_mm3": 777.8551286306237,
+      "q8_mm3": 777.8551286306242,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 3,
+      "q4_mm3": 804.8106652402164,
+      "q8_mm3": 804.8106652402175,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 4,
+      "q4_mm3": 858.0220915859904,
+      "q8_mm3": 858.0220915859906,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 5,
+      "q4_mm3": 884.276669468871,
+      "q8_mm3": 884.2766694688714,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 6,
+      "q4_mm3": 936.0754873422044,
+      "q8_mm3": 936.0754873422044,
+      "sections": 216,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 7,
+      "q4_mm3": 831.3674535963918,
+      "q8_mm3": 831.3674535963935,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 8,
+      "q4_mm3": 831.491591278032,
+      "q8_mm3": 831.4915912780335,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 9,
+      "q4_mm3": 831.4903637014293,
+      "q8_mm3": 831.4903637014291,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 10,
+      "q4_mm3": 831.3574499178271,
+      "q8_mm3": 831.3574499178286,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 11,
+      "q4_mm3": 831.4406702649245,
+      "q8_mm3": 831.4406702649238,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 12,
+      "q4_mm3": 831.5108654709488,
+      "q8_mm3": 831.5108654709485,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 13,
+      "q4_mm3": 831.5121213160181,
+      "q8_mm3": 831.5121213160188,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 14,
+      "q4_mm3": 831.4509602170587,
+      "q8_mm3": 831.450960217059,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 0,
+      "q4_mm3": 769.2802045265296,
+      "q8_mm3": 769.2802045265307,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 1,
+      "q4_mm3": 660.9418422452012,
+      "q8_mm3": 660.9418422452026,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 2,
+      "q4_mm3": 715.6023682360417,
+      "q8_mm3": 715.6023682360426,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 3,
+      "q4_mm3": 742.5579048456345,
+      "q8_mm3": 742.557904845636,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 4,
+      "q4_mm3": 795.7693311914084,
+      "q8_mm3": 795.7693311914093,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 5,
+      "q4_mm3": 822.0239090742889,
+      "q8_mm3": 822.0239090742892,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 6,
+      "q4_mm3": 873.8227269476223,
+      "q8_mm3": 873.8227269476226,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 7,
+      "q4_mm3": 769.1146932018106,
+      "q8_mm3": 769.1146932018112,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 8,
+      "q4_mm3": 769.238830883452,
+      "q8_mm3": 769.2388308834513,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 9,
+      "q4_mm3": 769.2376033068481,
+      "q8_mm3": 769.2376033068475,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 10,
+      "q4_mm3": 769.1046895232453,
+      "q8_mm3": 769.104689523247,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 11,
+      "q4_mm3": 769.1879098703421,
+      "q8_mm3": 769.1879098703439,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 12,
+      "q4_mm3": 769.2581050763662,
+      "q8_mm3": 769.2581050763666,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 13,
+      "q4_mm3": 769.2593609214372,
+      "q8_mm3": 769.2593609214375,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 14,
+      "q4_mm3": 769.1981998224772,
+      "q8_mm3": 769.1981998224779,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 0,
+      "q4_mm3": 738.4596106424927,
+      "q8_mm3": 738.459610642493,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 1,
+      "q4_mm3": 630.1212483611646,
+      "q8_mm3": 630.1212483611647,
+      "sections": 120,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 2,
+      "q4_mm3": 684.7817743520053,
+      "q8_mm3": 684.7817743520051,
+      "sections": 132,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 3,
+      "q4_mm3": 711.737310961598,
+      "q8_mm3": 711.7373109615986,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 4,
+      "q4_mm3": 764.9487373073715,
+      "q8_mm3": 764.9487373073715,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 5,
+      "q4_mm3": 791.2033151902526,
+      "q8_mm3": 791.2033151902524,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 6,
+      "q4_mm3": 843.0021330635858,
+      "q8_mm3": 843.0021330635848,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 7,
+      "q4_mm3": 738.2940993177741,
+      "q8_mm3": 738.2940993177748,
+      "sections": 132,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 8,
+      "q4_mm3": 738.4182369994141,
+      "q8_mm3": 738.4182369994157,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 9,
+      "q4_mm3": 738.41700942281,
+      "q8_mm3": 738.4170094228103,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 10,
+      "q4_mm3": 738.2840956392097,
+      "q8_mm3": 738.284095639209,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 11,
+      "q4_mm3": 738.3673159863035,
+      "q8_mm3": 738.3673159863055,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 12,
+      "q4_mm3": 738.4375111923292,
+      "q8_mm3": 738.4375111923298,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 13,
+      "q4_mm3": 738.4387670374007,
+      "q8_mm3": 738.4387670373997,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 14,
+      "q4_mm3": 738.3776059384409,
+      "q8_mm3": 738.3776059384402,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 0,
+      "q4_mm3": 677.2355835973217,
+      "q8_mm3": 677.2355835973216,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 1,
+      "q4_mm3": 568.8972213159935,
+      "q8_mm3": 568.8972213159933,
+      "sections": 120,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 2,
+      "q4_mm3": 623.5577473068342,
+      "q8_mm3": 623.5577473068339,
+      "sections": 132,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 3,
+      "q4_mm3": 650.513283916427,
+      "q8_mm3": 650.5132839164269,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 4,
+      "q4_mm3": 703.7247102622002,
+      "q8_mm3": 703.7247102622003,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 5,
+      "q4_mm3": 729.9792881450809,
+      "q8_mm3": 729.9792881450807,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 6,
+      "q4_mm3": 781.7781060184142,
+      "q8_mm3": 781.7781060184135,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 7,
+      "q4_mm3": 677.070072272602,
+      "q8_mm3": 677.0700722726029,
+      "sections": 132,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 8,
+      "q4_mm3": 677.194209954244,
+      "q8_mm3": 677.194209954243,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 9,
+      "q4_mm3": 677.1929823776404,
+      "q8_mm3": 677.192982377639,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 10,
+      "q4_mm3": 677.0600685940383,
+      "q8_mm3": 677.0600685940371,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 11,
+      "q4_mm3": 677.1432889411342,
+      "q8_mm3": 677.1432889411326,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 12,
+      "q4_mm3": 677.2134841471575,
+      "q8_mm3": 677.2134841471582,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 13,
+      "q4_mm3": 677.2147399922284,
+      "q8_mm3": 677.2147399922283,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 14,
+      "q4_mm3": 677.1535788932683,
+      "q8_mm3": 677.1535788932689,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 0,
+      "q4_mm3": 800.3135240570393,
+      "q8_mm3": 800.3135240570391,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 1,
+      "q4_mm3": 691.9751617757106,
+      "q8_mm3": 691.9751617757103,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 2,
+      "q4_mm3": 746.6356877665507,
+      "q8_mm3": 746.6356877665502,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 3,
+      "q4_mm3": 773.591224376144,
+      "q8_mm3": 773.591224376143,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 4,
+      "q4_mm3": 826.8026507219166,
+      "q8_mm3": 826.8026507219178,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 5,
+      "q4_mm3": 853.0572286047978,
+      "q8_mm3": 853.0572286047989,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 6,
+      "q4_mm3": 904.8560464781309,
+      "q8_mm3": 904.85604647813,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 7,
+      "q4_mm3": 800.14801273232,
+      "q8_mm3": 800.14801273232,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 8,
+      "q4_mm3": 800.27215041396,
+      "q8_mm3": 800.272150413961,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 9,
+      "q4_mm3": 800.2709228373553,
+      "q8_mm3": 800.2709228373566,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 10,
+      "q4_mm3": 800.1380090537484,
+      "q8_mm3": 800.1380090537542,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 11,
+      "q4_mm3": 800.2212294008492,
+      "q8_mm3": 800.2212294008508,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 12,
+      "q4_mm3": 800.2914246068731,
+      "q8_mm3": 800.2914246068758,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 13,
+      "q4_mm3": 800.2926804519452,
+      "q8_mm3": 800.2926804519456,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 14,
+      "q4_mm3": 800.2315193529848,
+      "q8_mm3": 800.2315193529856,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 0,
+      "q4_mm3": 800.2851791273241,
+      "q8_mm3": 800.2851791273242,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 1,
+      "q4_mm3": 691.946816845996,
+      "q8_mm3": 691.9468168459952,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 2,
+      "q4_mm3": 746.6073428368355,
+      "q8_mm3": 746.6073428368359,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 3,
+      "q4_mm3": 773.5628794464282,
+      "q8_mm3": 773.5628794464285,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 4,
+      "q4_mm3": 826.7743057922037,
+      "q8_mm3": 826.7743057922014,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 5,
+      "q4_mm3": 853.0288836750824,
+      "q8_mm3": 853.0288836750841,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 6,
+      "q4_mm3": 904.8277015484138,
+      "q8_mm3": 904.8277015484165,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 7,
+      "q4_mm3": 800.1196678026042,
+      "q8_mm3": 800.1196678026057,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 8,
+      "q4_mm3": 800.2438054842456,
+      "q8_mm3": 800.2438054842459,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 9,
+      "q4_mm3": 800.2425779076395,
+      "q8_mm3": 800.2425779076407,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 10,
+      "q4_mm3": 800.1096641240388,
+      "q8_mm3": 800.1096641240391,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 11,
+      "q4_mm3": 800.1928844711343,
+      "q8_mm3": 800.1928844711354,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 12,
+      "q4_mm3": 800.2630796771601,
+      "q8_mm3": 800.2630796771592,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 13,
+      "q4_mm3": 800.2643355222315,
+      "q8_mm3": 800.2643355222303,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 14,
+      "q4_mm3": 800.2031744232703,
+      "q8_mm3": 800.2031744232705,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 0,
+      "q4_mm3": 800.2812867816143,
+      "q8_mm3": 800.2812867816137,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 1,
+      "q4_mm3": 691.9429245002866,
+      "q8_mm3": 691.9429245002856,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 2,
+      "q4_mm3": 746.6034504911264,
+      "q8_mm3": 746.6034504911253,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 3,
+      "q4_mm3": 773.5589871007187,
+      "q8_mm3": 773.5589871007192,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 4,
+      "q4_mm3": 826.7704134464921,
+      "q8_mm3": 826.7704134464922,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 5,
+      "q4_mm3": 853.024991329373,
+      "q8_mm3": 853.0249913293735,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 6,
+      "q4_mm3": 904.8238092027073,
+      "q8_mm3": 904.823809202706,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 7,
+      "q4_mm3": 800.1157754568951,
+      "q8_mm3": 800.1157754568947,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 8,
+      "q4_mm3": 800.2399131385357,
+      "q8_mm3": 800.2399131385359,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 9,
+      "q4_mm3": 800.2386855619316,
+      "q8_mm3": 800.2386855619317,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 10,
+      "q4_mm3": 800.1057717783301,
+      "q8_mm3": 800.1057717783303,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 11,
+      "q4_mm3": 800.1889921254251,
+      "q8_mm3": 800.1889921254262,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 12,
+      "q4_mm3": 800.2591873314501,
+      "q8_mm3": 800.2591873314502,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 13,
+      "q4_mm3": 800.2604431765207,
+      "q8_mm3": 800.2604431765197,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 14,
+      "q4_mm3": 800.199282077561,
+      "q8_mm3": 800.1992820775616,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 0,
+      "q4_mm3": 800.282641143083,
+      "q8_mm3": 800.2826411430839,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 1,
+      "q4_mm3": 691.9442788617542,
+      "q8_mm3": 691.9442788617562,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 2,
+      "q4_mm3": 746.6048048525947,
+      "q8_mm3": 746.6048048525945,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 3,
+      "q4_mm3": 773.560341462189,
+      "q8_mm3": 773.560341462189,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 4,
+      "q4_mm3": 826.7717678079617,
+      "q8_mm3": 826.7717678079616,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 5,
+      "q4_mm3": 853.026345690843,
+      "q8_mm3": 853.0263456908432,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 6,
+      "q4_mm3": 904.8251635641751,
+      "q8_mm3": 904.8251635641745,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 7,
+      "q4_mm3": 800.1171298183642,
+      "q8_mm3": 800.1171298183649,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 8,
+      "q4_mm3": 800.2412675000046,
+      "q8_mm3": 800.2412675000048,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 9,
+      "q4_mm3": 800.2400399234004,
+      "q8_mm3": 800.2400399234002,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 10,
+      "q4_mm3": 800.1071261397982,
+      "q8_mm3": 800.1071261397987,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 11,
+      "q4_mm3": 800.1903464868952,
+      "q8_mm3": 800.1903464868952,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 12,
+      "q4_mm3": 800.2605416929192,
+      "q8_mm3": 800.2605416929194,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 13,
+      "q4_mm3": 800.2617975379902,
+      "q8_mm3": 800.2617975379901,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 14,
+      "q4_mm3": 800.2006364390298,
+      "q8_mm3": 800.2006364390302,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 0,
+      "q4_mm3": 800.6015823330098,
+      "q8_mm3": 800.6015823330098,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 1,
+      "q4_mm3": 692.2632200516802,
+      "q8_mm3": 692.2632200516808,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 2,
+      "q4_mm3": 746.923746042521,
+      "q8_mm3": 746.9237460425207,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 3,
+      "q4_mm3": 773.8792826521144,
+      "q8_mm3": 773.8792826521153,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 4,
+      "q4_mm3": 827.0907089978894,
+      "q8_mm3": 827.0907089978881,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 5,
+      "q4_mm3": 853.3452868807686,
+      "q8_mm3": 853.3452868807672,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 6,
+      "q4_mm3": 905.1441047541034,
+      "q8_mm3": 905.1441047541022,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 7,
+      "q4_mm3": 800.4360710082913,
+      "q8_mm3": 800.4360710082907,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 8,
+      "q4_mm3": 800.5602086899316,
+      "q8_mm3": 800.5602086899305,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 9,
+      "q4_mm3": 800.5589811133266,
+      "q8_mm3": 800.5589811133274,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 10,
+      "q4_mm3": 800.4260673297247,
+      "q8_mm3": 800.4260673297267,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 11,
+      "q4_mm3": 800.5092876768216,
+      "q8_mm3": 800.5092876768205,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 12,
+      "q4_mm3": 800.5794828828455,
+      "q8_mm3": 800.5794828828455,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 13,
+      "q4_mm3": 800.580738727917,
+      "q8_mm3": 800.5807387279156,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 14,
+      "q4_mm3": 800.5195776289556,
+      "q8_mm3": 800.5195776289563,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 0,
+      "q4_mm3": 800.3543988031172,
+      "q8_mm3": 800.3543988031171,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 1,
+      "q4_mm3": 692.0160365217891,
+      "q8_mm3": 692.016036521788,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 2,
+      "q4_mm3": 746.6765625126301,
+      "q8_mm3": 746.6765625126286,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 3,
+      "q4_mm3": 773.6320991222215,
+      "q8_mm3": 773.6320991222216,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 4,
+      "q4_mm3": 826.8435254679946,
+      "q8_mm3": 826.8435254679953,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 5,
+      "q4_mm3": 853.0981033508765,
+      "q8_mm3": 853.0981033508755,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 6,
+      "q4_mm3": 904.8969212242099,
+      "q8_mm3": 904.8969212242077,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 7,
+      "q4_mm3": 800.1888874783962,
+      "q8_mm3": 800.1888874783972,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 8,
+      "q4_mm3": 800.3130251600364,
+      "q8_mm3": 800.3130251600373,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 9,
+      "q4_mm3": 800.3117975834323,
+      "q8_mm3": 800.3117975834342,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 10,
+      "q4_mm3": 800.1788837998304,
+      "q8_mm3": 800.1788837998317,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 11,
+      "q4_mm3": 800.2621041469286,
+      "q8_mm3": 800.2621041469284,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 12,
+      "q4_mm3": 800.3322993529523,
+      "q8_mm3": 800.3322993529537,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 13,
+      "q4_mm3": 800.3335551980232,
+      "q8_mm3": 800.333555198023,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 14,
+      "q4_mm3": 800.2723940990637,
+      "q8_mm3": 800.2723940990634,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 0,
+      "q4_mm3": 800.3566694559845,
+      "q8_mm3": 800.3566694559851,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 1,
+      "q4_mm3": 692.0183071746574,
+      "q8_mm3": 692.0183071746563,
+      "sections": 144,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 2,
+      "q4_mm3": 746.678833165496,
+      "q8_mm3": 746.6788331654968,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 3,
+      "q4_mm3": 773.6343697750893,
+      "q8_mm3": 773.6343697750897,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 4,
+      "q4_mm3": 826.8457961208622,
+      "q8_mm3": 826.8457961208641,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 5,
+      "q4_mm3": 853.1003740037446,
+      "q8_mm3": 853.100374003743,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 6,
+      "q4_mm3": 904.899191877077,
+      "q8_mm3": 904.8991918770763,
+      "sections": 192,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 7,
+      "q4_mm3": 800.1911581312668,
+      "q8_mm3": 800.191158131266,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 8,
+      "q4_mm3": 800.3152958129052,
+      "q8_mm3": 800.3152958129069,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 9,
+      "q4_mm3": 800.3140682363021,
+      "q8_mm3": 800.314068236302,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 10,
+      "q4_mm3": 800.1811544527012,
+      "q8_mm3": 800.181154452699,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 11,
+      "q4_mm3": 800.2643747997972,
+      "q8_mm3": 800.2643747997963,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 12,
+      "q4_mm3": 800.3345700058215,
+      "q8_mm3": 800.3345700058203,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 13,
+      "q4_mm3": 800.3358258508928,
+      "q8_mm3": 800.3358258508914,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 14,
+      "q4_mm3": 800.2746647519317,
+      "q8_mm3": 800.274664751932,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 0,
+      "q4_mm3": 800.5958025259014,
+      "q8_mm3": 800.5958025259021,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 1,
+      "q4_mm3": 692.2574402445734,
+      "q8_mm3": 692.2574402445744,
+      "sections": 156,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 2,
+      "q4_mm3": 746.9179662354138,
+      "q8_mm3": 746.917966235415,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 3,
+      "q4_mm3": 773.8735028450077,
+      "q8_mm3": 773.8735028450078,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 4,
+      "q4_mm3": 827.0849291907799,
+      "q8_mm3": 827.0849291907807,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 5,
+      "q4_mm3": 853.3395070736616,
+      "q8_mm3": 853.3395070736614,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 6,
+      "q4_mm3": 905.1383249469934,
+      "q8_mm3": 905.1383249469935,
+      "sections": 204,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 7,
+      "q4_mm3": 800.4302912011826,
+      "q8_mm3": 800.4302912011835,
+      "sections": 168,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 8,
+      "q4_mm3": 800.5544288828221,
+      "q8_mm3": 800.554428882824,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 9,
+      "q4_mm3": 800.5532013062195,
+      "q8_mm3": 800.5532013062189,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 10,
+      "q4_mm3": 800.4202875226176,
+      "q8_mm3": 800.4202875226179,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 11,
+      "q4_mm3": 800.5035078697141,
+      "q8_mm3": 800.5035078697139,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 12,
+      "q4_mm3": 800.5737030757381,
+      "q8_mm3": 800.5737030757389,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 13,
+      "q4_mm3": 800.5749589208091,
+      "q8_mm3": 800.574958920809,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 14,
+      "q4_mm3": 800.5137978218481,
+      "q8_mm3": 800.5137978218493,
+      "sections": 180,
+      "segment": "LRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 0,
+      "q4_mm3": 715.3038308398772,
+      "q8_mm3": 715.3038308398775,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 1,
+      "q4_mm3": 650.5822745346261,
+      "q8_mm3": 650.5822745346264,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 2,
+      "q4_mm3": 683.2006701735918,
+      "q8_mm3": 683.200670173592,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 3,
+      "q4_mm3": 699.3190054241753,
+      "q8_mm3": 699.319005424176,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 4,
+      "q4_mm3": 731.1439156506825,
+      "q8_mm3": 731.1439156506832,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 5,
+      "q4_mm3": 746.8237677476891,
+      "q8_mm3": 746.8237677476897,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 6,
+      "q4_mm3": 777.5721295631007,
+      "q8_mm3": 777.572129563102,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 7,
+      "q4_mm3": 715.2765187346602,
+      "q8_mm3": 715.2765187346599,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 8,
+      "q4_mm3": 715.2971164503945,
+      "q8_mm3": 715.297116450395,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 9,
+      "q4_mm3": 715.2971220445567,
+      "q8_mm3": 715.2971220445564,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 10,
+      "q4_mm3": 715.2765596362539,
+      "q8_mm3": 715.2765596362539,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 11,
+      "q4_mm3": 715.254092975149,
+      "q8_mm3": 715.2540929751497,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 12,
+      "q4_mm3": 715.2914339083109,
+      "q8_mm3": 715.2914339083104,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 13,
+      "q4_mm3": 715.2911388589184,
+      "q8_mm3": 715.2911388589166,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 14,
+      "q4_mm3": 715.2516830285552,
+      "q8_mm3": 715.2516830285539,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 0,
+      "q4_mm3": 785.5697159851817,
+      "q8_mm3": 785.5697159851819,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 1,
+      "q4_mm3": 720.8481596799304,
+      "q8_mm3": 720.8481596799307,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 2,
+      "q4_mm3": 753.4665553188959,
+      "q8_mm3": 753.4665553188962,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 3,
+      "q4_mm3": 769.5848905694803,
+      "q8_mm3": 769.5848905694799,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 4,
+      "q4_mm3": 801.4098007959876,
+      "q8_mm3": 801.409800795987,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 5,
+      "q4_mm3": 817.0896528929942,
+      "q8_mm3": 817.0896528929941,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 6,
+      "q4_mm3": 847.8380147084055,
+      "q8_mm3": 847.8380147084051,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 7,
+      "q4_mm3": 785.5424038799628,
+      "q8_mm3": 785.5424038799632,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 8,
+      "q4_mm3": 785.5630015957018,
+      "q8_mm3": 785.5630015957008,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 9,
+      "q4_mm3": 785.5630071898611,
+      "q8_mm3": 785.5630071898609,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 10,
+      "q4_mm3": 785.5424447815581,
+      "q8_mm3": 785.542444781558,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 11,
+      "q4_mm3": 785.5199781204537,
+      "q8_mm3": 785.519978120454,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 12,
+      "q4_mm3": 785.5573190536163,
+      "q8_mm3": 785.5573190536143,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 13,
+      "q4_mm3": 785.5570240042209,
+      "q8_mm3": 785.5570240042208,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 1,
+      "outlet": 14,
+      "q4_mm3": 785.517568173859,
+      "q8_mm3": 785.5175681738579,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 0,
+      "q4_mm3": 750.3882037196694,
+      "q8_mm3": 750.3882037196689,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 1,
+      "q4_mm3": 685.6666474144188,
+      "q8_mm3": 685.6666474144187,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 2,
+      "q4_mm3": 718.2850430533844,
+      "q8_mm3": 718.2850430533833,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 3,
+      "q4_mm3": 734.4033783039679,
+      "q8_mm3": 734.4033783039672,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 4,
+      "q4_mm3": 766.2282885304752,
+      "q8_mm3": 766.228288530475,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 5,
+      "q4_mm3": 781.9081406274813,
+      "q8_mm3": 781.908140627481,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 6,
+      "q4_mm3": 812.6565024428933,
+      "q8_mm3": 812.656502442893,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 7,
+      "q4_mm3": 750.3608916144531,
+      "q8_mm3": 750.3608916144485,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 8,
+      "q4_mm3": 750.3814893301885,
+      "q8_mm3": 750.3814893301873,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 9,
+      "q4_mm3": 750.3814949243489,
+      "q8_mm3": 750.381494924348,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 10,
+      "q4_mm3": 750.3609325160454,
+      "q8_mm3": 750.3609325160463,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 11,
+      "q4_mm3": 750.338465854942,
+      "q8_mm3": 750.3384658549408,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 12,
+      "q4_mm3": 750.3758067881021,
+      "q8_mm3": 750.3758067881026,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 13,
+      "q4_mm3": 750.375511738707,
+      "q8_mm3": 750.3755117387078,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 2,
+      "outlet": 14,
+      "q4_mm3": 750.336055908347,
+      "q8_mm3": 750.3360559083465,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 0,
+      "q4_mm3": 732.8285547423362,
+      "q8_mm3": 732.8285547423365,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 1,
+      "q4_mm3": 668.1069984370854,
+      "q8_mm3": 668.1069984370854,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 2,
+      "q4_mm3": 700.7253940760512,
+      "q8_mm3": 700.7253940760511,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 3,
+      "q4_mm3": 716.8437293266345,
+      "q8_mm3": 716.843729326634,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 4,
+      "q4_mm3": 748.668639553142,
+      "q8_mm3": 748.6686395531425,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 5,
+      "q4_mm3": 764.3484916501485,
+      "q8_mm3": 764.3484916501485,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 6,
+      "q4_mm3": 795.0968534655599,
+      "q8_mm3": 795.0968534655605,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 7,
+      "q4_mm3": 732.8012426371183,
+      "q8_mm3": 732.8012426371179,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 8,
+      "q4_mm3": 732.8218403528548,
+      "q8_mm3": 732.8218403528546,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 9,
+      "q4_mm3": 732.8218459470161,
+      "q8_mm3": 732.8218459470147,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 10,
+      "q4_mm3": 732.8012835387134,
+      "q8_mm3": 732.8012835387136,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 11,
+      "q4_mm3": 732.7788168776085,
+      "q8_mm3": 732.7788168776084,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 12,
+      "q4_mm3": 732.8161578107703,
+      "q8_mm3": 732.8161578107689,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 13,
+      "q4_mm3": 732.8158627613752,
+      "q8_mm3": 732.8158627613761,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 3,
+      "outlet": 14,
+      "q4_mm3": 732.7764069310136,
+      "q8_mm3": 732.7764069310126,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 0,
+      "q4_mm3": 697.8246722407292,
+      "q8_mm3": 697.824672240729,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 1,
+      "q4_mm3": 633.1031159354784,
+      "q8_mm3": 633.103115935478,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 2,
+      "q4_mm3": 665.7215115744435,
+      "q8_mm3": 665.7215115744435,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 3,
+      "q4_mm3": 681.8398468250274,
+      "q8_mm3": 681.8398468250272,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 4,
+      "q4_mm3": 713.6647570515343,
+      "q8_mm3": 713.6647570515345,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 5,
+      "q4_mm3": 729.3446091485408,
+      "q8_mm3": 729.3446091485414,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 6,
+      "q4_mm3": 760.0929709639526,
+      "q8_mm3": 760.0929709639536,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 7,
+      "q4_mm3": 697.7973601355106,
+      "q8_mm3": 697.7973601355111,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 8,
+      "q4_mm3": 697.8179578512502,
+      "q8_mm3": 697.8179578512473,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 9,
+      "q4_mm3": 697.8179634454061,
+      "q8_mm3": 697.8179634454071,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 10,
+      "q4_mm3": 697.7974010371045,
+      "q8_mm3": 697.7974010371057,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 11,
+      "q4_mm3": 697.7749343760006,
+      "q8_mm3": 697.7749343759998,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 12,
+      "q4_mm3": 697.8122753091617,
+      "q8_mm3": 697.8122753091623,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 13,
+      "q4_mm3": 697.8119802597691,
+      "q8_mm3": 697.8119802597671,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 4,
+      "outlet": 14,
+      "q4_mm3": 697.772524429406,
+      "q8_mm3": 697.7725244294057,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 0,
+      "q4_mm3": 680.4017191733308,
+      "q8_mm3": 680.4017191733315,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 1,
+      "q4_mm3": 615.6801628680801,
+      "q8_mm3": 615.6801628680798,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 2,
+      "q4_mm3": 648.2985585070455,
+      "q8_mm3": 648.2985585070459,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 3,
+      "q4_mm3": 664.4168937576293,
+      "q8_mm3": 664.4168937576294,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 4,
+      "q4_mm3": 696.2418039841363,
+      "q8_mm3": 696.241803984137,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 5,
+      "q4_mm3": 711.9216560811429,
+      "q8_mm3": 711.9216560811428,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 6,
+      "q4_mm3": 742.6700178965547,
+      "q8_mm3": 742.6700178965555,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 7,
+      "q4_mm3": 680.3744070681114,
+      "q8_mm3": 680.3744070681133,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 8,
+      "q4_mm3": 680.3950047838517,
+      "q8_mm3": 680.3950047838495,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 9,
+      "q4_mm3": 680.3950103780094,
+      "q8_mm3": 680.3950103780093,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 10,
+      "q4_mm3": 680.3744479697067,
+      "q8_mm3": 680.3744479697081,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 11,
+      "q4_mm3": 680.3519813086034,
+      "q8_mm3": 680.3519813086042,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 12,
+      "q4_mm3": 680.3893222417645,
+      "q8_mm3": 680.3893222417655,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 13,
+      "q4_mm3": 680.3890271923719,
+      "q8_mm3": 680.3890271923706,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 5,
+      "outlet": 14,
+      "q4_mm3": 680.3495713620076,
+      "q8_mm3": 680.3495713620079,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 0,
+      "q4_mm3": 645.7669731760352,
+      "q8_mm3": 645.7669731760357,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 1,
+      "q4_mm3": 581.0454168707848,
+      "q8_mm3": 581.045416870785,
+      "sections": 168,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 2,
+      "q4_mm3": 613.6638125097503,
+      "q8_mm3": 613.6638125097501,
+      "sections": 168,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 3,
+      "q4_mm3": 629.782147760334,
+      "q8_mm3": 629.7821477603344,
+      "sections": 168,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 4,
+      "q4_mm3": 661.6070579868407,
+      "q8_mm3": 661.6070579868415,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 5,
+      "q4_mm3": 677.2869100838475,
+      "q8_mm3": 677.2869100838484,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 6,
+      "q4_mm3": 708.0352718992591,
+      "q8_mm3": 708.03527189926,
+      "sections": 240,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 7,
+      "q4_mm3": 645.739661070817,
+      "q8_mm3": 645.7396610708172,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 8,
+      "q4_mm3": 645.7602587865531,
+      "q8_mm3": 645.7602587865541,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 9,
+      "q4_mm3": 645.7602643807136,
+      "q8_mm3": 645.7602643807152,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 10,
+      "q4_mm3": 645.7397019724134,
+      "q8_mm3": 645.7397019724123,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 11,
+      "q4_mm3": 645.7172353113077,
+      "q8_mm3": 645.7172353113078,
+      "sections": 168,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 12,
+      "q4_mm3": 645.7545762444691,
+      "q8_mm3": 645.7545762444688,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 13,
+      "q4_mm3": 645.7542811950751,
+      "q8_mm3": 645.7542811950746,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 6,
+      "outlet": 14,
+      "q4_mm3": 645.7148253647124,
+      "q8_mm3": 645.7148253647122,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 0,
+      "q4_mm3": 715.3400942642673,
+      "q8_mm3": 715.3400942642677,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 1,
+      "q4_mm3": 650.6185379590169,
+      "q8_mm3": 650.6185379590174,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 2,
+      "q4_mm3": 683.2369335979822,
+      "q8_mm3": 683.236933597984,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 3,
+      "q4_mm3": 699.3552688485665,
+      "q8_mm3": 699.3552688485664,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 4,
+      "q4_mm3": 731.1801790750757,
+      "q8_mm3": 731.1801790750745,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 5,
+      "q4_mm3": 746.8600311720801,
+      "q8_mm3": 746.8600311720809,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 6,
+      "q4_mm3": 777.6083929874915,
+      "q8_mm3": 777.6083929874923,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 7,
+      "q4_mm3": 715.3127821590509,
+      "q8_mm3": 715.3127821590512,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 8,
+      "q4_mm3": 715.3333798747873,
+      "q8_mm3": 715.3333798747882,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 9,
+      "q4_mm3": 715.3333854689487,
+      "q8_mm3": 715.3333854689467,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 10,
+      "q4_mm3": 715.3128230606451,
+      "q8_mm3": 715.3128230606467,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 11,
+      "q4_mm3": 715.2903563995397,
+      "q8_mm3": 715.2903563995422,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 12,
+      "q4_mm3": 715.3276973327024,
+      "q8_mm3": 715.327697332703,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 13,
+      "q4_mm3": 715.3274022833095,
+      "q8_mm3": 715.327402283309,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 7,
+      "outlet": 14,
+      "q4_mm3": 715.287946452946,
+      "q8_mm3": 715.2879464529467,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 0,
+      "q4_mm3": 715.3126787175731,
+      "q8_mm3": 715.3126787175735,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 1,
+      "q4_mm3": 650.5911224123233,
+      "q8_mm3": 650.5911224123222,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 2,
+      "q4_mm3": 683.2095180512878,
+      "q8_mm3": 683.2095180512871,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 3,
+      "q4_mm3": 699.327853301871,
+      "q8_mm3": 699.3278533018716,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 4,
+      "q4_mm3": 731.1527635283792,
+      "q8_mm3": 731.1527635283794,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 5,
+      "q4_mm3": 746.8326156253848,
+      "q8_mm3": 746.8326156253844,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 6,
+      "q4_mm3": 777.5809774407985,
+      "q8_mm3": 777.580977440797,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 7,
+      "q4_mm3": 715.2853666123543,
+      "q8_mm3": 715.2853666123528,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 8,
+      "q4_mm3": 715.3059643280915,
+      "q8_mm3": 715.3059643280924,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 9,
+      "q4_mm3": 715.3059699222536,
+      "q8_mm3": 715.3059699222543,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 10,
+      "q4_mm3": 715.2854075139518,
+      "q8_mm3": 715.2854075139526,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 11,
+      "q4_mm3": 715.2629408528459,
+      "q8_mm3": 715.2629408528486,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 12,
+      "q4_mm3": 715.3002817860065,
+      "q8_mm3": 715.3002817860073,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 13,
+      "q4_mm3": 715.2999867366144,
+      "q8_mm3": 715.2999867366141,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 8,
+      "outlet": 14,
+      "q4_mm3": 715.2605309062498,
+      "q8_mm3": 715.2605309062509,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 0,
+      "q4_mm3": 715.3125183564773,
+      "q8_mm3": 715.3125183564757,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 1,
+      "q4_mm3": 650.5909620512265,
+      "q8_mm3": 650.5909620512251,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 2,
+      "q4_mm3": 683.209357690191,
+      "q8_mm3": 683.2093576901909,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 3,
+      "q4_mm3": 699.3276929407757,
+      "q8_mm3": 699.3276929407746,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 4,
+      "q4_mm3": 731.152603167282,
+      "q8_mm3": 731.1526031672827,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 5,
+      "q4_mm3": 746.8324552642888,
+      "q8_mm3": 746.8324552642878,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 6,
+      "q4_mm3": 777.5808170796994,
+      "q8_mm3": 777.5808170797001,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 7,
+      "q4_mm3": 715.2852062512583,
+      "q8_mm3": 715.2852062512599,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 8,
+      "q4_mm3": 715.3058039669955,
+      "q8_mm3": 715.3058039669954,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 9,
+      "q4_mm3": 715.3058095611574,
+      "q8_mm3": 715.3058095611563,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 10,
+      "q4_mm3": 715.2852471528528,
+      "q8_mm3": 715.285247152854,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 11,
+      "q4_mm3": 715.2627804917504,
+      "q8_mm3": 715.26278049175,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 12,
+      "q4_mm3": 715.3001214249102,
+      "q8_mm3": 715.3001214249107,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 13,
+      "q4_mm3": 715.2998263755162,
+      "q8_mm3": 715.2998263755165,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 9,
+      "outlet": 14,
+      "q4_mm3": 715.260370545154,
+      "q8_mm3": 715.2603705451544,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 0,
+      "q4_mm3": 715.3387819377022,
+      "q8_mm3": 715.3387819377006,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 1,
+      "q4_mm3": 650.6172256324492,
+      "q8_mm3": 650.61722563245,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 2,
+      "q4_mm3": 683.2356212714145,
+      "q8_mm3": 683.235621271416,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 3,
+      "q4_mm3": 699.3539565219987,
+      "q8_mm3": 699.3539565220001,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 4,
+      "q4_mm3": 731.1788667485057,
+      "q8_mm3": 731.1788667485066,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 5,
+      "q4_mm3": 746.8587188455139,
+      "q8_mm3": 746.8587188455136,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 6,
+      "q4_mm3": 777.6070806609243,
+      "q8_mm3": 777.6070806609237,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 7,
+      "q4_mm3": 715.3114698324828,
+      "q8_mm3": 715.3114698324837,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 8,
+      "q4_mm3": 715.3320675482211,
+      "q8_mm3": 715.3320675482202,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 9,
+      "q4_mm3": 715.33207314238,
+      "q8_mm3": 715.3320731423813,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 10,
+      "q4_mm3": 715.3115107340805,
+      "q8_mm3": 715.3115107340791,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 11,
+      "q4_mm3": 715.289044072974,
+      "q8_mm3": 715.2890440729741,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 12,
+      "q4_mm3": 715.3263850061345,
+      "q8_mm3": 715.3263850061346,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 13,
+      "q4_mm3": 715.3260899567416,
+      "q8_mm3": 715.3260899567408,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 10,
+      "outlet": 14,
+      "q4_mm3": 715.2866341263783,
+      "q8_mm3": 715.2866341263784,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 0,
+      "q4_mm3": 715.3099582739554,
+      "q8_mm3": 715.3099582739543,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 1,
+      "q4_mm3": 650.5884019687047,
+      "q8_mm3": 650.5884019687039,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 2,
+      "q4_mm3": 683.2067976076709,
+      "q8_mm3": 683.2067976076701,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 3,
+      "q4_mm3": 699.325132858253,
+      "q8_mm3": 699.3251328582522,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 4,
+      "q4_mm3": 731.1500430847599,
+      "q8_mm3": 731.1500430847593,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 5,
+      "q4_mm3": 746.829895181766,
+      "q8_mm3": 746.8298951817668,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 6,
+      "q4_mm3": 777.5782569971765,
+      "q8_mm3": 777.5782569971784,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 7,
+      "q4_mm3": 715.2826461687367,
+      "q8_mm3": 715.2826461687373,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 8,
+      "q4_mm3": 715.3032438844755,
+      "q8_mm3": 715.3032438844751,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 9,
+      "q4_mm3": 715.303249478634,
+      "q8_mm3": 715.3032494786358,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 10,
+      "q4_mm3": 715.2826870703333,
+      "q8_mm3": 715.2826870703315,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 11,
+      "q4_mm3": 715.2602204092287,
+      "q8_mm3": 715.2602204092277,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 12,
+      "q4_mm3": 715.2975613423891,
+      "q8_mm3": 715.2975613423885,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 13,
+      "q4_mm3": 715.2972662929945,
+      "q8_mm3": 715.2972662929944,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 11,
+      "outlet": 14,
+      "q4_mm3": 715.2578104626335,
+      "q8_mm3": 715.257810462632,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 0,
+      "q4_mm3": 715.3053658305092,
+      "q8_mm3": 715.305365830509,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 1,
+      "q4_mm3": 650.58380952526,
+      "q8_mm3": 650.5838095252585,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 2,
+      "q4_mm3": 683.202205164225,
+      "q8_mm3": 683.202205164225,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 3,
+      "q4_mm3": 699.320540414808,
+      "q8_mm3": 699.320540414809,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 4,
+      "q4_mm3": 731.1454506413153,
+      "q8_mm3": 731.1454506413144,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 5,
+      "q4_mm3": 746.8253027383214,
+      "q8_mm3": 746.8253027383224,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 6,
+      "q4_mm3": 777.5736645537328,
+      "q8_mm3": 777.5736645537339,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 7,
+      "q4_mm3": 715.2780537252928,
+      "q8_mm3": 715.2780537252922,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 8,
+      "q4_mm3": 715.2986514410308,
+      "q8_mm3": 715.298651441029,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 9,
+      "q4_mm3": 715.2986570351902,
+      "q8_mm3": 715.2986570351902,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 10,
+      "q4_mm3": 715.2780946268895,
+      "q8_mm3": 715.2780946268886,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 11,
+      "q4_mm3": 715.2556279657839,
+      "q8_mm3": 715.2556279657837,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 12,
+      "q4_mm3": 715.2929688989451,
+      "q8_mm3": 715.292968898944,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 13,
+      "q4_mm3": 715.2926738495509,
+      "q8_mm3": 715.2926738495502,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 12,
+      "outlet": 14,
+      "q4_mm3": 715.2532180191873,
+      "q8_mm3": 715.2532180191881,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 0,
+      "q4_mm3": 715.3054095733157,
+      "q8_mm3": 715.3054095733162,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 1,
+      "q4_mm3": 650.5838532680656,
+      "q8_mm3": 650.583853268065,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 2,
+      "q4_mm3": 683.2022489070314,
+      "q8_mm3": 683.2022489070291,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 3,
+      "q4_mm3": 699.3205841576149,
+      "q8_mm3": 699.3205841576129,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 4,
+      "q4_mm3": 731.1454943841218,
+      "q8_mm3": 731.1454943841215,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 5,
+      "q4_mm3": 746.8253464811276,
+      "q8_mm3": 746.8253464811276,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 6,
+      "q4_mm3": 777.5737082965413,
+      "q8_mm3": 777.5737082965402,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 7,
+      "q4_mm3": 715.2780974680992,
+      "q8_mm3": 715.278097468099,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 8,
+      "q4_mm3": 715.2986951838354,
+      "q8_mm3": 715.298695183836,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 9,
+      "q4_mm3": 715.2987007779961,
+      "q8_mm3": 715.2987007779961,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 10,
+      "q4_mm3": 715.2781383696953,
+      "q8_mm3": 715.2781383696947,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 11,
+      "q4_mm3": 715.2556717085876,
+      "q8_mm3": 715.2556717085894,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 12,
+      "q4_mm3": 715.2930126417507,
+      "q8_mm3": 715.293012641749,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 13,
+      "q4_mm3": 715.292717592358,
+      "q8_mm3": 715.2927175923561,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 13,
+      "outlet": 14,
+      "q4_mm3": 715.253261761992,
+      "q8_mm3": 715.2532617619939,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 0,
+      "q4_mm3": 715.3103181926506,
+      "q8_mm3": 715.3103181926489,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 1,
+      "q4_mm3": 650.5887618873983,
+      "q8_mm3": 650.5887618873991,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 2,
+      "q4_mm3": 683.2071575263648,
+      "q8_mm3": 683.2071575263647,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 3,
+      "q4_mm3": 699.3254927769477,
+      "q8_mm3": 699.325492776949,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 4,
+      "q4_mm3": 731.1504030034562,
+      "q8_mm3": 731.1504030034557,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 5,
+      "q4_mm3": 746.8302551004602,
+      "q8_mm3": 746.8302551004618,
+      "sections": 204,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 6,
+      "q4_mm3": 777.5786169158747,
+      "q8_mm3": 777.5786169158739,
+      "sections": 252,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 7,
+      "q4_mm3": 715.2830060874337,
+      "q8_mm3": 715.2830060874329,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 8,
+      "q4_mm3": 715.3036038031697,
+      "q8_mm3": 715.3036038031696,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 9,
+      "q4_mm3": 715.3036093973305,
+      "q8_mm3": 715.3036093973311,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 10,
+      "q4_mm3": 715.2830469890284,
+      "q8_mm3": 715.2830469890282,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 11,
+      "q4_mm3": 715.2605803279241,
+      "q8_mm3": 715.2605803279226,
+      "sections": 180,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 12,
+      "q4_mm3": 715.2979212610841,
+      "q8_mm3": 715.297921261084,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 13,
+      "q4_mm3": 715.2976262116899,
+      "q8_mm3": 715.2976262116906,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 14,
+      "outlet": 14,
+      "q4_mm3": 715.2581703813294,
+      "q8_mm3": 715.2581703813282,
+      "sections": 192,
+      "segment": "RRA"
+    },
+    {
+      "inlet": 0,
+      "outlet": 0,
+      "q4_mm3": 494.8638362742734,
+      "q8_mm3": 494.8638362742734,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 1,
+      "q4_mm3": 410.47208918214426,
+      "q8_mm3": 410.47208918214466,
+      "sections": 408,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 2,
+      "q4_mm3": 452.2162199227727,
+      "q8_mm3": 452.21621992277267,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 3,
+      "q4_mm3": 473.4136800908053,
+      "q8_mm3": 473.41368009080526,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 4,
+      "q4_mm3": 516.5322279484969,
+      "q8_mm3": 516.5322279484972,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 5,
+      "q4_mm3": 538.3521070927237,
+      "q8_mm3": 538.3521070927239,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 6,
+      "q4_mm3": 582.0748281677049,
+      "q8_mm3": 582.0748281677053,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 7,
+      "q4_mm3": 494.98281126568077,
+      "q8_mm3": 494.98281126568077,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 8,
+      "q4_mm3": 494.8915623802505,
+      "q8_mm3": 494.8915623802503,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 9,
+      "q4_mm3": 494.8886854120198,
+      "q8_mm3": 494.8886854120189,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 10,
+      "q4_mm3": 494.9582456257761,
+      "q8_mm3": 494.95824562577644,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 11,
+      "q4_mm3": 494.924527791586,
+      "q8_mm3": 494.9245277915863,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 12,
+      "q4_mm3": 494.8791094284435,
+      "q8_mm3": 494.8791094284439,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 13,
+      "q4_mm3": 494.87992101688474,
+      "q8_mm3": 494.8799210168842,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 14,
+      "q4_mm3": 494.9288802721109,
+      "q8_mm3": 494.9288802721106,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 0,
+      "q4_mm3": 559.449258860928,
+      "q8_mm3": 559.4492588609285,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 1,
+      "q4_mm3": 475.05751176879977,
+      "q8_mm3": 475.0575117687997,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 2,
+      "q4_mm3": 516.8016425094277,
+      "q8_mm3": 516.8016425094274,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 3,
+      "q4_mm3": 537.9991026774607,
+      "q8_mm3": 537.9991026774605,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 4,
+      "q4_mm3": 581.1176505351517,
+      "q8_mm3": 581.1176505351522,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 5,
+      "q4_mm3": 602.9375296793789,
+      "q8_mm3": 602.9375296793787,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 6,
+      "q4_mm3": 646.6602507543597,
+      "q8_mm3": 646.6602507543607,
+      "sections": 636,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 7,
+      "q4_mm3": 559.5682338523368,
+      "q8_mm3": 559.5682338523366,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 8,
+      "q4_mm3": 559.4769849669055,
+      "q8_mm3": 559.4769849669054,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 9,
+      "q4_mm3": 559.4741079986744,
+      "q8_mm3": 559.4741079986746,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 10,
+      "q4_mm3": 559.5436682124316,
+      "q8_mm3": 559.5436682124314,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 11,
+      "q4_mm3": 559.5099503782415,
+      "q8_mm3": 559.5099503782411,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 12,
+      "q4_mm3": 559.4645320150989,
+      "q8_mm3": 559.4645320150988,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 13,
+      "q4_mm3": 559.46534360354,
+      "q8_mm3": 559.4653436035402,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 14,
+      "q4_mm3": 559.5143028587664,
+      "q8_mm3": 559.5143028587655,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 0,
+      "q4_mm3": 527.7090158558701,
+      "q8_mm3": 527.7090158558701,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 1,
+      "q4_mm3": 443.317268763741,
+      "q8_mm3": 443.31726876374125,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 2,
+      "q4_mm3": 485.06139950436943,
+      "q8_mm3": 485.0613995043694,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 3,
+      "q4_mm3": 506.2588596724021,
+      "q8_mm3": 506.25885967240197,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 4,
+      "q4_mm3": 549.3774075300936,
+      "q8_mm3": 549.3774075300936,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 5,
+      "q4_mm3": 571.1972866743203,
+      "q8_mm3": 571.197286674321,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 6,
+      "q4_mm3": 614.9200077493016,
+      "q8_mm3": 614.9200077493018,
+      "sections": 636,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 7,
+      "q4_mm3": 527.8279908472783,
+      "q8_mm3": 527.8279908472779,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 8,
+      "q4_mm3": 527.7367419618472,
+      "q8_mm3": 527.7367419618471,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 9,
+      "q4_mm3": 527.7338649936169,
+      "q8_mm3": 527.7338649936165,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 10,
+      "q4_mm3": 527.803425207373,
+      "q8_mm3": 527.8034252073727,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 11,
+      "q4_mm3": 527.7697073731828,
+      "q8_mm3": 527.7697073731832,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 12,
+      "q4_mm3": 527.7242890100405,
+      "q8_mm3": 527.7242890100401,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 13,
+      "q4_mm3": 527.7251005984815,
+      "q8_mm3": 527.7251005984817,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 14,
+      "q4_mm3": 527.7740598537077,
+      "q8_mm3": 527.7740598537073,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 0,
+      "q4_mm3": 511.41825709090944,
+      "q8_mm3": 511.4182570909095,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 1,
+      "q4_mm3": 427.02650999878034,
+      "q8_mm3": 427.0265099987805,
+      "sections": 444,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 2,
+      "q4_mm3": 468.77064073940846,
+      "q8_mm3": 468.7706407394087,
+      "sections": 492,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 3,
+      "q4_mm3": 489.9681009074409,
+      "q8_mm3": 489.9681009074413,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 4,
+      "q4_mm3": 533.0866487651327,
+      "q8_mm3": 533.0866487651325,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 5,
+      "q4_mm3": 554.9065279093593,
+      "q8_mm3": 554.9065279093599,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 6,
+      "q4_mm3": 598.6292489843406,
+      "q8_mm3": 598.629248984341,
+      "sections": 624,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 7,
+      "q4_mm3": 511.53723208231736,
+      "q8_mm3": 511.5372320823171,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 8,
+      "q4_mm3": 511.4459831968862,
+      "q8_mm3": 511.44598319688646,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 9,
+      "q4_mm3": 511.44310622865567,
+      "q8_mm3": 511.44310622865515,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 10,
+      "q4_mm3": 511.5126664424124,
+      "q8_mm3": 511.51266644241286,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 11,
+      "q4_mm3": 511.4789486082215,
+      "q8_mm3": 511.4789486082217,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 12,
+      "q4_mm3": 511.43353024507985,
+      "q8_mm3": 511.43353024508014,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 13,
+      "q4_mm3": 511.43434183352036,
+      "q8_mm3": 511.43434183352014,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 14,
+      "q4_mm3": 511.48330108874677,
+      "q8_mm3": 511.48330108874677,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 0,
+      "q4_mm3": 478.0879364135113,
+      "q8_mm3": 478.08793641351133,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 1,
+      "q4_mm3": 393.6961893213823,
+      "q8_mm3": 393.6961893213824,
+      "sections": 408,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 2,
+      "q4_mm3": 435.44032006201013,
+      "q8_mm3": 435.4403200620106,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 3,
+      "q4_mm3": 456.637780230043,
+      "q8_mm3": 456.637780230043,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 4,
+      "q4_mm3": 499.75632808773446,
+      "q8_mm3": 499.75632808773446,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 5,
+      "q4_mm3": 521.5762072319617,
+      "q8_mm3": 521.5762072319619,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 6,
+      "q4_mm3": 565.2989283069427,
+      "q8_mm3": 565.2989283069428,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 7,
+      "q4_mm3": 478.2069114049186,
+      "q8_mm3": 478.20691140491954,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 8,
+      "q4_mm3": 478.11566251948796,
+      "q8_mm3": 478.11566251948767,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 9,
+      "q4_mm3": 478.11278555125676,
+      "q8_mm3": 478.1127855512575,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 10,
+      "q4_mm3": 478.1823457650137,
+      "q8_mm3": 478.1823457650141,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 11,
+      "q4_mm3": 478.1486279308239,
+      "q8_mm3": 478.14862793082403,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 12,
+      "q4_mm3": 478.1032095676815,
+      "q8_mm3": 478.1032095676817,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 13,
+      "q4_mm3": 478.1040211561222,
+      "q8_mm3": 478.10402115612226,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 14,
+      "q4_mm3": 478.1529804113489,
+      "q8_mm3": 478.152980411349,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 0,
+      "q4_mm3": 461.10473739008984,
+      "q8_mm3": 461.10473739009024,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 1,
+      "q4_mm3": 376.712990297961,
+      "q8_mm3": 376.71299029796114,
+      "sections": 396,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 2,
+      "q4_mm3": 418.4571210385891,
+      "q8_mm3": 418.45712103858915,
+      "sections": 444,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 3,
+      "q4_mm3": 439.65458120662163,
+      "q8_mm3": 439.6545812066216,
+      "sections": 492,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 4,
+      "q4_mm3": 482.773129064313,
+      "q8_mm3": 482.7731290643134,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 5,
+      "q4_mm3": 504.5930082085402,
+      "q8_mm3": 504.59300820854025,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 6,
+      "q4_mm3": 548.3157292835209,
+      "q8_mm3": 548.3157292835216,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 7,
+      "q4_mm3": 461.2237123814974,
+      "q8_mm3": 461.2237123814975,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 8,
+      "q4_mm3": 461.1324634960662,
+      "q8_mm3": 461.13246349606607,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 9,
+      "q4_mm3": 461.1295865278361,
+      "q8_mm3": 461.12958652783607,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 10,
+      "q4_mm3": 461.1991467415921,
+      "q8_mm3": 461.19914674159264,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 11,
+      "q4_mm3": 461.16542890740254,
+      "q8_mm3": 461.16542890740203,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 12,
+      "q4_mm3": 461.1200105442602,
+      "q8_mm3": 461.1200105442598,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 13,
+      "q4_mm3": 461.12082213270037,
+      "q8_mm3": 461.12082213270054,
+      "sections": 492,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 14,
+      "q4_mm3": 461.1697813879273,
+      "q8_mm3": 461.16978138792643,
+      "sections": 492,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 0,
+      "q4_mm3": 426.5677208286336,
+      "q8_mm3": 426.56772082863404,
+      "sections": 492,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 1,
+      "q4_mm3": 342.1759737365046,
+      "q8_mm3": 342.175973736505,
+      "sections": 372,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 2,
+      "q4_mm3": 383.92010447713284,
+      "q8_mm3": 383.92010447713307,
+      "sections": 420,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 3,
+      "q4_mm3": 405.11756464516543,
+      "q8_mm3": 405.1175646451657,
+      "sections": 468,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 4,
+      "q4_mm3": 448.2361125028568,
+      "q8_mm3": 448.23611250285745,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 5,
+      "q4_mm3": 470.05599164708406,
+      "q8_mm3": 470.05599164708434,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 6,
+      "q4_mm3": 513.7787127220649,
+      "q8_mm3": 513.7787127220653,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 7,
+      "q4_mm3": 426.6866958200413,
+      "q8_mm3": 426.68669582004077,
+      "sections": 480,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 8,
+      "q4_mm3": 426.5954469346108,
+      "q8_mm3": 426.59544693461083,
+      "sections": 492,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 9,
+      "q4_mm3": 426.5925699663797,
+      "q8_mm3": 426.5925699663793,
+      "sections": 492,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 10,
+      "q4_mm3": 426.66213018013644,
+      "q8_mm3": 426.66213018013656,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 11,
+      "q4_mm3": 426.62841234594634,
+      "q8_mm3": 426.62841234594646,
+      "sections": 480,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 12,
+      "q4_mm3": 426.58299398280377,
+      "q8_mm3": 426.5829939828035,
+      "sections": 492,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 13,
+      "q4_mm3": 426.5838055712449,
+      "q8_mm3": 426.58380557124445,
+      "sections": 468,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 14,
+      "q4_mm3": 426.632764826471,
+      "q8_mm3": 426.63276482647086,
+      "sections": 468,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 0,
+      "q4_mm3": 494.82660465976704,
+      "q8_mm3": 494.8266046597669,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 1,
+      "q4_mm3": 410.4348575676382,
+      "q8_mm3": 410.4348575676382,
+      "sections": 408,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 2,
+      "q4_mm3": 452.17898830826636,
+      "q8_mm3": 452.1789883082661,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 3,
+      "q4_mm3": 473.3764484762985,
+      "q8_mm3": 473.37644847629923,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 4,
+      "q4_mm3": 516.4949963339898,
+      "q8_mm3": 516.4949963339907,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 5,
+      "q4_mm3": 538.3148754782168,
+      "q8_mm3": 538.3148754782169,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 6,
+      "q4_mm3": 582.0375965531987,
+      "q8_mm3": 582.0375965531983,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 7,
+      "q4_mm3": 494.94557965117417,
+      "q8_mm3": 494.94557965117446,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 8,
+      "q4_mm3": 494.85433076574395,
+      "q8_mm3": 494.85433076574367,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 9,
+      "q4_mm3": 494.851453797513,
+      "q8_mm3": 494.8514537975126,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 10,
+      "q4_mm3": 494.9210140112694,
+      "q8_mm3": 494.92101401126956,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 11,
+      "q4_mm3": 494.88729617707884,
+      "q8_mm3": 494.88729617707963,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 12,
+      "q4_mm3": 494.84187781393683,
+      "q8_mm3": 494.8418778139368,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 13,
+      "q4_mm3": 494.8426894023775,
+      "q8_mm3": 494.84268940237814,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 14,
+      "q4_mm3": 494.89164865760404,
+      "q8_mm3": 494.8916486576042,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 0,
+      "q4_mm3": 494.8538680668125,
+      "q8_mm3": 494.85386806681305,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 1,
+      "q4_mm3": 410.4621209746834,
+      "q8_mm3": 410.4621209746832,
+      "sections": 408,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 2,
+      "q4_mm3": 452.2062517153115,
+      "q8_mm3": 452.2062517153116,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 3,
+      "q4_mm3": 473.4037118833446,
+      "q8_mm3": 473.4037118833441,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 4,
+      "q4_mm3": 516.5222597410357,
+      "q8_mm3": 516.5222597410361,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 5,
+      "q4_mm3": 538.3421388852628,
+      "q8_mm3": 538.3421388852629,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 6,
+      "q4_mm3": 582.0648599602436,
+      "q8_mm3": 582.064859960244,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 7,
+      "q4_mm3": 494.97284305821955,
+      "q8_mm3": 494.97284305821944,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 8,
+      "q4_mm3": 494.8815941727894,
+      "q8_mm3": 494.8815941727886,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 9,
+      "q4_mm3": 494.8787172045578,
+      "q8_mm3": 494.87871720455803,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 10,
+      "q4_mm3": 494.9482774183147,
+      "q8_mm3": 494.9482774183147,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 11,
+      "q4_mm3": 494.9145595841247,
+      "q8_mm3": 494.9145595841254,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 12,
+      "q4_mm3": 494.86914122098204,
+      "q8_mm3": 494.86914122098204,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 13,
+      "q4_mm3": 494.86995280942295,
+      "q8_mm3": 494.86995280942307,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 14,
+      "q4_mm3": 494.91891206464976,
+      "q8_mm3": 494.9189120646498,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 0,
+      "q4_mm3": 494.8516248048007,
+      "q8_mm3": 494.85162480480085,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 1,
+      "q4_mm3": 410.4598777126717,
+      "q8_mm3": 410.4598777126721,
+      "sections": 420,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 2,
+      "q4_mm3": 452.2040084532996,
+      "q8_mm3": 452.2040084532999,
+      "sections": 468,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 3,
+      "q4_mm3": 473.4014686213323,
+      "q8_mm3": 473.4014686213325,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 4,
+      "q4_mm3": 516.5200164790243,
+      "q8_mm3": 516.5200164790239,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 5,
+      "q4_mm3": 538.3398956232509,
+      "q8_mm3": 538.3398956232513,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 6,
+      "q4_mm3": 582.062616698232,
+      "q8_mm3": 582.0626166982314,
+      "sections": 600,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 7,
+      "q4_mm3": 494.97059979620803,
+      "q8_mm3": 494.9705997962083,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 8,
+      "q4_mm3": 494.87935091077753,
+      "q8_mm3": 494.87935091077736,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 9,
+      "q4_mm3": 494.87647394254606,
+      "q8_mm3": 494.87647394254674,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 10,
+      "q4_mm3": 494.94603415630354,
+      "q8_mm3": 494.9460341563033,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 11,
+      "q4_mm3": 494.9123163221131,
+      "q8_mm3": 494.91231632211327,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 12,
+      "q4_mm3": 494.8668979589709,
+      "q8_mm3": 494.8668979589713,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 13,
+      "q4_mm3": 494.86770954741144,
+      "q8_mm3": 494.8677095474117,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 14,
+      "q4_mm3": 494.91666880263784,
+      "q8_mm3": 494.9166688026383,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 0,
+      "q4_mm3": 494.8002595828839,
+      "q8_mm3": 494.80025958288456,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 1,
+      "q4_mm3": 410.40851249075564,
+      "q8_mm3": 410.4085124907547,
+      "sections": 444,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 2,
+      "q4_mm3": 452.15264323138325,
+      "q8_mm3": 452.1526432313834,
+      "sections": 492,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 3,
+      "q4_mm3": 473.3501033994163,
+      "q8_mm3": 473.3501033994158,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 4,
+      "q4_mm3": 516.4686512571077,
+      "q8_mm3": 516.4686512571074,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 5,
+      "q4_mm3": 538.2885304013345,
+      "q8_mm3": 538.2885304013339,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 6,
+      "q4_mm3": 582.0112514763157,
+      "q8_mm3": 582.0112514763157,
+      "sections": 624,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 7,
+      "q4_mm3": 494.9192345742911,
+      "q8_mm3": 494.91923457429124,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 8,
+      "q4_mm3": 494.82798568886096,
+      "q8_mm3": 494.82798568886074,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 9,
+      "q4_mm3": 494.82510872063017,
+      "q8_mm3": 494.82510872062977,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 10,
+      "q4_mm3": 494.8946689343866,
+      "q8_mm3": 494.8946689343869,
+      "sections": 576,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 11,
+      "q4_mm3": 494.8609511001969,
+      "q8_mm3": 494.86095110019653,
+      "sections": 552,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 12,
+      "q4_mm3": 494.8155327370542,
+      "q8_mm3": 494.8155327370543,
+      "sections": 564,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 13,
+      "q4_mm3": 494.8163443254951,
+      "q8_mm3": 494.81634432549515,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 14,
+      "q4_mm3": 494.8653035807215,
+      "q8_mm3": 494.86530358072145,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 0,
+      "q4_mm3": 494.7570908671187,
+      "q8_mm3": 494.75709086711856,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 1,
+      "q4_mm3": 410.36534377498964,
+      "q8_mm3": 410.3653437749897,
+      "sections": 408,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 2,
+      "q4_mm3": 452.10947451561793,
+      "q8_mm3": 452.10947451561793,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 3,
+      "q4_mm3": 473.30693468365,
+      "q8_mm3": 473.30693468365035,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 4,
+      "q4_mm3": 516.4254825413423,
+      "q8_mm3": 516.4254825413419,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 5,
+      "q4_mm3": 538.2453616855692,
+      "q8_mm3": 538.2453616855685,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 6,
+      "q4_mm3": 581.9680827605495,
+      "q8_mm3": 581.9680827605498,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 7,
+      "q4_mm3": 494.8760658585261,
+      "q8_mm3": 494.87606585852546,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 8,
+      "q4_mm3": 494.7848169730952,
+      "q8_mm3": 494.78481697309553,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 9,
+      "q4_mm3": 494.7819400048642,
+      "q8_mm3": 494.78194000486457,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 10,
+      "q4_mm3": 494.8515002186217,
+      "q8_mm3": 494.8515002186215,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 11,
+      "q4_mm3": 494.81778238443076,
+      "q8_mm3": 494.81778238443155,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 12,
+      "q4_mm3": 494.77236402128864,
+      "q8_mm3": 494.77236402128847,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 13,
+      "q4_mm3": 494.773175609729,
+      "q8_mm3": 494.7731756097291,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 14,
+      "q4_mm3": 494.82213486495556,
+      "q8_mm3": 494.8221348649561,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 0,
+      "q4_mm3": 494.8379140167358,
+      "q8_mm3": 494.8379140167357,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 1,
+      "q4_mm3": 410.4461669246071,
+      "q8_mm3": 410.446166924607,
+      "sections": 408,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 2,
+      "q4_mm3": 452.1902976652349,
+      "q8_mm3": 452.19029766523505,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 3,
+      "q4_mm3": 473.38775783326753,
+      "q8_mm3": 473.3877578332678,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 4,
+      "q4_mm3": 516.5063056909603,
+      "q8_mm3": 516.5063056909592,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 5,
+      "q4_mm3": 538.326184835186,
+      "q8_mm3": 538.3261848351862,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 6,
+      "q4_mm3": 582.0489059101674,
+      "q8_mm3": 582.0489059101673,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 7,
+      "q4_mm3": 494.9568890081434,
+      "q8_mm3": 494.95688900814395,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 8,
+      "q4_mm3": 494.86564012271276,
+      "q8_mm3": 494.86564012271316,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 9,
+      "q4_mm3": 494.86276315448174,
+      "q8_mm3": 494.86276315448174,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 10,
+      "q4_mm3": 494.9323233682382,
+      "q8_mm3": 494.9323233682389,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 11,
+      "q4_mm3": 494.89860553404856,
+      "q8_mm3": 494.8986055340483,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 12,
+      "q4_mm3": 494.8531871709058,
+      "q8_mm3": 494.85318717090587,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 13,
+      "q4_mm3": 494.8539987593465,
+      "q8_mm3": 494.85399875934684,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 14,
+      "q4_mm3": 494.90295801457347,
+      "q8_mm3": 494.90295801457324,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 0,
+      "q4_mm3": 494.83862895574794,
+      "q8_mm3": 494.8386289557486,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 1,
+      "q4_mm3": 410.4468818636193,
+      "q8_mm3": 410.44688186361935,
+      "sections": 408,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 2,
+      "q4_mm3": 452.1910126042471,
+      "q8_mm3": 452.1910126042474,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 3,
+      "q4_mm3": 473.3884727722803,
+      "q8_mm3": 473.38847277228035,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 4,
+      "q4_mm3": 516.5070206299714,
+      "q8_mm3": 516.5070206299711,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 5,
+      "q4_mm3": 538.326899774199,
+      "q8_mm3": 538.3268997741991,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 6,
+      "q4_mm3": 582.04962084918,
+      "q8_mm3": 582.0496208491801,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 7,
+      "q4_mm3": 494.9576039471555,
+      "q8_mm3": 494.95760394715563,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 8,
+      "q4_mm3": 494.8663550617252,
+      "q8_mm3": 494.86635506172496,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 9,
+      "q4_mm3": 494.8634780934946,
+      "q8_mm3": 494.8634780934941,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 10,
+      "q4_mm3": 494.93303830725085,
+      "q8_mm3": 494.9330383072512,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 11,
+      "q4_mm3": 494.8993204730612,
+      "q8_mm3": 494.8993204730606,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 12,
+      "q4_mm3": 494.8539021099182,
+      "q8_mm3": 494.85390210991903,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 13,
+      "q4_mm3": 494.85471369835886,
+      "q8_mm3": 494.8547136983594,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 14,
+      "q4_mm3": 494.9036729535855,
+      "q8_mm3": 494.9036729535857,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 0,
+      "q4_mm3": 494.7628963114596,
+      "q8_mm3": 494.7628963114592,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 1,
+      "q4_mm3": 410.37114921933005,
+      "q8_mm3": 410.3711492193298,
+      "sections": 408,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 2,
+      "q4_mm3": 452.11527995995846,
+      "q8_mm3": 452.1152799599584,
+      "sections": 456,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 3,
+      "q4_mm3": 473.3127401279907,
+      "q8_mm3": 473.31274012799105,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 4,
+      "q4_mm3": 516.4312879856827,
+      "q8_mm3": 516.4312879856825,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 5,
+      "q4_mm3": 538.2511671299092,
+      "q8_mm3": 538.2511671299097,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 6,
+      "q4_mm3": 581.9738882048907,
+      "q8_mm3": 581.9738882048903,
+      "sections": 588,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 7,
+      "q4_mm3": 494.8818713028661,
+      "q8_mm3": 494.88187130286667,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 8,
+      "q4_mm3": 494.7906224174357,
+      "q8_mm3": 494.7906224174356,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 9,
+      "q4_mm3": 494.78774544920446,
+      "q8_mm3": 494.7877454492048,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 10,
+      "q4_mm3": 494.8573056629617,
+      "q8_mm3": 494.8573056629618,
+      "sections": 540,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 11,
+      "q4_mm3": 494.8235878287716,
+      "q8_mm3": 494.82358782877174,
+      "sections": 516,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 12,
+      "q4_mm3": 494.77816946562916,
+      "q8_mm3": 494.7781694656289,
+      "sections": 528,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 13,
+      "q4_mm3": 494.7789810540696,
+      "q8_mm3": 494.7789810540699,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 14,
+      "q4_mm3": 494.8279403092968,
+      "q8_mm3": 494.8279403092965,
+      "sections": 504,
+      "segment": "LRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 0,
+      "q4_mm3": 180.88373055970908,
+      "q8_mm3": 180.88373055970888,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 1,
+      "q4_mm3": 114.67286242990835,
+      "q8_mm3": 114.67286242990819,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 2,
+      "q4_mm3": 146.57943428825553,
+      "q8_mm3": 146.5794342882553,
+      "sections": 144,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 3,
+      "q4_mm3": 163.3591867345297,
+      "q8_mm3": 163.35918673452935,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 4,
+      "q4_mm3": 199.206989256561,
+      "q8_mm3": 199.2069892565607,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 5,
+      "q4_mm3": 218.37000789117275,
+      "q8_mm3": 218.37000789117272,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 6,
+      "q4_mm3": 259.3026105885745,
+      "q8_mm3": 259.30261058857445,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 7,
+      "q4_mm3": 181.04997817903998,
+      "q8_mm3": 181.04997817904012,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 8,
+      "q4_mm3": 180.92592967271287,
+      "q8_mm3": 180.92592967271275,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 9,
+      "q4_mm3": 180.9288761026955,
+      "q8_mm3": 180.92887610269582,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 10,
+      "q4_mm3": 181.07410100387972,
+      "q8_mm3": 181.07410100387997,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 11,
+      "q4_mm3": 181.28244310684863,
+      "q8_mm3": 181.2824431068489,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 12,
+      "q4_mm3": 180.98507550955375,
+      "q8_mm3": 180.98507550955333,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 13,
+      "q4_mm3": 180.99166703779264,
+      "q8_mm3": 180.99166703779258,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 0,
+      "outlet": 14,
+      "q4_mm3": 181.336614201327,
+      "q8_mm3": 181.33661420132697,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 0,
+      "q4_mm3": 233.80555302105307,
+      "q8_mm3": 233.80555302105267,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 1,
+      "q4_mm3": 167.5946848912524,
+      "q8_mm3": 167.59468489125226,
+      "sections": 240,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 2,
+      "q4_mm3": 199.50125674959952,
+      "q8_mm3": 199.50125674959924,
+      "sections": 252,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 3,
+      "q4_mm3": 216.28100919587365,
+      "q8_mm3": 216.28100919587354,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 4,
+      "q4_mm3": 252.12881171790497,
+      "q8_mm3": 252.1288117179046,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 5,
+      "q4_mm3": 271.2918303525168,
+      "q8_mm3": 271.29183035251674,
+      "sections": 288,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 6,
+      "q4_mm3": 312.2244330499185,
+      "q8_mm3": 312.2244330499184,
+      "sections": 288,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 7,
+      "q4_mm3": 233.97180064038432,
+      "q8_mm3": 233.97180064038426,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 8,
+      "q4_mm3": 233.84775213405698,
+      "q8_mm3": 233.8477521340569,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 9,
+      "q4_mm3": 233.85069856403985,
+      "q8_mm3": 233.85069856403985,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 10,
+      "q4_mm3": 233.99592346522402,
+      "q8_mm3": 233.99592346522354,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 11,
+      "q4_mm3": 234.20426556819277,
+      "q8_mm3": 234.20426556819285,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 12,
+      "q4_mm3": 233.90689797089686,
+      "q8_mm3": 233.90689797089732,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 13,
+      "q4_mm3": 233.91348949913686,
+      "q8_mm3": 233.91348949913694,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 1,
+      "outlet": 14,
+      "q4_mm3": 234.2584366626714,
+      "q8_mm3": 234.2584366626711,
+      "sections": 276,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 0,
+      "q4_mm3": 207.35521821424493,
+      "q8_mm3": 207.35521821424453,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 1,
+      "q4_mm3": 141.1443500844442,
+      "q8_mm3": 141.14435008444408,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 2,
+      "q4_mm3": 173.05092194279146,
+      "q8_mm3": 173.05092194279115,
+      "sections": 204,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 3,
+      "q4_mm3": 189.83067438906554,
+      "q8_mm3": 189.83067438906508,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 4,
+      "q4_mm3": 225.67847691109682,
+      "q8_mm3": 225.6784769110966,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 5,
+      "q4_mm3": 244.84149554570863,
+      "q8_mm3": 244.8414955457085,
+      "sections": 240,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 6,
+      "q4_mm3": 285.77409824311025,
+      "q8_mm3": 285.77409824311053,
+      "sections": 240,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 7,
+      "q4_mm3": 207.5214658335761,
+      "q8_mm3": 207.521465833576,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 8,
+      "q4_mm3": 207.39741732724838,
+      "q8_mm3": 207.39741732724855,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 9,
+      "q4_mm3": 207.40036375723125,
+      "q8_mm3": 207.4003637572314,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 10,
+      "q4_mm3": 207.5455886584158,
+      "q8_mm3": 207.5455886584156,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 11,
+      "q4_mm3": 207.75393076138457,
+      "q8_mm3": 207.75393076138488,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 12,
+      "q4_mm3": 207.4565631640895,
+      "q8_mm3": 207.45656316408937,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 13,
+      "q4_mm3": 207.46315469232846,
+      "q8_mm3": 207.46315469232871,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 2,
+      "outlet": 14,
+      "q4_mm3": 207.80810185586287,
+      "q8_mm3": 207.80810185586307,
+      "sections": 228,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 0,
+      "q4_mm3": 194.1721204214906,
+      "q8_mm3": 194.1721204214905,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 1,
+      "q4_mm3": 127.96125229168996,
+      "q8_mm3": 127.96125229168986,
+      "sections": 144,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 2,
+      "q4_mm3": 159.86782415003722,
+      "q8_mm3": 159.86782415003697,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 3,
+      "q4_mm3": 176.6475765963113,
+      "q8_mm3": 176.64757659631104,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 4,
+      "q4_mm3": 212.49537911834258,
+      "q8_mm3": 212.49537911834238,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 5,
+      "q4_mm3": 231.65839775295447,
+      "q8_mm3": 231.65839775295447,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 6,
+      "q4_mm3": 272.5910004503562,
+      "q8_mm3": 272.5910004503562,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 7,
+      "q4_mm3": 194.3383680408214,
+      "q8_mm3": 194.33836804082208,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 8,
+      "q4_mm3": 194.214319534494,
+      "q8_mm3": 194.21431953449425,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 9,
+      "q4_mm3": 194.2172659644775,
+      "q8_mm3": 194.2172659644774,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 10,
+      "q4_mm3": 194.36249086566096,
+      "q8_mm3": 194.36249086566133,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 11,
+      "q4_mm3": 194.57083296863013,
+      "q8_mm3": 194.57083296863038,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 12,
+      "q4_mm3": 194.273465371335,
+      "q8_mm3": 194.27346537133496,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 13,
+      "q4_mm3": 194.28005689957465,
+      "q8_mm3": 194.2800568995744,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 3,
+      "outlet": 14,
+      "q4_mm3": 194.62500406310858,
+      "q8_mm3": 194.62500406310883,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 0,
+      "q4_mm3": 167.56001421795713,
+      "q8_mm3": 167.56001421795688,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 1,
+      "q4_mm3": 101.3491460881564,
+      "q8_mm3": 101.34914608815629,
+      "sections": 120,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 2,
+      "q4_mm3": 133.25571794650358,
+      "q8_mm3": 133.25571794650344,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 3,
+      "q4_mm3": 150.03547039277774,
+      "q8_mm3": 150.03547039277746,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 4,
+      "q4_mm3": 185.88327291480903,
+      "q8_mm3": 185.88327291480886,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 5,
+      "q4_mm3": 205.046291549421,
+      "q8_mm3": 205.04629154942083,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 6,
+      "q4_mm3": 245.97889424682262,
+      "q8_mm3": 245.9788942468227,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 7,
+      "q4_mm3": 167.726261837288,
+      "q8_mm3": 167.72626183728818,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 8,
+      "q4_mm3": 167.60221333096098,
+      "q8_mm3": 167.60221333096067,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 9,
+      "q4_mm3": 167.60515976094376,
+      "q8_mm3": 167.6051597609439,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 10,
+      "q4_mm3": 167.75038466212771,
+      "q8_mm3": 167.75038466212771,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 11,
+      "q4_mm3": 167.95872676509666,
+      "q8_mm3": 167.95872676509677,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 12,
+      "q4_mm3": 167.66135916780135,
+      "q8_mm3": 167.6613591678014,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 13,
+      "q4_mm3": 167.66795069604063,
+      "q8_mm3": 167.66795069604098,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 4,
+      "outlet": 14,
+      "q4_mm3": 168.01289785957488,
+      "q8_mm3": 168.01289785957522,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 0,
+      "q4_mm3": 154.27686363566983,
+      "q8_mm3": 154.27686363566968,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 1,
+      "q4_mm3": 88.0659955058691,
+      "q8_mm3": 88.06599550586905,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 2,
+      "q4_mm3": 119.97256736421626,
+      "q8_mm3": 119.97256736421609,
+      "sections": 108,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 3,
+      "q4_mm3": 136.75231981049043,
+      "q8_mm3": 136.75231981049018,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 4,
+      "q4_mm3": 172.6001223325217,
+      "q8_mm3": 172.60012233252158,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 5,
+      "q4_mm3": 191.7631409671335,
+      "q8_mm3": 191.76314096713364,
+      "sections": 144,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 6,
+      "q4_mm3": 232.69574366453526,
+      "q8_mm3": 232.69574366453529,
+      "sections": 144,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 7,
+      "q4_mm3": 154.4431112550007,
+      "q8_mm3": 154.44311125500082,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 8,
+      "q4_mm3": 154.31906274867336,
+      "q8_mm3": 154.3190627486734,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 9,
+      "q4_mm3": 154.32200917865654,
+      "q8_mm3": 154.32200917865651,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 10,
+      "q4_mm3": 154.46723407984027,
+      "q8_mm3": 154.46723407984044,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 11,
+      "q4_mm3": 154.67557618280907,
+      "q8_mm3": 154.67557618280955,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 12,
+      "q4_mm3": 154.3782085855142,
+      "q8_mm3": 154.3782085855144,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 13,
+      "q4_mm3": 154.38480011375353,
+      "q8_mm3": 154.38480011375395,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 5,
+      "outlet": 14,
+      "q4_mm3": 154.72974727728763,
+      "q8_mm3": 154.7297472772878,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 0,
+      "q4_mm3": 127.6860782533811,
+      "q8_mm3": 127.68607825338094,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 1,
+      "q4_mm3": 61.475210123580354,
+      "q8_mm3": 61.47521012358033,
+      "sections": 60,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 2,
+      "q4_mm3": 93.3817819819276,
+      "q8_mm3": 93.38178198192735,
+      "sections": 72,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 3,
+      "q4_mm3": 110.16153442820166,
+      "q8_mm3": 110.16153442820146,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 4,
+      "q4_mm3": 146.00933695023298,
+      "q8_mm3": 146.00933695023292,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 5,
+      "q4_mm3": 165.17235558484495,
+      "q8_mm3": 165.17235558484492,
+      "sections": 108,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 6,
+      "q4_mm3": 206.1049582822465,
+      "q8_mm3": 206.10495828224674,
+      "sections": 108,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 7,
+      "q4_mm3": 127.85232587271156,
+      "q8_mm3": 127.8523258727125,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 8,
+      "q4_mm3": 127.72827736638487,
+      "q8_mm3": 127.72827736638466,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 9,
+      "q4_mm3": 127.73122379636753,
+      "q8_mm3": 127.73122379636806,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 10,
+      "q4_mm3": 127.87644869755209,
+      "q8_mm3": 127.87644869755171,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 11,
+      "q4_mm3": 128.08479080051964,
+      "q8_mm3": 128.08479080052072,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 12,
+      "q4_mm3": 127.78742320322547,
+      "q8_mm3": 127.78742320322566,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 13,
+      "q4_mm3": 127.79401473146457,
+      "q8_mm3": 127.7940147314648,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 6,
+      "outlet": 14,
+      "q4_mm3": 128.13896189499917,
+      "q8_mm3": 128.1389618949993,
+      "sections": 96,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 0,
+      "q4_mm3": 180.88409068380346,
+      "q8_mm3": 180.8840906838036,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 1,
+      "q4_mm3": 114.67322255400268,
+      "q8_mm3": 114.67322255400298,
+      "sections": 120,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 2,
+      "q4_mm3": 146.57979441235014,
+      "q8_mm3": 146.57979441235003,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 3,
+      "q4_mm3": 163.3595468586245,
+      "q8_mm3": 163.35954685862416,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 4,
+      "q4_mm3": 199.20734938065553,
+      "q8_mm3": 199.20734938065578,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 5,
+      "q4_mm3": 218.37036801526736,
+      "q8_mm3": 218.37036801526745,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 6,
+      "q4_mm3": 259.3029707126691,
+      "q8_mm3": 259.30297071266926,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 7,
+      "q4_mm3": 181.050338303135,
+      "q8_mm3": 181.050338303135,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 8,
+      "q4_mm3": 180.9262897968074,
+      "q8_mm3": 180.92628979680754,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 9,
+      "q4_mm3": 180.92923622679027,
+      "q8_mm3": 180.92923622679032,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 10,
+      "q4_mm3": 181.07446112797416,
+      "q8_mm3": 181.07446112797433,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 11,
+      "q4_mm3": 181.28280323094057,
+      "q8_mm3": 181.28280323094364,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 12,
+      "q4_mm3": 180.9854356336478,
+      "q8_mm3": 180.98543563364814,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 13,
+      "q4_mm3": 180.99202716188748,
+      "q8_mm3": 180.99202716188785,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 7,
+      "outlet": 14,
+      "q4_mm3": 181.33697432542328,
+      "q8_mm3": 181.336974325422,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 0,
+      "q4_mm3": 180.88254625139967,
+      "q8_mm3": 180.8825462513998,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 1,
+      "q4_mm3": 114.67167812159903,
+      "q8_mm3": 114.67167812159903,
+      "sections": 120,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 2,
+      "q4_mm3": 146.57824997994598,
+      "q8_mm3": 146.57824997994615,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 3,
+      "q4_mm3": 163.35800242622048,
+      "q8_mm3": 163.35800242622017,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 4,
+      "q4_mm3": 199.20580494825177,
+      "q8_mm3": 199.2058049482515,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 5,
+      "q4_mm3": 218.3688235828633,
+      "q8_mm3": 218.36882358286348,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 6,
+      "q4_mm3": 259.301426280265,
+      "q8_mm3": 259.3014262802654,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 7,
+      "q4_mm3": 181.04879387073103,
+      "q8_mm3": 181.04879387073072,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 8,
+      "q4_mm3": 180.92474536440352,
+      "q8_mm3": 180.9247453644034,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 9,
+      "q4_mm3": 180.92769179438633,
+      "q8_mm3": 180.92769179438648,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 10,
+      "q4_mm3": 181.07291669557003,
+      "q8_mm3": 181.07291669557077,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 11,
+      "q4_mm3": 181.28125879853872,
+      "q8_mm3": 181.28125879853985,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 12,
+      "q4_mm3": 180.98389120124423,
+      "q8_mm3": 180.9838912012445,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 13,
+      "q4_mm3": 180.99048272948383,
+      "q8_mm3": 180.99048272948352,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 8,
+      "outlet": 14,
+      "q4_mm3": 181.33542989301822,
+      "q8_mm3": 181.3354298930178,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 0,
+      "q4_mm3": 180.8808850220189,
+      "q8_mm3": 180.8808850220186,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 1,
+      "q4_mm3": 114.67001689221831,
+      "q8_mm3": 114.67001689221821,
+      "sections": 144,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 2,
+      "q4_mm3": 146.5765887505654,
+      "q8_mm3": 146.57658875056546,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 3,
+      "q4_mm3": 163.35634119683937,
+      "q8_mm3": 163.3563411968393,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 4,
+      "q4_mm3": 199.20414371887068,
+      "q8_mm3": 199.2041437188707,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 5,
+      "q4_mm3": 218.36716235348277,
+      "q8_mm3": 218.36716235348257,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 6,
+      "q4_mm3": 259.2997650508842,
+      "q8_mm3": 259.2997650508844,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 7,
+      "q4_mm3": 181.04713264135006,
+      "q8_mm3": 181.0471326413501,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 8,
+      "q4_mm3": 180.92308413502272,
+      "q8_mm3": 180.92308413502266,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 9,
+      "q4_mm3": 180.92603056500573,
+      "q8_mm3": 180.92603056500565,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 10,
+      "q4_mm3": 181.07125546618994,
+      "q8_mm3": 181.07125546618988,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 11,
+      "q4_mm3": 181.2795975691588,
+      "q8_mm3": 181.27959756915885,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 12,
+      "q4_mm3": 180.98222997186303,
+      "q8_mm3": 180.98222997186338,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 13,
+      "q4_mm3": 180.98882150010266,
+      "q8_mm3": 180.98882150010294,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 9,
+      "outlet": 14,
+      "q4_mm3": 181.33376866363716,
+      "q8_mm3": 181.33376866363722,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 0,
+      "q4_mm3": 180.87105335304503,
+      "q8_mm3": 180.87105335304503,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 1,
+      "q4_mm3": 114.66018522324302,
+      "q8_mm3": 114.66018522324451,
+      "sections": 144,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 2,
+      "q4_mm3": 146.5667570815918,
+      "q8_mm3": 146.5667570815916,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 3,
+      "q4_mm3": 163.34650952786546,
+      "q8_mm3": 163.3465095278656,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 4,
+      "q4_mm3": 199.1943120498967,
+      "q8_mm3": 199.19431204989695,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 5,
+      "q4_mm3": 218.35733068450853,
+      "q8_mm3": 218.35733068450878,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 6,
+      "q4_mm3": 259.28993338191054,
+      "q8_mm3": 259.2899333819107,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 7,
+      "q4_mm3": 181.0373009723748,
+      "q8_mm3": 181.03730097237647,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 8,
+      "q4_mm3": 180.91325246604933,
+      "q8_mm3": 180.9132524660487,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 9,
+      "q4_mm3": 180.9161988960319,
+      "q8_mm3": 180.91619889603203,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 10,
+      "q4_mm3": 181.061423797216,
+      "q8_mm3": 181.06142379721598,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 11,
+      "q4_mm3": 181.2697659001825,
+      "q8_mm3": 181.26976590018512,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 12,
+      "q4_mm3": 180.9723983028896,
+      "q8_mm3": 180.97239830288976,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 13,
+      "q4_mm3": 180.97898983112862,
+      "q8_mm3": 180.97898983112884,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 10,
+      "outlet": 14,
+      "q4_mm3": 181.32393699466098,
+      "q8_mm3": 181.32393699466317,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 0,
+      "q4_mm3": 180.88761620147184,
+      "q8_mm3": 180.88761620147187,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 1,
+      "q4_mm3": 114.67674807167106,
+      "q8_mm3": 114.6767480716712,
+      "sections": 120,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 2,
+      "q4_mm3": 146.5833199300182,
+      "q8_mm3": 146.58331993001838,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 3,
+      "q4_mm3": 163.36307237629222,
+      "q8_mm3": 163.36307237629256,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 4,
+      "q4_mm3": 199.21087489832348,
+      "q8_mm3": 199.21087489832408,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 5,
+      "q4_mm3": 218.37389353293594,
+      "q8_mm3": 218.3738935329357,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 6,
+      "q4_mm3": 259.3064962303372,
+      "q8_mm3": 259.3064962303375,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 7,
+      "q4_mm3": 181.05386382079632,
+      "q8_mm3": 181.0538638208031,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 8,
+      "q4_mm3": 180.92981531447538,
+      "q8_mm3": 180.92981531447558,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 9,
+      "q4_mm3": 180.93276174445862,
+      "q8_mm3": 180.93276174445884,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 10,
+      "q4_mm3": 181.07798664564282,
+      "q8_mm3": 181.0779866456427,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 11,
+      "q4_mm3": 181.2863287486117,
+      "q8_mm3": 181.28632874861168,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 12,
+      "q4_mm3": 180.98896115131623,
+      "q8_mm3": 180.98896115131632,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 13,
+      "q4_mm3": 180.99555267955563,
+      "q8_mm3": 180.99555267955597,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 11,
+      "outlet": 14,
+      "q4_mm3": 181.34049984308973,
+      "q8_mm3": 181.34049984309013,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 0,
+      "q4_mm3": 180.88240189999357,
+      "q8_mm3": 180.88240189999357,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 1,
+      "q4_mm3": 114.6715337701931,
+      "q8_mm3": 114.67153377019311,
+      "sections": 120,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 2,
+      "q4_mm3": 146.57810562854013,
+      "q8_mm3": 146.57810562854,
+      "sections": 132,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 3,
+      "q4_mm3": 163.35785807481435,
+      "q8_mm3": 163.35785807481446,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 4,
+      "q4_mm3": 199.20566059684575,
+      "q8_mm3": 199.20566059684577,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 5,
+      "q4_mm3": 218.36867923145743,
+      "q8_mm3": 218.3686792314574,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 6,
+      "q4_mm3": 259.30128192885917,
+      "q8_mm3": 259.3012819288593,
+      "sections": 168,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 7,
+      "q4_mm3": 181.04864951932396,
+      "q8_mm3": 181.04864951932504,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 8,
+      "q4_mm3": 180.9246010129975,
+      "q8_mm3": 180.92460101299739,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 9,
+      "q4_mm3": 180.9275474429805,
+      "q8_mm3": 180.92754744298063,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 10,
+      "q4_mm3": 181.07277234416458,
+      "q8_mm3": 181.0727723441648,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 11,
+      "q4_mm3": 181.28111444713377,
+      "q8_mm3": 181.28111444713366,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 12,
+      "q4_mm3": 180.98374684983864,
+      "q8_mm3": 180.98374684983827,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 13,
+      "q4_mm3": 180.99033837807767,
+      "q8_mm3": 180.99033837807767,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 12,
+      "outlet": 14,
+      "q4_mm3": 181.3352855416104,
+      "q8_mm3": 181.3352855416119,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 0,
+      "q4_mm3": 180.8748283297272,
+      "q8_mm3": 180.87482832972705,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 1,
+      "q4_mm3": 114.66396019992652,
+      "q8_mm3": 114.66396019992642,
+      "sections": 144,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 2,
+      "q4_mm3": 146.57053205827336,
+      "q8_mm3": 146.57053205827353,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 3,
+      "q4_mm3": 163.35028450454757,
+      "q8_mm3": 163.35028450454732,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 4,
+      "q4_mm3": 199.1980870265785,
+      "q8_mm3": 199.19808702657872,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 5,
+      "q4_mm3": 218.36110566119075,
+      "q8_mm3": 218.36110566119072,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 6,
+      "q4_mm3": 259.2937083585923,
+      "q8_mm3": 259.2937083585925,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 7,
+      "q4_mm3": 181.04107594905892,
+      "q8_mm3": 181.0410759490585,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 8,
+      "q4_mm3": 180.91702744273093,
+      "q8_mm3": 180.91702744273098,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 9,
+      "q4_mm3": 180.9199738727136,
+      "q8_mm3": 180.9199738727141,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 10,
+      "q4_mm3": 181.0651987738968,
+      "q8_mm3": 181.06519877389823,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 11,
+      "q4_mm3": 181.2735408768645,
+      "q8_mm3": 181.27354087686706,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 12,
+      "q4_mm3": 180.97617327957133,
+      "q8_mm3": 180.97617327957158,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 13,
+      "q4_mm3": 180.98276480781092,
+      "q8_mm3": 180.98276480781095,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 13,
+      "outlet": 14,
+      "q4_mm3": 181.32771197134502,
+      "q8_mm3": 181.32771197134514,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 0,
+      "q4_mm3": 180.84066139626066,
+      "q8_mm3": 180.84066139626054,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 1,
+      "q4_mm3": 114.62979326645932,
+      "q8_mm3": 114.62979326646003,
+      "sections": 144,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 2,
+      "q4_mm3": 146.53636512480685,
+      "q8_mm3": 146.53636512480716,
+      "sections": 156,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 3,
+      "q4_mm3": 163.31611757108138,
+      "q8_mm3": 163.3161175710816,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 4,
+      "q4_mm3": 199.16392009311292,
+      "q8_mm3": 199.1639200931125,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 5,
+      "q4_mm3": 218.3269387277246,
+      "q8_mm3": 218.32693872772455,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 6,
+      "q4_mm3": 259.2595414251264,
+      "q8_mm3": 259.25954142512614,
+      "sections": 192,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 7,
+      "q4_mm3": 181.00690901559554,
+      "q8_mm3": 181.0069090155922,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 8,
+      "q4_mm3": 180.88286050926527,
+      "q8_mm3": 180.88286050926453,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 9,
+      "q4_mm3": 180.885806939245,
+      "q8_mm3": 180.88580693924757,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 10,
+      "q4_mm3": 181.03103184042166,
+      "q8_mm3": 181.03103184043184,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 11,
+      "q4_mm3": 181.23937394338358,
+      "q8_mm3": 181.23937394340072,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 12,
+      "q4_mm3": 180.9420063461042,
+      "q8_mm3": 180.94200634610525,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 13,
+      "q4_mm3": 180.94859787434487,
+      "q8_mm3": 180.94859787434467,
+      "sections": 180,
+      "segment": "RRV"
+    },
+    {
+      "inlet": 14,
+      "outlet": 14,
+      "q4_mm3": 181.29354503787906,
+      "q8_mm3": 181.2935450378792,
+      "sections": 180,
+      "segment": "RRV"
+    }
+  ],
+  "vtk": "9.5.2"
+}

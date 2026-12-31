@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>双肾血管端面配对 · HealthHub</title>
+<style>
+__CSS__
+</style>
+</head>
+<body>
+<header><div class="band"><b>HealthHub</b><span>肾血管几何研究</span><span class="push">BodyParts3D · IS-A 4.0</span></div></header>
+<main>
+  <div class="title">
+    <div><h1>双肾血管端面配对</h1>
+    <p>同一段血管的入口与出口一起改变，重建后还会和邻近结构分开吗？</p></div>
+    <div class="pill">研究预览　·　非临床</div>
+  </div>
+  <nav id="segments" aria-label="选择血管"></nav>
+  <div class="layout">
+    <section class="map">
+      <div class="row"><h2 id="map-heading">配对矩阵</h2><div id="modes" aria-label="着色方式">
+        <button data-metric="gap" aria-pressed="true">间距</button><button data-metric="volume" aria-pressed="false">体积变化</button>
+      </div></div>
+      <div class="instructions"><span>行选入口　列选出口</span><span>点击格子或用方向键移动</span></div>
+      <div id="matrix" aria-labelledby="map-heading" role="group"></div>
+      <div id="legend"></div>
+      <p class="hint">0 为原位。带正负号的数字表示沿约定轴平移的毫米数。U、V 表示法向分别朝两个局部基方向偏转，单位为度。每个端面同一时间只作一种改变。</p>
+    </section>
+    <section class="detail">
+      <div class="row"><h2 id="chosen"></h2><button id="reset">两端复位</button></div>
+      <div class="choices">
+        <label>入口 IN<select id="inlet"></select></label>
+        <label>出口 OUT<select id="outlet"></select></label>
+      </div>
+      <div id="indicator" role="status" aria-live="polite">
+        <div id="verdict"></div><div id="big"></div><p id="against"></p>
+      </div>
+      <dl id="numbers"></dl>
+      <h3>三档重建对照</h3>
+      <table>
+        <thead><tr><th>截面 × 环点</th><th id="measure"></th><th>体积相对差</th></tr></thead>
+        <tbody id="levels"></tbody>
+      </table>
+      <p id="note"></p>
+      <div class="examples">
+        <button id="collision">看右侧穿插</button>
+        <button id="close">看左侧小间距</button>
+      </div>
+    </section>
+  </div>
+  <section id="counterexample" aria-labelledby="why">
+    <div class="cut">__CUT__</div>
+    <div class="explain">
+      <div class="experiment">固定反例　/　右肾静脉入口 −2 mm</div>
+      <h2 id="why">为什么换出口仍会穿插？</h2>
+      <p>邻支 FJ3578 已经穿过入口封口。改变另一端的位置或倾角，无法消除这一处重叠。黑点是两条边界的交点，坐标取入口平面的局部 U、V 方向。</p>
+      <div class="curve-key"><span>FJ3577 原截面</span><span>85% 封口</span><span>FJ3578 截面</span><span>重叠区</span></div>
+      <table>
+        <thead><tr><th>环点</th><th>封口 mm²</th><th>重叠 mm²</th><th>占封口</th></tr></thead>
+        <tbody id="overlap"></tbody>
+      </table>
+      <p class="hint">图中为 96 点试样。每档先检查 120 个独立端面，均只发现这一个候选发生穿插。还需逐段检查侧壁和包含关系。重叠比例不代表管腔狭窄程度。</p>
+    </div>
+  </section>
+  <details id="methods">
+    <summary>怎样理解间距、体积和接触位置</summary>
+    <div class="method-text">
+      <p>本页是预计算结果。4 段短管各有 15 × 15 种端面组合，每种组合用 3 档分辨率重建。分离指试样无检出自交、在自身原结构内、与其余 10 件肾区原结构分开。三档的穿插和间距分类一致。未连接四段，也没有观测流体边界。</p>
+      <p>间距只对指定的参照面计算。参照固定为原位时距离最近的另一件图谱结构。调节后未重新选择参照。低于 0.10 mm 用点标记，强调几何对小位移敏感。0.10 mm 是人为试验幅度，没有生理或诊断意义。</p>
+      <p>所有尺寸以图谱坐标为准。试样由每个原始截面绕自身质心线性缩至 85% 后重建。矩阵的体积变化以同一血管原位时的试样为基准。右表的体积相对差则以原表面裁剪体积乘 0.85² 为基准。两者都不估计真实管腔误差。</p>
+      <p>右肾静脉另有支撑平面试验。出口固定在原位。入口先按指定方向倾斜，再沿原轴平移，直到平面首次触及原图谱相邻静脉。标出的顶点位于候选封口内。给出的值只对 FJ3578 和当前构造成立。接触两侧各 0.001 mm 处均做了三档检验。</p>
+      <p id="replay"></p><p>来源与批次　BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/)。本项目作了切片、缩放、重采样、标注和测量。仅用于教学与研究。</p>
+      <p>端面清单 SHA-256　<code id="batch"></code></p>
+    </div>
+  </details>
+  <footer>900 组配对　/　2,700 次重建　/　图谱表面与人工试样　/　端面解剖标注待复核</footer>
+</main>
+<script type="application/json" id="study">__MODEL__</script>
+<script>
+__JS__
+</script>
+</body>
+</html>

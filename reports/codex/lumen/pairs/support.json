@@ -1,0 +1,643 @@
+{
+  "inlet": "FJ3577",
+  "neighbor": "FJ3578",
+  "outlet_option": 0,
+  "ports_sha256": "44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38",
+  "rows": [
+    {
+      "details": [
+        {
+          "cap_interior_gap_mm": 1.2088915501176962,
+          "minus": {
+            "hits": 10,
+            "plane_offset_mm": 0.0010000000000023022,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 9.517229026562473e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009999999999958688,
+            "state": "separate"
+          },
+          "samples": 48,
+          "stations": 13
+        },
+        {
+          "cap_interior_gap_mm": 1.2141854402498806,
+          "minus": {
+            "hits": 10,
+            "plane_offset_mm": 0.0010000000000023022,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 9.517229026562473e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009999999999958688,
+            "state": "separate"
+          },
+          "samples": 96,
+          "stations": 25
+        },
+        {
+          "cap_interior_gap_mm": 1.214185440249877,
+          "minus": {
+            "hits": 10,
+            "plane_offset_mm": 0.0010000000000023022,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 9.517229026562473e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009999999999958688,
+            "state": "separate"
+          },
+          "samples": 192,
+          "stations": 49
+        }
+      ],
+      "gap_to_second_projection_mm": 0.029793416834429598,
+      "normal": [
+        0.6900287773729623,
+        -0.7153509343407778,
+        0.11015138280998195
+      ],
+      "option": 0,
+      "shift_mm": -1.3591075603731508,
+      "support_mm": [
+        -24.4871,
+        -101.353,
+        1023.88
+      ],
+      "support_v": 2325,
+      "tilt": [
+        "base",
+        0
+      ]
+    },
+    {
+      "details": [
+        {
+          "cap_interior_gap_mm": 0.247505040731271,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009848077530145544,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 2.7246029480057435e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530202187,
+            "state": "separate"
+          },
+          "samples": 48,
+          "stations": 13
+        },
+        {
+          "cap_interior_gap_mm": 0.2512388128709881,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009848077530145544,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 2.7246029480057435e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530202187,
+            "state": "separate"
+          },
+          "samples": 96,
+          "stations": 25
+        },
+        {
+          "cap_interior_gap_mm": 0.2512388128709878,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009848077530145544,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 2.7246029480057435e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530202187,
+            "state": "separate"
+          },
+          "samples": 192,
+          "stations": 49
+        }
+      ],
+      "gap_to_second_projection_mm": 0.03177384193882127,
+      "normal": [
+        0.8045256009380787,
+        -0.5839273027360515,
+        0.10847793579628588
+      ],
+      "option": 7,
+      "shift_mm": -0.9819295062002005,
+      "support_mm": [
+        -23.8462,
+        -100.58,
+        1024.5
+      ],
+      "support_v": 2342,
+      "tilt": [
+        "tilt_u_deg",
+        -10
+      ]
+    },
+    {
+      "details": [
+        {
+          "cap_interior_gap_mm": 0.2293172737019884,
+          "minus": {
+            "hits": 6,
+            "plane_offset_mm": 0.0009961946981062373,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 9.185676508637783e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009961946980851944,
+            "state": "separate"
+          },
+          "samples": 48,
+          "stations": 13
+        },
+        {
+          "cap_interior_gap_mm": 0.23469915313098205,
+          "minus": {
+            "hits": 6,
+            "plane_offset_mm": 0.0009961946981062373,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 9.185676508637783e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009961946980851944,
+            "state": "separate"
+          },
+          "samples": 96,
+          "stations": 25
+        },
+        {
+          "cap_interior_gap_mm": 0.23469915313098225,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009961946981062373,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 9.185676508637783e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009961946980851944,
+            "state": "separate"
+          },
+          "samples": 192,
+          "stations": 49
+        }
+      ],
+      "gap_to_second_projection_mm": 0.02081849997605212,
+      "normal": [
+        0.750131666617944,
+        -0.6521206344330347,
+        0.10973222354277826
+      ],
+      "option": 8,
+      "shift_mm": -1.1933409262841015,
+      "support_mm": [
+        -23.8462,
+        -100.58,
+        1024.5
+      ],
+      "support_v": 2342,
+      "tilt": [
+        "tilt_u_deg",
+        -5
+      ]
+    },
+    {
+      "details": [
+        {
+          "cap_interior_gap_mm": 1.18324742704539,
+          "minus": {
+            "hits": 10,
+            "plane_offset_mm": 0.000996194698104228,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 9.327683139357549e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009961946980877898,
+            "state": "separate"
+          },
+          "samples": 48,
+          "stations": 13
+        },
+        {
+          "cap_interior_gap_mm": 1.183247427045386,
+          "minus": {
+            "hits": 10,
+            "plane_offset_mm": 0.000996194698104228,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 9.327683139357549e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009961946980877898,
+            "state": "separate"
+          },
+          "samples": 96,
+          "stations": 25
+        },
+        {
+          "cap_interior_gap_mm": 1.1832474270453843,
+          "minus": {
+            "hits": 10,
+            "plane_offset_mm": 0.000996194698104228,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 9.327683139357549e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009961946980877898,
+            "state": "separate"
+          },
+          "samples": 192,
+          "stations": 49
+        }
+      ],
+      "gap_to_second_projection_mm": 0.08201844832656624,
+      "normal": [
+        0.624674352481405,
+        -0.7731369816974837,
+        0.10973222354277826
+      ],
+      "option": 9,
+      "shift_mm": -1.4799993186965892,
+      "support_mm": [
+        -24.4871,
+        -101.353,
+        1023.88
+      ],
+      "support_v": 2325,
+      "tilt": [
+        "tilt_u_deg",
+        5
+      ]
+    },
+    {
+      "details": [
+        {
+          "cap_interior_gap_mm": 1.1624895029299591,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009848077530172825,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 3.0521433185130123e-16,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530178966,
+            "state": "separate"
+          },
+          "samples": 48,
+          "stations": 13
+        },
+        {
+          "cap_interior_gap_mm": 1.1624895029299571,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009848077530172825,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 3.0521433185130123e-16,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530178966,
+            "state": "separate"
+          },
+          "samples": 96,
+          "stations": 25
+        },
+        {
+          "cap_interior_gap_mm": 1.162489502929957,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009848077530172825,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 3.0521433185130123e-16,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530178966,
+            "state": "separate"
+          },
+          "samples": 192,
+          "stations": 49
+        }
+      ],
+      "gap_to_second_projection_mm": 0.09899677646770977,
+      "normal": [
+        0.5545657785787775,
+        -0.8250389897905985,
+        0.1084779357962859
+      ],
+      "option": 10,
+      "shift_mm": -1.6027560272558663,
+      "support_mm": [
+        -24.4871,
+        -101.353,
+        1023.88
+      ],
+      "support_v": 2325,
+      "tilt": [
+        "tilt_u_deg",
+        10
+      ]
+    },
+    {
+      "details": [
+        {
+          "cap_interior_gap_mm": 0.39911323799898973,
+          "minus": {
+            "hits": 6,
+            "plane_offset_mm": 0.0009848077529977452,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 2.518484615292312e-14,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530456723,
+            "state": "separate"
+          },
+          "samples": 48,
+          "stations": 13
+        },
+        {
+          "cap_interior_gap_mm": 0.3997342201539567,
+          "minus": {
+            "hits": 6,
+            "plane_offset_mm": 0.0009848077529977452,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 2.518484615292312e-14,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530456723,
+            "state": "separate"
+          },
+          "samples": 96,
+          "stations": 25
+        },
+        {
+          "cap_interior_gap_mm": 0.39973422015395604,
+          "minus": {
+            "hits": 6,
+            "plane_offset_mm": 0.0009848077529977452,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 2.518484615292312e-14,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530456723,
+            "state": "separate"
+          },
+          "samples": 192,
+          "stations": 49
+        }
+      ],
+      "gap_to_second_projection_mm": 0.11528397011964864,
+      "normal": [
+        0.6662662968880751,
+        -0.6907164362234177,
+        0.281069433346767
+      ],
+      "option": 11,
+      "shift_mm": -1.2130430501916059,
+      "support_mm": [
+        -24.1688,
+        -100.818,
+        1025.09
+      ],
+      "support_v": 2332,
+      "tilt": [
+        "tilt_v_deg",
+        -10
+      ]
+    },
+    {
+      "details": [
+        {
+          "cap_interior_gap_mm": 0.3896273648380791,
+          "minus": {
+            "hits": 6,
+            "plane_offset_mm": 0.0009961946980923063,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 7.57661568967947e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.000996194698094914,
+            "state": "separate"
+          },
+          "samples": 48,
+          "stations": 13
+        },
+        {
+          "cap_interior_gap_mm": 0.3896273648380824,
+          "minus": {
+            "hits": 6,
+            "plane_offset_mm": 0.0009961946980923063,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 7.57661568967947e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.000996194698094914,
+            "state": "separate"
+          },
+          "samples": 96,
+          "stations": 25
+        },
+        {
+          "cap_interior_gap_mm": 0.38962736483808236,
+          "minus": {
+            "hits": 6,
+            "plane_offset_mm": 0.0009961946980923063,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 7.57661568967947e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.000996194698094914,
+            "state": "separate"
+          },
+          "samples": 192,
+          "stations": 49
+        }
+      ],
+      "gap_to_second_projection_mm": 0.06420608592635468,
+      "normal": [
+        0.6807379505527785,
+        -0.7057191597473762,
+        0.19635760805902178
+      ],
+      "option": 12,
+      "shift_mm": -1.30164504539698,
+      "support_mm": [
+        -24.1688,
+        -100.818,
+        1025.09
+      ],
+      "support_v": 2332,
+      "tilt": [
+        "tilt_v_deg",
+        -5
+      ]
+    },
+    {
+      "details": [
+        {
+          "cap_interior_gap_mm": 1.2112805198239076,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009961946980959582,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 1.5827257501419523e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.00099619469809024,
+            "state": "separate"
+          },
+          "samples": 48,
+          "stations": 13
+        },
+        {
+          "cap_interior_gap_mm": 1.2136955142988128,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009961946980959582,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 1.5827257501419523e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.00099619469809024,
+            "state": "separate"
+          },
+          "samples": 96,
+          "stations": 25
+        },
+        {
+          "cap_interior_gap_mm": 1.2136955142988168,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009961946980959582,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 1.5827257501419523e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.00099619469809024,
+            "state": "separate"
+          },
+          "samples": 192,
+          "stations": 49
+        }
+      ],
+      "gap_to_second_projection_mm": 0.03402812870266869,
+      "normal": [
+        0.6940680685465704,
+        -0.7195384563831422,
+        0.023106839026534754
+      ],
+      "option": 13,
+      "shift_mm": -1.3395652036164694,
+      "support_mm": [
+        -24.4871,
+        -101.353,
+        1023.88
+      ],
+      "support_v": 2325,
+      "tilt": [
+        "tilt_v_deg",
+        5
+      ]
+    },
+    {
+      "details": [
+        {
+          "cap_interior_gap_mm": 1.2113822083834167,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009848077530072044,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 2.3906704924017144e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530144282,
+            "state": "separate"
+          },
+          "samples": 48,
+          "stations": 13
+        },
+        {
+          "cap_interior_gap_mm": 1.2118264973013035,
+          "minus": {
+            "hits": 8,
+            "plane_offset_mm": 0.0009848077530072044,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 2.3906704924017144e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530144282,
+            "state": "separate"
+          },
+          "samples": 96,
+          "stations": 25
+        },
+        {
+          "cap_interior_gap_mm": 1.2118264973013033,
+          "minus": {
+            "hits": 10,
+            "plane_offset_mm": 0.0009848077530072044,
+            "state": "intersect"
+          },
+          "peak_plane_error_mm": 2.3906704924017144e-15,
+          "plus": {
+            "hits": 0,
+            "plane_offset_mm": -0.0009848077530144282,
+            "state": "separate"
+          },
+          "samples": 192,
+          "stations": 49
+        }
+      ],
+      "gap_to_second_projection_mm": 0.015659594656357134,
+      "normal": [
+        0.6928250826287811,
+        -0.7182498563032322,
+        -0.06411356175419523
+      ],
+      "option": 14,
+      "shift_mm": -1.3197213745067675,
+      "support_mm": [
+        -24.4871,
+        -101.353,
+        1023.88
+      ],
+      "support_v": 2325,
+      "tilt": [
+        "tilt_v_deg",
+        10
+      ]
+    }
+  ],
+  "scale": 0.85,
+  "schema": "healthhub.rrv-support.v1",
+  "scope": "synthetic geometry, no biological tolerance",
+  "segment": "RRV",
+  "step_mm": 0.001
+}
