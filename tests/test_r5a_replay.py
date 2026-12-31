@@ -12,6 +12,8 @@ class Replay(unittest.TestCase):
     def test_closed_mathematical_experiments(self):
         stats = verify.check_studies()
         self.assertEqual(stats["synthetic_trials"], 232)
+        self.assertEqual(stats["phase_trials"], 64)
+        self.assertEqual(stats["starts"]["phase-control"]["total"], 64*2*12)
         self.assertEqual(stats["starts"]["sweep"]["total"], 232*2*12)
         self.assertEqual(stats["starts"]["fixtures"]["total"], 3*2*4*12)
         for n in stats["metric_rows"].values():
@@ -70,7 +72,7 @@ class Replay(unittest.TestCase):
     def test_absent_synthetic_input_cannot_be_read_from_checkout(self):
         with tempfile.TemporaryDirectory() as folder:
             target = Path(folder)
-            for stem in ("synthetic", "ambiguity", "fixtures"):
+            for stem in ("synthetic", "ambiguity", "fixtures", "phase-control"):
                 with self.assertRaisesRegex(Unavailable, "missing or linked page input: "+stem):
                     replay.render(synthetic_dir=target)
                 (target/(stem+".json")).write_bytes((replay.DATA/(stem+".json")).read_bytes())

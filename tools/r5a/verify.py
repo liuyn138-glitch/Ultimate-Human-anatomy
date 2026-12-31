@@ -57,12 +57,12 @@ def verify_list(payload):
 
 def check_studies():
     count = {}
-    for name in ("synthetic", "development", "ambiguity"):
+    for name in ("synthetic", "development", "ambiguity", "phase-control"):
         data = strict_load((DATA/(name+"-metrics.json")).read_bytes())
         require(encode(data) == encode(read_csv((DATA/(name+"-metrics.csv")).read_bytes())),
                 "inconsistent exchange")
         count[name] = len(data)
-        if name != "ambiguity":
+        if name in ("synthetic", "development"):
             doc = strict_load((DATA/(name+"-index.json")).read_bytes())
             require(doc["metric_rows"] == len(data) and doc["config_sha256"] == CONFIG_HASH, "index")
             for f, info in doc["files"].items():
@@ -81,13 +81,41 @@ def check_studies():
     require(len(trials) == len(design) and {(x["factor"], x["level"], x["seed"]) for x in trials} == design,
             "incomplete or duplicate synthetic trial")
     require(all(x["status"] == "OK" for x in trials), "incomplete trial")
+    phase_plan = (ROOT/"examples/r5a/phase-control.json").read_bytes()
+    phase = strict_load((DATA/"phase-control.json").read_bytes())
+    require(phase["config_sha256"] == CONFIG_HASH and
+            phase["supplementary_sha256"] == sha256(phase_plan).hexdigest(), "phase plan")
+    planned = strict_load(phase_plan)
+    cases = phase["trials"]
+    expect = {(k, level, seed) for k in planned["amplitude"] for level in planned["noise_fraction"]
+              for seed in planned["seeds"]}
+    require(len(cases) == len(expect) and
+            {(r["condition"], r["noise_fraction"], r["seed"]) for r in cases} == expect,
+            "phase experiment coverage")
+    for r in cases:
+        require(r["status"] == "OK" and set(r["channels"]) == set(CHANNELS) and
+                all(all(r["leakage"][ch].values()) for ch in CHANNELS), "phase trial")
+        valid = r["direction"]["D"] < 0 and r["noise_fraction"] != 0
+        require(r["analytic_tie"] == (r["noise_fraction"] == 0) and r["strict_excluding_tie"] == valid and
+                r["joint"] == (valid and r["tracking"] is True), "phase tie interpretation")
+    groups = {(r["condition"], r["noise_fraction"]) for r in phase["summary"]}
+    require(len(groups) == len(phase["summary"]) and groups == {(k, level) for k, level, _ in expect},
+            "phase summary coverage")
+    for g in phase["summary"]:
+        part = [r for r in cases if r["condition"] == g["condition"] and
+                r["noise_fraction"] == g["noise_fraction"]]
+        require(g["planned"] == g["scored"] == len(part) and g["joint"] == sum(r["joint"] for r in part),
+                "phase totals")
     attempts = {}
-    for name, cases in (("fixtures", [r["training"] for case in synth["cases"].values()
-                                     for r in case["channels"].values()]),
-                        ("sweep", [r["fit"] for r in trials])):
+    groups_of_fits = {
+        "fixtures": [r["training"] for case in synth["cases"].values() for r in case["channels"].values()],
+        "sweep": [r["fit"] for r in trials],
+        "phase-control": [dict(models={"RCR": ch["fit"]}) for r in cases for ch in r["channels"].values()],
+    }
+    for name, fits in groups_of_fits.items():
         count_failed = total = 0
-        for training in cases:
-            required = {"RCR", "delay"} if name == "sweep" else set(MODELS)
+        required = {"phase-control": {"RCR"}, "sweep": {"RCR", "delay"}, "fixtures": set(MODELS)}[name]
+        for training in fits:
             require(set(training["models"]) >= required, "omitted fit")
             for model in required & {"RCR", "delay", "split", "inertia"}:
                 row = training["models"][model]
@@ -104,7 +132,7 @@ def check_studies():
             len(synth["failures"]) == 8, "failure coverage")
     require(all(set(case["channels"]) == set(CHANNELS) for case in synth["cases"].values()), "missing channel")
     require(OUTPUT.read_bytes() == render(), "page differs from reviewed inputs")
-    return dict(metric_rows=count, synthetic_trials=len(trials), starts=attempts)
+    return dict(metric_rows=count, synthetic_trials=len(trials), phase_trials=len(cases), starts=attempts)
 
 
 def evidence():

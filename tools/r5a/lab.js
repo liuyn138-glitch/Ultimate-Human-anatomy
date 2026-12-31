@@ -37,7 +37,7 @@ function switchPage(name) {
     if (on) b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");
   });
   if(name==="lab") drawWave();
-  if(name==="contrast") { showSweep();showTone();showInstrument(); }
+  if(name==="contrast") { showSweep();showPhaseControl();showTone();showInstrument(); }
   if(name==="record") showRecord();
   window.scrollTo(0,0);
 }
@@ -72,6 +72,11 @@ function csvRows() {
     }
     put("716","equal",ui.split,"RCR","D",z.equal.direction.D);
   } else if(ui.view==="contrast") {
+    for(const r of phaseRows()) {
+      for(const [metric,value] of Object.entries(phaseValues(r))) {
+        put("phase_"+r.condition,"equal","median_noise_"+String(r.noise_fraction),"phase_comparison",metric,value);
+      }
+    }
     for(const r of D.sweep.filter(r=>r.factor===ui.factor)) {
       for(const [k,v] of Object.entries(r)) {
         if(!["factor","level","model"].includes(k)) {
@@ -142,6 +147,9 @@ el("truth").onclick=()=>{el("rp").value=D.truth[0].rp;showTone();};
 el("rp").oninput=showTone;
 el("fcReset").onclick=()=>{el("cutoff").value=20;showInstrument();};
 el("cutoff").oninput=showInstrument;
+buttons("[data-noise]",btn=>btn.addEventListener("click",()=>{
+  phaseLevel=+btn.dataset.noise;showPhaseControl();
+}));
 el("download").onclick=download;
 document.addEventListener("visibilitychange",()=>{if(document.hidden)stop();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")stop();});

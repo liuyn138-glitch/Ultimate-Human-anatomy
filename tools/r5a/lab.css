@@ -269,6 +269,32 @@ footer { padding:24px 0 36px;margin-top:24px;border-top:1px solid var(--edge);fo
   .field { font-size:13px }
   #stage { font-size:10px }
 }
+#phaseStudy { scroll-margin-top:95px }
+#phaseBars { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px }
+.phase-box { background:#f4f8f9;padding:18px 20px;border-radius:12px;min-width:0 }
+.phase-box h3 { font-size:16px;line-height:1.6 }
+.phase-box .subtle { color:var(--gray);font-size:13px;margin-bottom:18px }
+.phase-meter { display:grid;grid-template-columns:4.6em minmax(0,1fr) 5.4em;align-items:center;
+  gap:9px;font-size:14px;margin:11px 0 }
+.phase-meter b { text-align:right }
+.phase-meter .rail { height:13px;background:#dae6e8;border-radius:3px;overflow:hidden }
+.phase-meter .rail i { display:block;height:100%;background:var(--sky) }
+.phase-meter.after .rail i { background:var(--sea) }
+.phase-meter .rail.missing { background:repeating-linear-gradient(135deg,#dae6e8 0 3px,transparent 3px 7px) }
+.phase-stats { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:17px;
+  border-top:1px solid #d6e4e7;padding-top:15px }
+.phase-stats small { display:block;font-size:12.5px }
+.phase-stats b { font-size:17px;display:block;color:var(--ink) }
+#phaseConclusion { background:#fff2e9;border-radius:9px;padding:10px 14px;margin:14px 0 0 }
+#phaseStudy details { margin-top:16px;font-size:14px }
+@media(max-width:720px) {
+  #phaseBars { grid-template-columns:minmax(0,1fr) }
+  #phaseStudy .row { flex-wrap:wrap;gap:4px }
+  .phase-box { padding:12px }
+  .phase-meter { gap:6px;font-size:12px }
+  .phase-stats small { font-size:12px }
+  .phase-stats b { font-size:15px }
+}
 @media print {
   header,.tools,.player,.strip,.hit,#toast,.ends button { display:none }
   body { background:white }

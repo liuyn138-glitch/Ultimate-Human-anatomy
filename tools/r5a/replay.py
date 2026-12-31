@@ -10,7 +10,8 @@ from .lab import DATA, OUTPUT, render
 
 PRIMARY = {"synthetic.json", "fixtures.json", "sweep.json", "synthetic-index.json",
            "synthetic-metrics.json", "synthetic-metrics.csv"}
-ADDITIONAL = {"ambiguity.json", "ambiguity-metrics.csv", "ambiguity-metrics.json"}
+ADDITIONAL = {name+suffix for name in ("ambiguity", "phase-control")
+              for suffix in (".json", "-metrics.csv", "-metrics.json")}
 
 
 def receipt(results, page, *, blocked=None):
@@ -40,15 +41,17 @@ def execute(out, workers):
         os.environ[key] = "1"
     sys.addaudithook(no_network)
     from .ambiguity import outputs, study
+    from .phase import outputs as phase_outputs
     from .study import synthetic
     out.mkdir(parents=True)
     results = out/"results"
     info = synthetic(results, workers)
-    for name, raw in outputs(study()).items():
+    for name, raw in (outputs(study()) | phase_outputs()).items():
         with (results/name).open("xb") as fp:
             fp.write(raw)
     note = build_page(results, out/OUTPUT.name)
     note.update(workers=workers, base_rows=info["metrics"],
+                phase_rows=len(strict_load((results/"phase-control-metrics.json").read_bytes())),
                 supplement_rows=len(strict_load((results/"ambiguity-metrics.json").read_bytes())))
     with (out/"receipt.json").open("xb") as fp:
         fp.write(encode(note))

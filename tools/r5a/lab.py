@@ -11,6 +11,7 @@ FOLDER = Path(__file__).resolve().parent
 DATA = ROOT/"reports/codex/r5a/data"
 OUTPUT = ROOT/"examples/r5a/HealthHub-Renal-Prediction.html"
 APPROVED = {
+    "phase-control": "92f9be2220a07730079c86ee7ac133f3f454c4400f0a11fba167460baa13484e",
     "ambiguity": "a7dc471667b57315e71bb93bb7b0386a1f8bc023b9dc2fa70d31817aabd68d58",
     "fixtures": "8bbcd8a02aea9afdfdcd2b45c97f7871b47311b8b36d9134f233ac0acfc7855b",
     "development-metrics": "6f9bf470c69208d359bc39855c043186d4ce24200f19d45959d68c20194bd9c3",
@@ -64,6 +65,7 @@ def payload(*, synthetic_dir=DATA):
     synth = reviewed("synthetic", "synthetic", synthetic_dir=synthetic_dir)
     wideband = reviewed("ambiguity", "synthetic", synthetic_dir=synthetic_dir)
     data = reviewed("fixtures", "synthetic", synthetic_dir=synthetic_dir)
+    phase = reviewed("phase-control", "synthetic", synthetic_dir=synthetic_dir)
     return dict(sha=CONFIG_HASH, plan=PLAN, columns=COLUMNS, channels=CHANNELS, models=CFG["models"],
                 weak=CFG["assessment"]["beat_signal_floor"], eps=CFG["mask"]["relative_norm_floor"],
                 cases=data["cases"], pair=data["pairing"], row=synth["row_fixture"]["errors"],
@@ -73,13 +75,14 @@ def payload(*, synthetic_dir=DATA):
                 noise={ch: synth["phase_only"][ch]["rotate_template"]["S_c"] for ch in CHANNELS},
                 failures={k: {key: row[key] for key in ("value", "reason", "status")}
                           for k, row in synth["failures"].items()},
-                development=summary)
+                phase_control=phase["summary"], development=summary)
 
 
 def render(*, synthetic_dir=DATA):
     template, css = [(FOLDER/f).read_text(encoding="utf8") for f in ("lab.html", "lab.css")]
     js = "\n".join((FOLDER/f).read_text(encoding="utf8")
-                   for f in ("math.js", "charts.js", "tables.js", "instrument.js", "summary.js", "lab.js"))
+                   for f in ("math.js", "charts.js", "tables.js", "instrument.js", "phase.js",
+                             "summary.js", "lab.js"))
     data = encode(payload(synthetic_dir=synthetic_dir)).decode().replace("<", "\\u003c")
     require("</script" not in js.lower() and "</style" not in css.lower(), "unsafe resource")
     code_hash = b64encode(sha256(js.encode()).digest()).decode()

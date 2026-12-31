@@ -64,8 +64,8 @@ async function run() {
     await p.goto(url);
     assert.equal(await p.evaluate(()=>navigator.onLine),false);
     assert.equal(await p.locator("h1").first().textContent(),"逐搏流量实验台");
-    const capture=async name=>{
-      const png=await p.screenshot({path:path.join(dir,name+".png")});
+    const capture=async (name,node=p)=>{
+      const png=await node.screenshot({path:path.join(dir,name+".png")});
       screens.push({name,sha256:hex(png)});
     };
     const csv=async (name,params)=>{
@@ -153,10 +153,21 @@ async function run() {
       root.factors.push(key);
     }
     await p.locator("[data-factor=lowpass_hz]").click();
-    for(const [rp,fc] of [[4.5,5],[9,10],[18,20],[36,40],[40,100]]) {
+    for(const [rp,fc,noise] of [[4.5,5,0],[9,10,.02],[18,20,.1],[36,40,.3],[40,100,.1]]) {
+      const btn=p.locator('[data-noise="'+noise+'"]');
+      await btn.click();
+      assert.equal(await btn.getAttribute("aria-pressed"),"true");
+      const skills=await p.locator(".phase-meter b").allTextContents();
+      assert.equal(skills.length,4);
+      assert.equal(skills[1],noise===0?"不可评估":"≈ 0");
+      assert(Number(skills[3])>0);
+      if(fc===20) {
+        await p.locator("#phaseStudy").evaluate(e=>e.scrollIntoView({block:"center"}));
+        await frame(p);await capture("phase",p.locator("#phaseStudy"));
+      }
       await p.locator("#rp").fill(String(rp));
       await p.locator("#cutoff").fill(String(fc));
-      await csv("tone"+rp,{page:"contrast",rp,fc});
+      await csv("tone"+rp,{page:"contrast",rp,fc,noise,skills});
     }
     await p.locator("#fcReset").click();assert.equal(await p.locator("#cutoff").inputValue(),"20");
     await p.locator("#truth").click();assert.equal(await p.locator("#rp").inputValue(),"18");
@@ -176,6 +187,14 @@ async function run() {
       for(const name of ["lab","contrast","record","method"]) {
         await go(p,name);geometry.push(await layout(p,name));
         if (name==="lab"&&w===390) await capture("narrow");
+        if (name==="contrast") {
+          assert.equal(await p.locator("#phaseBars").evaluate(el=>[...el.querySelectorAll("div,b,small")]
+            .filter(n=>n.scrollWidth>n.clientWidth+1&&n.clientWidth).length),0);
+          if(w===390) {
+            await p.locator("#phaseBars").evaluate(e=>e.scrollIntoView({block:"center"}));
+            await frame(p);await capture("phasephone",p.locator("#phaseStudy"));
+          }
+        }
         if (name==="lab"&&w<=390) {
           await p.locator("[data-preset=shuffle]").click();
           await p.locator("#residual").check();

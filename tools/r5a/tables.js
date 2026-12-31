@@ -62,7 +62,7 @@ function showSweep() {
       per(r.Rp_bias_median,1),per(r.Rd_bias_median,1),per(r.C_bias_median,1),
       r.valid+" / "+r.trials,r.failed_starts+" / "+r.total_starts]));
   const sum=k=>D.sweep.reduce((b,a)=>b+a[k],0);
-  el("startCount").textContent=`总计 ${sum("trials")/2} 组（含无扰动），两种拟合共 ${sum("total_starts")} 个起点。${sum("failed_starts")} 个起点达到迭代上限，保留失败并从同组已收敛起点择优。每组只改变一个因素。导出包含当前因素及下方解析例。`;
+  el("startCount").textContent=`总计 ${sum("trials")/2} 组（含无扰动），两种拟合共 ${sum("total_starts")} 个起点。${sum("failed_starts")} 个起点达到迭代上限，保留失败并从同组已收敛起点择优。每组只改变一个因素。导出含当前因素、相位反例所选噪声档和下方解析例。`;
 }
 function showTone() {
   ui.tone=equalTone(+el("rp").value,D.truth[0],D.cases.high.period_s);

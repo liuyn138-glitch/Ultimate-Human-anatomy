@@ -120,6 +120,21 @@
     <div class="scroll" id="perturbations" tabindex="0"></div>
     <p class="note" id="startCount"></p>
   </article>
+  <article class="panel wide" id="phaseStudy">
+    <div class="row"><h2>对齐后，还能跟上逐搏变化吗？</h2><small>追加反例 · 预计算</small></div>
+    <p>两组都把压力和流量一起平移，时刻抖动的标准差为 8 ms。A 组重复同一个物理搏形，B 组让压力和流量的幅值一起变化。切换流量噪声，比较先后两次评分。</p>
+    <div class="chips" role="group" aria-label="合成观测噪声水平">
+      <strong>流量噪声</strong>
+      <button data-noise="0">无噪声</button><button data-noise="0.02">2%</button>
+      <button data-noise="0.1" aria-pressed="true">10%</button><button data-noise="0.3">30%</button>
+    </div>
+    <div id="phaseBars" aria-live="polite"></div>
+    <p id="phaseConclusion" class="message"></p>
+    <p class="note">每组 8 个种子。柱长表示两列等权后，合同 RCR 中心化技能的中位数，满分 1。对齐时每搏按压力基频旋转预测和目标，E 不变。联合满足指严格 D &lt; 0 和原双列跟踪规则同时成立。无噪声时解析平局，若对齐后没有变异，技能不可评估。这里是合成组数，不是动物成功率。</p>
+    <details><summary>这个相位模板和固定模板有何区别？</summary>
+      <p>先按每搏的压力相位对齐训练流量，求出一条共同模板。测试时只按当搏的压力基频相位转回，不读取压力幅值和高次谐波。固定物理搏形组中，这个预测与自由传递函数在每一搏都等价。对齐也可能消去真实的生理相位信息，因此这项诊断不替换主评分。</p>
+    </details>
+  </article>
   <article class="panel wide">
     <div class="row"><h2>不同的参数，同一个基频</h2><span class="live"><i></i>解析重算</span></div>
     <p>固定总阻力 80 和周期 310 ms，只观察直流和基频。改变近端阻力，按等幅条件解出顺应性，再用时差抵消相位差。两组参数能在已知频率给出相同解。第二谐波是假设额外激励。</p>
