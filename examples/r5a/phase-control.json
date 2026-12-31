@@ -1,0 +1,34 @@
+{
+  "schema": "healthhub.r5a.phase_control.v1",
+  "version": "1.0.0",
+  "exploratory": true,
+  "primary_unchanged": true,
+  "synthetic_only": true,
+  "prior_results_seen": true,
+  "seeds": [
+    53302,
+    53303,
+    53304,
+    53305,
+    53306,
+    53307,
+    53308,
+    53309
+  ],
+  "amplitude": {
+    "clock_only": 0,
+    "input_change": 0.25
+  },
+  "noise_fraction": [
+    0,
+    0.02,
+    0.1,
+    0.3
+  ],
+  "jitter_sd_ms": 8,
+  "period_s": 0.31,
+  "beats": 200,
+  "reference": "pressure_fundamental_pre_align",
+  "noiseless_tie": "report_float_exclude_strict_counts",
+  "common_config_sha256": "b17fa049318c95df3a433625bfb5e67989e5be056cf9c3a38cc622d14fab251e"
+}
