@@ -83,6 +83,7 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 3. 真实显卡、Firefox、Safari 与真实手机上的查看器测试。
 4. 解剖形态的专业审阅。
 5. R4 复核单的人工填写。
+6. R5 数据的许可。
 
 最重要的未决科学风险：模型参数没有任何实测数据约束，见 ROADMAP.md 第 1 节。
 
@@ -103,4 +104,4 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 
 后续研究 R4（从公开影像得到管腔与中心线）的算法部分已完成，见 [R4.md](R4.md)。左右与连接的人工核对待完成，使用[复核单](results/r4_review.html)。
 
-后续研究 R5（用实测压力与流量检验模型）的计划见 [R5_PLAN.md](R5_PLAN.md)，待确认。
+后续研究 R5（用实测压力与流量检验模型）的计划见 [R5_PLAN.md](R5_PLAN.md)。已暂停，等待作者写明数据许可。
