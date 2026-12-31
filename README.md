@@ -8,7 +8,7 @@
 
 ## R3 研究预览 · 脉搏波实验室
 
-[下载中文离线实验台](https://raw.githubusercontent.com/liuyn138-glitch/Ultimate-Human-anatomy/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781/examples/r3/HealthHub-Pulse-Wave.html) · [研究报告](reports/codex/r3/README.md) · [方程与边界](docs/r3/MODEL.md) · [一条命令复算](reports/codex/r3/REPRODUCE.md) · [草稿 PR #19](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/19)
+[下载中文离线实验台](https://raw.githubusercontent.com/liuyn138-glitch/Ultimate-Human-anatomy/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781/examples/r3/HealthHub-Pulse-Wave.html) · [七页中文指南](reports/codex/r3/HealthHub-R3.pdf) · [研究报告](reports/codex/r3/README.md) · [方程与边界](docs/r3/MODEL.md) · [一条命令复算](reports/codex/r3/REPRODUCE.md) · [草稿 PR #19](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/19)
 
 把 [HealthHub-Pulse-Wave.html](examples/r3/HealthHub-Pulse-Wave.html) 保存到本机后双击打开。点击「回波到中点」，在约 29 ms 处切换末端阻力。再给流量仪加 5 ms 延迟，比较物理波与观测曲线。模型对照页展示了两种均流相同、出口谐波却明显不同的情形。
 

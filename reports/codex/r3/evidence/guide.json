@@ -1,0 +1,49 @@
+{
+  "bookmarks": 7,
+  "bytes": 1025995,
+  "checked_page_titles": [
+    "脉搏波的延迟",
+    "同一股流量",
+    "均流相同",
+    "两种波速",
+    "峰时接近",
+    "取样周期",
+    "工程复核"
+  ],
+  "duplicate_build_equal": true,
+  "embedded_subsets": [
+    "/AAAAAA+Consolas",
+    "/AAAAAA+MicrosoftYaHei-0",
+    "/AAAAAA+MicrosoftYaHei-Bold-0",
+    "/AAAAAA+SegoeUI",
+    "/AAAAAA+SegoeUI-Bold",
+    "/AAAAAB+MicrosoftYaHei-0",
+    "/AAAAAB+MicrosoftYaHei-Bold-0",
+    "/AAAAAC+MicrosoftYaHei-0"
+  ],
+  "inspected_renderers": [
+    "poppler (all pages)",
+    "PDFium (curve regions, pages 3 and 5)"
+  ],
+  "links": [
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/19",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781/docs/r3/MODEL.md",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/codex/healthhub-r3/reports/codex/r3/results/decision.csv",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/codex/healthhub-r3/reports/codex/r3/CLOCKS.md",
+    "https://doi.org/10.1002/cnm.2732",
+    "https://doi.org/10.6084/m9.figshare.1586944.v1",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/4262329acfd9b788e4cd4f7cab3a52fb7d79690c",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/codex/healthhub-r3/reports/codex/r3/README.md",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/codex/healthhub-r3/reports/codex/r3/failures/README.md",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/codex/healthhub-r3/reports/codex/r3/REPRODUCE.md",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/codex/healthhub-r3/docs/r3/HANDOFF.md",
+    "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/19"
+  ],
+  "pages": 7,
+  "sha256": "d9cfdbc14221570fba034f322ba07b2e0b91f6843a5346da43f30c00244a0897",
+  "versions": {
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.9"
+  }
+}

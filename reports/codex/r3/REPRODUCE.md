@@ -11,13 +11,14 @@
 在当前研究分支的干净检出目录运行。需要 Windows x64、标准 CPython 3.12 和支持 `--python` 的 pip、Node.js、Chrome 及 Git。先把 Node.js 和 Python 放在当前终端可用的路径。`build/my-r3` 必须是新目录，建议留出 2 GB 以容纳依赖、过程记录和缓存。不需要管理员、Blender、CUDA、云端账户或私有数据。
 
 ~~~powershell
-python -m tools.r3.bootstrap --out build/my-r3 --workers 5
+python reports/codex/r3/review.py --out build/my-r3 --workers 5
 ~~~
 
+- [统一入口](review.py)调用原有 12 个阶段，并核对数据归档、执行 8 个记录负对照、7 个时间窗测试、5 个归一化测试，复算两个补充研究。最外层回执为 `build/my-r3/review.json`。见[相邻周期和分母](WINDOWS.md)。
 - [准备程序](../../../tools/r3/bootstrap.py)只在新目录创建虚拟环境并解包经 SHA-256 检查的 Playwright 和 playwright-core，版本 1.63.0。Python 只取[锁定轮包和哈希](../../../examples/r3/windows-py312.lock)，其中引用[原体网格锁](../../../research/renal_lumen/windows-py312-volume.lock)。采用 `--no-deps --only-binary=:all: --require-hashes`。自动检查常见 Chrome 安装位置，非默认位置追加 `--chrome "D:\Apps\Chrome\Application\chrome.exe"` 并按实际路径修改。
 - 准备阶段需要 PyPI、npm 和 Figshare。输入为[原始说明、A 和 B](../../../examples/r3/inputs.json)及[补充登记的胸主动脉包](../../../examples/r3/origins.json)。用 HTTPS 下载并核对长度和 SHA-256。输入不可得时完整流程不能声明通过。也可预先提供这四个文件、七个 wheel 及两个 tgz，分别指定 `--data build/inputs --wheelhouse build/wheels --node-archives build/node-archives`。这里的离线浏览器实验无须这些开发依赖。
 - [运行程序](../../../tools/r3/reproduce.py)依次执行最小环境、完整单测、有限体积求解、波形比较、时差研究、文献取样原点、独立收支与空间 ODE、双传感器反演、独立反演检查、生成中文页、离线浏览器和导出核对。浏览器使用独立的 offline 上下文，拦截外部请求并禁止 Service Worker。没有改变系统联网设置。
-- 输出在 `build/my-r3/replay`。先看 `replay.json` 及各阶段的 `.stage.json` 和 `.log`。受测平台启用 `--exact` 检查生成页与随分支提交的文件是否逐字节一致。错误退出后保留原目录，不在旧结果上续写。其他系统的浮点、字体、浏览器可能导致差异。请保留原始差值和环境，分开判断数值与字节相等。
+- 主研究输出在 `build/my-r3/study/replay`。先看 `replay.json` 及各阶段的 `.stage.json` 和 `.log`。受测平台启用 `--exact` 检查生成页与随分支提交的文件是否逐字节一致。错误退出后保留原目录，不在旧结果上续写。其他系统的浮点、字体、浏览器可能导致差异。请保留原始差值和环境，分开判断数值与字节相等。
 - 主命令只复算本地研究。历史正式验收、跨 VTK 版本回归、第三方构建和其他作者的提交需要各自的输入与审查，见[旧版](regression/README.md)、[云端](CLOUD.md)、[第三方](cloud/SKYLINE.md)。它们不作为本地重算的隐式前提。
 
 ## 快速校验这份记录
@@ -27,14 +28,14 @@ python -m tools.r3.bootstrap --out build/my-r3 --workers 5
 ~~~powershell
 python -S reports/codex/r3/verify.py
 python -S reports/codex/r3/verify_controls.py
-python -S reports/codex/r3/verify.py --replay build/my-r3/replay
+python -S reports/codex/r3/verify.py --replay build/my-r3/study/replay
 ~~~
 
 [校验器](verify.py)先查 [SHA256SUMS](SHA256SUMS)，然后核对受测版本、单测 ID 与跳过、阶段退出、导出摘要和失败计数。它另用 CSV 对每个窗重算归一化关系和全局最大值，从幅相预算复判 1,260 行，再核对探索性试验的执行数。`--replay` 额外检查 40 份归档、38 份估计、40 份轻量文件和 14 份 CSV 下载。新机器上即使数值非常接近，逐字节检查也可能失败。该程序核对的是一份特定版本的记录，不能替代重新求解、外部验证或发行验收。
 
 另有[八种内存负对照](verify_controls.py)及[实际拒绝结果](evidence/record-controls.json)。在不修改原件的条件下，逐一删除阶段、跳过完整测试、篡改时差下的物理摘要、替换下载、隐瞒一次未成功的启动、漏掉收支、清零前缀或把无法判别项改成可用。原件通过，八种篡改均被拒绝。
 
-若只想复现实际受测代码，可在另一个目录精确检出以下版本。其后的文档和报告自检脚本在审查分支上，计算入口和实验页面固定为以下 SHA。
+若只想复现原先的数值和网页，可在另一个目录精确检出以下版本。该提交之后增加了资料核查脚本和报告。要复算相邻周期、RMS 及全套证据，请使用上述统一入口所在的 [4262329acfd9b788e4cd4f7cab3a52fb7d79690c](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/4262329acfd9b788e4cd4f7cab3a52fb7d79690c) 或本报告所在的研究提交。受测数值程序和 HTML 内容保持一致。
 
 ~~~powershell
 git clone --single-branch --branch codex/healthhub-r3 --no-tags https://github.com/liuyn138-glitch/Ultimate-Human-anatomy.git hh-r3-study
@@ -88,3 +89,32 @@ python -m tools.r3.reproduce --workers 5 --out build/full-study --data build/inp
 - [工作批浏览器](platform/browser.json)与[最新干净检出](evidence/clean-browser.json)的 14 组测试、14 份 CSV、6 张 PNG 均相同。4 种视口宽度、4 个标签页无横向溢出，外部请求和记录的脚本异常均为零。篡改元数据时阻止使用。43,520 行下载包括 32,481 行全场。全场与独立读取原生记录的最大绝对差为压力 $3.46\times10^{-11}$ Pa、流量 $5.25\times10^{-21}$ m³/s 以内。0、+5、−9.95 ms 三种观测下真实量的 CSV 哈希相同。
 - [第一版干净检出](evidence/earlier-replay.json) 68a1875 为 193 项、12 组浏览器操作。[第二版](evidence/second-replay.json) e2bb5b2 为 196 项、13 组，原界面和截图放在 [web](web/browser.json)。第二版一张移动截图曾出现[像素差异](evidence/second-comparison.json)。当前页面以 [platform](platform/browser.json) 为准。各版没有加总计分。
 - 主求解输出的每项 `trace.npz` 含最后一个窗的端点时序、RK 体积凭据、末态和选定时刻的单元场。`trace` 的 9 列是入口、中点、出口各一对面积和体积流量，接储压、管内容积和远端流出。`receipts` 每行是一个时间步的入口、接口、远端、入口绝对流量的 RK 积分，单位 m³。前面周期仅保留逐窗摘要，需要完整过程时重新运行。重算此前的逐步明细需在该窗进入下一周期前读取内存中的记录。
+
+## 单文件在第二个浏览器上的独立检查
+
+在 Windows Edge 159.0.4402.78，用 [browser.cjs](../../../tools/r3/browser.cjs) 加载本地交付文件，复跑相同 14 组交互，并由 [exports.py](../../../tools/r3/exports.py) 从前一次干净检出的原始归档独立核对。测试使用临时离线上下文。[Edge 日志](platform/edge.json)的 16 个布局检查和 14 个下载与 Chrome 完全相同，导出核对 JSON 的 SHA-256 都是 `8f7e8db209c4281ef74ad0cacd49747084e10cae6a1160213a9967bf85185e32`。
+
+[跨浏览器比较](platform/edge-comparison.json)显示 6 张截图中 5 张字节一致，窄屏截图为 390 × 2,988。相对当前 Chrome 的窄屏图，有 33,098 个像素不同。单个颜色通道最大绝对差 2/255。Edge 这张图与[较早一次 Chrome 窄屏截图](evidence/second-mobile.png)字节相同。差异不足以归因于某种浏览器内核。没有改写差异图。
+
+下面的路径采用统一命令生成的目录结构。浏览器测试另选新目录，先确认实际安装的浏览器路径。命令只在当前终端设置测试进程所需变量。
+
+~~~powershell
+$study = 'build/my-r3/study'
+$r = "$study/replay"
+$env:NODE_PATH = (Resolve-Path "$study/node_modules").Path
+$env:HH_CHROMIUM = Join-Path ${env:ProgramFiles(x86)} 'Microsoft/Edge/Application/msedge.exe'
+node tools/r3/browser.cjs examples/r3/HealthHub-Pulse-Wave.html build/edge-check
+& "$study/venv/Scripts/python.exe" -m tools.r3.exports --raw "$r/solve" --waves "$r/waves" --clocks "$r/timing" --origins "$r/origins" --independent "$r/independent" --sensors "$r/sensors" --web build/edge-check --lab "$r/lab" --out build/edge-exports.json
+~~~
+
+[总览的四行读数](platform/demonstration.csv)取自上述下载，按文件名和 SHA-256 定位。在忽略以井号开头的元数据行后按 `t_s=0.029`、`x_m=0.04` 选取唯一行。时差 +5 ms 的高阻流量观测还用 `t_s=0.024` 的物理流量复核过。
+
+## 图文指南
+
+[七页 PDF](HealthHub-R3.pdf)可单独阅读。第一页直接解码网页内经摘要核对的高阻计算场，第三、五页从已发布的 CSV 生成曲线。表格、向量图与文字均由[本地生成程序](brief.py)排版。需要 Windows 自带的微软雅黑、Segoe UI 和 Consolas，以及含 ReportLab 4.4.9 的独立 Python。主研究与交互页无需 ReportLab。输出文件须为新路径。
+
+~~~powershell
+python reports/codex/r3/brief.py --out build/HealthHub-R3.pdf
+~~~
+
+[文件复查](evidence/guide.json)记录文档哈希、字体子集、7 页、7 书签与 13 项资源链接。已用 Poppler 逐页渲染，用 pypdf 核对文本、书签和链接，用 PDFium 复检两张曲线图区。时间元数据固定到扩展复核程序的提交时间以便复算。Windows 字体版本和排版依赖会影响逐字节结果。

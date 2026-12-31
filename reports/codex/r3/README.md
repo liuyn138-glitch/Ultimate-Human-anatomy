@@ -1,6 +1,6 @@
 # HealthHub R3 研究报告 · 什么时候必须考虑波传播
 
-[下载中文离线实验台](https://raw.githubusercontent.com/liuyn138-glitch/Ultimate-Human-anatomy/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781/examples/r3/HealthHub-Pulse-Wave.html) · [仓库内单文件](../../../examples/r3/HealthHub-Pulse-Wave.html) · [草稿 PR #19](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/19) · [受测实现 ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781)
+[下载中文离线实验台](https://raw.githubusercontent.com/liuyn138-glitch/Ultimate-Human-anatomy/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781/examples/r3/HealthHub-Pulse-Wave.html) · [七页中文图文指南](HealthHub-R3.pdf) · [仓库内单文件](../../../examples/r3/HealthHub-Pulse-Wave.html) · [草稿 PR #19](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/19) · [受测实现 ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781)
 
 2026-12-31 UTC。**研究结论只涉及参考数值解与合成试验。** 主问题是在已有的零维三元 Windkessel 支路上加入一段弹性管后，哪些观测足以支持换模型或调整参数。以下量值来自[非线性求解器](../../../hh/pulse/solver.py)、独立解析与数值解、预先设定的可证伪检验。这里的独立计算路径没有外部审稿人的含义。[云端独立复核请求](../../../docs/r3/HANDOFF.md)仍待回复。
 
@@ -11,7 +11,7 @@
 
 ## 实验台操作
 
-单击下载链接后用浏览器另存为 `HealthHub-Pulse-Wave.html`，或直接打开克隆中的同名文件。无需服务器、联网或 Python。HTML 共 4,705,206 字节，SHA-256 为 `1a95f8afc2608fddeabbc2f1df4aed372f7e52e4c0620650c6475ecfaaffeda4`。浏览器验收采用 Windows Chrome，其他浏览器未逐一验证。
+单击下载链接后用浏览器另存为 `HealthHub-Pulse-Wave.html`，或直接打开克隆中的同名文件。无需服务器、联网或 Python。HTML 共 4,705,206 字节，SHA-256 为 `1a95f8afc2608fddeabbc2f1df4aed372f7e52e4c0620650c6475ecfaaffeda4`。已在 Windows 的 Chrome 和 Edge 断网测试。其他浏览器未逐一验证。
 
 ![高阻状态下的沿程压力、三个测点、时空图及出口储量](platform/propagation.png)
 
@@ -23,6 +23,15 @@
 | [基准复核](platform/validation.png) | 比较有黏、无黏脉冲及颈总动脉四个指标，查看半径和压降 | 粗网格可能误给很好的峰时。半径未通过正文 1% 的更严要求 |
 
 显示的是一维截面平均量。波形与反演分布均为离线预计算。切换负载会换用另一套实际求解的场。时空图共 81 个位置、401 个时刻，时间步长 0.125 ms。显示半径变形放大 15 倍。A 和 Q 在时间上线性插值，p 按壁律重算。两端取特征边界值，中点采用高阶重构，其余位置在单元中心与端点间线性插值。孤立脉冲的时钟移出窗口时观测留空。周期工况与孤立脉冲有不同的初态和远端压力。[生成器](../../../tools/r3/lab.py) · [导出核对](platform/exports.json) · [窄屏截图](platform/mobile.png)
+
+**可在页面直接复查的读数**　点「回波到中点」，在 29.000 ms、40 mm 处切换负载和钟差。以下按[实际 CSV 导出](platform/demonstration.csv)保留三位小数。+5 ms 时仪器显示 24 ms 的流量值。
+
+| 负载和钟差 | 压力 mmHg | 面积 mm² | 真实 Q mL/s | 仪器 Q mL/s |
+|---|---:|---:|---:|---:|
+| 低阻，同步 | 92.136 | 27.992 | +1.683 | +1.683 |
+| 匹配，同步 | 95.077 | 28.282 | −0.046 | −0.046 |
+| 高阻，同步 | 97.521 | 28.524 | −1.506 | −1.506 |
+| 高阻，流量晚 5 ms | 97.521 | 28.524 | −1.506 | −0.186 |
 
 ## 实验结论与未通过项
 
@@ -36,6 +45,8 @@
 | 传感器探索 | 46 个条件，8 个欠秩。带噪 19,456 组均有成功估计，58,368 次优化启动中 1 次超限 | [配对结果](sensors/sensors.csv) · [估计摘要与失败编号](sensors/sensors.json) · [独立回算](sensors/verification.json)。1,474 组触边，未剔除 |
 | 两代 VTK | 9.3.1 的原始失败已复现。两版均能用原阈值检查 214,272 个四面体 | [两样本校准](regression/README.md)。两版均为 Windows 实跑。未知或混合约定明确拒绝 |
 
+**补充复核有一项新发现。** 使用作者原始 1D 数表按 +56 行截取，第九周期复现 92/96 项，其中 24 个 RMS 全部落入两位小数的舍入范围。更换到相邻第八周期，从 7.756 s 开始，DCG 从 7.757 s 开始，得到 **96/96**。同一周期循环取样与连续截取的结果一致。[复核过程与原始数据](WINDOWS.md)包含 4,256 个指标和 22 个缺段。这个问题与本地求解器的半径误差分别处理。主方案结果不变。
+
 基准 A、B 采用 [Boileau 等，2015](https://doi.org/10.1002/cnm.2732)的[公开配套数表](https://doi.org/10.6084/m9.figshare.1586944.v1)。3D 参考列来自论文数值解。本地未进行新的三维流场计算。C 与传感器研究均为独立合成条件。没有把旧的四段人工缩放试样视为解剖网络，也没有把逐面流量当作点速度。无法从这些结果判断个体管径、临床风险或治疗效果。
 
 ## 验证与复核路径
@@ -45,7 +56,10 @@
 | [Windows 完整环境，VTK 9.5.2](evidence/tests.json) | 201 | 0 | 0 |
 | [独立环境，VTK 9.3.1](evidence/full931.json) | 201 | 0 | 0 |
 | [Python -S 最小依赖](evidence/minimal.json) | 83 | 0 | 118 |
-| [离线浏览器交互](platform/browser.json) | 14 | 0 | 0 |
+| [Chrome 离线浏览器交互](platform/browser.json) | 14 | 0 | 0 |
+| [Edge 离线浏览器交互](platform/edge.json) | 14 | 0 | 0 |
+| [档案窗口与分母对照](WINDOWS.md) | 12 | 0 | 0 |
+| [报告完整性负对照](evidence/record-controls.json) | 8 | 0 | 0 |
 | [本地预注册数值检查](results/checks.json) | 10 | 0 | 0 |
 | [正文严格口径的 B 组 RMS](results/B.json) | 3 | 1 | 0 |
 
@@ -54,9 +68,9 @@
 | 需要复核的内容 | 入口 |
 |---|---|
 | 主方案、方程、单位、边界、能量和稳定性 | [预注册协议](../../../docs/r3/PROTOCOL.md) · [模型推导](../../../docs/r3/MODEL.md) · [输入来源和 SHA-256](../../../examples/r3/inputs.json) |
-| 探索性研究登记 | [论文时间原点](../../../docs/r3/ORIGINS.md) · [空间积分和未知波速](../../../docs/r3/CROSSCHECK.md) · [双传感器带噪比较](../../../docs/r3/SENSORS.md) |
+| 探索性研究登记 | [论文时间原点](../../../docs/r3/ORIGINS.md) · [空间积分和未知波速](../../../docs/r3/CROSSCHECK.md) · [双传感器带噪比较](../../../docs/r3/SENSORS.md) · [相邻周期](../../../docs/r3/WINDOWS.md) · [RMS 分母](../../../docs/r3/RMS.md) |
 | 工程与研究复算 | [完整命令、运行资源及复验](REPRODUCE.md) · [运行回执](evidence/replay.json) · [跨批次比较](evidence/comparison.json) · [文件哈希](SHA256SUMS) |
 | 保留证据 | [失败与修正](failures/README.md) · [第三方 Skyline 诊断](cloud/SKYLINE.md) · [旧版严格验收](regression/README.md) |
 | 云端协作 | [PR #20、#21 和 R5 分支的本地复核](CLOUD.md) · [英文独立复核交接](../../../docs/r3/HANDOFF.md) |
 
-下一步优先做共用时间基准的双位置独立复验，按已知延时注入测试仪器带宽、相关噪声和缓慢漂移。在扩大模型前先冻结对未用波形的预测，并解决颈总动脉原始列与印刷表的差异。管腔方向另需完成独立人工复核与截面积分端点约定。没有新的几何和材料证据前不将这根管映射到人体。
+下一步优先做共用时间基准的双位置独立复验，按已知延时注入测试仪器带宽、相关噪声和缓慢漂移。在扩大模型前先冻结对未用波形的预测，并确认颈总动脉采用的周期、源文件及胸主动脉的归一化约定。管腔方向另需完成独立人工复核与截面积分端点约定。没有新的几何和材料证据前不将这根管映射到人体。
