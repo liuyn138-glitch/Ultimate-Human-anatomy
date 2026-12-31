@@ -1,0 +1,99 @@
+{
+  "base": "17032bc505f6c038b93f0eb26a30e89f5bce9eb8",
+  "cells": 400,
+  "cloud_area_as_published_m2": 2.8274000000000007e-05,
+  "cycle": 9,
+  "harmonized_area_m2": 2.8274333882308137e-05,
+  "inflow_terms": 26,
+  "initial_pressure_flow_pc": [
+    0,
+    0,
+    0
+  ],
+  "normalization": [
+    "point",
+    "peak",
+    "peak",
+    "peak"
+  ],
+  "offsets": {
+    "55": {
+      "input_max_abs_m3_s": 9.317362419797304e-21,
+      "local_rms_pct": [
+        0.31261734343234077,
+        0.34924970654940074,
+        1.1088763457438664,
+        4.165602539829111
+      ],
+      "matched_cloud_rms_pct": [
+        0.31261727313428794,
+        0.3492497067938871,
+        1.1088761617174825,
+        4.165602688268759
+      ],
+      "max_abs_between": [
+        1.9357941383191246e-07,
+        1.4101141587730126e-07,
+        6.2221951610194615e-09,
+        3.725088731920678e-08
+      ],
+      "max_cfl": 0.4403300555539917,
+      "nine_cycle_prefix_over_abs_inlet": 1.92596995767451e-12,
+      "primary": true,
+      "rms_abs_between": [
+        4.276973896948946e-08,
+        2.1754696103783808e-08,
+        1.3747416101171196e-09,
+        6.2454643272641466e-09
+      ],
+      "source_csv_sha256": "35fd1ec50b822d01aaca16008552bffaed31e2c0567e73676b27c6476702d697"
+    },
+    "56": {
+      "input_max_abs_m3_s": 9.317362419797304e-21,
+      "local_rms_pct": [
+        0.23725619219370622,
+        0.2831840297878734,
+        0.999423424503466,
+        4.26836230874518
+      ],
+      "matched_cloud_rms_pct": [
+        0.2372560734032444,
+        0.28318402114675806,
+        0.9994232077264869,
+        4.268362434040738
+      ],
+      "max_abs_between": [
+        1.9175273102689516e-07,
+        1.4055876285112845e-07,
+        6.163481529840309e-09,
+        3.487220376352518e-08
+      ],
+      "max_cfl": 0.44033005555981736,
+      "nine_cycle_prefix_over_abs_inlet": 1.923469005693495e-12,
+      "primary": false,
+      "rms_abs_between": [
+        4.276987654932555e-08,
+        2.175532829747253e-08,
+        1.3747460248793127e-09,
+        6.2469025192357435e-09
+      ],
+      "source_csv_sha256": "0f7a7ffce709ca7b4f2b20fabaf574f01ceba84267000dbe3bf11cc9185ed1b3"
+    }
+  },
+  "period_s": 1.1,
+  "rows": 1100,
+  "schema": "healthhub.r5a.matched-benchmark.v1",
+  "source_sha256": {
+    "artery.py": "82e84b338e1fe73669aeb78ef87ab25b3fb4f985995b353c899b11bbb60e93cc",
+    "boileau.py": "0ebbfdd5cd112f1f5cd018572a1ba6ca9c9f39b6d0ab8389748e382a1b0358bd",
+    "data/boileau2015.json": "6a4927e565eb2dec1ae19716a97ab4858887bbff52c3f2e910a763d182b7f673",
+    "spec.py": "84a2191b5f79dc1a9a8e61c5628edd2f37e7e2ca3ee9082ae775389ab76c22de"
+  },
+  "steps_per_cycle": 57143,
+  "units": [
+    "kPa",
+    "mL/s",
+    "mm",
+    "kPa"
+  ]
+}

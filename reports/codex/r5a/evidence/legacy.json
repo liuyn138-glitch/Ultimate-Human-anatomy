@@ -1,0 +1,44 @@
+{
+  "comparison_sha256": "402961bd12303a44f0c79e941f2f4141944dd43e23081b1fc36f422c25f7fa3a",
+  "earlier_complete_rejected": "missing independent stage",
+  "earlier_not_run": {
+    "r4": "BLOCKED_ASSET: CT volumes not supplied, see ct_fetch.py",
+    "scene": "BLOCKED: needs --candidate with renal.blend and --bpy",
+    "viewer": "NOT_RUN: pass --viewer",
+    "vmtk": "BLOCKED_TOOL: VMTK or CT volumes not supplied"
+  },
+  "earlier_stage_verdict": "PASS",
+  "formal": {
+    "body_checks": 66,
+    "files": 14,
+    "hosted_body_omits_geometry": true,
+    "hosted_body_scene_equal": true,
+    "prior_mesh_table": {
+      "columns": [
+        "vertices_stored",
+        "vertices_merged",
+        "faces",
+        "boundary_edges_stored",
+        "boundary_edges_merged",
+        "nonmanifold_edges",
+        "components",
+        "duplicate_faces",
+        "closed"
+      ],
+      "differences": 0,
+      "meshes": 2234,
+      "signed_volume_digits": 6,
+      "stated_volume_exact": true,
+      "table_sha256": "f49b4cc77e95f5066da367c01fe27ed677f0770e5cafc545f368fa8a37ed3731"
+    },
+    "raw_laterality": "FAIL",
+    "renal_checks": 64,
+    "review_manifest": "20331c6c48d225bab524c1d1481478f632113c0e6a04a08b16c8e6270755202c",
+    "schema": "healthhub.release.independent_comparison.v1",
+    "source": "aca5ab771d13e4b262ff5c427ba51c3d805af4c8",
+    "tag": "healthhub-v0.1.0",
+    "total_bytes": 520637382
+  },
+  "pilot_earlier_report_sha256": "ddf1ca10938d59a96dbf731b359c3ef4ea922c28beb5e6e61d9239f8adf37e5d",
+  "release_sha256": "ac4c5e2ec90868625efe1a76db75c485e5fc024058c756287453f84c0a607fb7"
+}

@@ -1,0 +1,235 @@
+{
+  "evidence": {
+    "clinical": false,
+    "compared_checkout": {
+      "clean": true,
+      "head": "17032bc505f6c038b93f0eb26a30e89f5bce9eb8"
+    },
+    "compared_replay": true,
+    "csv_rows": 43520,
+    "failed_noisy_starts": 1,
+    "files": 210,
+    "linear_decisions": {
+      "0D": 455,
+      "1D": 669,
+      "ambiguous": 136
+    },
+    "paper_table": false,
+    "published_rms": {
+      "dp": true,
+      "dr": false,
+      "p": true,
+      "q": true
+    },
+    "scope": "record integrity only",
+    "steps": 17676813,
+    "tests": {
+      "full": {
+        "count": 201,
+        "passed": 201,
+        "skipped": 0
+      },
+      "minimal": {
+        "count": 201,
+        "passed": 83,
+        "skipped": 118
+      }
+    }
+  },
+  "replay": {
+    "arch": "AMD64",
+    "browser_groups": 14,
+    "end_vcs": {
+      "clean": true,
+      "head": "17032bc505f6c038b93f0eb26a30e89f5bce9eb8"
+    },
+    "html_sha256": "1a95f8afc2608fddeabbc2f1df4aed372f7e52e4c0620650c6475ecfaaffeda4",
+    "inputs": {
+      "Benchmark1_SinglePulseModel.zip": "da31f4730aa3236e6dd3a686cc92a9bc19887807122b7b31f73c0ae695a2f86e",
+      "Benchmark2_CommonCarotidArtery.zip": "976c9f8575ca68ce68f3edf8c8fbfd2ea2db19158d87f43a12a731905f0c30c1",
+      "Benchmark3_UpperThoracicAorta.zip": "a7017509e77f6f744a9b6bc74ad8e0ec1f5b0944692050daaabc570ea2647c1c",
+      "Data_README_1-6_consolidated.txt": "922dc96ddc0377fa7188550553bea6a953d96d1536e258584a3a491579bbfe29"
+    },
+    "numerical": {
+      "carotid_printed": {
+        "dp": true,
+        "dr": false,
+        "p": true,
+        "q": true
+      },
+      "clinical_validation": false,
+      "local": {
+        "carotid_local": true,
+        "conservation": true,
+        "damping": true,
+        "no_reflection": true,
+        "peak": true,
+        "reflection": true,
+        "registered_matrix": true,
+        "small_signal": true,
+        "transit": true,
+        "two_pressures": true
+      },
+      "paper_table_iv_all_within_rounding": false,
+      "paper_table_iv_raw": {
+        "benchmark": "carotid",
+        "compared": 96,
+        "max_abs_pp": 69.27568729056702,
+        "mean_abs_pp": 13.012078392749759,
+        "method": "timestamp",
+        "offset_ms": 0,
+        "within_half_digit": 45,
+        "within_pr20_range": 48
+      }
+    },
+    "rows": 43520,
+    "same_as_distributed": true,
+    "sampled_child_tree_peak_RSS_bytes": 918126592,
+    "seconds": 863.47,
+    "stages": [
+      {
+        "exit": 0,
+        "name": "minimal",
+        "sampled_child_tree_peak_RSS_bytes": 42655744,
+        "seconds": 2.992
+      },
+      {
+        "exit": 0,
+        "name": "tests",
+        "sampled_child_tree_peak_RSS_bytes": 253927424,
+        "seconds": 40.237
+      },
+      {
+        "exit": 0,
+        "name": "solve",
+        "sampled_child_tree_peak_RSS_bytes": 908595200,
+        "seconds": 553.763
+      },
+      {
+        "exit": 0,
+        "name": "waves",
+        "sampled_child_tree_peak_RSS_bytes": 287490048,
+        "seconds": 49.862
+      },
+      {
+        "exit": 0,
+        "name": "timing",
+        "sampled_child_tree_peak_RSS_bytes": 107896832,
+        "seconds": 47.858
+      },
+      {
+        "exit": 0,
+        "name": "origins",
+        "sampled_child_tree_peak_RSS_bytes": 141459456,
+        "seconds": 66.436
+      },
+      {
+        "exit": 0,
+        "name": "independent",
+        "sampled_child_tree_peak_RSS_bytes": 118747136,
+        "seconds": 6.183
+      },
+      {
+        "exit": 0,
+        "name": "sensors",
+        "sampled_child_tree_peak_RSS_bytes": 529227776,
+        "seconds": 61.889
+      },
+      {
+        "exit": 0,
+        "name": "sensor_audit",
+        "sampled_child_tree_peak_RSS_bytes": 41287680,
+        "seconds": 1.04
+      },
+      {
+        "exit": 0,
+        "name": "lab",
+        "sampled_child_tree_peak_RSS_bytes": 123310080,
+        "seconds": 5.086
+      },
+      {
+        "exit": 0,
+        "name": "browser",
+        "sampled_child_tree_peak_RSS_bytes": 918126592,
+        "seconds": 22.924
+      },
+      {
+        "exit": 0,
+        "name": "exports",
+        "sampled_child_tree_peak_RSS_bytes": 125513728,
+        "seconds": 4.024
+      }
+    ],
+    "status": "PASS",
+    "vcs": {
+      "clean": true,
+      "head": "17032bc505f6c038b93f0eb26a30e89f5bce9eb8"
+    },
+    "versions": {
+      "Pillow": "13.0.0",
+      "llvmlite": "0.46.0",
+      "numba": "0.63.1",
+      "numpy": "2.3.5",
+      "psutil": "7.2.2",
+      "scipy": "1.16.3",
+      "vtk": "9.5.2"
+    },
+    "workers": 5
+  },
+  "review": {
+    "checkout": {
+      "clean": true,
+      "head": "17032bc505f6c038b93f0eb26a30e89f5bce9eb8"
+    },
+    "numerical_record": "a66331dbe52d276c245269c8306644eb5010cda19c18813b84a57e93f67cedd0",
+    "scope": "reproduction of recorded research, no clinical or release verdict",
+    "seconds": 891.819,
+    "stages": [
+      {
+        "exit": 0,
+        "name": "bootstrap",
+        "seconds": 875.76
+      },
+      {
+        "exit": 0,
+        "name": "evidence",
+        "seconds": 1.919
+      },
+      {
+        "exit": 0,
+        "name": "record_controls",
+        "seconds": 0.413
+      },
+      {
+        "exit": 0,
+        "name": "window_controls",
+        "seconds": 0.261
+      },
+      {
+        "exit": 0,
+        "name": "windows",
+        "seconds": 3.486
+      },
+      {
+        "exit": 0,
+        "name": "rms_controls",
+        "seconds": 0.649
+      },
+      {
+        "exit": 0,
+        "name": "rms",
+        "seconds": 9.289
+      }
+    ],
+    "status": "PASS",
+    "supplement": {
+      "audit.json": "c40e31f4a0788a5440ea95652bfc98c5ec07e994293d0014fe1f5002566b707f",
+      "change.csv": "cbaac4a3cf0482c77862940bb86f86bb17e9fd3be884b8dba0d75f811c838f3d",
+      "denominators.json": "5dc4e4cfe54fef94d15a6f3547dd315c6b529e3bc04037b918520cb05c1c3c73",
+      "intervals.csv": "90f387d18b6ba51008103fc7112f3b9fa36cba9383c67a02957a555986221a03",
+      "slices.csv": "feaab60eafd8dce5d3b67844748ecc57417aecabf095094c296700ee42663e96",
+      "values.csv": "4117ad54cab80206f6799e482b67c785c4d8caee2605b52d2e6a6b71914d91ef"
+    },
+    "supplement_only": false
+  }
+}
