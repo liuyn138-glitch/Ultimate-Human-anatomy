@@ -1,0 +1,121 @@
+{
+  "case": "left_rp_x2",
+  "clip_ml_s": [
+    0,
+    18
+  ],
+  "fps": 30,
+  "items": [
+    {
+      "field": null,
+      "fj": "FJ1932",
+      "fma": "FMA3789",
+      "role": "abdominal_aorta",
+      "side": null
+    },
+    {
+      "field": null,
+      "fj": "FJ3441",
+      "fma": "FMA10951",
+      "role": "inferior_vena_cava",
+      "side": null
+    },
+    {
+      "field": null,
+      "fj": "FJ3659",
+      "fma": "FMA10951",
+      "role": "inferior_vena_cava",
+      "side": null
+    },
+    {
+      "field": "qin_ml_s",
+      "fj": "FJ3145",
+      "fma": "FMA7205",
+      "role": "kidney_L",
+      "side": "L"
+    },
+    {
+      "field": "qin_ml_s",
+      "fj": "FJ3147",
+      "fma": "FMA7204",
+      "role": "kidney_R",
+      "side": "R"
+    },
+    {
+      "field": "qin_ml_s",
+      "fj": "FJ2046",
+      "fma": "FMA14753",
+      "role": "renal_artery_L",
+      "side": "L"
+    },
+    {
+      "field": "qin_ml_s",
+      "fj": "FJ2038",
+      "fma": "FMA14752",
+      "role": "renal_artery_R",
+      "side": "R"
+    },
+    {
+      "field": "qout_ml_s",
+      "fj": "FJ3477",
+      "fma": "FMA14336",
+      "role": "renal_vein_L",
+      "side": "L"
+    },
+    {
+      "field": "qout_ml_s",
+      "fj": "FJ3478",
+      "fma": "FMA14336",
+      "role": "renal_vein_L",
+      "side": "L"
+    },
+    {
+      "field": "qout_ml_s",
+      "fj": "FJ3577",
+      "fma": "FMA14335",
+      "role": "renal_vein_R",
+      "side": "R"
+    },
+    {
+      "field": "qout_ml_s",
+      "fj": "FJ3578",
+      "fma": "FMA14335",
+      "role": "renal_vein_R",
+      "side": "R"
+    }
+  ],
+  "period_s": 1,
+  "steps": [
+    240,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72,
+    80,
+    88,
+    96,
+    104,
+    112,
+    120,
+    128,
+    136,
+    144,
+    152,
+    160,
+    168,
+    176,
+    184,
+    192,
+    200,
+    208,
+    216,
+    224,
+    232
+  ],
+  "synthetic": true
+}

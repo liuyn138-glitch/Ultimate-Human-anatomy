@@ -56,3 +56,13 @@ $$
 - [LSDB 官方说明及各表含义](https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html) · [IS-A 原子网格映射](https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt)
 - [SimVascular 的 RCR 边界条件](https://simvascular.github.io/documentation/multi_physics.html) · [生理学中的流量与阻力](https://www.ncbi.nlm.nih.gov/books/NBK470310/)
 - [Pulse 肾脏模型的假设、边界与验证记录](https://pulse.kitware.com/_renal_methodology.html)。此工程尚未运行 Pulse、SimVascular 或患者模型。
+
+## 6. 生产图谱与交换文件
+
+本批次使用 [4.0 发布说明](https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/release_4.0_e.html)所附的[坐标图](https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/coordinate_system.png)和 OBJ 文件头的 Bounds(mm)。Blender 世界坐标逐点保留，1 BU 对应 1 mm。+X 指向人体左侧，+Y 向后，+Z 向上。正面从 −Y 观察，画面右边为人体左侧。图示的全正 Z 范围与本批网格不一致，保留实测负坐标。glTF 使用米制右手坐标，$(X,Y,Z)_{glTF}=10^{-3}(x,z,-y)_{OBJ}$，未平移。两个视图的中心仅改变相机。
+
+v1 原字段不变。atlas.json 的每个 item 增加 primary、header_fma、representation_id、system、system_basis 和 zh。FJ 数字后可能存在大写 M，属于 ID 本身。primary 优先采信经三表验证的文件头概念，缺失时在元素表关联中选 IS-A 路径最深者。别名仍完整保存。标有 name_hint 的系统来自名称辅助筛选，unresolved 在 Other 中列明。GLB 的节点名以完整 FJ 加空格开头，extras 保留 hh_fj、hh_fma、hh_primary、hh_role、hh_name、hh_system 和 hh_zh。Surface 层在全身场景默认关闭，在静态 GLB 中为低透明度表层，alpha 为 0.065。动态波形另读 renal.csv 和 bindings.json，两个主干均无合成流量。
+
+每个几何报告的 bounds 为原坐标逐轴最小与最大值，vertex_components 按共享顶点的边图计数，nonmanifold_edges 在此专指关联面数不等于 2 的边，包含边界、孤边和多面边，不检查自交、法向一致性或非流形顶点。没有焊接、平滑顶点、修补、减面或体网格化。曲面明暗使用平滑着色。
+
+experiments.json 中 steady_LR_ml_s 按左、右排列。压力与流量的误差对照解析稳周期解，入口误差为压力误差除以 Rp，出口误差为压力误差除以 Rd。observed_order 为相邻两级最大压力误差比的以 2 为底对数。cyclic_balance_ml_s 用末步回绕重算第一步，区别于求解时用初值直接计算的 max_abs_balance_ml_s。frames.json 保存 8 个着色网格各 31 个样本，含 linear_rgba 和 clipped。着色前的线性 RGB 为 (0.04+0.88u, 0.30+0.35u, 0.68−0.51u)，u 为 q/18 截到 [0,1]。图版受光照和色彩变换影响，勿由截图反算流量。
