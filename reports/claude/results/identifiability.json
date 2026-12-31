@@ -1,0 +1,120 @@
+{
+  "schema": "healthhub.claude.identifiability.v1",
+  "bed": {
+    "rp": 4.0,
+    "rd": 8.0,
+    "c": 0.12
+  },
+  "assumed_noise": {
+    "flow": 0.1,
+    "pressure": 1.0
+  },
+  "samples": 240,
+  "sets": {
+    "平均流入": {
+      "rank": 1,
+      "relative_standard_error_percent": null,
+      "unidentifiable_direction_log": [
+        0.8944271909999159,
+        -0.4472135954999579,
+        0.0
+      ]
+    },
+    "流出波形": {
+      "rank": 2,
+      "relative_standard_error_percent": null,
+      "unidentifiable_direction_log": [
+        0.8164965809254168,
+        -0.4082482904627163,
+        -0.40824829046962846
+      ]
+    },
+    "流入波形": {
+      "rank": 3,
+      "relative_standard_error_percent": [
+        0.30373206770231986,
+        0.1970121516590328,
+        0.9648388398093946
+      ],
+      "unidentifiable_direction_log": null
+    },
+    "储血单元压力波形": {
+      "rank": 2,
+      "relative_standard_error_percent": null,
+      "unidentifiable_direction_log": [
+        0.577350269191612,
+        0.5773502691809946,
+        -0.5773502691962704
+      ]
+    },
+    "流入与流出波形": {
+      "rank": 3,
+      "relative_standard_error_percent": [
+        0.2964117437004099,
+        0.17350342204524064,
+        0.8451412635075681
+      ],
+      "unidentifiable_direction_log": null
+    },
+    "流出波形与储血单元压力": {
+      "rank": 3,
+      "relative_standard_error_percent": [
+        0.23161532329012158,
+        0.13758395283239966,
+        1.4446641570756364
+      ],
+      "unidentifiable_direction_log": null
+    },
+    "流入波形与储血单元压力": {
+      "rank": 3,
+      "relative_standard_error_percent": [
+        0.18293254281710533,
+        0.13064986068525222,
+        0.8605413057014021
+      ],
+      "unidentifiable_direction_log": null
+    }
+  },
+  "equal_outflow_family": [
+    {
+      "rp": 5.665112656688427,
+      "rd": 6.334887343311573,
+      "c": 0.107,
+      "mean_flow_ml_s": 7.5,
+      "outflow_response_difference": 0.0,
+      "inflow_amplitude_ml_s": 2.4352238812660607
+    },
+    {
+      "rp": 3.999999999999999,
+      "rd": 8.0,
+      "c": 0.12,
+      "mean_flow_ml_s": 7.5,
+      "outflow_response_difference": 9.813077866773595e-18,
+      "inflow_amplitude_ml_s": 3.4034710404062434
+    },
+    {
+      "rp": 2.77509690068058,
+      "rd": 9.22490309931942,
+      "c": 0.15,
+      "mean_flow_ml_s": 7.5,
+      "outflow_response_difference": 0.0,
+      "inflow_amplitude_ml_s": 4.871581559962243
+    },
+    {
+      "rp": 1.4568733233597815,
+      "rd": 10.543126676640219,
+      "c": 0.25,
+      "mean_flow_ml_s": 7.5,
+      "outflow_response_difference": 3.469446951953614e-18,
+      "inflow_amplitude_ml_s": 9.235550232544995
+    },
+    {
+      "rp": 0.6783461217399713,
+      "rd": 11.32165387826003,
+      "c": 0.5,
+      "mean_flow_ml_s": 7.5,
+      "outflow_response_difference": 1.2509268882771003e-17,
+      "inflow_amplitude_ml_s": 19.80680885649107
+    }
+  ]
+}

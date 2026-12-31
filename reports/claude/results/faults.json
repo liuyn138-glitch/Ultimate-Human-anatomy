@@ -1,0 +1,1732 @@
+{
+  "schema": "healthhub.claude.faults.v1",
+  "verdict": "PASS",
+  "originals_untouched": true,
+  "csv_sha256": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38",
+  "summary_sha256": "582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01",
+  "faults": 42,
+  "faults_detected": 42,
+  "controls": 6,
+  "controls_accepted": 6,
+  "categories": [
+    "additional",
+    "coordinated_summary",
+    "corrupted_inlet",
+    "corrupted_outlet",
+    "duplicated_rows",
+    "falsified_balance",
+    "flow_units",
+    "forcing_phase",
+    "incorrect_compliance",
+    "incorrect_timestamps",
+    "missing_rows",
+    "negative_resistance",
+    "non_finite",
+    "omitted_storage",
+    "periodic_initialization",
+    "pressure_units",
+    "sampling_order",
+    "swapped_labels",
+    "temporal_displacement",
+    "zero_compliance"
+  ],
+  "seen_by": {
+    "submitted_balance_column": 3,
+    "rebuilt_conservation": 22,
+    "mean_flow": 10,
+    "continuous_only": 16,
+    "discrete_reference": 26,
+    "structure": 10,
+    "summary": 28
+  },
+  "detection_limits": [
+    {
+      "quantity": "单点 qin 偏差 (mL/s)",
+      "largest_accepted": 1e-10,
+      "smallest_rejected": 1e-09,
+      "monotone": true
+    },
+    {
+      "quantity": "左支 C 的相对误差",
+      "largest_accepted": 1e-10,
+      "smallest_rejected": 1e-09,
+      "monotone": true
+    },
+    {
+      "quantity": "驱动相位误差 (°)",
+      "largest_accepted": 1e-09,
+      "smallest_rejected": 1e-08,
+      "monotone": true
+    }
+  ],
+  "records": [
+    {
+      "id": "control_unchanged",
+      "category": "control",
+      "rationale": "原始数据",
+      "quantity": "无改动",
+      "expected": "ACCEPT",
+      "expected_codes": [],
+      "observed_codes": [],
+      "missing_codes": [],
+      "exit_status": 0,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "control_crlf",
+      "category": "control",
+      "rationale": "Windows 换行",
+      "quantity": "行结束符",
+      "expected": "ACCEPT",
+      "expected_codes": [],
+      "observed_codes": [],
+      "missing_codes": [],
+      "exit_status": 0,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "control_reference",
+      "category": "control",
+      "rationale": "由独立参考解生成的数据",
+      "quantity": "全部数值",
+      "expected": "ACCEPT",
+      "expected_codes": [],
+      "observed_codes": [],
+      "missing_codes": [],
+      "exit_status": 0,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "control_tiny_noise",
+      "category": "control",
+      "rationale": "低于阈值两个量级的扰动",
+      "quantity": "qin ±1e-11",
+      "expected": "ACCEPT",
+      "expected_codes": [],
+      "observed_codes": [],
+      "missing_codes": [],
+      "exit_status": 0,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "control_json_order",
+      "category": "control",
+      "rationale": "汇总键的次序不同",
+      "quantity": "JSON 键序",
+      "expected": "ACCEPT",
+      "expected_codes": [],
+      "observed_codes": [],
+      "missing_codes": [],
+      "exit_status": 0,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "control_zero_balance",
+      "category": "control",
+      "rationale": "正确数据的守恒列全为零，与真实残差相差 1e-13",
+      "quantity": "balance=0，应通过并给出警告",
+      "expected": "ACCEPT",
+      "expected_codes": [],
+      "observed_codes": [],
+      "missing_codes": [],
+      "exit_status": 0,
+      "warnings": 4,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "swap_labels",
+      "category": "swapped_labels",
+      "rationale": "导出时左右标签互换",
+      "quantity": "非对称工况的 side 列",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_MEAN_FLOW",
+        "E_CONTROL_SIDE"
+      ],
+      "observed_codes": [
+        "E_BALANCE_PRESSURE",
+        "E_CONTROL_SIDE",
+        "E_MEAN_FLOW",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_SUMMARY_MEAN",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "left_rp_x2/L: 压力波形与 R 侧参考一致，疑为左右标签互换",
+        "left_rp_x2/L: 由数据反推的 rp = 2，规定值为 4",
+        "left_rp_x2/R: 压力波形与 L 侧参考一致，疑为左右标签互换",
+        "left_rp_x2/R: 由数据反推的 rp = 4，规定值为 2"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": true,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "swap_labels_and_summary",
+      "category": "swapped_labels",
+      "rationale": "数据与汇总同时互换，两份文件彼此一致",
+      "quantity": "side 列与汇总参数",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_MEAN_FLOW",
+        "E_SUMMARY_BED"
+      ],
+      "observed_codes": [
+        "E_BALANCE_PRESSURE",
+        "E_CONTROL_SIDE",
+        "E_MEAN_FLOW",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_SUMMARY_BED",
+        "E_SUMMARY_MEAN",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "left_rp_x2/L: 压力波形与 R 侧参考一致，疑为左右标签互换",
+        "left_rp_x2/L: 由数据反推的 rp = 2，规定值为 4",
+        "left_rp_x2/R: 压力波形与 L 侧参考一致，疑为左右标签互换",
+        "left_rp_x2/R: 由数据反推的 rp = 4，规定值为 2"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": true,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "missing_row",
+      "category": "missing_rows",
+      "rationale": "写文件时丢失一行",
+      "quantity": "删去 step 100",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_MISSING_ROW",
+        "E_ROW_COUNT"
+      ],
+      "observed_codes": [
+        "E_MISSING_ROW",
+        "E_ROW_COUNT"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "missing_branch",
+      "category": "missing_rows",
+      "rationale": "整条支路没有写出",
+      "quantity": "删去对称工况右支",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_MISSING_ROW",
+        "E_ROW_COUNT"
+      ],
+      "observed_codes": [
+        "E_MISSING_ROW",
+        "E_ROW_COUNT"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "duplicate_row",
+      "category": "duplicated_rows",
+      "rationale": "重复写入一行",
+      "quantity": "重复 step 57",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_DUPLICATE_ROW",
+        "E_ROW_COUNT"
+      ],
+      "observed_codes": [
+        "E_DUPLICATE_ROW",
+        "E_ROW_COUNT"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "duplicate_hides_missing",
+      "category": "duplicated_rows",
+      "rationale": "重复一行并覆盖下一行，总行数不变",
+      "quantity": "step 58 被 step 57 替换",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_DUPLICATE_ROW",
+        "E_MISSING_ROW"
+      ],
+      "observed_codes": [
+        "E_DUPLICATE_ROW",
+        "E_MISSING_ROW"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "one_timestamp",
+      "category": "incorrect_timestamps",
+      "rationale": "单个时间戳偏移 1 ms",
+      "quantity": "step 31 的 time_s",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_TIME_GRID"
+      ],
+      "observed_codes": [
+        "E_TIME_GRID"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "timestamps_shifted",
+      "category": "incorrect_timestamps",
+      "rationale": "把步末时间误写成步首时间",
+      "quantity": "全部 time_s 前移一步",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_TIME_GRID"
+      ],
+      "observed_codes": [
+        "E_TIME_GRID"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "swap_adjacent_rows",
+      "category": "sampling_order",
+      "rationale": "相邻两行次序颠倒",
+      "quantity": "step 80 与 81",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_ORDER"
+      ],
+      "observed_codes": [
+        "E_ORDER"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "time_reversed_values",
+      "category": "sampling_order",
+      "rationale": "步号递增但数值按时间倒序",
+      "quantity": "左支全部物理列",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PA_DRIVE",
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_BALANCE_PRESSURE"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_PRESSURE",
+        "E_BALANCE_RECORDED",
+        "E_PA_DRIVE",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_STORAGE_FORMULA",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "left_rp_x2/L: 驱动基波相位偏移 +178.5000°（规定为 0°）",
+        "left_rp_x2/L: 由数据反推的 c = -0.119959，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "pressure_kpa",
+      "category": "pressure_units",
+      "rationale": "kPa 数值标成 mmHg",
+      "quantity": "三个压力列 ×0.13332",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PV",
+        "E_PA_DRIVE",
+        "E_PC_DISCRETE",
+        "E_QIN_FORMULA"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_RECORDED",
+        "E_PA_DRIVE",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PV",
+        "E_QIN_FORMULA",
+        "E_QOUT_FORMULA",
+        "E_STORAGE_FORMULA",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: pa_mmHg 恒为参考值的 0.133322 倍，疑为mmHg 被写成 kPa",
+        "symmetric/L: pc_mmHg 恒为参考值的 0.133322 倍，疑为mmHg 被写成 kPa",
+        "symmetric/L: 由数据反推的 rp = 0.266645，规定值为 2",
+        "symmetric/L: 由数据反推的 rd = 1.06658，规定值为 8"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "pressure_zero_shift",
+      "category": "pressure_units",
+      "rationale": "只平移动脉压与储血压，静脉压没有同步",
+      "quantity": "pa、pc 加 5 mmHg",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PA_DRIVE",
+        "E_PC_DISCRETE",
+        "E_QOUT_FORMULA"
+      ],
+      "observed_codes": [
+        "E_BALANCE_PRESSURE",
+        "E_PA_DRIVE",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QOUT_FORMULA",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: 由数据反推的 rd = 8.55247，规定值为 8",
+        "symmetric/R: 由数据反推的 rd = 8.55247，规定值为 8",
+        "left_rp_x2/L: 由数据反推的 rd = 8.66485，规定值为 8",
+        "left_rp_x2/R: 由数据反推的 rd = 8.55247，规定值为 8"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "flow_l_min",
+      "category": "flow_units",
+      "rationale": "L/min 数值标成 mL/s",
+      "quantity": "四个流量列 ×0.06",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_QIN_FORMULA",
+        "E_QOUT_FORMULA",
+        "E_MEAN_FLOW",
+        "E_BALANCE_RECORDED"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_RECORDED",
+        "E_MEAN_FLOW",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_QOUT_DISCRETE",
+        "E_QOUT_FORMULA",
+        "E_STORAGE_DISCRETE",
+        "E_STORAGE_FORMULA",
+        "E_SUMMARY_MEAN",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: qin_ml_s 恒为参考值的 0.06 倍，疑为mL/s 被写成 L/min",
+        "symmetric/L: qout_ml_s 恒为参考值的 0.06 倍，疑为mL/s 被写成 L/min",
+        "symmetric/L: 由数据反推的 rp = 33.3333，规定值为 2",
+        "symmetric/L: 由数据反推的 rd = 133.333，规定值为 8"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": true,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "corrupt_inlet",
+      "category": "corrupted_inlet",
+      "rationale": "单个流入值损坏",
+      "quantity": "step 120 的 qin 加 0.01 mL/s",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_QIN_FORMULA",
+        "E_QIN_DISCRETE",
+        "E_BALANCE_RECORDED",
+        "E_BALANCE_COLUMN",
+        "E_MEAN_FLOW"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_RECORDED",
+        "E_CYCLE_VOLUME",
+        "E_MEAN_FLOW",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_SUMMARY_MEAN",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "left_rp_x2/L: 由数据反推的 rp = 3.99998，规定值为 4",
+        "left_rp_x2/L: 由数据反推的 c = 0.119999，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": true,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "corrupt_outlet",
+      "category": "corrupted_outlet",
+      "rationale": "单个流出值损坏",
+      "quantity": "step 120 的 qout 加 0.01 mL/s",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_QOUT_FORMULA",
+        "E_QOUT_DISCRETE",
+        "E_BALANCE_RECORDED",
+        "E_BALANCE_COLUMN",
+        "E_MEAN_FLOW"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_RECORDED",
+        "E_CYCLE_VOLUME",
+        "E_MEAN_FLOW",
+        "E_QOUT_DISCRETE",
+        "E_QOUT_FORMULA",
+        "E_SUMMARY_MEAN",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "left_rp_x2/L: 由数据反推的 rd = 7.99995，规定值为 8",
+        "left_rp_x2/L: 由数据反推的 c = 0.120001，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": true,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "wrong_compliance",
+      "category": "incorrect_compliance",
+      "rationale": "求解时用了 C=0.10，声明仍为 0.12",
+      "quantity": "左支整体按错误 C 重解",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_BALANCE_RECORDED",
+        "E_STORAGE_FORMULA",
+        "E_PERIODIC"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_PRESSURE",
+        "E_BALANCE_RECORDED",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_STORAGE_FORMULA",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "left_rp_x2/L: 由数据反推的 c = 0.1，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "omitted_storage",
+      "category": "omitted_storage",
+      "rationale": "漏掉 C·dPc/dt，退化为纯阻力网络",
+      "quantity": "全部支路按 qin=qout 重解",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_BALANCE_PRESSURE",
+        "E_STORAGE_FORMULA",
+        "E_PC_CONTINUOUS"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_PRESSURE",
+        "E_BALANCE_RECORDED",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_STORAGE_FORMULA",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 4,
+      "diagnoses": [
+        "symmetric/L: 由数据反推的 c = -3.43085e-19，规定值为 0.12",
+        "symmetric/R: 由数据反推的 c = -3.43085e-19，规定值为 0.12",
+        "left_rp_x2/L: 由数据反推的 c = 1.71528e-19，规定值为 0.12",
+        "left_rp_x2/R: 由数据反推的 c = -3.43085e-19，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "storage_column_zero",
+      "category": "omitted_storage",
+      "rationale": "解正确但储血列没有写出",
+      "quantity": "storage=0，balance=qin-qout",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_STORAGE_FORMULA",
+        "E_BALANCE_COLUMN"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_STORAGE_DISCRETE",
+        "E_STORAGE_FORMULA"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": true
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "phase_cosine",
+      "category": "forcing_phase",
+      "rationale": "用余弦代替正弦驱动，其余自洽",
+      "quantity": "驱动相位 +90°",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PA_DRIVE",
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_PC_CONTINUOUS"
+      ],
+      "observed_codes": [
+        "E_PA_DRIVE",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: 驱动基波相位偏移 +90.0000°（规定为 0°）",
+        "symmetric/R: 驱动基波相位偏移 +90.0000°（规定为 0°）",
+        "left_rp_x2/L: 驱动基波相位偏移 +90.0000°（规定为 0°）",
+        "left_rp_x2/R: 驱动基波相位偏移 +90.0000°（规定为 0°）"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "phase_1deg",
+      "category": "forcing_phase",
+      "rationale": "小相位误差，守恒与均值都正常",
+      "quantity": "驱动相位 +1°",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PA_DRIVE",
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE"
+      ],
+      "observed_codes": [
+        "E_PA_DRIVE",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: 驱动基波相位偏移 +1.0000°（规定为 0°）",
+        "symmetric/R: 驱动基波相位偏移 +1.0000°（规定为 0°）",
+        "left_rp_x2/L: 驱动基波相位偏移 +1.0000°（规定为 0°）",
+        "left_rp_x2/R: 驱动基波相位偏移 +1.0000°（规定为 0°）"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "lag_pressure",
+      "category": "temporal_displacement",
+      "rationale": "Pc 比 Pa 滞后一个采样",
+      "quantity": "pc 循环移动一步",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_BALANCE_PRESSURE"
+      ],
+      "observed_codes": [
+        "E_BALANCE_PRESSURE",
+        "E_BALANCE_RECORDED",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: 压力波形相对参考整体移动 -1 步",
+        "symmetric/L: 由数据反推的 c = 0.122562，规定值为 0.12",
+        "symmetric/R: 压力波形相对参考整体移动 -1 步",
+        "symmetric/R: 由数据反推的 c = 0.122562，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": true
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "shift_all_one_step",
+      "category": "temporal_displacement",
+      "rationale": "整个解移动一步，内部完全自洽",
+      "quantity": "全部物理列循环移动一步",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PA_DRIVE",
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE"
+      ],
+      "observed_codes": [
+        "E_PA_DRIVE",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: 压力波形相对参考整体移动 -1 步",
+        "symmetric/L: 驱动基波相位偏移 -1.5000°（规定为 0°）",
+        "symmetric/R: 压力波形相对参考整体移动 -1 步",
+        "symmetric/R: 驱动基波相位偏移 -1.5000°（规定为 0°）"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "nan_value",
+      "category": "non_finite",
+      "rationale": "出现 NaN",
+      "quantity": "step 7 的 pc",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_NONFINITE"
+      ],
+      "observed_codes": [
+        "E_NONFINITE"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "inf_value",
+      "category": "non_finite",
+      "rationale": "出现无穷大",
+      "quantity": "step 7 的 qin",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_NONFINITE"
+      ],
+      "observed_codes": [
+        "E_NONFINITE"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": false,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "summary_nan",
+      "category": "non_finite",
+      "rationale": "汇总均值为 NaN",
+      "quantity": "mean_in",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_NONFINITE",
+        "E_SUMMARY_MEAN"
+      ],
+      "observed_codes": [
+        "E_NONFINITE",
+        "E_SUMMARY_MEAN"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": true,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "negative_resistance",
+      "category": "negative_resistance",
+      "rationale": "负阻力",
+      "quantity": "汇总中左支 rp=-4",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PARAMETER_DOMAIN"
+      ],
+      "observed_codes": [
+        "E_PARAMETER_DOMAIN"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "zero_compliance",
+      "category": "zero_compliance",
+      "rationale": "零顺应性使 τ=0，动态方程退化",
+      "quantity": "汇总中左支 c=0",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PARAMETER_DOMAIN"
+      ],
+      "observed_codes": [
+        "E_PARAMETER_DOMAIN"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "start_from_rest",
+      "category": "periodic_initialization",
+      "rationale": "从零压起步，只算一个周期",
+      "quantity": "周期初值 x0=0",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_BALANCE_PRESSURE",
+        "E_CYCLE_VOLUME",
+        "E_MEAN_FLOW"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_PRESSURE",
+        "E_BALANCE_RECORDED",
+        "E_CYCLE_VOLUME",
+        "E_MEAN_FLOW",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_STORAGE_FORMULA",
+        "E_SUMMARY_MEAN",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: 由数据反推的 c = -0.000934349，规定值为 0.12",
+        "symmetric/R: 由数据反推的 c = -0.000934349，规定值为 0.12",
+        "left_rp_x2/L: 由数据反推的 c = -0.000600731，规定值为 0.12",
+        "left_rp_x2/R: 由数据反推的 c = -0.000934349，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": true,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "start_from_steady",
+      "category": "periodic_initialization",
+      "rationale": "以稳态均值作周期初值，偏差较小",
+      "quantity": "x0 取稳态值",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_BALANCE_PRESSURE"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_PRESSURE",
+        "E_BALANCE_RECORDED",
+        "E_CYCLE_VOLUME",
+        "E_MEAN_FLOW",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_STORAGE_FORMULA",
+        "E_SUMMARY_MEAN",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: 由数据反推的 c = 0.0119342，规定值为 0.12",
+        "symmetric/R: 由数据反推的 c = 0.0119342，规定值为 0.12",
+        "left_rp_x2/L: 由数据反推的 c = 0.0103365，规定值为 0.12",
+        "left_rp_x2/R: 由数据反推的 c = 0.0119342，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": true,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "summary_statistics",
+      "category": "coordinated_summary",
+      "rationale": "三个均值一起改成 8.0",
+      "quantity": "汇总统计",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_SUMMARY_MEAN"
+      ],
+      "observed_codes": [
+        "E_SUMMARY_MEAN"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "summary_residuals",
+      "category": "coordinated_summary",
+      "rationale": "汇总中的两项残差一起改大",
+      "quantity": "汇总残差",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "observed_codes": [
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "coordinated_all",
+      "category": "coordinated_summary",
+      "rationale": "数据、汇总、守恒列一起改，彼此吻合",
+      "quantity": "流入流出各加 0.3",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_QIN_FORMULA",
+        "E_QOUT_FORMULA",
+        "E_MEAN_FLOW",
+        "E_SUMMARY_MEAN"
+      ],
+      "observed_codes": [
+        "E_MEAN_FLOW",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_QOUT_DISCRETE",
+        "E_QOUT_FORMULA",
+        "E_SUMMARY_MEAN"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 1,
+      "diagnoses": [
+        "left_rp_x2/L: 由数据反推的 rp = 3.85945，规定值为 4",
+        "left_rp_x2/L: 由数据反推的 rd = 7.69308，规定值为 8"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": true,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "coordinated_parameters",
+      "category": "coordinated_summary",
+      "rationale": "换一组参数正确求解并如实声明",
+      "quantity": "左支 Rp=5",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_SUMMARY_BED",
+        "E_SUMMARY_MEAN",
+        "E_MEAN_FLOW"
+      ],
+      "observed_codes": [
+        "E_BALANCE_PRESSURE",
+        "E_MEAN_FLOW",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_SUMMARY_BED",
+        "E_SUMMARY_MEAN",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "left_rp_x2/L: 由数据反推的 rp = 5，规定值为 4"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": true,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "masked_corruption",
+      "category": "falsified_balance",
+      "rationale": "流量损坏后把守恒列清零掩盖",
+      "quantity": "qin 加 0.5，balance=0",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_QIN_FORMULA",
+        "E_BALANCE_RECORDED",
+        "E_BALANCE_COLUMN"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_RECORDED",
+        "E_CYCLE_VOLUME",
+        "E_MEAN_FLOW",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_SUMMARY_MEAN",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 4,
+      "diagnoses": [
+        "left_rp_x2/L: 由数据反推的 rp = 3.99906，规定值为 4",
+        "left_rp_x2/L: 由数据反推的 c = 0.119934，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": true,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "balance_noise",
+      "category": "falsified_balance",
+      "rationale": "守恒列与数据无关",
+      "quantity": "balance=1e-3",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_BALANCE_COLUMN"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": false,
+        "submitted_balance_column": true
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "swapped_rp_rd",
+      "category": "additional",
+      "rationale": "Rp 与 Rd 互换，总阻力、均值与流出波形都不变",
+      "quantity": "左支按 (8, 4) 重解",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_BALANCE_PRESSURE"
+      ],
+      "observed_codes": [
+        "E_BALANCE_PRESSURE",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_QOUT_FORMULA",
+        "E_STORAGE_DISCRETE",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "left_rp_x2/L: 由数据反推的 rp = 8，规定值为 4",
+        "left_rp_x2/L: 由数据反推的 rd = 4，规定值为 8"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "forward_euler",
+      "category": "additional",
+      "rationale": "改用显式欧拉，仍为一阶收敛",
+      "quantity": "全部支路换格式",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_BALANCE_PRESSURE"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_PRESSURE",
+        "E_BALANCE_RECORDED",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 4,
+      "diagnoses": [
+        "symmetric/L: 由数据反推的 c = 0.119959，规定值为 0.12",
+        "symmetric/R: 由数据反推的 c = 0.119959，规定值为 0.12",
+        "left_rp_x2/L: 由数据反推的 c = 0.119959，规定值为 0.12",
+        "left_rp_x2/R: 由数据反推的 c = 0.119959，规定值为 0.12"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "trapezoid_rule",
+      "category": "additional",
+      "rationale": "改用梯形格式，比规定格式更准",
+      "quantity": "全部支路换格式",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_BALANCE_PRESSURE"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_PRESSURE",
+        "E_BALANCE_RECORDED",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 4,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "amplitude_changed",
+      "category": "additional",
+      "rationale": "幅值改为 14，数据与声明一致",
+      "quantity": "驱动幅值",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PA_DRIVE",
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_SUMMARY_METADATA"
+      ],
+      "observed_codes": [
+        "E_PA_DRIVE",
+        "E_PC_CONTINUOUS",
+        "E_PC_DISCRETE",
+        "E_QIN_DISCRETE",
+        "E_QOUT_DISCRETE",
+        "E_STORAGE_DISCRETE",
+        "E_SUMMARY_METADATA"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": true,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "exchange_flow_columns",
+      "category": "additional",
+      "rationale": "流入与流出列互换",
+      "quantity": "两个流量列",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_QIN_FORMULA",
+        "E_QOUT_FORMULA",
+        "E_BALANCE_RECORDED"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_RECORDED",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_QOUT_DISCRETE",
+        "E_QOUT_FORMULA",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [
+        "symmetric/L: 由数据反推的 rp = 2.00088，规定值为 2",
+        "symmetric/L: 由数据反推的 rd = 6.65331，规定值为 8",
+        "symmetric/L: 由数据反推的 c = -0.12，规定值为 0.12",
+        "symmetric/R: 由数据反推的 rp = 2.00088，规定值为 2"
+      ],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "rounded",
+      "category": "additional",
+      "rationale": "输出只保留四位小数",
+      "quantity": "五个数值列",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_PC_DISCRETE",
+        "E_BALANCE_RECORDED"
+      ],
+      "observed_codes": [
+        "E_BALANCE_COLUMN",
+        "E_BALANCE_PRESSURE",
+        "E_BALANCE_RECORDED",
+        "E_PA_DRIVE",
+        "E_PC_DISCRETE",
+        "E_PERIODIC",
+        "E_QIN_DISCRETE",
+        "E_QIN_FORMULA",
+        "E_QOUT_DISCRETE",
+        "E_QOUT_FORMULA",
+        "E_STORAGE_DISCRETE",
+        "E_STORAGE_FORMULA",
+        "E_SUMMARY_RESIDUAL"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": true,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": true,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "not_synthetic",
+      "category": "additional",
+      "rationale": "合成标记被改为 false",
+      "quantity": "summary.synthetic",
+      "expected": "DETECT",
+      "expected_codes": [
+        "E_SUMMARY_SCHEMA"
+      ],
+      "observed_codes": [
+        "E_SUMMARY_SCHEMA"
+      ],
+      "missing_codes": [],
+      "exit_status": 1,
+      "warnings": 0,
+      "diagnoses": [],
+      "seen_by": {
+        "rebuilt_conservation": false,
+        "mean_flow": false,
+        "continuous_only": false,
+        "discrete_reference": false,
+        "structure": false,
+        "summary": true,
+        "submitted_balance_column": false
+      },
+      "result": "PASS"
+    }
+  ]
+}

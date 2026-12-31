@@ -1,0 +1,118 @@
+{
+  "schema": "healthhub.claude.reproduction.v1",
+  "verdict": "PASS",
+  "failed": [],
+  "python": "3.13.18",
+  "system": "Linux x86_64",
+  "inputs": {
+    "examples/renal.csv": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38",
+    "examples/summary.json": "582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01"
+  },
+  "unit_tests": 95,
+  "unit_tests_skipped": 0,
+  "stages": {
+    "atlas": {
+      "status": "INCOMPLETE",
+      "exit": 3,
+      "seconds": 1.2
+    },
+    "audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.1
+    },
+    "convergence": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.5
+    },
+    "cross_audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.1
+    },
+    "experiments": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 2.4
+    },
+    "faults": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 7.2
+    },
+    "identifiability": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.1
+    },
+    "scene": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.8
+    },
+    "svzerod": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 3.6
+    },
+    "unit/test_atlas": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 30.7,
+      "tests": 31,
+      "skipped": 0
+    },
+    "unit/test_conservation": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 3.6,
+      "tests": 18,
+      "skipped": 0
+    },
+    "unit/test_cross_audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.7,
+      "tests": 2,
+      "skipped": 0
+    },
+    "unit/test_fault_injection": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 9.5,
+      "tests": 12,
+      "skipped": 0
+    },
+    "unit/test_identifiability": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.1,
+      "tests": 5,
+      "skipped": 0
+    },
+    "unit/test_reference": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.2,
+      "tests": 27,
+      "skipped": 0
+    },
+    "viewer/browser": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 25.3
+    },
+    "viewer/build": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 1.6
+    },
+    "viewer/unit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.4
+    }
+  },
+  "not_run": {}
+}

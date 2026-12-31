@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy",
+  "commit": "034306250338c8127a37b88898e805ab501b0a51",
+  "files": {
+    "examples/renal.csv": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38",
+    "examples/summary.json": "582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01"
+  },
+  "assets": [
+    { "sha256": "328eaeee3e7ed6b7c1364839b98f6e6395b2174973ca7e02bd43568f43bffd54", "name": "renal.glb", "build": "release-03", "commit": "e1b9cd577dc1201eae2b95ef1598a7884b789ba5" },
+    { "sha256": "54b5658b4ef0661f374097f2b922ea4e3dddf00033571db8a8aeec69af3ce169", "name": "body.glb", "build": "release-03", "commit": "e1b9cd577dc1201eae2b95ef1598a7884b789ba5" }
+  ]
+}

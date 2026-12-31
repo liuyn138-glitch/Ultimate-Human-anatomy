@@ -1,0 +1,159 @@
+{
+  "schema": "healthhub.claude.browser.v1",
+  "browser": "Chromium 159.0.8154.112",
+  "renderer": "SwiftShader software rendering; timings are not GPU performance",
+  "passed": 28,
+  "failed": 0,
+  "metrics": {
+    "assetTriangles": 21062,
+    "syntheticBodyLoadMs": 369,
+    "syntheticBodyDrawCalls": 1345,
+    "geometriesBaseline": 24,
+    "geometriesAfter": 24,
+    "heapBeforeMiB": 6.3,
+    "heapAfterMiB": 7.2,
+    "frameUpdateMs": 0.1
+  },
+  "results": [
+    {
+      "name": "all 30 frames: values, table, colours and cursor follow the CSV",
+      "status": "PASS",
+      "ms": 3333
+    },
+    {
+      "name": "anatomical left is on the reader's right in front view and flips from behind",
+      "status": "PASS",
+      "ms": 1678
+    },
+    {
+      "name": "case and side switching",
+      "status": "PASS",
+      "ms": 994
+    },
+    {
+      "name": "content security policy blocks injected scripts and all network use",
+      "status": "PASS",
+      "ms": 618
+    },
+    {
+      "name": "context vessels keep a static colour and show no flow",
+      "status": "PASS",
+      "ms": 1301
+    },
+    {
+      "name": "cycle means match the benchmark expectation",
+      "status": "PASS",
+      "ms": 871
+    },
+    {
+      "name": "desktop layout: one screen, no overflow, timeline does not cover charts",
+      "status": "PASS",
+      "ms": 1059
+    },
+    {
+      "name": "existing steady-state page agrees with the analytical split",
+      "status": "PASS",
+      "ms": 1190
+    },
+    {
+      "name": "exports reproduce the source values",
+      "status": "PASS",
+      "ms": 609
+    },
+    {
+      "name": "GLB loading: eleven parts, provenance and fixture label",
+      "status": "PASS",
+      "ms": 1406
+    },
+    {
+      "name": "hover readout lists both sides and clicking moves the timeline",
+      "status": "PASS",
+      "ms": 828
+    },
+    {
+      "name": "import of a different valid batch and of an inconsistent one",
+      "status": "PASS",
+      "ms": 1150
+    },
+    {
+      "name": "invalid files keep the previous state and explain why",
+      "status": "PASS",
+      "ms": 3638
+    },
+    {
+      "name": "losing the graphics context falls back to the 2D diagram",
+      "status": "PASS",
+      "ms": 767
+    },
+    {
+      "name": "missing component and conflicting identity are reported, never filled",
+      "status": "PASS",
+      "ms": 1501
+    },
+    {
+      "name": "narrow layout 320px: stacked, no horizontal overflow",
+      "status": "PASS",
+      "ms": 911
+    },
+    {
+      "name": "narrow layout 390px: stacked, no horizontal overflow",
+      "status": "PASS",
+      "ms": 1145
+    },
+    {
+      "name": "narrow layout 820px: stacked, no horizontal overflow",
+      "status": "PASS",
+      "ms": 562
+    },
+    {
+      "name": "no leak over 15 load/remove cycles; frame update time",
+      "status": "PASS",
+      "ms": 5146
+    },
+    {
+      "name": "no WebGL: complete 2D fallback",
+      "status": "PASS",
+      "ms": 422
+    },
+    {
+      "name": "OBJ needs an explicit identity",
+      "status": "PASS",
+      "ms": 1848
+    },
+    {
+      "name": "picking a surface selects its structure",
+      "status": "PASS",
+      "ms": 873
+    },
+    {
+      "name": "play, pause, single steps and wrap-around",
+      "status": "PASS",
+      "ms": 1238
+    },
+    {
+      "name": "published renal.glb: identity, side, colours and attribution",
+      "status": "PASS",
+      "ms": 1862
+    },
+    {
+      "name": "rotation, zoom and keyboard control",
+      "status": "PASS",
+      "ms": 2164
+    },
+    {
+      "name": "search by Chinese, English, FJ and FMA, with an empty state",
+      "status": "PASS",
+      "ms": 576
+    },
+    {
+      "name": "visibility, isolation and transparency",
+      "status": "PASS",
+      "ms": 1519
+    },
+    {
+      "name": "whole-body scale load (synthetic 2,234 nodes), layers and region view",
+      "status": "PASS",
+      "ms": 1827
+    }
+  ]
+}
