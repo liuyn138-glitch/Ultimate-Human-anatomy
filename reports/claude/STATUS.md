@@ -7,9 +7,9 @@
 | 项目 | 值 |
 |---|---|
 | 仓库 | liuyn138-glitch/Ultimate-Human-anatomy |
-| 工作分支 | `claude/healthhub-r2`，直接位于主仓库 |
+| 工作分支 | `claude/healthhub-r3`，直接位于主仓库 |
 | 起始基线 | main `034306250338c8127a37b88898e805ab501b0a51` |
-| 已合入的 main | `322917e939eb24c1d25b5249e9230ccf10e5d9ba`，含 PR 1 至 9 |
+| 已合入的 main | `1354335`，含 PR 1 至 18 |
 | 被测的发行 | `healthhub-v0.1-rc-e1b9cd577d`，已公开，12 个文件，登记的 11 个摘要全部一致，见 [RECHECK.md](RECHECK.md) |
 | 被测的正式版 | `healthhub-v0.1.0`，已公开，14 个文件，源提交 `aca5ab7`，结论为通过，见 [RELEASE_V010.md](RELEASE_V010.md) |
 | 官方 OBJ 压缩包 | SHA-256 `ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793`，云端直接从 LSDB 下载，与来源锁一致 |
@@ -35,10 +35,10 @@
 
 | 测试 | 通过 | 跳过 |
 |---|---:|---:|
-| Python 单元测试 | 132 | 0（没有 Blender 时跳过 2） |
+| Python 单元测试 | 148 | 0（没有 Blender 时跳过 2，没有 NumPy 时另跳过 18） |
 | Node 单元测试 | 15 | 0 |
 | 浏览器测试 | 28 | 0（没有 `renal.glb` 时为 27） |
-| main 自带测试 @ `18cbc97` | 28 | 0 |
+| main 自带测试 @ `1354335`，在本分支上运行 | 151 | 0（没有 SciPy 与 VTK 时跳过 16） |
 
 ## 环境
 
@@ -49,7 +49,7 @@ Anthropic 托管云端容器，Linux x86_64，4 个虚拟 CPU（Xeon 2.30 GHz）
 ```bash
 git clone https://github.com/liuyn138-glitch/Ultimate-Human-anatomy.git
 cd Ultimate-Human-anatomy
-git switch claude/healthhub-r2
+git switch claude/healthhub-r3
 python validation/reproduce.py --out build/claude/full-01
 ```
 
@@ -96,4 +96,6 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 
 后续研究 R1（压力依赖阻力与自身调节）已完成并合入 main，见 [R1.md](R1.md)。PR 3 的合并后复核见 [REVIEW_PR3.md](REVIEW_PR3.md)。
 
-后续研究 R2（可辨识性与贝叶斯估计）已完成，见 [R2.md](R2.md)。下一步是 R3，需要公开基准数据。
+后续研究 R2（可辨识性与贝叶斯估计）已完成并合入 main，见 [R2.md](R2.md)。
+
+后续研究 R3（0D–1D 耦合的单支动脉）已完成，见 [R3.md](R3.md)。下一步是 R4，需要公开影像。

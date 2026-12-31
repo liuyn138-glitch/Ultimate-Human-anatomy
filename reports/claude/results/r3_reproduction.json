@@ -1,0 +1,173 @@
+{
+  "schema": "healthhub.claude.reproduction.v1",
+  "verdict": "PASS",
+  "failed": [],
+  "python": "3.13.18",
+  "system": "Linux x86_64",
+  "inputs": {
+    "examples/renal.csv": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38",
+    "examples/summary.json": "582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01"
+  },
+  "unit_tests": 148,
+  "unit_tests_skipped": 0,
+  "stages": {
+    "atlas": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 20.8
+    },
+    "audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.1
+    },
+    "convergence": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.6
+    },
+    "cross_audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.2
+    },
+    "experiments": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 2.7
+    },
+    "faults": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 7.8
+    },
+    "identifiability": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.1
+    },
+    "r1": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 39.0
+    },
+    "r2": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 111.1
+    },
+    "r3": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 59.1
+    },
+    "scene": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 1.0
+    },
+    "svoned": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 39.2
+    },
+    "svzerod": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 1.5
+    },
+    "unit/test_artery": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 12.4,
+      "tests": 11,
+      "skipped": 0
+    },
+    "unit/test_atlas": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 31.7,
+      "tests": 31,
+      "skipped": 0
+    },
+    "unit/test_bayes": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 22.7,
+      "tests": 13,
+      "skipped": 0
+    },
+    "unit/test_boileau": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 2.7,
+      "tests": 5,
+      "skipped": 0
+    },
+    "unit/test_conservation": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 7.9,
+      "tests": 18,
+      "skipped": 0
+    },
+    "unit/test_cross_audit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.3,
+      "tests": 2,
+      "skipped": 0
+    },
+    "unit/test_fault_injection": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 16.3,
+      "tests": 12,
+      "skipped": 0
+    },
+    "unit/test_identifiability": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.3,
+      "tests": 5,
+      "skipped": 0
+    },
+    "unit/test_reference": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.5,
+      "tests": 27,
+      "skipped": 0
+    },
+    "unit/test_regulation": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 53.6,
+      "tests": 20,
+      "skipped": 0
+    },
+    "unit/test_self_intersection": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.8,
+      "tests": 4,
+      "skipped": 0
+    },
+    "viewer/browser": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 27.7
+    },
+    "viewer/build": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.8
+    },
+    "viewer/unit": {
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.6
+    }
+  },
+  "not_run": {}
+}

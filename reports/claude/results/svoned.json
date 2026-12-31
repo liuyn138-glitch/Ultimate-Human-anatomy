@@ -1,0 +1,59 @@
+{
+  "schema": "healthhub.claude.svoned.v1",
+  "verdict": "PASS",
+  "time_steps_s": [
+    0.002,
+    0.001,
+    0.0005
+  ],
+  "elements": 126,
+  "alpha": 1.3333333333333333,
+  "rule": "每次时间步减半，差值下降，压力之差减半（比值 1.6–2.4）；最小步长时小于 0.5%；外推到零步长后更小",
+  "rows": [
+    {
+      "quantity": "p_in",
+      "largest_difference_percent": [
+        0.31528859511009494,
+        0.15565787191247685,
+        0.07598863568721338
+      ],
+      "after_extrapolation_percent": 0.0075614459603484474
+    },
+    {
+      "quantity": "p_mid",
+      "largest_difference_percent": [
+        0.31579703236995443,
+        0.15787392464439234,
+        0.08328146584145106
+      ],
+      "after_extrapolation_percent": 0.016509973264874415
+    },
+    {
+      "quantity": "p_out",
+      "largest_difference_percent": [
+        0.3132246138485538,
+        0.15895341497905485,
+        0.08719147273776942
+      ],
+      "after_extrapolation_percent": 0.024479296250893984
+    },
+    {
+      "quantity": "q_mid",
+      "largest_difference_percent": [
+        0.3575210274502007,
+        0.25034449670642134,
+        0.17462670118796048
+      ],
+      "after_extrapolation_percent": 0.09887800710019785
+    },
+    {
+      "quantity": "q_out",
+      "largest_difference_percent": [
+        0.6583374293638978,
+        0.43181282347524597,
+        0.29127359247242945
+      ],
+      "after_extrapolation_percent": 0.15054969800132345
+    }
+  ]
+}
