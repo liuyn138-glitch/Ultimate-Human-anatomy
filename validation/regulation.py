@@ -62,6 +62,12 @@ OFF = Regulation(gain_m=0.0, gain_w=0.0)
 DEFAULT = Regulation()
 
 
+def _count(name: str, value: object, smallest: int = 1) -> int:
+    if isinstance(value, bool) or not isinstance(value, int) or value < smallest:
+        raise ParameterError(f"{name} must be an integer of at least {smallest}, got {value!r}")
+    return value
+
+
 # --------------------------------------------------------------------------
 # Steady states
 # --------------------------------------------------------------------------
@@ -105,17 +111,75 @@ def drive_of(bed: Bed, reg: Regulation, x: float) -> float:
     return x + bed.rp * outflow(bed, reg, x)
 
 
+def steady_range(bed: Bed, reg: Regulation, dp: float) -> tuple[float, float]:
+    """Pressures between which every steady state at constant drive dp > 0 lies.
+
+    A steady state has 0 < x < dp and 0 < q < dp/Rp. Both static responses are
+    monotone, so there their sum s stays between its end values, and
+    x = dp/(1 + (Rp/Rd) exp(-s)) lies between the two values returned. At these
+    ends D(x) - dp has opposite signs (or is zero), so one state always exists.
+    """
+    dp = _positive("dp", dp)
+    ends = reg.myogenic(0.0)[0], reg.myogenic(dp)[0]
+    flow = reg.feedback(0.0)[0], reg.feedback(dp / bed.rp)[0]
+
+    def pressure(s: float) -> float:
+        z = math.log(bed.rp / bed.rd) - s
+        return dp * math.exp(-(max(z, 0.0) + math.log1p(math.exp(-abs(z)))))
+    low, high = pressure(min(ends) + flow[0]), pressure(max(ends) + flow[1])
+    if not low > 0:
+        raise ParameterError("steady pressure is too small to represent")
+    return low, high
+
+
+def _extremum(function: Callable[[float], float], low: float, high: float) -> float:
+    """Golden-section search for the smallest value of a function with one valley."""
+    ratio = (math.sqrt(5) - 1) / 2
+    a, b = high - ratio * (high - low), low + ratio * (high - low)
+    fa, fb = function(a), function(b)
+    for _ in range(48):
+        if fa < fb:
+            high, b, fb = b, a, fa
+            a = high - ratio * (high - low)
+            fa = function(a)
+        else:
+            low, a, fa = a, b, fb
+            b = low + ratio * (high - low)
+            fb = function(b)
+    return a if fa < fb else b
+
+
 def steady_states(bed: Bed, reg: Regulation, dp: float, samples: int = 4000) -> list[tuple[float, float]]:
-    """All steady (x, q) at constant drive; several exist only beyond the fold."""
-    grid = [dp * (i + 1) / (samples + 1) for i in range(samples)] + [dp]
-    values = [drive_of(bed, reg, x) - dp for x in grid]
+    """All steady (x, q) at constant drive; several exist only beyond the fold.
+
+    Scans steady_range() with even steps of ln x. Where D(x) - dp comes close to
+    zero without changing sign, the turning point is located, so that two nearby
+    states or a tangent one are found too. Turns of the curve narrower than one
+    step, which need a very large gain/limit ratio, can still be missed.
+    """
+    samples = _count("samples", samples, 2)
+    low, high = steady_range(bed, reg, dp)
+    low, high = low * (1 - 1e-6), high * (1 + 1e-6)  # keeps both end signs clear of rounding
+
+    def excess(x: float) -> float:
+        return drive_of(bed, reg, x) - dp
+    width = math.log(high / low)
+    points = [(x, excess(x)) for x in (low * math.exp(width * i / samples) for i in range(samples + 1))]
+    turns = []
+    for (a, fa), (_, fb), (c, fc) in zip(points, points[1:], points[2:]):
+        if fa * fb > 0 and fb * fc > 0 and abs(fb) <= min(abs(fa), abs(fc)):
+            side = 1.0 if fb > 0 else -1.0
+            x = _extremum(lambda v: side * excess(v), a, c)
+            value = excess(x)
+            turns.append((x, 0.0 if abs(value) <= 1e-14 * dp else value))
+    points = sorted(points + turns)
     roots = []
-    for a, b, fa, fb in zip(grid, grid[1:], values, values[1:]):
+    for (a, fa), (b, fb) in zip(points, points[1:]):
         if fa == 0:
             roots.append(a)
         elif fa * fb < 0:
             sign = 1.0 if fb > 0 else -1.0
-            roots.append(_increasing_root(lambda x: sign * (drive_of(bed, reg, x) - dp), a, b))
+            roots.append(_increasing_root(lambda x: sign * excess(x), a, b))
     return [(x, outflow(bed, reg, x)) for x in roots]
 
 
@@ -191,7 +255,7 @@ def simulate(bed: Bed, reg: Regulation, drive: Callable[[float], float], h: floa
              initial: tuple[float, float, float], theta: float = 1.0,
              history: Callable[[float], float] | None = None) -> Trace:
     """March (x, m, w) from t = 0. history(t) supplies outflow for t < 0."""
-    h = _positive("h", h)
+    h, steps = _positive("h", h), _count("steps", steps)
     if not 0.5 <= theta <= 1:
         raise ParameterError("theta must lie in [0.5, 1]")
     if 0 < reg.delay < h:
@@ -275,6 +339,7 @@ def rk4(bed: Bed, reg: Regulation, drive: Callable[[float], float], h: float, st
     Delayed values use cubic Hermite interpolation of flow and its derivative.
     Shares only the right-hand side definition with simulate(); needs tau_m > 0.
     """
+    h, steps = _positive("h", h), _count("steps", steps)
     if reg.tau_m <= 0 or 0 < reg.delay < h:
         raise ParameterError("rk4 needs tau_m > 0 and a delay of zero or at least one step")
     flow: list[float] = []
