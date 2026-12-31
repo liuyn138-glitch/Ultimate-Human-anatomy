@@ -93,7 +93,17 @@ SHA256SUMS 只登记其他文件。receipt.py 另比较清单本身，拒绝空�
 
 [验收批次](../reports/codex/acceptance/RUN.md)给出 release-04 的实测值。[云端复核](../reports/claude/RECHECK.md)对应公开候选与集成基线。原始侧别审计的失败保留在报告和查看器中。正式包的发布范围是参考图谱与合成教学软件，不能宣称原数据无误。
 
-上文 release-03 示例仅适用于其候选提交。在当前提交运行带 --source 的打包时要求当前受审批次。新的 Blender 序列化可能改变字节摘要。独立复现几何可直接 run、verify 和 deliver。新发行须重新检查、更新批次记录及查看器登记，不能借用旧回执。
+上文 release-03 示例仅适用于其候选提交。正式版的打包仅适用于独立干净的标签提交 aca5ab771d13e4b262ff5c427ba51c3d805af4c8。较新的 main 已包含不同的验证代码，打包保护会拒绝混用。新的 Blender 序列化可能改变字节摘要。独立复现几何可直接 run、verify 和 deliver。新发行须重新检查、更新批次记录及查看器登记，不能借用旧回执。
+
+在新版 main 中，拿到可信的 Git 副本后可对任意一次完整下载离线核验。GitHub 自动生成的源码归档放在单独目录。
+
+~~~powershell
+$assets = 'build/official-public'
+gh release download healthhub-v0.1.0 --repo liuyn138-glitch/Ultimate-Human-anatomy --dir $assets
+if ($LASTEXITCODE) {throw 'Check the download'}
+python tools/check_download.py $assets
+if ($LASTEXITCODE) {throw 'Stop before opening'}
+~~~
 
 以下是 0.1.0 受审批次的复核步骤。先按上文获取完整公开候选版，各次下载使用独立空目录。用本机可信 Blender 设置当前进程的 BLENDER_EXE。将变量指定为相应目录。工作树需要包含已审查的云端提交和本机集成，保持干净。已下载正式包的复核者可以直接从 receipt 步骤开始，不必重新打包。
 
@@ -125,3 +135,16 @@ if ($LASTEXITCODE) {throw 'Unexpected difference'}
 compare_release 逐条匹配所有检查，要求唯一失败为原始 G_PAIRS，项目、范围、对象、计数、哈希和证据都一致。退出码 1 本身不能作为验收依据。若本地没有生产批次，可用正式包中 HealthHub-reports.zip 的顶层证据和四个同批场景文件组成 $b，不要混入其他版本。CLI 对已核验输入读写，使用新的输出目录。无需网络的查看器测试参照 viewer/README.md，安装的 Playwright 与 Chrome 可分别通过 NODE_PATH 和 HH_CHROMIUM 指定给 tools/check-viewer.cjs。
 
 R1 独立复算不改变 v0.1 的流量合同。数值与反例见 [R1 复核](../reports/codex/acceptance/R1.md)。
+
+## 主线合入 PR 6 后的额外复验
+
+使用新主线的 compare_release 时，默认 --suite pr6 对应 119 项。读取正式标签的历史报告时显式用 --suite v0.1.0 对应 111 项。原云端候选固定 95 项。每组按模块核对测试数、跳过、退出码、必要阶段和输入摘要。--complete 还要求 svZeroDSolver 与全部查看器阶段。历史标签本身没有这两个新参数。
+
+下列程序只读已核验的公开发行目录，不重打包。$b、$rc、$assets、BLENDER_EXE 和两个全身审计路径同上。使用独立的 svzerod 3.2 环境，将其 Python 路径赋给 $sv。按 viewer/README.md 配置锁定版本、npm 和 Playwright，使用可用的 Chromium。版本和适用范围见[本机记录](../reports/codex/acceptance/RELEASE.md)。
+
+~~~powershell
+python validation/reproduce.py --out build/pr6-suite --candidate (Resolve-Path $assets).Path --bpy (Resolve-Path tools/blender-python.cmd).Path --experiments (Resolve-Path examples/experiments.json).Path --svzerod $sv --viewer
+if ($LASTEXITCODE) {throw 'Review validator output'}
+python tools/compare_release.py --rc $rc --build $b --packaged $assets --body build/formal-audit --renal build/pr6-suite --body-scene build/formal-body.json --suite pr6 --complete --out build/pr6-proof.json
+if ($LASTEXITCODE) {throw 'Unexpected suite or audit discrepancy'}
+~~~

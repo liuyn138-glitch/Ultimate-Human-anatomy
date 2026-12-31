@@ -8,9 +8,11 @@
 
 ## 打开三维模型
 
-[下载 12 项资产与校验清单](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-v0.1-rc-e1b9cd577d) · [状态与版本记录](docs/STATUS.md) · [双肾动画](reports/codex/renal-cycle.webp) · [本机复测](reports/codex/integration/README.md)
+[正式版 14 项资产与校验清单](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-v0.1.0) · [状态与版本记录](docs/STATUS.md) · [双肾动画](reports/codex/renal-cycle.webp) · [本机复测](reports/codex/integration/README.md)
 
-本机打开 viewer/index.html，选择「载入 GLB / OBJ」并选取 [renal.glb](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/renal.glb) 或 [body.glb](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1-rc-e1b9cd577d/body.glb)。在「结构」面板切换系统，选择肾区和工况后播放。默认 1/4 倍速便于观察，选择 1 倍速对应 1 秒周期。未加载模型时显示示意图。也可在项目根目录运行下列命令，用已下载的肾区 GLB 生成打开即显示真实参考网格的离线页面。
+**直接体验**　下载 [HealthHub-Renal-3D.html](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1.0/HealthHub-Renal-3D.html) 到本机，用浏览器打开即可离线查看 11 件参考网格和 30 帧合成周期。Blender 5.3.1 场景可分别下载 [双肾](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1.0/renal.blend) 和 [全身](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1.0/body.blend)。[下载与复验记录](reports/codex/acceptance/RELEASE.md)给出核对范围。
+
+也可打开 viewer/index.html，选择「载入 GLB / OBJ」并选取 [renal.glb](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1.0/renal.glb) 或 [body.glb](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-v0.1.0/body.glb)。在「结构」面板切换系统，选择肾区和工况后播放。默认 1/4 倍速便于观察，选择 1 倍速对应 1 秒周期。未加载模型时显示示意图。也可在项目根目录运行下列命令，用已下载的肾区 GLB 生成打开即显示真实参考网格的离线页面。
 
 ~~~powershell
 python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
@@ -21,6 +23,10 @@ python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
 **验收范围**　[独立复核](reports/claude/RECHECK.md)已覆盖完整公开候选。[整合报告](reports/codex/acceptance/RUN.md)记录新批次的警示和自交筛查。全身四对原始侧别标注与位置冲突，原始检查仍失败。载入已登记的全身模型后，可在结构栏一键定位这八个对象。图谱保留五对同形结构，勿重复计量。肾区不受这几组问题影响。
 
 [中文结构检索与警示](reports/codex/acceptance/organs.csv) · [R1 调节模型独立复算](reports/codex/acceptance/R1.md) · [整合测试](reports/codex/acceptance/integrated-tests.txt)。R1 使用另一组合成方程，查看器默认播放的 v1 参数和波形不变。
+
+## 后续研究
+
+[管腔开口与流体端面](reports/codex/lumen/VMR.md)复核三个公开工程的 48 个开口。[截面重建](reports/codex/lumen/CONTOURS.md)逐个隐藏 102 处标注，记录插值误差。独立几何研究不改变 v0.1.0 的波形、阻力或场景。
 
 ## 从哪里开始
 
@@ -53,11 +59,11 @@ Run HealthHub v0.1 exclusively in this Anthropic-hosted Claude Code cloud sessio
 
 ## v0.1 构建方实测
 
-[候选交接状态与下载校验](docs/STATUS.md) · [生产批次与研究记录](reports/codex/RUN.md) · [检索表](reports/codex/organs.csv) · [波形](examples/renal.svg) · [测试记录](reports/codex/tests.txt)
+[正式发行与下载校验](docs/STATUS.md) · [生产批次与研究记录](reports/codex/RUN.md) · [检索表](reports/codex/acceptance/organs.csv) · [波形](examples/renal.svg) · [测试记录](reports/codex/tests.txt)
 
 ![双肾血流一个合成周期](reports/codex/renal-cycle.webp)
 
-2026-12-30 在 Blender 5.3.1 用官方 IS-A 4.0 构建并回读全身 2,234 个网格、双肾与血管 11 个网格。两份静态 GLB 已导出再导入。图版、原图、逐帧数据和 0D 实验随候选包提供。独立复核结果与当前批次的差异见 [整合记录](docs/STATUS.md)。
+2026-12-30 在 Blender 5.3.1 用官方 IS-A 4.0 构建并回读全身 2,234 个网格、双肾与血管 11 个网格。两份静态 GLB 已导出再导入。图版、原图、逐帧数据和 0D 实验随正式版提供。独立复核结果与当前批次的差异见 [整合记录](docs/STATUS.md)。
 
 [全身正背面](reports/codex/body.png) · [肾区结构与血管](reports/codex/renal.png) · [系统与坐标约定](docs/MODEL.md)
 
