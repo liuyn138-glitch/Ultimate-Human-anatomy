@@ -35,6 +35,49 @@ class Evidence(unittest.TestCase):
             with self.subTest(fault=fault), self.assertRaises(ValueError):
                 check_suite(doc, "r2", complete=True)
 
+    def test_cloud_r3_is_distinct_and_fail_closed(self):
+        src = ROOT/"reports/codex/lumen/volume/formal-suite.json"
+
+        def fixture():
+            # A constructed profile for rejection tests. Not evidence of actual execution.
+            obj = read(src)
+            for name, count in (("artery", 11), ("boileau", 5)):
+                obj["stages"]["unit/test_"+name] = dict(status="PASS", exit=0, tests=count, skipped=0)
+                obj["unit_tests"] += count
+            for name in ("r3", "svoned"):
+                obj["stages"][name] = dict(status="PASS", exit=0)
+            return obj
+
+        check_suite(fixture(), "r3", complete=True)
+        with self.assertRaises(ValueError):
+            check_suite(read(src), "r3")
+        with self.assertRaises(ValueError):
+            check_suite(fixture(), "r2")
+        x = fixture()
+        x["stages"].pop("svoned")
+        x["not_run"]["svoned"] = "BLOCKED_TOOL"
+        check_suite(x, "r3")
+        with self.assertRaises(ValueError):
+            check_suite(x, "r3", complete=True)
+        for name in ("r3", "r2", "svoned", "unit/test_artery", "unit/test_boileau"):
+            for fault in ("missing", "exit", "status"):
+                x = fixture()
+                if fault == "missing":
+                    x["stages"].pop(name)
+                else:
+                    x["stages"][name][fault] = 1 if fault == "exit" else "INCOMPLETE"
+                with self.subTest(name=name, fault=fault), self.assertRaises(ValueError):
+                    check_suite(x, "r3")
+        x = fixture()
+        x["stages"]["unit/test_boileau"]["skipped"] = 1
+        with self.assertRaises(ValueError):
+            check_suite(x, "r3")
+        x = fixture()
+        x["stages"]["unit/test_boileau"]["tests"] += 1
+        x["stages"]["unit/test_artery"]["tests"] -= 1
+        with self.assertRaises(ValueError):
+            check_suite(x, "r3")
+
     def test_wrong_scope_before_reading_files(self):
         doc = read(ROOT/"reports/claude/results/v010/body_scene.json")
         with self.assertRaises(ValueError):
