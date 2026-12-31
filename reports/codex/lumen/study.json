@@ -1,0 +1,1366 @@
+{
+  "pairs": [
+    {
+      "gap_mm": 35.315153417036825,
+      "hits": {},
+      "other": "RRA",
+      "other_point_mm": [
+        -16.346681954675304,
+        -103.47047377405985,
+        1033.7820637444916
+      ],
+      "other_triangle": 95,
+      "point_mm": [
+        18.05315018825452,
+        -108.11719597555219,
+        1040.279723491605
+      ],
+      "segment": "LRA",
+      "state": "separate",
+      "triangle": 4618
+    },
+    {
+      "gap_mm": 0.7381302713415484,
+      "hits": {},
+      "other": "LRV",
+      "other_point_mm": [
+        23.592400320577248,
+        -108.49782478141407,
+        1037.2381245149404
+      ],
+      "other_triangle": 141,
+      "point_mm": [
+        23.667514361982114,
+        -108.54578239214734,
+        1037.9708551924934
+      ],
+      "segment": "LRA",
+      "state": "separate",
+      "triangle": 1719
+    },
+    {
+      "gap_mm": 39.023647073529396,
+      "hits": {},
+      "other": "RRV",
+      "other_point_mm": [
+        -18.351772305238182,
+        -105.5313820337948,
+        1026.465230543227
+      ],
+      "other_triangle": 4510,
+      "point_mm": [
+        18.05315018825452,
+        -108.11719597555219,
+        1040.279723491605
+      ],
+      "segment": "LRA",
+      "state": "separate",
+      "triangle": 22
+    },
+    {
+      "gap_mm": 36.491469327175984,
+      "hits": {},
+      "other": "LRV",
+      "other_point_mm": [
+        17.38728666264994,
+        -119.52655890181566,
+        1032.2967299879642
+      ],
+      "other_triangle": 4707,
+      "point_mm": [
+        -16.64611849177476,
+        -106.36015609860213,
+        1032.2742694774008
+      ],
+      "segment": "RRA",
+      "state": "separate",
+      "triangle": 133
+    },
+    {
+      "gap_mm": 2.739568162516442,
+      "hits": {},
+      "other": "RRV",
+      "other_point_mm": [
+        -25.263202658949382,
+        -103.54235335437728,
+        1026.8621210883446
+      ],
+      "other_triangle": 4675,
+      "point_mm": [
+        -26.100867405796976,
+        -103.62607741295672,
+        1029.469138880953
+      ],
+      "segment": "RRA",
+      "state": "separate",
+      "triangle": 2242
+    },
+    {
+      "gap_mm": 38.806723241039364,
+      "hits": {},
+      "other": "RRV",
+      "other_point_mm": [
+        -18.2944121102104,
+        -105.50379672350061,
+        1026.2850511642164
+      ],
+      "other_triangle": 4750,
+      "point_mm": [
+        17.38728666264994,
+        -119.52655890181566,
+        1032.2967299879642
+      ],
+      "segment": "LRV",
+      "state": "separate",
+      "triangle": 4707
+    }
+  ],
+  "ports_sha256": "44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38",
+  "segments": [
+    {
+      "axis": [
+        0.8611385457508333,
+        0.49931562736813057,
+        -0.09552125045302898
+      ],
+      "experiments": [
+        {
+          "area_closure": 4.966095975923166e-17,
+          "edges": 504,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.01049030481413227,
+          "peak_relative_area_sampling_error": 0.012884777479793996,
+          "reference_mm3": 800.2794737077216,
+          "relative_volume_sampling_error": -0.010692852620761917,
+          "ring_samples": 24,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 791.7222032399441,
+          "stations": 7,
+          "surface_area": 491.87411868393235,
+          "triangles": 336,
+          "vertices": 170,
+          "window": "retained"
+        },
+        {
+          "area_closure": 2.0054494550027902e-17,
+          "edges": 1872,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.002138540557941136,
+          "peak_relative_area_sampling_error": 0.003235105098730484,
+          "reference_mm3": 800.2794737077216,
+          "relative_volume_sampling_error": -0.0026053153408958085,
+          "ring_samples": 48,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 798.1944933178669,
+          "stations": 13,
+          "surface_area": 494.6007789866759,
+          "triangles": 1248,
+          "vertices": 626,
+          "window": "retained"
+        },
+        {
+          "area_closure": 7.081307501570107e-17,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ2046": {
+              "hits": {
+                "crossing": 4192
+              },
+              "state": "intersect"
+            },
+            "FJ3477": {
+              "hits": {
+                "crossing": 58
+              },
+              "state": "intersect"
+            }
+          },
+          "peak_centroid_error_mm": 0.0007573044083294077,
+          "peak_relative_area_sampling_error": 0.0008549793367010894,
+          "reference_mm3": 800.2794737077216,
+          "relative_volume_sampling_error": -0.0006663797054961007,
+          "ring_samples": 96,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 799.7461837077177,
+          "stations": 25,
+          "surface_area": 495.79878910292524,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 5.0175058011379284e-17,
+          "edges": 28224,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.0001899018958240961,
+          "peak_relative_area_sampling_error": 0.00020908062046964826,
+          "reference_mm3": 800.2794737077216,
+          "relative_volume_sampling_error": -0.00015982457414454032,
+          "ring_samples": 192,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 800.1515693816397,
+          "stations": 49,
+          "surface_area": 496.30584185741515,
+          "triangles": 18816,
+          "vertices": 9410,
+          "window": "retained"
+        },
+        {
+          "area_closure": 3.0839675354556753e-17,
+          "edges": 7200,
+          "eligible": true,
+          "euler": 2,
+          "nonseparate": {
+            "FJ2046": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.0005301130858196299,
+          "peak_relative_area_sampling_error": 0.0008549793367131908,
+          "reference_mm3": 800.2794737077216,
+          "relative_volume_sampling_error": -0.0006663797054956566,
+          "ring_samples": 96,
+          "scale": 0.7,
+          "self_hits": {},
+          "signed_volume": 391.87563001678177,
+          "stations": 25,
+          "surface_area": 322.66980128766454,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 1.0094895920877724e-16,
+          "edges": 7200,
+          "eligible": true,
+          "euler": 2,
+          "nonseparate": {
+            "FJ2046": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.0006437087470871016,
+          "peak_relative_area_sampling_error": 0.0008549793366995351,
+          "reference_mm3": 800.2794737077216,
+          "relative_volume_sampling_error": -0.0006663797054962117,
+          "ring_samples": 96,
+          "scale": 0.85,
+          "self_hits": {},
+          "signed_volume": 577.8166177288259,
+          "stations": 25,
+          "surface_area": 406.61227515590247,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        }
+      ],
+      "fj": "FJ2046",
+      "id": "LRA",
+      "length_mm": 13.818914573873013,
+      "nearest_neighbor": {
+        "gap_mm": 0.18391781003477287,
+        "other": "FJ3477",
+        "other_point_mm": [
+          23.515259452756823,
+          -108.45559421999762,
+          1037.807922001209
+        ],
+        "other_triangle": 490,
+        "point_mm": [
+          23.54077542257078,
+          -108.48335261202661,
+          1037.987933578071
+        ],
+        "triangle": 1722
+      },
+      "nearest_source": {
+        "gap_mm": 0.5234027625482328,
+        "other": "FJ2046",
+        "other_point_mm": [
+          30.663101676716277,
+          -107.5500235894313,
+          1043.8374931997635
+        ],
+        "other_triangle": 189,
+        "point_mm": [
+          30.51043608560367,
+          -107.40788665829426,
+          1043.3574507412868
+        ],
+        "triangle": 3569
+      },
+      "ports": [
+        {
+          "area_mm2": 44.929780174857555,
+          "area_ratio": 0.722009153440289,
+          "centroid_mm": [
+            19.70080471386784,
+            -110.59943854441194,
+            1042.1582198019582
+          ],
+          "fj": "FJ2046",
+          "fma": "FMA14753",
+          "max_relative_change": 0.06542713905143294,
+          "min_relative_change": -0.021134940183831552,
+          "nominal_flux_sign": -1,
+          "outward_normal": [
+            -0.8611385457508335,
+            -0.49931562736812996,
+            0.09552125045302896
+          ],
+          "perturbations": 14,
+          "port_id": "LRA_IN",
+          "role": "IN",
+          "side": "L",
+          "source_area_mm2": 62.22882350005179,
+          "structure": "renal_artery_L",
+          "valid": 14,
+          "zone": 1
+        },
+        {
+          "area_mm2": 38.41456319500344,
+          "area_ratio": 0.7219169785535156,
+          "centroid_mm": [
+            31.47669028106113,
+            -103.47808975658509,
+            1040.8763598668118
+          ],
+          "fj": "FJ2046",
+          "fma": "FMA14753",
+          "max_relative_change": 0.036818818948791465,
+          "min_relative_change": -0.03573134475650397,
+          "nominal_flux_sign": 1,
+          "outward_normal": [
+            0.8611385457508332,
+            0.4993156273681307,
+            -0.0955212504530291
+          ],
+          "perturbations": 14,
+          "port_id": "LRA_OUT",
+          "role": "OUT",
+          "side": "L",
+          "source_area_mm2": 53.21188493443332,
+          "structure": "renal_artery_L",
+          "valid": 14,
+          "zone": 2
+        }
+      ],
+      "proxy_sha256": "f614354d55e2c5d56a88cb1925acef8b72eb8639606911effadb277dde77ec63",
+      "reference": {
+        "area_closure": 4.835899885030538e-17,
+        "edges": 183,
+        "euler": 2,
+        "signed_volume": 800.2794737077216,
+        "surface_area": 496.7405037425021,
+        "triangles": 122,
+        "vertices": 63
+      },
+      "reference_sha256": "9144e6b2d6620280b67aa488c0ba23754cf2c77ce066cf6b6144b12764bea96b",
+      "trim_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "axis": [
+        -0.9323355256256357,
+        0.23844898353596825,
+        -0.27183184123099513
+      ],
+      "experiments": [
+        {
+          "area_closure": 2.3486504503073218e-17,
+          "edges": 504,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.006794523380319162,
+          "peak_relative_area_sampling_error": 0.013324905985484858,
+          "reference_mm3": 715.3038308398765,
+          "relative_volume_sampling_error": -0.013230263740402592,
+          "ring_samples": 24,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 705.8401725033445,
+          "stations": 7,
+          "surface_area": 507.2080020075335,
+          "triangles": 336,
+          "vertices": 170,
+          "window": "retained"
+        },
+        {
+          "area_closure": 2.2184795764798734e-17,
+          "edges": 1872,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.002251034280217744,
+          "peak_relative_area_sampling_error": 0.003475720307618002,
+          "reference_mm3": 715.3038308398765,
+          "relative_volume_sampling_error": -0.0029745956876727764,
+          "ring_samples": 48,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 713.1760911492844,
+          "stations": 13,
+          "surface_area": 510.60076760632785,
+          "triangles": 1248,
+          "vertices": 626,
+          "window": "retained"
+        },
+        {
+          "area_closure": 3.89421921714697e-17,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ2038": {
+              "hits": {
+                "crossing": 4008
+              },
+              "state": "intersect"
+            }
+          },
+          "peak_centroid_error_mm": 0.0005810207745028921,
+          "peak_relative_area_sampling_error": 0.0008272109345605072,
+          "reference_mm3": 715.3038308398765,
+          "relative_volume_sampling_error": -0.000701665710773347,
+          "ring_samples": 96,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 714.8019266689913,
+          "stations": 25,
+          "surface_area": 512.0698047006027,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 2.055150328238472e-17,
+          "edges": 28224,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.00016185824516479186,
+          "peak_relative_area_sampling_error": 0.0002359470055086632,
+          "reference_mm3": 715.3038308398765,
+          "relative_volume_sampling_error": -0.0001780238007890178,
+          "ring_samples": 192,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 715.1764897331914,
+          "stations": 49,
+          "surface_area": 512.6708613214385,
+          "triangles": 18816,
+          "vertices": 9410,
+          "window": "retained"
+        },
+        {
+          "area_closure": 2.5499196842403196e-17,
+          "edges": 7200,
+          "eligible": true,
+          "euler": 2,
+          "nonseparate": {
+            "FJ2038": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.00040671454213625567,
+          "peak_relative_area_sampling_error": 0.0008272109345611733,
+          "reference_mm3": 715.3038308398765,
+          "relative_volume_sampling_error": -0.0007016657107740132,
+          "ring_samples": 96,
+          "scale": 0.7,
+          "self_hits": {},
+          "signed_volume": 350.25294406780546,
+          "stations": 25,
+          "surface_area": 344.355169058143,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 5.915053926937316e-17,
+          "edges": 7200,
+          "eligible": true,
+          "euler": 2,
+          "nonseparate": {
+            "FJ2038": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.0004938676583100231,
+          "peak_relative_area_sampling_error": 0.000827210934564726,
+          "reference_mm3": 715.3038308398765,
+          "relative_volume_sampling_error": -0.0007016657107712376,
+          "ring_samples": 96,
+          "scale": 0.85,
+          "self_hits": {},
+          "signed_volume": 516.4443920183472,
+          "stations": 25,
+          "surface_area": 426.6988180497881,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        }
+      ],
+      "fj": "FJ2038",
+      "id": "RRA",
+      "length_mm": 20.968845938677642,
+      "nearest_neighbor": {
+        "gap_mm": 2.1604929278554788,
+        "other": "FJ3577",
+        "other_point_mm": [
+          -26.07634658721,
+          -102.28403064771076,
+          1027.2718878846795
+        ],
+        "other_triangle": 20,
+        "point_mm": [
+          -26.778693511902894,
+          -102.59539567784323,
+          1029.2911675351238
+        ],
+        "triangle": 2425
+      },
+      "nearest_source": {
+        "gap_mm": 0.37779199639011235,
+        "other": "FJ2038",
+        "other_point_mm": [
+          -21.618203741917227,
+          -102.23263495287793,
+          1035.0659139420247
+        ],
+        "other_triangle": 81,
+        "point_mm": [
+          -21.65860672579714,
+          -102.60022938029135,
+          1034.988656396344
+        ],
+        "triangle": 1025
+      },
+      "ports": [
+        {
+          "area_mm2": 25.276817003086826,
+          "area_ratio": 0.7220415080068564,
+          "centroid_mm": [
+            -17.32803477609672,
+            -105.4607151952911,
+            1035.4021059467082
+          ],
+          "fj": "FJ2038",
+          "fma": "FMA14752",
+          "max_relative_change": 0.03414522071915571,
+          "min_relative_change": -0.015260617437251045,
+          "nominal_flux_sign": -1,
+          "outward_normal": [
+            0.9323355256256355,
+            -0.23844898353596805,
+            0.27183184123099613
+          ],
+          "perturbations": 14,
+          "port_id": "RRA_IN",
+          "role": "IN",
+          "side": "R",
+          "source_area_mm2": 35.00742924442344,
+          "structure": "renal_artery_R",
+          "valid": 14,
+          "zone": 1
+        },
+        {
+          "area_mm2": 22.982991934768062,
+          "area_ratio": 0.7220571052412829,
+          "centroid_mm": [
+            -36.79995425121147,
+            -100.4986711599076,
+            1029.4010087388856
+          ],
+          "fj": "FJ2038",
+          "fma": "FMA14752",
+          "max_relative_change": 0.03250140030238491,
+          "min_relative_change": -0.05082615424863046,
+          "nominal_flux_sign": 1,
+          "outward_normal": [
+            -0.9323355256256356,
+            0.23844898353596936,
+            -0.27183184123099496
+          ],
+          "perturbations": 14,
+          "port_id": "RRA_OUT",
+          "role": "OUT",
+          "side": "R",
+          "source_area_mm2": 31.82988127661739,
+          "structure": "renal_artery_R",
+          "valid": 14,
+          "zone": 2
+        }
+      ],
+      "proxy_sha256": "1f1780fe2a4e82a1c6fc451699f8e78bbc652dbb969c2b20ec217fd985bfe0f2",
+      "reference": {
+        "area_closure": 1.7606667444986887e-17,
+        "edges": 168,
+        "euler": 2,
+        "signed_volume": 715.3038308398765,
+        "surface_area": 513.2465157305517,
+        "triangles": 112,
+        "vertices": 58
+      },
+      "reference_sha256": "987a1895e1f0f29337972599e9575a1db29a5aa43cd68125e0add76eb7222a3c",
+      "trim_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "axis": [
+        -0.4107361192673347,
+        -0.9071612759339739,
+        -0.09140163989258666
+      ],
+      "experiments": [
+        {
+          "area_closure": 3.8109594286460074e-17,
+          "edges": 504,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.009329425972555596,
+          "peak_relative_area_sampling_error": 0.013296131653249721,
+          "reference_mm3": 494.8638362742738,
+          "relative_volume_sampling_error": -0.012011611412211076,
+          "ring_samples": 24,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 488.9197241709912,
+          "stations": 7,
+          "surface_area": 367.8762784485425,
+          "triangles": 336,
+          "vertices": 170,
+          "window": "retained"
+        },
+        {
+          "area_closure": 1.3546493621240725e-17,
+          "edges": 1872,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.002537703858327368,
+          "peak_relative_area_sampling_error": 0.003165835586657062,
+          "reference_mm3": 494.8638362742738,
+          "relative_volume_sampling_error": -0.0028517054158708754,
+          "ring_samples": 48,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 493.4526303922518,
+          "stations": 13,
+          "surface_area": 370.0995597352278,
+          "triangles": 1248,
+          "vertices": 626,
+          "window": "retained"
+        },
+        {
+          "area_closure": 1.096545344020847e-16,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ2046": {
+              "hits": {
+                "crossing": 41
+              },
+              "state": "intersect"
+            },
+            "FJ3477": {
+              "hits": {
+                "crossing": 4654
+              },
+              "state": "intersect"
+            }
+          },
+          "peak_centroid_error_mm": 0.0005035732056416811,
+          "peak_relative_area_sampling_error": 0.0008098790337242034,
+          "reference_mm3": 494.8638362742738,
+          "relative_volume_sampling_error": -0.0007186097758590249,
+          "ring_samples": 96,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 494.50822228380804,
+          "stations": 25,
+          "surface_area": 370.854329290274,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 3.0266007608211493e-16,
+          "edges": 28224,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.00017440554259202901,
+          "peak_relative_area_sampling_error": 0.00020709388649087224,
+          "reference_mm3": 494.8638362742738,
+          "relative_volume_sampling_error": -0.00018301282862398516,
+          "ring_samples": 192,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 494.7732698438135,
+          "stations": 49,
+          "surface_area": 371.18448847785237,
+          "triangles": 18816,
+          "vertices": 9410,
+          "window": "retained"
+        },
+        {
+          "area_closure": 5.23166840404895e-17,
+          "edges": 7200,
+          "eligible": true,
+          "euler": 2,
+          "nonseparate": {
+            "FJ3477": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.0003525012439673723,
+          "peak_relative_area_sampling_error": 0.0008098790337182082,
+          "reference_mm3": 494.8638362742738,
+          "relative_volume_sampling_error": -0.0007186097758591359,
+          "ring_samples": 96,
+          "scale": 0.7,
+          "self_hits": {},
+          "signed_volume": 242.30902891906587,
+          "stations": 25,
+          "surface_area": 243.382237374746,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 1.4364537186264774e-17,
+          "edges": 7200,
+          "eligible": true,
+          "euler": 2,
+          "nonseparate": {
+            "FJ3477": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.00042803722480896044,
+          "peak_relative_area_sampling_error": 0.0008098790337235373,
+          "reference_mm3": 494.8638362742738,
+          "relative_volume_sampling_error": -0.0007186097758588028,
+          "ring_samples": 96,
+          "scale": 0.85,
+          "self_hits": {},
+          "signed_volume": 357.28219060005136,
+          "stations": 25,
+          "surface_area": 305.37166530846275,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 7.604677413737516e-17,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ1932": {
+              "hits": {
+                "crossing": 108
+              },
+              "state": "intersect"
+            },
+            "FJ3477": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.0003950672274609712,
+          "peak_relative_area_sampling_error": 0.0008307162328529127,
+          "reference_mm3": 694.5993913979395,
+          "relative_volume_sampling_error": -0.0006702969028586914,
+          "ring_samples": 96,
+          "scale": 0.7,
+          "self_hits": {},
+          "signed_volume": 340.1255637528073,
+          "stations": 25,
+          "surface_area": 323.3378000660091,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "untrimmed"
+        },
+        {
+          "area_closure": 4.262856813712273e-17,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ1932": {
+              "hits": {
+                "crossing": 123
+              },
+              "state": "intersect"
+            },
+            "FJ3477": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.0004797244904749219,
+          "peak_relative_area_sampling_error": 0.0008307162328604623,
+          "reference_mm3": 694.5993913979395,
+          "relative_volume_sampling_error": -0.0006702969028595795,
+          "ring_samples": 96,
+          "scale": 0.85,
+          "self_hits": {},
+          "signed_volume": 501.5116730844961,
+          "stations": 25,
+          "surface_area": 402.9794459184018,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "untrimmed"
+        },
+        {
+          "area_closure": 3.826534211542257e-17,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ1932": {
+              "hits": {
+                "crossing": 135
+              },
+              "state": "intersect"
+            },
+            "FJ2046": {
+              "hits": {
+                "crossing": 39
+              },
+              "state": "intersect"
+            },
+            "FJ3477": {
+              "hits": {
+                "crossing": 4942
+              },
+              "state": "intersect"
+            }
+          },
+          "peak_centroid_error_mm": 0.0005643817535063257,
+          "peak_relative_area_sampling_error": 0.0008307162328574647,
+          "reference_mm3": 694.5993913979395,
+          "relative_volume_sampling_error": -0.0006702969028590244,
+          "ring_samples": 96,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 694.1338035771577,
+          "stations": 25,
+          "surface_area": 486.3063820334785,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "untrimmed"
+        }
+      ],
+      "fj": "FJ3477",
+      "id": "LRV",
+      "length_mm": 13.00515638319178,
+      "nearest_neighbor": {
+        "gap_mm": 0.06415814848179105,
+        "other": "FJ2046",
+        "other_point_mm": [
+          23.60125622394655,
+          -108.50767781583386,
+          1037.300899977542
+        ],
+        "other_triangle": 172,
+        "point_mm": [
+          23.592400320577248,
+          -108.49782478141407,
+          1037.2381245149404
+        ],
+        "triangle": 142
+      },
+      "nearest_source": {
+        "gap_mm": 0.3989794879139732,
+        "other": "FJ3477",
+        "other_point_mm": [
+          18.821739464353705,
+          -117.04589046791543,
+          1032.0560399163778
+        ],
+        "other_triangle": 367,
+        "point_mm": [
+          19.17103081323371,
+          -117.23741682730547,
+          1032.0337276096284
+        ],
+        "triangle": 3461
+      },
+      "ports": [
+        {
+          "area_mm2": 24.068047071484614,
+          "area_ratio": 0.7219148623981347,
+          "centroid_mm": [
+            23.432921148310143,
+            -108.11902058135598,
+            1034.1951523597388
+          ],
+          "fj": "FJ3477",
+          "fma": "FMA14336",
+          "max_relative_change": 0.08316108018828317,
+          "min_relative_change": -0.06552937613635434,
+          "nominal_flux_sign": -1,
+          "outward_normal": [
+            0.4107361192673343,
+            0.9071612759339733,
+            0.09140163989259506
+          ],
+          "perturbations": 14,
+          "port_id": "LRV_IN",
+          "role": "IN",
+          "side": "L",
+          "source_area_mm2": 33.33917657759916,
+          "structure": "renal_vein_L",
+          "valid": 14,
+          "zone": 1
+        },
+        {
+          "area_mm2": 31.14317895353239,
+          "area_ratio": 0.72201527143586,
+          "centroid_mm": [
+            20.116242115385003,
+            -120.84358965678041,
+            1033.1050166652615
+          ],
+          "fj": "FJ3477",
+          "fma": "FMA14336",
+          "max_relative_change": 0.053403864293209535,
+          "min_relative_change": -0.04258527686540592,
+          "nominal_flux_sign": 1,
+          "outward_normal": [
+            -0.41073611926733444,
+            -0.9071612759339732,
+            -0.09140163989259563
+          ],
+          "perturbations": 14,
+          "port_id": "LRV_OUT",
+          "role": "OUT",
+          "side": "L",
+          "source_area_mm2": 43.13368454326245,
+          "structure": "renal_vein_L",
+          "valid": 14,
+          "zone": 2
+        }
+      ],
+      "proxy_sha256": "a11f457dfa4dad32836f505bffa79f5d34b91d833e0353f32652df5c2ff8f5bf",
+      "reference": {
+        "area_closure": 6.382901137671434e-17,
+        "edges": 309,
+        "euler": 2,
+        "signed_volume": 494.8638362742738,
+        "surface_area": 371.51851484650865,
+        "triangles": 206,
+        "vertices": 105
+      },
+      "reference_sha256": "5b5d1c3aabbe5dcbce289bfb98ddb15a8c4aed987e0a6c9736a5ee4261657812",
+      "trim_mm": [
+        0.0,
+        4.5
+      ]
+    },
+    {
+      "axis": [
+        0.6900287773729622,
+        -0.7153509343407777,
+        0.11015138280998193
+      ],
+      "experiments": [
+        {
+          "area_closure": 8.220516761864053e-17,
+          "edges": 504,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.004427208946822795,
+          "peak_relative_area_sampling_error": 0.0125701234818405,
+          "reference_mm3": 180.8837305597085,
+          "relative_volume_sampling_error": -0.010400666462978325,
+          "ring_samples": 24,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 179.00241920957774,
+          "stations": 7,
+          "surface_area": 182.62930580295875,
+          "triangles": 336,
+          "vertices": 170,
+          "window": "retained"
+        },
+        {
+          "area_closure": 6.809681986892274e-17,
+          "edges": 1872,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.0014966366495490812,
+          "peak_relative_area_sampling_error": 0.003312764883263597,
+          "reference_mm3": 180.8837305597085,
+          "relative_volume_sampling_error": -0.002590992783022328,
+          "ring_samples": 48,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 180.41506211926216,
+          "stations": 13,
+          "surface_area": 183.82620543702063,
+          "triangles": 1248,
+          "vertices": 626,
+          "window": "retained"
+        },
+        {
+          "area_closure": 8.753178647624131e-17,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ3577": {
+              "hits": {
+                "crossing": 4272
+              },
+              "state": "intersect"
+            }
+          },
+          "peak_centroid_error_mm": 0.0005699703470472777,
+          "peak_relative_area_sampling_error": 0.0008274194308126592,
+          "reference_mm3": 180.8837305597085,
+          "relative_volume_sampling_error": -0.0005900012450340553,
+          "ring_samples": 96,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 180.77700893347188,
+          "stations": 25,
+          "surface_area": 184.30621503515476,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 1.9372757846603318e-16,
+          "edges": 28224,
+          "euler": 2,
+          "peak_centroid_error_mm": 0.0001547638055982959,
+          "peak_relative_area_sampling_error": 0.0002094792498562592,
+          "reference_mm3": 180.8837305597085,
+          "relative_volume_sampling_error": -0.00014858500599157498,
+          "ring_samples": 192,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 180.85685394951952,
+          "stations": 49,
+          "surface_area": 184.47362710260737,
+          "triangles": 18816,
+          "vertices": 9410,
+          "window": "retained"
+        },
+        {
+          "area_closure": 3.097368297378117e-17,
+          "edges": 7200,
+          "eligible": true,
+          "euler": 2,
+          "nonseparate": {
+            "FJ3577": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.0003989792429321204,
+          "peak_relative_area_sampling_error": 0.0008274194308230953,
+          "reference_mm3": 180.8837305597085,
+          "relative_volume_sampling_error": -0.0005900012450352765,
+          "ring_samples": 96,
+          "scale": 0.7,
+          "self_hits": {},
+          "signed_volume": 88.5807343774011,
+          "stations": 25,
+          "surface_area": 115.63534240371364,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 7.586741192602441e-17,
+          "edges": 7200,
+          "eligible": true,
+          "euler": 2,
+          "nonseparate": {
+            "FJ3577": {
+              "hits": {},
+              "state": "first_inside_second"
+            }
+          },
+          "peak_centroid_error_mm": 0.00048447479498878865,
+          "peak_relative_area_sampling_error": 0.0008274194308209859,
+          "reference_mm3": 180.8837305597085,
+          "relative_volume_sampling_error": -0.0005900012450340553,
+          "ring_samples": 96,
+          "scale": 0.85,
+          "self_hits": {},
+          "signed_volume": 130.6113889544334,
+          "stations": 25,
+          "surface_area": 148.52332191490837,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "retained"
+        },
+        {
+          "area_closure": 9.102278959469092e-17,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ3577": {
+              "hits": {},
+              "state": "first_inside_second"
+            },
+            "FJ3578": {
+              "hits": {
+                "crossing": 106
+              },
+              "state": "intersect"
+            }
+          },
+          "peak_centroid_error_mm": 0.00039321072776427935,
+          "peak_relative_area_sampling_error": 0.0008167916528972752,
+          "reference_mm3": 227.18128785950364,
+          "relative_volume_sampling_error": -0.0005722705037163323,
+          "ring_samples": 96,
+          "scale": 0.7,
+          "self_hits": {},
+          "signed_volume": 111.255126567638,
+          "stations": 25,
+          "surface_area": 138.5875639396046,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "untrimmed"
+        },
+        {
+          "area_closure": 3.8634571071050905e-17,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ3577": {
+              "hits": {},
+              "state": "first_inside_second"
+            },
+            "FJ3578": {
+              "hits": {
+                "crossing": 97
+              },
+              "state": "intersect"
+            }
+          },
+          "peak_centroid_error_mm": 0.0004774701694341656,
+          "peak_relative_area_sampling_error": 0.0008167916528968311,
+          "reference_mm3": 227.18128785950364,
+          "relative_volume_sampling_error": -0.0005722705037187747,
+          "ring_samples": 96,
+          "scale": 0.85,
+          "self_hits": {},
+          "signed_volume": 164.0445488675883,
+          "stations": 25,
+          "surface_area": 176.38610396845553,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "untrimmed"
+        },
+        {
+          "area_closure": 1.128591092125543e-16,
+          "edges": 7200,
+          "eligible": false,
+          "euler": 2,
+          "nonseparate": {
+            "FJ3577": {
+              "hits": {
+                "crossing": 4218
+              },
+              "state": "intersect"
+            },
+            "FJ3578": {
+              "hits": {
+                "crossing": 81
+              },
+              "state": "intersect"
+            }
+          },
+          "peak_centroid_error_mm": 0.0005617296111333689,
+          "peak_relative_area_sampling_error": 0.0008167916528938335,
+          "reference_mm3": 227.18128785950364,
+          "relative_volume_sampling_error": -0.0005722705037157771,
+          "ring_samples": 96,
+          "scale": 1.0,
+          "self_hits": {},
+          "signed_volume": 227.0512787094655,
+          "stations": 25,
+          "surface_area": 217.08022151962672,
+          "triangles": 4800,
+          "vertices": 2402,
+          "window": "untrimmed"
+        }
+      ],
+      "fj": "FJ3577",
+      "id": "RRV",
+      "length_mm": 6.148221318752727,
+      "nearest_neighbor": {
+        "gap_mm": 1.3591075603731626,
+        "other": "FJ3578",
+        "other_point_mm": [
+          -24.4871,
+          -101.353,
+          1023.88
+        ],
+        "other_triangle": 4628,
+        "point_mm": [
+          -23.549276671797365,
+          -102.32523886318253,
+          1024.0297075771628
+        ],
+        "triangle": 4645
+      },
+      "nearest_source": {
+        "gap_mm": 0.35616857022572457,
+        "other": "FJ3577",
+        "other_point_mm": [
+          -21.59671026328921,
+          -102.74378172691449,
+          1024.9349579256868
+        ],
+        "other_triangle": 165,
+        "point_mm": [
+          -21.73067562582797,
+          -103.02327809889707,
+          1024.7594839672056
+        ],
+        "triangle": 1425
+      },
+      "ports": [
+        {
+          "area_mm2": 19.248570695250823,
+          "area_ratio": 0.7219870667525256,
+          "centroid_mm": [
+            -24.56088165691807,
+            -103.26683618720367,
+            1024.2518021612868
+          ],
+          "fj": "FJ3577",
+          "fma": "FMA14335",
+          "max_relative_change": 0.031638487998195686,
+          "min_relative_change": -0.012120775857242694,
+          "nominal_flux_sign": -1,
+          "outward_normal": [
+            -0.6900287773729615,
+            0.7153509343407771,
+            -0.11015138280999107
+          ],
+          "perturbations": 14,
+          "port_id": "RRV_IN",
+          "role": "IN",
+          "side": "R",
+          "source_area_mm2": 26.660547787691364,
+          "structure": "renal_vein_R",
+          "valid": 14,
+          "zone": 1
+        },
+        {
+          "area_mm2": 25.871429894345667,
+          "area_ratio": 0.7220043817783917,
+          "centroid_mm": [
+            -19.908491565720848,
+            -107.23869665653415,
+            1025.1293596824833
+          ],
+          "fj": "FJ3577",
+          "fma": "FMA14335",
+          "max_relative_change": 0.19182444796375897,
+          "min_relative_change": -0.13708596492360314,
+          "nominal_flux_sign": 1,
+          "outward_normal": [
+            0.690028777372961,
+            -0.7153509343407777,
+            0.11015138280999114
+          ],
+          "perturbations": 14,
+          "port_id": "RRV_OUT",
+          "role": "OUT",
+          "side": "R",
+          "source_area_mm2": 35.83278792660639,
+          "structure": "renal_vein_R",
+          "valid": 14,
+          "zone": 2
+        }
+      ],
+      "proxy_sha256": "b18752d493dfe6923f664bf99a4532ecf998ce6c4fe7ba056d532a3ca81ef32a",
+      "reference": {
+        "area_closure": 9.052695027932239e-17,
+        "edges": 189,
+        "euler": 2,
+        "signed_volume": 180.8837305597085,
+        "surface_area": 184.61707901258083,
+        "triangles": 126,
+        "vertices": 65
+      },
+      "reference_sha256": "5a01cf8d606a0261e385426655a740b74b45d5243f5f941d70b07a92c7143181",
+      "trim_mm": [
+        1.75,
+        0.0
+      ]
+    }
+  ],
+  "source": {
+    "archive": "isa_BP3D_4.0_obj_99.zip",
+    "credit": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "guides_sha256": "b05953fa4d3da1edebfd048137ebd43457877c28f285d9e3605f537c56c4e54e",
+    "licence": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "roles": {
+      "FJ1932": [
+        "FMA3789",
+        "abdominal_aorta"
+      ],
+      "FJ2038": [
+        "FMA14752",
+        "renal_artery_R"
+      ],
+      "FJ2046": [
+        "FMA14753",
+        "renal_artery_L"
+      ],
+      "FJ3145": [
+        "FMA7205",
+        "kidney_L"
+      ],
+      "FJ3147": [
+        "FMA7204",
+        "kidney_R"
+      ],
+      "FJ3441": [
+        "FMA10951",
+        "inferior_vena_cava"
+      ],
+      "FJ3477": [
+        "FMA14336",
+        "renal_vein_L"
+      ],
+      "FJ3478": [
+        "FMA14336",
+        "renal_vein_L"
+      ],
+      "FJ3577": [
+        "FMA14335",
+        "renal_vein_R"
+      ],
+      "FJ3578": [
+        "FMA14335",
+        "renal_vein_R"
+      ],
+      "FJ3659": [
+        "FMA10951",
+        "inferior_vena_cava"
+      ]
+    },
+    "sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793"
+  }
+}

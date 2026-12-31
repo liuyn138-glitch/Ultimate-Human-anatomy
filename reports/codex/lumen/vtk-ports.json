@@ -1,0 +1,98 @@
+{
+  "ports_sha256": "44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38",
+  "segments": [
+    {
+      "id": "LRA",
+      "integrated_mm3": 800.2794737077185,
+      "integrated_rel_error": 3.9968028886505635e-15,
+      "max_area_change_mm2": 4.263256414560601e-14,
+      "max_recut_mm": 3.552713678800501e-14,
+      "original_stations": 25,
+      "perturbed_planes": 28,
+      "proxy": {
+        "area_mm2": 406.6122751559018,
+        "area_rel_error": 1.6653345369377348e-15,
+        "volume_mm3": 577.8166177288279,
+        "volume_rel_error": 3.3306690738754696e-15
+      },
+      "quadrature_planes": 28,
+      "reference": {
+        "area_mm2": 496.7405037425021,
+        "area_rel_error": 0.0,
+        "volume_mm3": 800.279473707699,
+        "volume_rel_error": 2.8310687127941492e-14
+      },
+      "traced_edges": 564
+    },
+    {
+      "id": "RRA",
+      "integrated_mm3": 715.3038308398756,
+      "integrated_rel_error": 1.2212453270876722e-15,
+      "max_area_change_mm2": 1.4210854715202004e-14,
+      "max_recut_mm": 1.4210854715202004e-14,
+      "original_stations": 25,
+      "perturbed_planes": 28,
+      "proxy": {
+        "area_mm2": 426.69881804978843,
+        "area_rel_error": 8.881784197001252e-16,
+        "volume_mm3": 516.4443920183534,
+        "volume_rel_error": 1.199040866595169e-14
+      },
+      "quadrature_planes": 32,
+      "reference": {
+        "area_mm2": 513.2465157305516,
+        "area_rel_error": 2.220446049250313e-16,
+        "volume_mm3": 715.3038308398521,
+        "volume_rel_error": 3.397282455352979e-14
+      },
+      "traced_edges": 550
+    },
+    {
+      "id": "LRV",
+      "integrated_mm3": 494.86383627427335,
+      "integrated_rel_error": 8.881784197001252e-16,
+      "max_area_change_mm2": 1.9895196601282805e-13,
+      "max_recut_mm": 2.475963623855069e-13,
+      "original_stations": 25,
+      "perturbed_planes": 28,
+      "proxy": {
+        "area_mm2": 305.37166530846304,
+        "area_rel_error": 8.881784197001252e-16,
+        "volume_mm3": 357.2821906000469,
+        "volume_rel_error": 1.2545520178264269e-14
+      },
+      "quadrature_planes": 88,
+      "reference": {
+        "area_mm2": 371.5185148465085,
+        "area_rel_error": 4.440892098500626e-16,
+        "volume_mm3": 494.8638362742678,
+        "volume_rel_error": 1.2212453270876722e-14
+      },
+      "traced_edges": 749
+    },
+    {
+      "id": "RRV",
+      "integrated_mm3": 180.88373055970854,
+      "integrated_rel_error": 2.220446049250313e-16,
+      "max_area_change_mm2": 2.4158453015843406e-13,
+      "max_recut_mm": 4.620167205476053e-13,
+      "original_stations": 25,
+      "perturbed_planes": 28,
+      "proxy": {
+        "area_mm2": 148.52332191490868,
+        "area_rel_error": 1.9984014443252818e-15,
+        "volume_mm3": 130.6113889544319,
+        "volume_rel_error": 1.1546319456101628e-14
+      },
+      "quadrature_planes": 28,
+      "reference": {
+        "area_mm2": 184.6170790125809,
+        "area_rel_error": 2.220446049250313e-16,
+        "volume_mm3": 180.88373055971,
+        "volume_rel_error": 8.215650382226158e-15
+      },
+      "traced_edges": 587
+    }
+  ],
+  "vtk": "9.5.2"
+}
