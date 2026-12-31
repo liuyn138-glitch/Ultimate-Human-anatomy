@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 import sys
 
-from . import Unavailable, encode, require, no_network
+from . import Unavailable, encode, require, no_network, require_record_access
 
 
 def run(argv=None):
@@ -12,14 +12,16 @@ def run(argv=None):
     modes = parser.add_subparsers(dest="command", required=True)
     sim = modes.add_parser("synthetic", help="No network. No real inputs.", allow_abbrev=False)
     sim.add_argument("--workers", type=int, default=1, choices=range(1, 9))
-    real = modes.add_parser("development", help="Only preverified files for 716 segment 1", allow_abbrev=False)
+    real = modes.add_parser("development", help="Suspended pending licence", allow_abbrev=False)
     for mode in (sim, real):
         mode.add_argument("--out", type=Path, required=True, help="Must not exist")
     real.add_argument("--reviewed-base", type=Path, help="Separate clean checkout of 17032bc, legacy audit only")
-    fetch = modes.add_parser("cache-716", help="Explicit opt-in to two pinned files", allow_abbrev=False)
+    fetch = modes.add_parser("cache-716", help="Suspended pending licence", allow_abbrev=False)
     for mode in (real, fetch):
         mode.add_argument("--cache", type=Path, required=True)
     args = parser.parse_args(argv)
+    if args.command != "synthetic":
+        require_record_access()
     # Pin numerical thread counts before importing NumPy or starting workers.
     for name in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS", "BLIS_NUM_THREADS"):
         os.environ[name] = "1"

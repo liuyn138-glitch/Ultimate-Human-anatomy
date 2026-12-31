@@ -79,11 +79,22 @@ class Isolation(unittest.TestCase):
             source.Redirect(entries[0]["id"]).redirect_request(
                 None, None, 302, None, None, "https://example.org/other")
 
-    def test_missing_files_cannot_fetch(self):
-        with tempfile.TemporaryDirectory() as folder, patch.object(source, "build_opener") as open_url:
-            with self.assertRaisesRegex(Unavailable, "offline"):
-                source.access_files(folder)
+    def test_no_file_lookup_or_fetch_after_pause(self):
+        with patch.object(source, "Path") as path, patch.object(source, "build_opener") as open_url:
+            for fetch in (True, False):
+                with self.assertRaisesRegex(Unavailable, "licence"):
+                    source.access_files(None, fetch=fetch)
+            path.assert_not_called()
             open_url.assert_not_called()
+
+    def test_cli_rejects_before_output_creation(self):
+        for argv in (["cache-716"], ["development", "--out", "unused"]):
+            with tempfile.TemporaryDirectory() as scratch:
+                out = subprocess.run([sys.executable, "-m", "hh.r5a", *argv, "--cache", scratch],
+                                     cwd=ROOT, capture_output=True)
+                self.assertEqual(out.returncode, 2)
+                self.assertIn("licence", strict_load(out.stderr)["reason"])
+                self.assertEqual(list(Path(scratch).iterdir()), [])
 
     def test_bundle_is_write_once(self):
         with tempfile.TemporaryDirectory() as name:

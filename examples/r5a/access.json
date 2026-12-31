@@ -1,0 +1,13 @@
+{
+  "schema": "healthhub.r5a.access.v1",
+  "version": "1.1.0",
+  "analysis_protocol": "1.0.0",
+  "protocol_changed": false,
+  "reason": "licence clarification pending",
+  "noticed_revision": "5b0deb87259871c03dfd3b43008bea4cf06ec20f",
+  "last_pre_notice_summary_revision": "c375c4628e8b7b6b67c819ebbc7790568ed009ef",
+  "development_read": false,
+  "development_fetch": false,
+  "confirmation_read": false,
+  "confirmation_fetch": false
+}

@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 
 from hh.r5a import (CFG, CHANNELS, CONFIG_HASH, MODELS, PLAN, encode, require,
-                    strict_load)
+                    require_record_access, strict_load)
 from hh.r5a.analysis import analyze_spectra
 from hh.r5a.counterexamples import failures, one_tone
 from hh.r5a.explore import DIGEST, dev_supplement, independent_reference, phase_counterexample
@@ -109,7 +109,8 @@ def synthetic(out, workers):
 
 
 def development(out, directory, base=None):
-    """No implicit fetch. Legacy processing is isolated and separately opted into."""
+    """Suspended. Keep the historical workflow for review."""
+    require_record_access()
     from .development import run
     from .reference import run as verify
     dest = Package(out, "development")

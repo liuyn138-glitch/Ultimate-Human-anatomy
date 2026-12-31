@@ -1,4 +1,4 @@
-"""Narrow, opt-in access to exactly two allowlisted Figshare v1 inputs.
+"""Suspended. Historical narrow source path for the two Figshare v1 inputs.
 
 Never enumerate a cache, accept an animal parameter, or invoke an archive downloader.
 No cache is needed by the synthetic CLI. The URLs of signed redirects stay in memory.
@@ -11,7 +11,7 @@ from urllib.request import HTTPRedirectHandler, build_opener
 
 import numpy as np
 
-from hh.r5a import CFG, CHANNELS, ROOT, Unavailable, require, strict_load
+from hh.r5a import CFG, CHANNELS, ROOT, Unavailable, require, require_record_access, strict_load
 from hh.r5a.beats import archive_partition, flows, samples
 
 STORAGE = {
@@ -64,6 +64,7 @@ def check(content, entry):
 
 
 def access_files(directory, *, fetch=False):
+    require_record_access()
     folder = Path(directory)
     if fetch:
         folder.mkdir(exist_ok=True, parents=True)

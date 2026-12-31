@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[2]
 CONTRACT = ROOT / "examples/r5a/protocol.json"
 CONFIG_HASH = "b17fa049318c95df3a433625bfb5e67989e5be056cf9c3a38cc622d14fab251e"
 PLAN = "6be98c8947d38fef7f037e004b6ce06c8efcb4c5"
+PAUSED = "record access suspended pending licence clarification (R5A access 1.1.0)"
 
 
 class Unavailable(ValueError):
@@ -16,6 +17,11 @@ class Unavailable(ValueError):
 def require(ok, reason):
     if not ok:
         raise Unavailable(reason)
+
+
+def require_record_access():
+    """Closed before any data path lookup. A change requires a new reviewed version."""
+    raise Unavailable(PAUSED)
 
 
 def no_network(event, args):
