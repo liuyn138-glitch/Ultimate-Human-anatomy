@@ -138,7 +138,7 @@ R1 独立复算不改变 v0.1 的流量合同。数值与反例见 [R1 复核](.
 
 ## 主线合入 PR 6 后的额外复验
 
-使用新主线的 compare_release 时，默认 --suite pr6 对应 119 项。读取正式标签的历史报告时显式用 --suite v0.1.0 对应 111 项。原云端候选固定 95 项。每组按模块核对测试数、跳过、退出码、必要阶段和输入摘要。--complete 还要求 svZeroDSolver 与全部查看器阶段。历史标签本身没有这两个新参数。
+使用新主线的 compare_release 时，--suite pr6 对应 119 项。读取正式标签的历史报告时显式用 --suite v0.1.0 对应 111 项。原云端候选固定 95 项。--suite r2 对应 a785455 的 132 项和 R2 实验。当前工作树检测到 test_bayes.py 时默认 r2，否则默认 pr6。更换源提交时显式选择对应的已审配置。每组按模块核对测试数、跳过、退出码、必要阶段和输入摘要。--complete 还要求 svZeroDSolver 与全部查看器阶段。历史标签本身没有这两个新参数。
 
 下列程序只读已核验的公开发行目录，不重打包。$b、$rc、$assets、BLENDER_EXE 和两个全身审计路径同上。使用独立的 svzerod 3.2 环境，将其 Python 路径赋给 $sv。按 viewer/README.md 配置锁定版本、npm 和 Playwright，使用可用的 Chromium。版本和适用范围见[本机记录](../reports/codex/acceptance/RELEASE.md)。
 
@@ -148,3 +148,5 @@ if ($LASTEXITCODE) {throw 'Review validator output'}
 python tools/compare_release.py --rc $rc --build $b --packaged $assets --body build/formal-audit --renal build/pr6-suite --body-scene build/formal-body.json --suite pr6 --complete --out build/pr6-proof.json
 if ($LASTEXITCODE) {throw 'Unexpected suite or audit discrepancy'}
 ~~~
+
+通过检出的独立复核源码核对正式版时，按[固定提交与步骤](../reports/codex/r2/README.md)运行 tools/review_formal.py。该工具额外检查正式版的云端场景与两份审计，也检查详细拓扑表。复验报告已随源码推送，原有大文件不变。

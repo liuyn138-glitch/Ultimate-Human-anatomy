@@ -1,0 +1,97 @@
+{
+  "body_glb": {
+    "changed_fj": [
+      "FJ1469",
+      "FJ1469M",
+      "FJ1735",
+      "FJ1736",
+      "FJ1846",
+      "FJ1916",
+      "FJ1924",
+      "FJ2013",
+      "FJ2386",
+      "FJ2394",
+      "FJ2440",
+      "FJ2742",
+      "FJ2754",
+      "FJ2769",
+      "FJ2772",
+      "FJ2780",
+      "FJ2798",
+      "FJ3201",
+      "FJ3493",
+      "FJ3553",
+      "FJ3589"
+    ],
+    "identical_bin_sha256": "6c3fed2782603ade74b8fa2e457fbf52e5b1b192e61b39fa629002f15de3b36f",
+    "nodes": 2234
+  },
+  "files": 14,
+  "identical_files": [
+    "renal.csv",
+    "summary.json",
+    "experiments.json",
+    "bindings.json",
+    "renal.svg",
+    "body_build.json",
+    "renal_build.json",
+    "body_geometry.json",
+    "renal_geometry.json",
+    "frames.json",
+    "coordinates.json",
+    "sources.lock.json",
+    "renal.glb"
+  ],
+  "independent_candidate": "healthhub-v0.1-rc-e1b9cd577d",
+  "independent_manifest": "1f5ba5bc67d614e7edb8c76d1b389e4bc46a3e798a71ac167299c04ab7b491ad",
+  "independent_review": "f9120139895d579c43e167a93b0e49e343232a4f",
+  "independent_source": "e1b9cd577dc1201eae2b95ef1598a7884b789ba5",
+  "local_replay": {
+    "body": {
+      "counts": {
+        "BLOCKED_ASSET": 0,
+        "BLOCKED_TOOL": 0,
+        "FAIL": 1,
+        "NOT_APPLICABLE": 1,
+        "NOT_RUN": 0,
+        "PASS": 55,
+        "WARN": 9
+      },
+      "differences": [
+        "R_CHECKSUM available files",
+        "L_PARSE body.glb",
+        "S_BLEND body.blend"
+      ],
+      "failed": [
+        "G_PAIRS"
+      ],
+      "records": 66,
+      "status": "FAIL"
+    },
+    "local_script_omissions": {},
+    "local_suite": "r2",
+    "local_tests": 132,
+    "renal": {
+      "counts": {
+        "BLOCKED_ASSET": 0,
+        "BLOCKED_TOOL": 0,
+        "FAIL": 0,
+        "NOT_APPLICABLE": 1,
+        "NOT_RUN": 0,
+        "PASS": 60,
+        "WARN": 3
+      },
+      "differences": [
+        "R_CHECKSUM available files",
+        "L_PARSE body.glb",
+        "S_BLEND renal.blend"
+      ],
+      "failed": [],
+      "records": 64,
+      "status": "PASS"
+    }
+  },
+  "manifest": "20331c6c48d225bab524c1d1481478f632113c0e6a04a08b16c8e6270755202c",
+  "preflight": false,
+  "raw_laterality": "FAIL"
+}

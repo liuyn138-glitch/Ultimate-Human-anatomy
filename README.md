@@ -20,11 +20,13 @@ python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
 
 ![双肾三维查看器与合成压力、流量和残差](reports/codex/integration/renal-viewer.png)
 
-**验收范围**　[独立复核](reports/claude/RECHECK.md)已覆盖完整公开候选。[整合报告](reports/codex/acceptance/RUN.md)记录新批次的警示和自交筛查。全身四对原始侧别标注与位置冲突，原始检查仍失败。载入已登记的全身模型后，可在结构栏一键定位这八个对象。图谱保留五对同形结构，勿重复计量。肾区不受这几组问题影响。
+**验收范围**　[正式版独立复核](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/a78545595358cef1c79d854c5a2390e4b5611d5f/reports/claude/RELEASE_V010.md)已给出通过意见。[整合报告](reports/codex/acceptance/RUN.md)记录新批次的警示和自交筛查。全身四对原始侧别标注与位置冲突，原始检查仍失败。载入已登记的全身模型后，可在结构栏一键定位这八个对象。图谱保留五对同形结构，勿重复计量。肾区不受这几组问题影响。
 
 [中文结构检索与警示](reports/codex/acceptance/organs.csv) · [R1 调节模型独立复算](reports/codex/acceptance/R1.md) · [整合测试](reports/codex/acceptance/integrated-tests.txt)。R1 使用另一组合成方程，查看器默认播放的 v1 参数和波形不变。
 
 ## 后续研究
+
+[合成参数估计与时钟实验](reports/codex/r2/README.md)复核 10 组 R2 实验。只测流出无法分开识别两个阻力。对单频输入，流量通道的时间错位可能被解释成参数变化。
 
 [管腔开口与流体端面](reports/codex/lumen/VMR.md)复核三个公开工程的 48 个开口。[截面重建](reports/codex/lumen/CONTOURS.md)逐个隐藏 102 处标注，记录插值误差。独立几何研究不改变 v0.1.0 的波形、阻力或场景。
 

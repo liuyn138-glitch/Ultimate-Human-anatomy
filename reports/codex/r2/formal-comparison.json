@@ -1,0 +1,31 @@
+{
+  "body_checks": 66,
+  "files": 14,
+  "hosted_body_omits_geometry": true,
+  "hosted_body_scene_equal": true,
+  "prior_mesh_table": {
+    "columns": [
+      "vertices_stored",
+      "vertices_merged",
+      "faces",
+      "boundary_edges_stored",
+      "boundary_edges_merged",
+      "nonmanifold_edges",
+      "components",
+      "duplicate_faces",
+      "closed"
+    ],
+    "differences": 0,
+    "meshes": 2234,
+    "signed_volume_digits": 6,
+    "stated_volume_exact": true,
+    "table_sha256": "f49b4cc77e95f5066da367c01fe27ed677f0770e5cafc545f368fa8a37ed3731"
+  },
+  "raw_laterality": "FAIL",
+  "renal_checks": 64,
+  "review_manifest": "20331c6c48d225bab524c1d1481478f632113c0e6a04a08b16c8e6270755202c",
+  "schema": "healthhub.release.independent_comparison.v1",
+  "source": "aca5ab771d13e4b262ff5c427ba51c3d805af4c8",
+  "tag": "healthhub-v0.1.0",
+  "total_bytes": 520637382
+}

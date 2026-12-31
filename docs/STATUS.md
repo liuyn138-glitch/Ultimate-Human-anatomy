@@ -8,6 +8,10 @@
 
 [PR 6](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/6) 在打包后由主仓库合入 dd88223，报告与 R1 修订见[云端复核](../reports/claude/REVIEW_PR3.md)。本机对照 2,234 行、重跑 11 个调节实验、[119 项验证与全部可选阶段](../reports/codex/acceptance/pr6-suite.json)。此轮没有跳过项。正式包内容和原标签未改。主线另已合入 [PR 7](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/7) 与 [PR 8](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/8) 的[管腔参照](../reports/codex/lumen/VMR.md)与[轮廓误差](../reports/codex/lumen/CONTOURS.md)。两项独立于正式版。
 
+### 正式版的独立通过意见
+
+云端[正式复核](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/a78545595358cef1c79d854c5a2390e4b5611d5f/reports/claude/RELEASE_V010.md)覆盖 14 件文件，结论通过。原始 G_PAIRS 的失败保留。整合方对照 130 条审计、场景和 2,234 行拓扑表。[PR 10](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/10) 提交 a785455 在本机完成 132 项测试及所有可选阶段，无跳过。这一版的结果单独记录，不改变历史计数。[R2 复算与时钟实验](../reports/codex/r2/README.md)列出合成条件、观察结果和未解决的输入边界。
+
 ### 正式资产与 SHA-256
 
 SHA256SUMS 登记其余 13 件。清单自身的摘要也列在下表。下载后可运行 `python tools/check_download.py 下载目录`，以可信的 Git 回执为准，无需本机重新生成原始发行件。
