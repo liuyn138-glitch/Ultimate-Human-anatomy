@@ -1,0 +1,23 @@
+{
+  "schema": "healthhub.r5a.exploration.v1",
+  "version": "1.0.0",
+  "after_development_view": true,
+  "primary_unchanged": true,
+  "seed": 53104,
+  "quarters": 4,
+  "samples_per_window": 300,
+  "taps": 121,
+  "ridge_relative": 0.000001,
+  "offsets_ms": [
+    -20,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    20
+  ],
+  "jitter_sd_ms": 8,
+  "pressure_hz": 1000,
+  "reference_beats": 200
+}
