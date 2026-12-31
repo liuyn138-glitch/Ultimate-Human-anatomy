@@ -182,8 +182,11 @@ function renderSamples() {
 
 let last = 0;
 let carried = 0;
+let pendingTick = null;
 function tick(now) {
   if (!state.playing) return;
+  // A refresh timestamp may predate the click that scheduled this callback.
+  now = Math.max(now, last);
   carried += ((now - last) / 1000) * FRAMES * state.speed;
   last = now;
   const whole = Math.floor(carried);
@@ -192,17 +195,19 @@ function tick(now) {
     state.frame = ((state.frame - 1 + whole) % FRAMES) + 1;
     renderFrame();
   }
-  requestAnimationFrame(tick);
+  pendingTick = requestAnimationFrame(tick);
 }
 
 function play(on) {
+  if (pendingTick !== null) cancelAnimationFrame(pendingTick);
+  pendingTick = null;
   state.playing = on;
   $('play').textContent = on ? '暂停' : '播放';
   $('play').setAttribute('aria-pressed', String(on));
   if (on) {
     last = performance.now();
     carried = 0;
-    requestAnimationFrame(tick);
+    pendingTick = requestAnimationFrame(tick);
   }
 }
 
