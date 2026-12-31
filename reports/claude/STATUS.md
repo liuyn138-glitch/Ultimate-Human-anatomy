@@ -10,7 +10,7 @@
 | 工作分支 | `claude/healthhub-v01`，直接位于主仓库 |
 | 起始基线 | main `034306250338c8127a37b88898e805ab501b0a51` |
 | 已合入的 main | `18cbc97072e8821492605f2e6995369368896422`，含 Codex 的 PR 1 |
-| 被测的发行 | `healthhub-v0.1-rc-e1b9cd577d`，**草稿**，11 个登记文件中已上传 8 个 |
+| 被测的发行 | `healthhub-v0.1-rc-e1b9cd577d`，已公开，12 个文件，登记的 11 个摘要全部一致，见 [RECHECK.md](RECHECK.md) |
 | 官方 OBJ 压缩包 | SHA-256 `ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793`，云端直接从 LSDB 下载，与来源锁一致 |
 | 输入 `examples/renal.csv` | SHA-256 `c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38` |
 | 输入 `examples/summary.json` | SHA-256 `582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01` |
@@ -25,7 +25,7 @@
 | M1 | 解析与离散参考解 | 完成 |
 | M2 | 数值核验、收敛、守恒 | 完成 |
 | M3 | 错误注入 | 完成，42 / 42，误报 0 / 6 |
-| M4 | 解剖元数据与几何核查 | 肾区与全身源网格完成；`body.glb`、`body.blend` BLOCKED_ASSET |
+| M4 | 解剖元数据与几何核查 | 完成，肾区 60 项通过；全身 1 项失败，来自官方图谱 |
 | M5 | 交互查看器与浏览器测试 | 完成，28 / 28，仅 Chromium |
 | M6 | 报告与路线图 | 完成 |
 | M7 | 全量回归与 Pull Request | 见 PR 页面 |
@@ -77,7 +77,7 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 
 ## 尚未完成
 
-1. `body.glb` 与 `body.blend`：等待发行上传完整。
+1. 官方图谱四对左右标签的处理。
 2. 网格自交检查。
 3. 真实显卡、Firefox、Safari 与真实手机上的查看器测试。
 4. 解剖形态的专业审阅。
@@ -91,4 +91,6 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 3. 处理 ISSUES.md 第 1 项（开口的表述）、第 2 项（左右标签提示）与第 5 项（一行数值修正）。
 4. 若重新生成 `examples/`，查看器构建会拒绝运行，直到核对新数据并更新 `viewer/src/provenance.json`。
 5. 若重新生成 `renal.glb` 或 `body.glb`，同样更新该文件中的登记摘要，否则界面会显示“来源未核验”。
-6. 发行补齐后请求复核，云端将更新本报告。
+6. 完整发行的复核已完成，见 RECHECK.md。
+
+后续研究 R1（压力依赖阻力与自身调节）在独立分支 `claude/healthhub-r1`。

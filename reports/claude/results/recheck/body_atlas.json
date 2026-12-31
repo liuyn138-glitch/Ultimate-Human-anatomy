@@ -1,0 +1,651 @@
+{
+ "schema": "healthhub.claude.atlas-audit.v1",
+ "verdict": "FAIL",
+ "counts": {
+  "PASS": 55,
+  "NOT_APPLICABLE": 1,
+  "WARN": 9,
+  "FAIL": 1
+ },
+ "scope": "body",
+ "checks": [
+  {
+   "code": "A_CONTRACT",
+   "status": "PASS",
+   "scope": "docs/MODEL.md",
+   "evidence": "independent",
+   "structures": 8,
+   "components": 11
+  },
+  {
+   "code": "A_UBERON",
+   "status": "PASS",
+   "scope": "UBERON edc9de0759",
+   "evidence": "independent"
+  },
+  {
+   "code": "C_CONNECTIVITY",
+   "status": "NOT_APPLICABLE",
+   "scope": "geometry",
+   "evidence": "independent",
+   "detail": [
+    "血流连接只引用本体中的陈述，不由网格距离推断；BodyParts3D 网格不含拓扑",
+    "left renal artery vessel_supplies_blood_to left kidney",
+    "right renal artery vessel_supplies_blood_to right kidney",
+    "left renal vein vessel_drains_blood_from left kidney",
+    "right renal vein vessel_drains_blood_from right kidney",
+    "renal artery branching_part_of abdominal aorta",
+    "renal vein tributary_of inferior vena cava"
+   ]
+  },
+  {
+   "code": "A_SCHEMA",
+   "status": "PASS",
+   "scope": "atlas.json",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_FIXTURE",
+   "status": "PASS",
+   "scope": "atlas.json",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_COUNT",
+   "status": "PASS",
+   "scope": "atlas.json",
+   "evidence": "independent",
+   "items": 2234
+  },
+  {
+   "code": "A_DUPLICATE_ID",
+   "status": "PASS",
+   "scope": "atlas.json",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_MISSING_PART",
+   "status": "PASS",
+   "scope": "renal",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_UNEXPECTED_PART",
+   "status": "PASS",
+   "scope": "renal",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_MAPPING",
+   "status": "PASS",
+   "scope": "renal",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_LATERALITY_NAME",
+   "status": "PASS",
+   "scope": "renal",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_AMBIGUOUS",
+   "status": "PASS",
+   "scope": "renal",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_COMPOSITE",
+   "status": "PASS",
+   "scope": "renal",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_UNMAPPED",
+   "status": "PASS",
+   "scope": "atlas.json",
+   "evidence": "independent"
+  },
+  {
+   "code": "A_ISA_GRAPH",
+   "status": "PASS",
+   "scope": "atlas.json",
+   "evidence": "independent",
+   "concepts": 2905,
+   "edges": 2904
+  },
+  {
+   "code": "T_MAPPING",
+   "status": "PASS",
+   "scope": "isa_element_parts.txt",
+   "evidence": "independent",
+   "geometry_ids": 2234,
+   "concepts": 2905,
+   "geometry_with_several_concepts": 2234,
+   "concepts_with_several_geometries": 1441
+  },
+  {
+   "code": "T_ATLAS",
+   "status": "PASS",
+   "scope": "atlas.json",
+   "evidence": "independent",
+   "compared": 2234
+  },
+  {
+   "code": "T_CHECKSUM",
+   "status": "PASS",
+   "scope": "isa_BP3D_4.0_obj_99.zip",
+   "evidence": "independent",
+   "sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793"
+  },
+  {
+   "code": "T_CHECKSUM",
+   "status": "PASS",
+   "scope": "isa_element_parts.txt",
+   "evidence": "independent",
+   "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf"
+  },
+  {
+   "code": "T_CHECKSUM",
+   "status": "PASS",
+   "scope": "isa_parts_list_e.txt",
+   "evidence": "independent",
+   "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+  },
+  {
+   "code": "T_CHECKSUM",
+   "status": "PASS",
+   "scope": "isa_inclusion_relation_list.txt",
+   "evidence": "independent",
+   "sha256": "26e7d818e03a8c909fe09c561f38d0d513423c87681f9450a803bc38f5b07564"
+  },
+  {
+   "code": "R_CHECKSUM",
+   "status": "PASS",
+   "scope": "available files",
+   "evidence": "independent",
+   "files": 11
+  },
+  {
+   "code": "G_COVERAGE",
+   "status": "PASS",
+   "scope": "isa_BP3D_4.0_obj_99.zip",
+   "evidence": "independent",
+   "meshes": 2234
+  },
+  {
+   "code": "G_PARSE",
+   "status": "PASS",
+   "scope": "body",
+   "evidence": "independent",
+   "parsed": 2234
+  },
+  {
+   "code": "G_HEADER",
+   "status": "PASS",
+   "scope": "body",
+   "evidence": "independent"
+  },
+  {
+   "code": "G_QUALITY",
+   "status": "WARN",
+   "scope": "body",
+   "evidence": "independent",
+   "detail": [
+    "FJ1252: duplicate_faces=1",
+    "FJ1275: zero_area_triangles=2",
+    "FJ1287: degenerate_faces=52, duplicate_faces=9, zero_area_triangles=9, unreferenced_vertices=4",
+    "FJ1320: degenerate_faces=4, duplicate_faces=2",
+    "FJ1337: duplicate_faces=6",
+    "FJ1338: degenerate_faces=10, duplicate_faces=9, zero_area_triangles=1",
+    "FJ1340: degenerate_faces=2, duplicate_faces=16, zero_area_triangles=2",
+    "FJ1357: duplicate_faces=1",
+    "FJ1368: duplicate_faces=7",
+    "FJ1371: degenerate_faces=4, duplicate_faces=49, zero_area_triangles=10, unreferenced_vertices=2",
+    "FJ1383: duplicate_faces=5",
+    "FJ1383M: duplicate_faces=5",
+    "FJ1385: duplicate_faces=1",
+    "FJ1385M: duplicate_faces=1",
+    "FJ1386: duplicate_faces=2",
+    "FJ1386M: duplicate_faces=2",
+    "FJ1387: duplicate_faces=1",
+    "FJ1387M: duplicate_faces=1",
+    "FJ1389: duplicate_faces=2",
+    "FJ1389M: duplicate_faces=2"
+   ]
+  },
+  {
+   "code": "G_NONMANIFOLD",
+   "status": "WARN",
+   "scope": "body",
+   "evidence": "independent",
+   "detail": [
+    "FJ1287: 6 edges",
+    "FJ1320: 1 edges",
+    "FJ1338: 3 edges",
+    "FJ1340: 4 edges",
+    "FJ1371: 8 edges",
+    "FJ1462: 8 edges",
+    "FJ1462M: 8 edges",
+    "FJ1521: 4 edges",
+    "FJ1521M: 4 edges",
+    "FJ1588: 4 edges",
+    "FJ2428: 7 edges",
+    "FJ2749: 1 edges",
+    "FJ2787: 47 edges",
+    "FJ2791: 4 edges",
+    "FJ2794: 1 edges",
+    "FJ2812: 8 edges",
+    "FJ2820: 4 edges",
+    "FJ3131: 4 edges"
+   ]
+  },
+  {
+   "code": "G_CLOSED",
+   "status": "WARN",
+   "scope": "body",
+   "evidence": "independent",
+   "detail": [
+    "FJ3553: 12 boundary edges"
+   ]
+  },
+  {
+   "code": "G_ORIENTATION",
+   "status": "WARN",
+   "scope": "body",
+   "evidence": "independent",
+   "detail": [
+    "FJ1252: 3 of 4 components face inwards",
+    "FJ1263: 1 of 2 components face inwards",
+    "FJ1275: 1 of 2 components face inwards",
+    "FJ1368: 1 of 11 components face inwards",
+    "FJ1383: 1 of 6 components face inwards",
+    "FJ1383M: 1 of 6 components face inwards",
+    "FJ1389: 4 of 7 components face inwards",
+    "FJ1389M: 4 of 7 components face inwards",
+    "FJ1390: 1 of 10 components face inwards",
+    "FJ1390M: 1 of 10 components face inwards",
+    "FJ1391: 1 of 5 components face inwards",
+    "FJ1391M: 1 of 5 components face inwards",
+    "FJ1393: 4 of 46 components face inwards",
+    "FJ1393M: 4 of 46 components face inwards",
+    "FJ1396: 1 of 5 components face inwards",
+    "FJ1396M: 1 of 5 components face inwards",
+    "FJ1399: 1 of 2 components face inwards",
+    "FJ1399M: 1 of 2 components face inwards",
+    "FJ1400: 3 of 6 components face inwards",
+    "FJ1400M: 3 of 6 components face inwards"
+   ]
+  },
+  {
+   "code": "G_SEAMS",
+   "status": "PASS",
+   "scope": "body",
+   "evidence": "independent",
+   "detail": [
+    "2081 meshes with 1562184 boundary edges as stored; 1 meshes with 12 after merging identical coordinates"
+   ],
+   "meshes": 2234,
+   "closed": 2215
+  },
+  {
+   "code": "G_VOLUME",
+   "status": "WARN",
+   "scope": "body",
+   "evidence": "independent",
+   "detail": [
+    "FJ3066: 4156.2%",
+    "FJ3045: 2026.2%",
+    "FJ3072: 1824.2%",
+    "FJ2634: 1454.2%",
+    "FJ3626: 1141.8%",
+    "FJ3656: 971.5%",
+    "FJ2716: 946.2%",
+    "FJ3625: 805.1%",
+    "FJ3410: 711.4%",
+    "FJ3104: 691.9%",
+    "FJ3075: 512.4%",
+    "FJ2912: 455.0%",
+    "FJ2638: 450.5%",
+    "FJ3039: 444.2%",
+    "FJ3546: 329.5%",
+    "FJ1707M: 319.8%",
+    "FJ2705: 279.6%",
+    "FJ2474: 270.7%",
+    "FJ2531: 260.4%",
+    "FJ2985: 228.2%"
+   ],
+   "compared": 2234,
+   "within_0_1_percent": 845,
+   "within_1_percent": 1219,
+   "over_5_percent": 422,
+   "renal": {
+    "FJ1932": 7.499509441899477e-06,
+    "FJ3441": 0.003908033568929659,
+    "FJ3659": 0.0037878092456526957,
+    "FJ3145": 0.005144404348544462,
+    "FJ3147": 0.007104913545566527,
+    "FJ2046": 4.809716569997846e-05,
+    "FJ2038": 4.8774578307764216e-05,
+    "FJ3477": 0.023137405497822394,
+    "FJ3478": 0.17529616696180816,
+    "FJ3577": 0.03196465490325884,
+    "FJ3578": 0.09838416001492423
+   }
+  },
+  {
+   "code": "G_DUPLICATE",
+   "status": "WARN",
+   "scope": "body",
+   "evidence": "independent",
+   "detail": [
+    "FJ2013 equals FJ1846",
+    "FJ2386 equals FJ1916",
+    "FJ2394 equals FJ1924",
+    "FJ2769 equals FJ2440",
+    "FJ3201 equals FJ2772"
+   ]
+  },
+  {
+   "code": "G_PAIRS",
+   "status": "FAIL",
+   "scope": "isa_element_parts.txt",
+   "evidence": "independent",
+   "detail": [
+    "ascending lumbar vein: left FJ3493 at X=-17.4, right FJ3589 at X=18.5",
+    "brachium of superior colliculus: left FJ1735 at X=-10.9, right FJ1736 at X=9.5",
+    "flexor pollicis brevis: left FJ1469 at X=-278.6, right FJ1469M at X=278.6",
+    "middle pharyngeal constrictor: left FJ2754 at X=-9.8, right FJ2742 at X=8.5"
+   ],
+   "pairs": 638,
+   "inconclusive": [
+    "oblique arytenoid: left FJ2780 at X=-0.8, right FJ2798 at X=-0.5"
+   ]
+  },
+  {
+   "code": "G_MIRROR",
+   "status": "WARN",
+   "scope": "237 FJ/FJ-M pairs",
+   "evidence": "independent",
+   "detail": [
+    "237 of 237 FJ/FJ-M pairs have equal face counts and bounds mirrored about X=0 within 0.1 mm"
+   ],
+   "mirrored": 237,
+   "pairs": 237
+  },
+  {
+   "code": "G_SIDE",
+   "status": "PASS",
+   "scope": "renal",
+   "evidence": "independent"
+  },
+  {
+   "code": "L_PARSE",
+   "status": "PASS",
+   "scope": "renal.glb",
+   "evidence": "independent",
+   "sha256": "328eaeee3e7ed6b7c1364839b98f6e6395b2174973ca7e02bd43568f43bffd54",
+   "nodes": 11,
+   "animations": 0,
+   "copyright": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International | https://creativecommons.org/licenses/by/4.0/ | HealthHub: labels, colors, mm to m, Y up."
+  },
+  {
+   "code": "L_COVERAGE",
+   "status": "PASS",
+   "scope": "renal.glb",
+   "evidence": "independent",
+   "components": 11
+  },
+  {
+   "code": "L_IDENTITY",
+   "status": "PASS",
+   "scope": "renal.glb",
+   "evidence": "independent"
+  },
+  {
+   "code": "L_TRANSFORM",
+   "status": "PASS",
+   "scope": "renal.glb",
+   "evidence": "independent"
+  },
+  {
+   "code": "L_BOUNDS",
+   "status": "PASS",
+   "scope": "renal.glb",
+   "evidence": "independent",
+   "compared": 11,
+   "tolerance_mm": 0.001
+  },
+  {
+   "code": "L_SIDE",
+   "status": "PASS",
+   "scope": "renal.glb",
+   "evidence": "independent"
+  },
+  {
+   "code": "L_SURFACE",
+   "status": "PASS",
+   "scope": "renal.glb",
+   "evidence": "independent",
+   "detail": [
+    "FJ3659 inferior_vena_cava: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3578 renal_vein_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3577 renal_vein_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3478 renal_vein_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3477 renal_vein_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3441 inferior_vena_cava: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3147 kidney_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3145 kidney_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ2046 renal_artery_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ2038 renal_artery_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ1932 abdominal_aorta: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented"
+   ]
+  },
+  {
+   "code": "L_INVENTORY",
+   "status": "PASS",
+   "scope": "renal.glb",
+   "evidence": "GLB parsed independently, inventory from the producer",
+   "compared": 11
+  },
+  {
+   "code": "G_LUMEN",
+   "status": "WARN",
+   "scope": "vessels in isa_BP3D_4.0_obj_99.zip",
+   "evidence": "independent",
+   "detail": [
+    "FJ1932: closed outer surface, no inlet or outlet, 1 component(s)",
+    "FJ3441: closed outer surface, no inlet or outlet, 1 component(s)",
+    "FJ3659: closed outer surface, no inlet or outlet, 1 component(s)",
+    "FJ2046: closed outer surface, no inlet or outlet, 1 component(s)",
+    "FJ2038: closed outer surface, no inlet or outlet, 1 component(s)",
+    "FJ3477: closed outer surface, no inlet or outlet, 1 component(s)",
+    "FJ3478: closed outer surface, no inlet or outlet, 1 component(s)",
+    "FJ3577: closed outer surface, no inlet or outlet, 1 component(s)",
+    "FJ3578: closed outer surface, no inlet or outlet, 1 component(s)",
+    "wall thickness, lumen and caps are not annotated; not usable for CFD without a separate lumen model"
+   ],
+   "cfd_ready": false
+  },
+  {
+   "code": "L_PARSE",
+   "status": "PASS",
+   "scope": "body.glb",
+   "evidence": "independent",
+   "sha256": "54b5658b4ef0661f374097f2b922ea4e3dddf00033571db8a8aeec69af3ce169",
+   "nodes": 2234,
+   "animations": 0,
+   "copyright": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International | https://creativecommons.org/licenses/by/4.0/ | HealthHub: labels, colors, mm to m, Y up."
+  },
+  {
+   "code": "L_COVERAGE",
+   "status": "PASS",
+   "scope": "body.glb",
+   "evidence": "independent",
+   "components": 2234
+  },
+  {
+   "code": "L_IDENTITY",
+   "status": "PASS",
+   "scope": "body.glb",
+   "evidence": "independent"
+  },
+  {
+   "code": "L_TRANSFORM",
+   "status": "PASS",
+   "scope": "body.glb",
+   "evidence": "independent"
+  },
+  {
+   "code": "L_BOUNDS",
+   "status": "PASS",
+   "scope": "body.glb",
+   "evidence": "independent",
+   "compared": 2234,
+   "tolerance_mm": 0.001
+  },
+  {
+   "code": "L_SIDE",
+   "status": "PASS",
+   "scope": "body.glb",
+   "evidence": "independent"
+  },
+  {
+   "code": "L_SURFACE",
+   "status": "PASS",
+   "scope": "body.glb",
+   "evidence": "independent",
+   "detail": [
+    "FJ3659 inferior_vena_cava: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3578 renal_vein_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3577 renal_vein_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3478 renal_vein_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3477 renal_vein_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3441 inferior_vena_cava: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3147 kidney_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ3145 kidney_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ2046 renal_artery_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ2038 renal_artery_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+    "FJ1932 abdominal_aorta: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented"
+   ]
+  },
+  {
+   "code": "L_INVENTORY",
+   "status": "PASS",
+   "scope": "body.glb",
+   "evidence": "GLB parsed independently, inventory from the producer",
+   "compared": 2234
+  },
+  {
+   "code": "B_MAPPING",
+   "status": "PASS",
+   "scope": "bindings.json",
+   "evidence": "independent"
+  },
+  {
+   "code": "B_FIELD",
+   "status": "PASS",
+   "scope": "bindings.json",
+   "evidence": "independent"
+  },
+  {
+   "code": "B_CONTEXT",
+   "status": "PASS",
+   "scope": "bindings.json",
+   "evidence": "independent"
+  },
+  {
+   "code": "B_FRAMES",
+   "status": "PASS",
+   "scope": "bindings.json",
+   "evidence": "independent"
+  },
+  {
+   "code": "F_FRAMES",
+   "status": "PASS",
+   "scope": "frames.json",
+   "evidence": "values exported by the producer, compared independently",
+   "samples": 240
+  },
+  {
+   "code": "F_COLOR",
+   "status": "PASS",
+   "scope": "frames.json",
+   "evidence": "values exported by the producer, compared independently",
+   "samples": 248
+  },
+  {
+   "code": "P_BOUNDS",
+   "status": "PASS",
+   "scope": "renal_geometry.json",
+   "evidence": "producer"
+  },
+  {
+   "code": "P_GEOMETRY",
+   "status": "WARN",
+   "scope": "renal_geometry.json",
+   "evidence": "producer",
+   "detail": [
+    "FJ1932 abdominal_aorta: 186 boundary edges, 4 vertex components",
+    "FJ2038 renal_artery_R: 54 boundary edges, 1 vertex components",
+    "FJ2046 renal_artery_L: 36 boundary edges, 5 vertex components",
+    "FJ3145 kidney_L: 10 boundary edges, 1 vertex components",
+    "FJ3147 kidney_R: 22 boundary edges, 1 vertex components",
+    "FJ3441 inferior_vena_cava: 168 boundary edges, 10 vertex components",
+    "FJ3477 renal_vein_L: 20 boundary edges, 1 vertex components",
+    "FJ3478 renal_vein_L: 2944 boundary edges, 139 vertex components",
+    "FJ3577 renal_vein_R: 12 boundary edges, 1 vertex components",
+    "FJ3578 renal_vein_R: 2960 boundary edges, 139 vertex components",
+    "FJ3659 inferior_vena_cava: 244 boundary edges, 14 vertex components"
+   ],
+   "boundary_edges": 6656,
+   "vertex_components": 316
+  },
+  {
+   "code": "P_INDEX",
+   "status": "PASS",
+   "scope": "organs.csv",
+   "evidence": "producer",
+   "rows": 2234,
+   "concepts": 2905
+  },
+  {
+   "code": "R_RECORD",
+   "status": "PASS",
+   "scope": "renal_build.json",
+   "evidence": "producer"
+  },
+  {
+   "code": "R_RECORD",
+   "status": "PASS",
+   "scope": "renal_verified.json",
+   "evidence": "producer"
+  },
+  {
+   "code": "R_RECORD",
+   "status": "PASS",
+   "scope": "body_build.json",
+   "evidence": "producer"
+  },
+  {
+   "code": "R_RECORD",
+   "status": "PASS",
+   "scope": "body_verified.json",
+   "evidence": "producer"
+  },
+  {
+   "code": "S_BLEND",
+   "status": "PASS",
+   "scope": "body.blend",
+   "evidence": "independent",
+   "blender": "5.3.1",
+   "sha256": "3bf67d16259b99ba0ed52846f80d6fcdc292af0b54b5bfa61893a638de4f725c",
+   "frames": 0
+  }
+ ],
+ "geometry_source": "isa_BP3D_4.0_obj_99.zip",
+ "conclusions": {
+  "file_completeness": "见 G_COVERAGE、A_COUNT、L_COVERAGE",
+  "anatomical_correctness": "只核对编号、名称与左右关系；形态是否正确需要解剖专业审阅",
+  "cfd_suitability": "不成立：缺少管腔、壁厚与进出口标注"
+ }
+}

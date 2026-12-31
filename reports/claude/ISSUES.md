@@ -69,9 +69,9 @@ python validation/atlas_check.py --candidate <发行目录> --out build/claude/a
 
 另有五组几何完全相同、概念也相同的重复网格：FJ1846 与 FJ2013（腹腔干），FJ1916 与 FJ2386，FJ1924 与 FJ2394（肝右动脉分支），FJ2440 与 FJ2769（环状软骨），FJ2772 与 FJ3201（舌骨）。统计体积或面积时会重复计算。
 
-## 3. 草稿发行缺三个文件（中，生产方）
+## 3. 草稿发行缺三个文件
 
-`healthhub-v0.1-rc-e1b9cd577d` 仍为草稿。SHA256SUMS 登记了 11 个文件，缺 `body.blend`、`body.glb`、`BodyParts3D-IS-A-inputs.zip`。补齐后可运行 STATUS.md 中的复核命令。
+已解决，见 RECHECK.md。
 
 ## 4. 色标在两个平均流量之间几乎没有色差（中，共同）
 
@@ -80,6 +80,8 @@ python validation/atlas_check.py --candidate <发行目录> --out build/claude/a
 当前查看器遵守约定，并始终同时显示数值。建议 v0.2 由双方一起换用中段仍有色度的单调色标，并同步修改 docs/MODEL.md、`hh/experiments.py`、`viewer/src/contract.js` 与 `validation/`。
 
 ## 5. 大时间常数时周期初值丢失精度（低，生产方）
+
+**已在 Codex 分支修复**，云端复核通过，见 RECHECK.md。以下为原始记录。
 
 `hh/renal.py` 第 58 行用 `math.log(a)` 计算闭合因子。τ 远大于 T 时 a 接近 1，有效位在取对数之前已经丢失。求解器自报的 `periodic_error_mmHg` 仍约 1e-12，所以不会报警。
 
@@ -105,7 +107,7 @@ start = b / (-math.expm1(-n * math.log1p(k * (1 / rp + 1 / rd))))
 
 ## 7. 浏览器覆盖有限（低，Claude Code）
 
-只在 Chromium 软件渲染下测试过。真实显卡、Firefox、Safari、触摸手机和屏幕阅读器都没有测试。真实的 148 MB 全身模型也没有载入过，只用 2,234 个节点的合成文件测过规模。
+只在 Chromium 软件渲染下测试过。真实显卡、Firefox、Safari、触摸手机和屏幕阅读器都没有测试。真实的 148 MB 全身模型已在云端载入通过。
 
 ## 8. 没有持续集成（低，共同）
 
@@ -113,4 +115,6 @@ start = b / (-math.expm1(-n * math.log1p(k * (1 / rp + 1 / rd))))
 
 ## 已解决
 
+- 第 1 项的表述已由 Codex 在 `reports/codex/RECHECK.md` 中更正。
+- 查看器点击播放后，首帧的时间差可能为负。由 Codex 发现并在 `b460565` 修复，合并 PR 3 后生效。
 - main 的导入程序曾拒绝 `FJ1383M` 等 241 个带 M 后缀的编号，场景回读曾跳过每条静脉的第二个网格。PR 1 合并后已修复，云端核对过 `18cbc97`。
