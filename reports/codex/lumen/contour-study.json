@@ -1,0 +1,166 @@
+{
+  "clinical_use": false,
+  "interior_sections": 102,
+  "maximum_projection_distance_over_equivalent_radius": 0.0002722220687952284,
+  "paths": 8,
+  "results": [
+    {
+      "bad_triangle_pairs": {},
+      "closed_positive_volume": 8,
+      "holdout": {
+        "chord": {
+          "relative_area_error": {
+            "maximum": 0.7344735529854072,
+            "median": 0.11848779309619328,
+            "p95": 0.4055760442722828
+          },
+          "relative_centroid_distance": {
+            "maximum": 1.93903842180134,
+            "median": 0.30822489005299847,
+            "p95": 0.857296123401478
+          },
+          "symmetric_p95_distance": {
+            "maximum": 2.1329922018686633,
+            "median": 0.3898492589282295,
+            "p95": 1.079671254358542
+          }
+        },
+        "transport": {
+          "relative_area_error": {
+            "maximum": 0.7583618767770639,
+            "median": 0.10193221386129392,
+            "p95": 0.4242963700139124
+          },
+          "relative_centroid_distance": {
+            "maximum": 0.6351926983666843,
+            "median": 0.20464956320122896,
+            "p95": 0.5215341716171346
+          },
+          "symmetric_p95_distance": {
+            "maximum": 0.8070364351741034,
+            "median": 0.29887532010247986,
+            "p95": 0.5918178532334571
+          }
+        }
+      },
+      "no_detected_overlap": 8,
+      "samples": 24,
+      "transport_strictly_lower": {
+        "relative_area_error": 58,
+        "relative_centroid_distance": 81,
+        "symmetric_p95_distance": 80
+      },
+      "worst_area_closure": 9.577849670776081e-17
+    },
+    {
+      "bad_triangle_pairs": {},
+      "closed_positive_volume": 8,
+      "holdout": {
+        "chord": {
+          "relative_area_error": {
+            "maximum": 0.7469249766597195,
+            "median": 0.11481096554026804,
+            "p95": 0.4135269565424762
+          },
+          "relative_centroid_distance": {
+            "maximum": 1.9390400032246544,
+            "median": 0.3082260468772436,
+            "p95": 0.8572956447330404
+          },
+          "symmetric_p95_distance": {
+            "maximum": 2.131437890343555,
+            "median": 0.38948213091590766,
+            "p95": 1.0829650364449253
+          }
+        },
+        "transport": {
+          "relative_area_error": {
+            "maximum": 0.7796629179019579,
+            "median": 0.10383945785357851,
+            "p95": 0.4193613312361641
+          },
+          "relative_centroid_distance": {
+            "maximum": 0.6351868283849275,
+            "median": 0.20464260527140038,
+            "p95": 0.5215336973167534
+          },
+          "symmetric_p95_distance": {
+            "maximum": 0.8076350843556761,
+            "median": 0.30109665915507855,
+            "p95": 0.593625213843454
+          }
+        }
+      },
+      "no_detected_overlap": 8,
+      "relative_volume_change_from_previous": {
+        "maximum": 0.009148307229269292,
+        "median": 0.008278626385825771,
+        "p95": 0.008992745206362273
+      },
+      "samples": 48,
+      "transport_strictly_lower": {
+        "relative_area_error": 56,
+        "relative_centroid_distance": 81,
+        "symmetric_p95_distance": 80
+      },
+      "worst_area_closure": 2.777499878783913e-16
+    },
+    {
+      "bad_triangle_pairs": {},
+      "closed_positive_volume": 8,
+      "holdout": {
+        "chord": {
+          "relative_area_error": {
+            "maximum": 0.7507637215180833,
+            "median": 0.11230946675709996,
+            "p95": 0.41281614707200864
+          },
+          "relative_centroid_distance": {
+            "maximum": 1.9390402812253755,
+            "median": 0.30826238516200927,
+            "p95": 0.8572955571500452
+          },
+          "symmetric_p95_distance": {
+            "maximum": 2.13141915642752,
+            "median": 0.38976670328536417,
+            "p95": 1.0794498815145588
+          }
+        },
+        "transport": {
+          "relative_area_error": {
+            "maximum": 0.7835761677680608,
+            "median": 0.10586947770632193,
+            "p95": 0.42078149948932236
+          },
+          "relative_centroid_distance": {
+            "maximum": 0.6351845155956212,
+            "median": 0.20466891072918744,
+            "p95": 0.5215334572445705
+          },
+          "symmetric_p95_distance": {
+            "maximum": 0.8078668873697196,
+            "median": 0.30143718572228306,
+            "p95": 0.594475572972481
+          }
+        }
+      },
+      "no_detected_overlap": 8,
+      "relative_volume_change_from_previous": {
+        "maximum": 0.002542293981422583,
+        "median": 0.00216291192572593,
+        "p95": 0.0025335748703963932
+      },
+      "samples": 96,
+      "transport_strictly_lower": {
+        "relative_area_error": 56,
+        "relative_centroid_distance": 81,
+        "symmetric_p95_distance": 79
+      },
+      "worst_area_closure": 2.7522754550707756e-16
+    }
+  ],
+  "reversed_to_match_tangent": 44,
+  "schema": "healthhub.contour-study.v1",
+  "scope": "Published renal artery contours. Path known. Unbranched, no transfer of BC or diameter.",
+  "sections": 118
+}
