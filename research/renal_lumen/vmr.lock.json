@@ -1,0 +1,206 @@
+{
+  "0028_H_ABAO_H": {
+    "bytes": 309835336,
+    "id": "0028_H_ABAO_H",
+    "members": {
+      "LICENSE": {
+        "bytes": 1767,
+        "member": "0028_H_ABAO_H/LICENSE",
+        "sha256": "cdee83acc36c86d5a07a40a7fdc056ecdd4c008b3d43dc5a9a5edc60b9fe538c"
+      },
+      "Left_Renal.ctgr": {
+        "bytes": 30369,
+        "member": "0028_H_ABAO_H/Segmentations/Left_Renal.ctgr",
+        "sha256": "742b53b073f3c0591e5cd2a91ecccdc907f26694a102e7106bd685474dee4979"
+      },
+      "Left_Renal.pth": {
+        "bytes": 56114,
+        "member": "0028_H_ABAO_H/Paths/Left_Renal.pth",
+        "sha256": "788f61fe98eb0e41a399f35981ad3898ecf807de636e7d84a5f2b2276cd4f6ed"
+      },
+      "Left_Renal.vtp": {
+        "bytes": 12702,
+        "member": "0028_H_ABAO_H/Simulations/0003_0001/mesh-complete/mesh-surfaces/Left_Renal.vtp",
+        "sha256": "3af4f25e638849af7e996b37b104e7d5a92cdfd824d3225cda5f82117173353f"
+      },
+      "Right_Renal.ctgr": {
+        "bytes": 26910,
+        "member": "0028_H_ABAO_H/Segmentations/Right_Renal.ctgr",
+        "sha256": "cd51e306c5981465a464a1a91cbe4fd722590a5eade41bfb29b5b9d0953143a1"
+      },
+      "Right_Renal.pth": {
+        "bytes": 55643,
+        "member": "0028_H_ABAO_H/Paths/Right_Renal.pth",
+        "sha256": "3b41fd34977c8b61319ca2f326118d17512dbae6ef7bced29818d9763e21a716"
+      },
+      "Right_Renal.vtp": {
+        "bytes": 14623,
+        "member": "0028_H_ABAO_H/Simulations/0003_0001/mesh-complete/mesh-surfaces/Right_Renal.vtp",
+        "sha256": "26aff63da1e715a816cda66176b3710ee344a39615e1727df721a4d90594ae8e"
+      },
+      "exterior.vtp": {
+        "bytes": 4383532,
+        "member": "0028_H_ABAO_H/Simulations/0003_0001/mesh-complete/mesh-complete.exterior.vtp",
+        "sha256": "15bc0e45a402893baf67ed10ba7ffdf5d91c4911fc8b56826d7fa9442ae6e5af"
+      },
+      "faces.mdl": {
+        "bytes": 3281,
+        "member": "0028_H_ABAO_H/Models/0003_0001.mdl",
+        "sha256": "94aef937f01450909d65490d04b0f626f0afaef5bf9086907d54b41583149213"
+      },
+      "walls.vtp": {
+        "bytes": 4256808,
+        "member": "0028_H_ABAO_H/Simulations/0003_0001/mesh-complete/walls_combined.vtp",
+        "sha256": "21d9bbccdde52e0338bc8b2bb7f6a697635ea7d5c9b7759264b8a89173dc35e5"
+      }
+    },
+    "sdr": "https://doi.org/10.25740/yf229sh3846",
+    "source": "https://www.vascularmodel.com/svprojects/0028_H_ABAO_H.zip"
+  },
+  "0029_H_ABAO_H": {
+    "bytes": 310714444,
+    "id": "0029_H_ABAO_H",
+    "members": {
+      "LICENSE": {
+        "bytes": 1767,
+        "member": "0029_H_ABAO_H/LICENSE",
+        "sha256": "cdee83acc36c86d5a07a40a7fdc056ecdd4c008b3d43dc5a9a5edc60b9fe538c"
+      },
+      "exterior.vtp": {
+        "bytes": 8578459,
+        "member": "0029_H_ABAO_H/Simulations/0006_0001/mesh-complete/mesh-complete.exterior.vtp",
+        "sha256": "e76f55080251f5d5a5b7136c6eeabfb247c1ab3b82b3592b03a6a1c3f44e8e32"
+      },
+      "faces.mdl": {
+        "bytes": 2034,
+        "member": "0029_H_ABAO_H/Models/0006_0001.mdl",
+        "sha256": "80c8e8ef797e56949aab5fe25ac6d74986aa7a742c7e5513f2ed21cf3376a9f4"
+      },
+      "left_renal.vtp": {
+        "bytes": 82103,
+        "member": "0029_H_ABAO_H/Simulations/0006_0001/mesh-complete/mesh-surfaces/left_renal.vtp",
+        "sha256": "486cbd1c2c5aa04d5f6136072658ada1a9924039360d03c6979c3bc9263cf3d4"
+      },
+      "renal_left.ctgr": {
+        "bytes": 30415,
+        "member": "0029_H_ABAO_H/Segmentations/renal_left.ctgr",
+        "sha256": "60306a39730083b07c1187e1eb259948cbf5e5ec3a8e5cf0c1d538c255127591"
+      },
+      "renal_left.pth": {
+        "bytes": 14556,
+        "member": "0029_H_ABAO_H/Paths/renal_left.pth",
+        "sha256": "128d679dce86e607a1944b3698d1d3a8de15ce085e186cf33b90b109976ea684"
+      },
+      "renal_right.ctgr": {
+        "bytes": 30094,
+        "member": "0029_H_ABAO_H/Segmentations/renal_right.ctgr",
+        "sha256": "8d0299eaae07bc99ab828d929607ec4325e4a7ebe4a9e5a83c14cbe318530f0e"
+      },
+      "renal_right.pth": {
+        "bytes": 14678,
+        "member": "0029_H_ABAO_H/Paths/renal_right.pth",
+        "sha256": "a3c339a5bdb4d371d69bf90e368aac4fd5471064e3a3fa29d9d017296ed54956"
+      },
+      "right_renal.vtp": {
+        "bytes": 80951,
+        "member": "0029_H_ABAO_H/Simulations/0006_0001/mesh-complete/mesh-surfaces/right_renal.vtp",
+        "sha256": "deb5003334f1e952be24129603c33e3a32a71d9a0d19564fa6167dfa8c14862e"
+      },
+      "walls.vtp": {
+        "bytes": 8181599,
+        "member": "0029_H_ABAO_H/Simulations/0006_0001/mesh-complete/walls_combined.vtp",
+        "sha256": "440997c8a1c28507ffecfe812c8c92657341e7e5c6ecb7ec4c058794b9dfba84"
+      }
+    },
+    "sdr": "https://doi.org/10.25740/ff136vw5791",
+    "source": "https://www.vascularmodel.com/svprojects/0029_H_ABAO_H.zip"
+  },
+  "0030_H_ABAO_H": {
+    "bytes": 199662152,
+    "id": "0030_H_ABAO_H",
+    "members": {
+      "LICENSE": {
+        "bytes": 1767,
+        "member": "0030_H_ABAO_H/LICENSE",
+        "sha256": "cdee83acc36c86d5a07a40a7fdc056ecdd4c008b3d43dc5a9a5edc60b9fe538c"
+      },
+      "L_inf_renal.vtp": {
+        "bytes": 21134,
+        "member": "0030_H_ABAO_H/Simulations/0110_0001/mesh-complete/mesh-surfaces/L_inf_renal.vtp",
+        "sha256": "ce0bece8908f9c4ef5fb30c95c8a3db2016cad5160915ffe7fbaaf44f88aff29"
+      },
+      "L_sup_renal.vtp": {
+        "bytes": 23532,
+        "member": "0030_H_ABAO_H/Simulations/0110_0001/mesh-complete/mesh-surfaces/L_sup_renal.vtp",
+        "sha256": "8944b1f6d8ba5638e9b70cf3622b2a86771c35474e13e4f08036fee772f02e49"
+      },
+      "R_inf_renal.vtp": {
+        "bytes": 19163,
+        "member": "0030_H_ABAO_H/Simulations/0110_0001/mesh-complete/mesh-surfaces/R_inf_renal.vtp",
+        "sha256": "d67078ff425eaee9d7069add239464ab1768ec51cb7e6a38d7130ebfbd6ca2c9"
+      },
+      "R_sup_renal.vtp": {
+        "bytes": 32031,
+        "member": "0030_H_ABAO_H/Simulations/0110_0001/mesh-complete/mesh-surfaces/R_sup_renal.vtp",
+        "sha256": "5f09eaae31d4207ddeebd8745824bef31dd69566ff922f70fb2ce1a217871c33"
+      },
+      "exterior.vtp": {
+        "bytes": 2099455,
+        "member": "0030_H_ABAO_H/Simulations/0110_0001/mesh-complete/mesh-complete.exterior.vtp",
+        "sha256": "5c0a07cf3b71bd4e46de9be7824ccef6d53b20448d869c861c2197b6edea9da8"
+      },
+      "faces.mdl": {
+        "bytes": 3512,
+        "member": "0030_H_ABAO_H/Models/0110_0001.mdl",
+        "sha256": "a64488b695e8304bb84963ff001e0b1d754de5c20d97c65e7ff5989029ffed1f"
+      },
+      "left_renal.ctgr": {
+        "bytes": 60764,
+        "member": "0030_H_ABAO_H/Segmentations/left_renal.ctgr",
+        "sha256": "7cf85c1150ed138d39706b2e04a46534a026c2127eb2ff948eaf9772eafb5f89"
+      },
+      "left_renal.pth": {
+        "bytes": 83579,
+        "member": "0030_H_ABAO_H/Paths/left_renal.pth",
+        "sha256": "36fe9263581e8b148310ba1b09db096d9c1187e1e04b02684621f10c2d39b705"
+      },
+      "left_sup_renal.ctgr": {
+        "bytes": 38135,
+        "member": "0030_H_ABAO_H/Segmentations/left_sup_renal.ctgr",
+        "sha256": "c14975526a162ab4cc255bc358d70c09877a029a10f80df320c117f56fd38be3"
+      },
+      "left_sup_renal.pth": {
+        "bytes": 83336,
+        "member": "0030_H_ABAO_H/Paths/left_sup_renal.pth",
+        "sha256": "e3b2a1d0d631389e25286ed4dc2668f81e8bd64c5e5307b3a09180c91a268dcd"
+      },
+      "right_inf_renal.ctgr": {
+        "bytes": 59743,
+        "member": "0030_H_ABAO_H/Segmentations/right_inf_renal.ctgr",
+        "sha256": "eb95e623ed9e2e90b88d28055eb7637ff6420564af31ffc5927e9a5f9306ba24"
+      },
+      "right_inf_renal.pth": {
+        "bytes": 83302,
+        "member": "0030_H_ABAO_H/Paths/right_inf_renal.pth",
+        "sha256": "d6189f65d808a8ee8404fc06a742f5b5d67bdd8524315d1c7abbc27fd3364e37"
+      },
+      "right_renal.ctgr": {
+        "bytes": 49050,
+        "member": "0030_H_ABAO_H/Segmentations/right_renal.ctgr",
+        "sha256": "8951f92ae93058dca31588781229def94111027f98fd70e02d9e81a269daf8ce"
+      },
+      "right_renal.pth": {
+        "bytes": 83291,
+        "member": "0030_H_ABAO_H/Paths/right_renal.pth",
+        "sha256": "a171353a4c35f8eee2caa45c72e539bd23b013881674abb8cc4b58d1e7efe728"
+      },
+      "walls.vtp": {
+        "bytes": 1815479,
+        "member": "0030_H_ABAO_H/Simulations/0110_0001/mesh-complete/walls_combined.vtp",
+        "sha256": "8caf925a6c6e8789ca955efee8fa6856d3b62697aa9f9d94b92a88df8fc9bae0"
+      }
+    },
+    "sdr": "https://doi.org/10.25740/ph191xd6718",
+    "source": "https://www.vascularmodel.com/svprojects/0030_H_ABAO_H.zip"
+  }
+}
