@@ -1,0 +1,727 @@
+{
+ "source": "NCI Imaging Data Commons, data release v26, public bucket idc-open-data; index package idc-index-data 26.0.0",
+ "rule": "CT, CC BY licence, axial, regularly spaced, slice thickness at most 2 mm, slice spacing at most 1 mm, at least 200 images, abdominal tumour collections; one arterial or corticomedullary series and one later contrast phase of the same study. All studies that match are listed.",
+ "cases": [
+  {
+   "patient": "KiTS-00002",
+   "collection": "c4kc_kits",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.232054350417049226102282907929",
+   "license": "CC BY 3.0",
+   "doi": "10.7937/tcia.2019.ix49e8nx",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.258871593226716448127646593261",
+    "prefix": "18a90a99-ac9c-4f9e-af85-9a7366de491e/",
+    "description": "arterial",
+    "images": 261,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.939453,
+    "kernel": "I30f 1",
+    "sha256": "996b064ec30937ec15253bdc2fdc4f6b6cce259cb6efb7a09f3622695ef52ae9"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.183580284269610382330478712572",
+    "prefix": "4fc926d9-8aae-4cd4-9963-4050e2adedf2/",
+    "description": "late",
+    "images": 446,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.939453,
+    "kernel": "I30f 1",
+    "sha256": "8afce5c6d1e29a0bc448842aec1d49f7f7a5209ebcc35b82c8debc9da04081e6"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      133.0,
+      302.5,
+      186.0
+     ],
+     "aorta": [
+      132.0,
+      308.0,
+      226.0
+     ]
+    },
+    "left": {
+     "distal": [
+      128.0,
+      319.4,
+      264.0
+     ],
+     "aorta": [
+      133.0,
+      308.0,
+      226.0
+     ]
+    },
+    "left accessory": {
+     "distal": [
+      142.0,
+      320.4,
+      261.2
+     ],
+     "aorta": [
+      145.0,
+      308.0,
+      226.0
+     ]
+    }
+   }
+  },
+  {
+   "patient": "KiTS-00067",
+   "collection": "c4kc_kits",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.162102616777303874155582292038",
+   "license": "CC BY 3.0",
+   "doi": "10.7937/tcia.2019.ix49e8nx",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.178790026314978924570195850621",
+    "prefix": "d5f0fc50-ca03-4482-a897-e303fd0bb71a/",
+    "description": "arterial",
+    "images": 285,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.761719,
+    "kernel": "B31f",
+    "sha256": "68bce5ce473b6cbe255d5a498461f7d17f8adf6e6cc2639827d2a683a4edf641"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.619686037869419144748708787979",
+    "prefix": "5d47156a-ffa7-4676-af5e-2f316811ec10/",
+    "description": "late",
+    "images": 485,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.761719,
+    "kernel": "B31f",
+    "sha256": "fd9bfbb802c4244f1bff7c74f85d2027c3a2730616b1323c4a243f2b23d04bba"
+   },
+   "excluded": "labelled arterial, but renal veins, portal vein and renal medulla are as bright as the aorta"
+  },
+  {
+   "patient": "KiTS-00100",
+   "collection": "c4kc_kits",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.267493619867903292065334872918",
+   "license": "CC BY 3.0",
+   "doi": "10.7937/tcia.2019.ix49e8nx",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.176592045107796802661570945501",
+    "prefix": "4d47b9dc-43f4-4b86-96af-0f3d54db5435/",
+    "description": "arterial",
+    "images": 470,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.824219,
+    "kernel": "I40f 2",
+    "sha256": "99721420b01f214a9a7910f920a6e8a7b5d3d59fb6dde19648ec6e767482949b"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.234405363671437682364576492463",
+    "prefix": "1b3372ac-ebeb-4c35-8c29-1d319b23a8dd/",
+    "description": "late",
+    "images": 470,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.830078,
+    "kernel": "I40f 2",
+    "sha256": "cc70c57971b35d24e951e43c84c009528b7a2a8a9b6d7dc5d275167314e53e9f"
+   },
+   "excluded": "labelled arterial, but renal veins, portal vein and renal medulla are as bright as the aorta"
+  },
+  {
+   "patient": "KiTS-00146",
+   "collection": "c4kc_kits",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.131201694453238227403174764960",
+   "license": "CC BY 3.0",
+   "doi": "10.7937/tcia.2019.ix49e8nx",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.253855072305280989054978325103",
+    "prefix": "28ccb38d-eb20-43c8-8f25-4937248063a5/",
+    "description": "arterial",
+    "images": 591,
+    "thickness_mm": 1.0,
+    "spacing_mm": 0.5,
+    "pixel_mm": 0.703125,
+    "kernel": "I30f 1",
+    "sha256": "911b43553eab882fdedba7c4d47d25316b0a3afc423e15a8a3541fbe9f6418ba"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.123722006228165123244252376013",
+    "prefix": "771591a2-a81b-4159-8677-89b0f23f1db0/",
+    "description": "late",
+    "images": 444,
+    "thickness_mm": 1.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.904297,
+    "kernel": "I30f 1",
+    "sha256": "c255eeda27db0d8d23209d4247fb96a3f7caa78e84ed0df4eb828429cf2803d8"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      216.0,
+      194.1,
+      158.2
+     ],
+     "aorta": [
+      224.0,
+      188.1,
+      195.8
+     ]
+    },
+    "left": {
+     "distal": [
+      220.5,
+      183.5,
+      229.2
+     ],
+     "aorta": [
+      221.0,
+      185.7,
+      195.7
+     ]
+    }
+   }
+  },
+  {
+   "patient": "KiTS-00156",
+   "collection": "c4kc_kits",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.256830086661381441871355549444",
+   "license": "CC BY 3.0",
+   "doi": "10.7937/tcia.2019.ix49e8nx",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.139858261750636911572116296497",
+    "prefix": "f117d19c-9281-4149-b6b3-b1571668b80f/",
+    "description": "arterial",
+    "images": 987,
+    "thickness_mm": 1.0,
+    "spacing_mm": 0.5,
+    "pixel_mm": 0.976562,
+    "kernel": "I26f 2",
+    "sha256": "ac52129155c06b72e12d2022c296d56705bb2e1e1c4a3842255d9cd21f626590"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6919.4624.294705781746508732703825321230",
+    "prefix": "549e44a9-a561-42b0-957b-7575ae1d170e/",
+    "description": "late",
+    "images": 987,
+    "thickness_mm": 1.0,
+    "spacing_mm": 0.5,
+    "pixel_mm": 0.976562,
+    "kernel": "I26f 2",
+    "sha256": "4252f4f7b8a123676247f53845edf4d3ae6fda25d0f1f8389116c9b56416ed30"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      325.0,
+      273.4,
+      213.9
+     ],
+     "aorta": [
+      346.0,
+      257.9,
+      284.9
+     ]
+    },
+    "left": {
+     "distal": [
+      360.0,
+      268.6,
+      313.5
+     ],
+     "aorta": [
+      357.0,
+      269.3,
+      270.3
+     ]
+    }
+   }
+  },
+  {
+   "patient": "C3L-01465",
+   "collection": "cptac_ccrcc",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.2626.240854213793434621983061226123",
+   "license": "CC BY 4.0",
+   "doi": "10.7937/k9/tcia.2018.oblamn27",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6450.2626.637408226849781484019074991468",
+    "prefix": "33fc52e8-1ab0-409d-8131-2970ed017c8c/",
+    "description": "AX THN ART",
+    "images": 228,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.832031,
+    "kernel": "B",
+    "sha256": "46575a166625866579f704700ce76e865ccc00440255362f5a9cecea1c23cf47"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.6450.2626.389290730739078720289742568730",
+    "prefix": "7c2592cd-3580-42fe-9e27-fc716c450dd3/",
+    "description": "AX THN PORTAL",
+    "images": 453,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.830078,
+    "kernel": "B",
+    "sha256": "46b5f013540b9807b294de6879dd2e73140bb2ec8bb17b57f6108efe9fad53db"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      110.0,
+      224.6,
+      185.5
+     ],
+     "aorta": [
+      115.0,
+      226.0,
+      221.3
+     ]
+    },
+    "left": {
+     "distal": [
+      91.0,
+      208.8,
+      251.3
+     ],
+     "aorta": [
+      113.0,
+      225.1,
+      221.3
+     ]
+    }
+   }
+  },
+  {
+   "patient": "C3N-00312",
+   "collection": "cptac_ccrcc",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.3320.3273.200878115477689046776018183021",
+   "license": "CC BY 4.0",
+   "doi": "10.7937/k9/tcia.2018.oblamn27",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.3320.3273.254811051263686632033750270824",
+    "prefix": "684adc69-74df-4ad4-9136-2b8d6aaa3828/",
+    "description": "arterial",
+    "images": 229,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.701172,
+    "kernel": "B",
+    "sha256": "8d39e050369a3e3ee806742606a611b48f10734e25cf755dab469f8cd3ef3838"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.3320.3273.162213661861017164035687013351",
+    "prefix": "3260083f-f63e-492c-a6cf-bfd0bca6e9ef/",
+    "description": "portal",
+    "images": 229,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.701172,
+    "kernel": "B",
+    "sha256": "87bedc771a7f4d65b0d57a084b8235c9ee87406b6c0a5c412898b11eb51820d5"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      109.0,
+      201.9,
+      149.3
+     ],
+     "aorta": [
+      118.0,
+      186.0,
+      195.0
+     ]
+    },
+    "left": {
+     "distal": [
+      104.0,
+      192.8,
+      227.9
+     ],
+     "aorta": [
+      103.0,
+      186.0,
+      195.0
+     ]
+    }
+   }
+  },
+  {
+   "patient": "C3N-00380",
+   "collection": "cptac_ccrcc",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.2932.1975.175300422983893052985650788295",
+   "license": "CC BY 4.0",
+   "doi": "10.7937/k9/tcia.2018.oblamn27",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.2932.1975.106756844835533656529983969250",
+    "prefix": "bec4d2e7-a6d7-431e-9924-b82356286f32/",
+    "description": "Body 1.0 Arterial/Phase CE",
+    "images": 782,
+    "thickness_mm": 1.0,
+    "spacing_mm": 0.8,
+    "pixel_mm": 0.976,
+    "kernel": "FC07",
+    "sha256": "ada0af94f4f78f9b27bb014819e0d2be6c85a407d2a1a9616fb44d925eed58d5"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.2932.1975.255385954949029816205383485313",
+    "prefix": "0c75565a-c857-4dd7-b31b-1512ac671c96/",
+    "description": "Body 1.0 Venous/Phase CE",
+    "images": 782,
+    "thickness_mm": 1.0,
+    "spacing_mm": 0.8,
+    "pixel_mm": 0.976,
+    "kernel": "FC07",
+    "sha256": "fe2f969ae3522febf762b0b1dc5148fc2f7d08538d1b3cbb361d97176436169f"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      305.6,
+      267.4,
+      213.7
+     ],
+     "aorta": [
+      324.0,
+      257.2,
+      262.4
+     ]
+    },
+    "left": {
+     "distal": [
+      312.0,
+      247.9,
+      301.6
+     ],
+     "aorta": [
+      313.0,
+      254.6,
+      265.2
+     ]
+    }
+   }
+  },
+  {
+   "patient": "C3N-01524",
+   "collection": "cptac_ccrcc",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.2932.1975.277486652714623414151775226101",
+   "license": "CC BY 4.0",
+   "doi": "10.7937/k9/tcia.2018.oblamn27",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.2932.1975.110136518027764333512179150738",
+    "prefix": "11ec6b43-62f4-4ef3-8baf-57803ce9b7a1/",
+    "description": "CORTICAL",
+    "images": 711,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.651042,
+    "kernel": "B",
+    "sha256": "ef578458bc4248bde8f3722582ffe4ffc19602d9c26e09662997966d3c21b728"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.2932.1975.255072988367557196694880426160",
+    "prefix": "a05fb365-dfd2-4116-ab8e-a7262d2c169c/",
+    "description": "NEPHROGENIC",
+    "images": 709,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.651042,
+    "kernel": "B",
+    "sha256": "e29f1dcbb431de25e13dcca724c8f433a2538df59f62cb7dabb7cf35e5874ebf"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      337.0,
+      307.9,
+      216.8
+     ],
+     "aorta": [
+      350.0,
+      308.9,
+      258.9
+     ]
+    }
+   }
+  },
+  {
+   "patient": "C3N-01536",
+   "collection": "cptac_ccrcc",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.2932.1975.751408857468112004725454687389",
+   "license": "CC BY 4.0",
+   "doi": "10.7937/k9/tcia.2018.oblamn27",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.2932.1975.504686912389793508180110599728",
+    "prefix": "3e644e3e-e4a0-49bc-a654-c5abbd8d1bae/",
+    "description": "CORTICAL",
+    "images": 674,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.651042,
+    "kernel": "B",
+    "sha256": "2682f5dc03fa2faab23cfd4d6bdbcdb491fc1d1686bb32c1da31dd672eb4d58e"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.2932.1975.303387469114388732775340520354",
+    "prefix": "f96e0d59-09f4-4b2b-88f1-4c790fd6f675/",
+    "description": "NEPHROGENIC",
+    "images": 484,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.651042,
+    "kernel": "B",
+    "sha256": "bc3670429075d22b86021a5c2feb4798251d8e15a789cb686b9e087dbb2a7153"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      323.0,
+      242.8,
+      231.8
+     ],
+     "aorta": [
+      317.0,
+      248.5,
+      290.0
+     ]
+    },
+    "left": {
+     "distal": [
+      325.0,
+      252.6,
+      314.5
+     ],
+     "aorta": [
+      322.0,
+      253.4,
+      285.7
+     ]
+    }
+   }
+  },
+  {
+   "patient": "C3L-02112",
+   "collection": "cptac_pda",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.1078.3273.131112255180298386283634139859",
+   "license": "CC BY 4.0",
+   "doi": "10.7937/k9/tcia.2018.sc20fo18",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.1078.3273.100695794070451892455483306265",
+    "prefix": "d5eae19d-ef93-49c8-b2ac-33e0bffb9a92/",
+    "description": "ART THINS",
+    "images": 365,
+    "thickness_mm": 0.625,
+    "spacing_mm": 0.625,
+    "pixel_mm": 0.703125,
+    "kernel": "STANDARD",
+    "sha256": "b2c346a83ffcda7046af9768a096bf1ca089222b746a0af6b1c6674a3e7b3489"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.1078.3273.509194190879524769161030308306",
+    "prefix": "48f7a157-3407-4658-b8fe-4cf8eb05300f/",
+    "description": "VENOUS A/P THINS",
+    "images": 713,
+    "thickness_mm": 0.625,
+    "spacing_mm": 0.625,
+    "pixel_mm": 0.703125,
+    "kernel": "STANDARD",
+    "sha256": "f8f5de597c6174a4573e57192fa119ae5e6d73ee371aa9b5756af8122dc76ab9"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      103.8,
+      225.7,
+      138.5
+     ],
+     "aorta": [
+      104.0,
+      195.0,
+      182.0
+     ]
+    },
+    "left": {
+     "distal": [
+      91.2,
+      205.3,
+      220.1
+     ],
+     "aorta": [
+      98.0,
+      195.0,
+      182.0
+     ]
+    }
+   }
+  },
+  {
+   "patient": "C3N-00513",
+   "collection": "cptac_pda",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.3320.3273.326475895352529292866632899138",
+   "license": "CC BY 4.0",
+   "doi": "10.7937/k9/tcia.2018.sc20fo18",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.3320.3273.840742147390892579015461325222",
+    "prefix": "57f8df4a-8f86-4842-83fe-c3ae5ebde2aa/",
+    "description": "arterial",
+    "images": 399,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.585938,
+    "kernel": "B",
+    "sha256": "7babfb9f9b067350bb1ca280855416ebf1f7a18e90a373cadd8726542f371ed1"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.3320.3273.278368140789985033169275679549",
+    "prefix": "9a22c3e2-73da-486f-99e9-33bc65cf5346/",
+    "description": "portal",
+    "images": 399,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.585938,
+    "kernel": "B",
+    "sha256": "7228af10079363b51046242ed05657f34e635f6f1f811b03f6fa2348e6258d9d"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      288.0,
+      156.0,
+      114.0
+     ],
+     "aorta": [
+      301.0,
+      144.0,
+      156.0
+     ]
+    },
+    "left": {
+     "distal": [
+      296.0,
+      162.3,
+      191.6
+     ],
+     "aorta": [
+      306.0,
+      144.0,
+      156.0
+     ]
+    }
+   }
+  },
+  {
+   "patient": "TCGA-KM-8440",
+   "collection": "tcga_kich",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.1357.4011.258217882991704941618731006997",
+   "license": "CC BY 3.0",
+   "doi": "10.7937/k9/tcia.2016.yu3rbczn",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.1357.4011.107096179260147523759389579292",
+    "prefix": "e65b5d24-1d98-4dc4-8b2e-2b10afbc0aca/",
+    "description": "ARTERIAL PHASE  2.0  B31f",
+    "images": 251,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.78125,
+    "kernel": "B31f",
+    "sha256": "f6d9699d8ea94b3c5ad8888f6867d7a42d921200898f3b4fb07c8c36808c188b"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.1357.4011.315847359121056583828629736060",
+    "prefix": "ef7f0be0-a8c0-47db-991e-4b20fef2427a/",
+    "description": "VENOUS PHASE 2.0  B31f",
+    "images": 327,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.78125,
+    "kernel": "B31f",
+    "sha256": "ec0d842c4e8484a4dc4c00878ae559549f88b6a1d4f6ee5b33f6f86208ede764"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      113.0,
+      217.2,
+      173.4
+     ],
+     "aorta": [
+      102.0,
+      200.3,
+      210.6
+     ]
+    },
+    "left": {
+     "distal": [
+      109.0,
+      200.8,
+      232.8
+     ],
+     "aorta": [
+      104.0,
+      200.3,
+      210.6
+     ]
+    }
+   }
+  },
+  {
+   "patient": "TCGA-KM-8442",
+   "collection": "tcga_kich",
+   "study_uid": "1.3.6.1.4.1.14519.5.2.1.1357.4011.164653447432801312700968294138",
+   "license": "CC BY 3.0",
+   "doi": "10.7937/k9/tcia.2016.yu3rbczn",
+   "arterial": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.1357.4011.246886623957000195026331689609",
+    "prefix": "21540037-c99c-4574-ba10-a2a0943d08c5/",
+    "description": "ARTERIAL PHASE  2.0  B31f",
+    "images": 283,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.703125,
+    "kernel": "B31f",
+    "sha256": "5f1e4b895b01394eac78aa311bcd2736dc88fc8e8a0bf54d84db8ee10ba5177f"
+   },
+   "later": {
+    "series_uid": "1.3.6.1.4.1.14519.5.2.1.1357.4011.260564228309719559285209570795",
+    "prefix": "e9e29334-615c-4e70-b183-5db0727568a3/",
+    "description": "VENOUS PHASE 2.0  B31f",
+    "images": 281,
+    "thickness_mm": 2.0,
+    "spacing_mm": 1.0,
+    "pixel_mm": 0.703125,
+    "kernel": "B31f",
+    "sha256": "3cfb8a5482ea6a7ed27d551aa04db85236895e40d29f59d3deab2b97fb8eb499"
+   },
+   "vessels": {
+    "right": {
+     "distal": [
+      111.0,
+      183.5,
+      148.4
+     ],
+     "aorta": [
+      116.0,
+      174.8,
+      191.4
+     ]
+    },
+    "left": {
+     "distal": [
+      113.0,
+      178.6,
+      227.8
+     ],
+     "aorta": [
+      118.0,
+      175.0,
+      191.4
+     ]
+    }
+   }
+  }
+ ],
+ "positions": "mm (z, y, x) from the first voxel of the arterial series; x grows to the patient's left, y to the back, z to the head. distal = main stem before its first division, aorta = centre of the aorta at the level of the origin. Placed by the cloud assistant on projections and slices; not yet confirmed by a person."
+}

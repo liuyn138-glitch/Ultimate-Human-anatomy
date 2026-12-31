@@ -7,7 +7,7 @@
 | 项目 | 值 |
 |---|---|
 | 仓库 | liuyn138-glitch/Ultimate-Human-anatomy |
-| 工作分支 | `claude/healthhub-r3`，直接位于主仓库 |
+| 工作分支 | `claude/healthhub-r4`，直接位于主仓库 |
 | 起始基线 | main `034306250338c8127a37b88898e805ab501b0a51` |
 | 已合入的 main | `1354335`，含 PR 1 至 18 |
 | 被测的发行 | `healthhub-v0.1-rc-e1b9cd577d`，已公开，12 个文件，登记的 11 个摘要全部一致，见 [RECHECK.md](RECHECK.md) |
@@ -35,7 +35,7 @@
 
 | 测试 | 通过 | 跳过 |
 |---|---:|---:|
-| Python 单元测试 | 148 | 0（没有 Blender 时跳过 2，没有 NumPy 时另跳过 18） |
+| Python 单元测试 | 162 | 0（没有 Blender 时跳过 2，没有 NumPy 时另跳过 18，没有 SciPy 时另跳过 14） |
 | Node 单元测试 | 15 | 0 |
 | 浏览器测试 | 28 | 0（没有 `renal.glb` 时为 27） |
 | main 自带测试 @ `1354335`，在本分支上运行 | 151 | 0（没有 SciPy 与 VTK 时跳过 16） |
@@ -49,7 +49,7 @@ Anthropic 托管云端容器，Linux x86_64，4 个虚拟 CPU（Xeon 2.30 GHz）
 ```bash
 git clone https://github.com/liuyn138-glitch/Ultimate-Human-anatomy.git
 cd Ultimate-Human-anatomy
-git switch claude/healthhub-r3
+git switch claude/healthhub-r4
 python validation/reproduce.py --out build/claude/full-01
 ```
 
@@ -82,6 +82,7 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 2. 不同器官之间的重叠检查。同一网格内的自交已核对，肾区为 0，见 [REVIEW_PR3.md](REVIEW_PR3.md)。
 3. 真实显卡、Firefox、Safari 与真实手机上的查看器测试。
 4. 解剖形态的专业审阅。
+5. R4 复核单的人工填写。
 
 最重要的未决科学风险：模型参数没有任何实测数据约束，见 ROADMAP.md 第 1 节。
 
@@ -98,4 +99,6 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 
 后续研究 R2（可辨识性与贝叶斯估计）已完成并合入 main，见 [R2.md](R2.md)。
 
-后续研究 R3（0D–1D 耦合的单支动脉）已完成，见 [R3.md](R3.md)。下一步是 R4，需要公开影像。
+后续研究 R3（0D–1D 耦合的单支动脉）已完成，见 [R3.md](R3.md)。
+
+后续研究 R4（从公开影像得到管腔与中心线）的算法部分已完成，见 [R4.md](R4.md)。左右与连接的人工核对待完成，使用[复核单](results/r4_review.html)。

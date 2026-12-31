@@ -15,7 +15,7 @@ python -m unittest discover -s validation -p "test_*.py" -v
 Everything at once, in parallel, with optional prerequisites:
 
 ```bash
-python validation/reproduce.py --out build/claude/full-01 [--candidate DIR] [--sources DIR] [--experiments FILE] [--bpy PYTHON] [--svzerod PYTHON] [--svoned FILE] [--viewer]
+python validation/reproduce.py --out build/claude/full-01 [--candidate DIR] [--sources DIR] [--experiments FILE] [--bpy PYTHON] [--svzerod PYTHON] [--svoned FILE] [--ct DIR] [--vmtk PYTHON] [--viewer]
 ```
 
 Output directories must be new or empty, so earlier evidence is never overwritten.
@@ -38,12 +38,16 @@ Output directories must be new or empty, so earlier evidence is never overwritte
 | `artery_study.py` | R3: one elastic artery coupled to the RCR bed, nine experiments; needs NumPy, about half a minute on four cores |
 | `boileau.py` | R3: two published artery benchmarks; `--source` rebuilds the stored data; needs NumPy |
 | `crosscheck_svoned.py` | R3: third-party check; needs a svOneDSolver executable and NumPy |
+| `ct_fetch.py` | R4: downloads the public CT series of `data/idc_ct.json`, about 7 GB; needs NumPy and pydicom |
+| `lumen_study.py` | R4: centreline and lumen radius of 24 renal arteries, nine experiments; needs NumPy and SciPy, about three minutes on four cores |
+| `lumen_review.py` | R4: offline page for the human check |
+| `crosscheck_vmtk.py` | R4: third-party check; needs vmtk |
 | `self_intersection.py` | exact self-intersection count of the source meshes; needs NumPy, about two minutes on four cores |
 | `fixtures.py`, `blend_fixture.py` | synthetic, labelled test assets |
 
 Shared modules: `spec.py` (contract constants), `analytical_reference.py`,
 `discrete_reference.py`, `conservation.py`, `dataset.py`, `mesh.py`, `regulation.py`,
-`bayes.py`, `artery.py`.
+`bayes.py`, `artery.py`, `lumen.py`.
 `primary_driver.py` is the only file that starts the primary solver; no reference
 module imports it.
 
@@ -53,7 +57,7 @@ module imports it.
 |---|---|---|---|---|
 | `check.py` | all checks passed | a check failed | unusable input or output directory | |
 | `atlas_check.py` | all checks passed | a check failed | unusable arguments | something is BLOCKED |
-| `blend_inspect.py`, `crosscheck_svzerod.py`, `crosscheck_svoned.py` | passed | failed | output exists | tool missing |
+| `blend_inspect.py`, `crosscheck_svzerod.py`, `crosscheck_svoned.py`, `crosscheck_vmtk.py`, `lumen_study.py` | passed | failed | output exists | tool or data missing |
 | others | passed | failed | unusable arguments | |
 
 Statuses are PASS, FAIL, WARN, BLOCKED_ASSET, BLOCKED_TOOL, NOT_RUN and
@@ -71,3 +75,7 @@ case of openBF, Apache License 2.0, full text in `data/LICENSE.openBF`.
 `data/boileau2015.json` holds the three-dimensional reference solutions and the
 error measures of six codes from the data supplement of Boileau et al. 2015
 (doi:10.1002/cnm.2732, data CC0), read from a public copy named in the file.
+
+`data/idc_ct.json` lists the CT series used for R4 with identifiers, licence
+(CC BY 3.0 or 4.0), DOI and digest. The images are de-identified, come from the NCI
+Imaging Data Commons and are not stored in this repository.

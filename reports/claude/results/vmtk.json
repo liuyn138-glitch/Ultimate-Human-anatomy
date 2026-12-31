@@ -1,0 +1,276 @@
+{
+  "schema": "healthhub.claude.vmtk.v1",
+  "verdict": "PASS",
+  "rule": "每条血管的中心线平均距离小于 0.5 mm；内切球半径与同一亮度面的等面积半径按血管比较，相关系数大于 0.9",
+  "correlation": 0.9928066395160358,
+  "inscribed_minus_same_level_mm": [
+    -0.31360396161631265,
+    0.08615678710293398
+  ],
+  "rows": [
+    {
+      "case": "KiTS-00002",
+      "vessel": "right",
+      "points": 66,
+      "mean_distance_mm": 0.1794901259596177,
+      "largest_distance_mm": 0.326895889215223,
+      "mean_distance_without_smoothing_mm": 0.20124710004184868,
+      "inscribed_mm": 3.1188760720741757,
+      "same_level_mm": 3.3642378787878795,
+      "fit_mm": 3.464937878787879
+    },
+    {
+      "case": "KiTS-00002",
+      "vessel": "left",
+      "points": 43,
+      "mean_distance_mm": 0.37111472242629523,
+      "largest_distance_mm": 0.5939173245232333,
+      "mean_distance_without_smoothing_mm": 0.42278515424044366,
+      "inscribed_mm": 2.455701212054934,
+      "same_level_mm": 2.8626627906976747,
+      "fit_mm": 3.0723627906976745
+    },
+    {
+      "case": "KiTS-00002",
+      "vessel": "left accessory",
+      "points": 2,
+      "mean_distance_mm": 0.2623577335183217,
+      "largest_distance_mm": 0.3366742131727599,
+      "mean_distance_without_smoothing_mm": 0.2595839988694469,
+      "inscribed_mm": 0.6818632205581736,
+      "same_level_mm": 0.9772,
+      "fit_mm": 1.3608
+    },
+    {
+      "case": "KiTS-00146",
+      "vessel": "right",
+      "points": 55,
+      "mean_distance_mm": 0.16251419348424334,
+      "largest_distance_mm": 0.32995413598220447,
+      "mean_distance_without_smoothing_mm": 0.14531086531491003,
+      "inscribed_mm": 2.2157868188355216,
+      "same_level_mm": 2.5139545454545456,
+      "fit_mm": 2.691301818181817
+    },
+    {
+      "case": "KiTS-00146",
+      "vessel": "left",
+      "points": 31,
+      "mean_distance_mm": 0.2791178629105047,
+      "largest_distance_mm": 0.3680851948785538,
+      "mean_distance_without_smoothing_mm": 0.30890926036640703,
+      "inscribed_mm": 1.9447916689299132,
+      "same_level_mm": 2.3743645161290323,
+      "fit_mm": 2.5488967741935484
+    },
+    {
+      "case": "KiTS-00156",
+      "vessel": "right",
+      "points": 135,
+      "mean_distance_mm": 0.13564160271038422,
+      "largest_distance_mm": 0.2912001215648141,
+      "mean_distance_without_smoothing_mm": 0.16589464153885194,
+      "inscribed_mm": 2.4935099278866573,
+      "same_level_mm": 2.7624155555555556,
+      "fit_mm": 2.8367651851851847
+    },
+    {
+      "case": "KiTS-00156",
+      "vessel": "left",
+      "points": 21,
+      "mean_distance_mm": 0.23788629224748364,
+      "largest_distance_mm": 0.401479129706085,
+      "mean_distance_without_smoothing_mm": 0.2848525807618567,
+      "inscribed_mm": 2.560410221548434,
+      "same_level_mm": 3.02562380952381,
+      "fit_mm": 3.0985571428571426
+    },
+    {
+      "case": "C3L-01465",
+      "vessel": "right",
+      "points": 56,
+      "mean_distance_mm": 0.21469272848398674,
+      "largest_distance_mm": 0.4213166226364233,
+      "mean_distance_without_smoothing_mm": 0.22763977864487392,
+      "inscribed_mm": 2.6546933377935535,
+      "same_level_mm": 2.940930357142857,
+      "fit_mm": 3.0977946428571426
+    },
+    {
+      "case": "C3L-01465",
+      "vessel": "left",
+      "points": 63,
+      "mean_distance_mm": 0.09834639565338561,
+      "largest_distance_mm": 0.219281037639075,
+      "mean_distance_without_smoothing_mm": 0.16641107593985985,
+      "inscribed_mm": 2.8962807758069946,
+      "same_level_mm": 3.1793,
+      "fit_mm": 3.2848285714285725
+    },
+    {
+      "case": "C3N-00312",
+      "vessel": "right",
+      "points": 72,
+      "mean_distance_mm": 0.20213107733891267,
+      "largest_distance_mm": 0.4960618738221695,
+      "mean_distance_without_smoothing_mm": 0.46464452210997037,
+      "inscribed_mm": 2.52734245773904,
+      "same_level_mm": 2.9858541666666665,
+      "fit_mm": 3.1669555555555555
+    },
+    {
+      "case": "C3N-00312",
+      "vessel": "left",
+      "points": 39,
+      "mean_distance_mm": 0.38414310652847417,
+      "largest_distance_mm": 0.7515451468841702,
+      "mean_distance_without_smoothing_mm": 0.7815652787730779,
+      "inscribed_mm": 2.1245186141589425,
+      "same_level_mm": 2.5530871794871803,
+      "fit_mm": 2.8877025641025633
+    },
+    {
+      "case": "C3N-00380",
+      "vessel": "right",
+      "points": 82,
+      "mean_distance_mm": 0.1310422062793808,
+      "largest_distance_mm": 0.3215490694253797,
+      "mean_distance_without_smoothing_mm": 0.14510631326424867,
+      "inscribed_mm": 1.9977181471760037,
+      "same_level_mm": 2.2237378048780485,
+      "fit_mm": 2.5419329268292685
+    },
+    {
+      "case": "C3N-00380",
+      "vessel": "left",
+      "points": 31,
+      "mean_distance_mm": 0.0804828447375919,
+      "largest_distance_mm": 0.2003040340065194,
+      "mean_distance_without_smoothing_mm": 0.0954497568159732,
+      "inscribed_mm": 1.397865936159939,
+      "same_level_mm": 1.5920322580645156,
+      "fit_mm": 2.0039193548387098
+    },
+    {
+      "case": "C3N-01524",
+      "vessel": "right",
+      "points": 75,
+      "mean_distance_mm": 0.20675160830321038,
+      "largest_distance_mm": 0.3801088151276695,
+      "mean_distance_without_smoothing_mm": 0.19498174071926347,
+      "inscribed_mm": 2.2579862699676947,
+      "same_level_mm": 2.4607053333333337,
+      "fit_mm": 2.6909813333333337
+    },
+    {
+      "case": "C3N-01536",
+      "vessel": "right",
+      "points": 107,
+      "mean_distance_mm": 0.2162291805989016,
+      "largest_distance_mm": 0.5027797937963588,
+      "mean_distance_without_smoothing_mm": 0.3314419070828979,
+      "inscribed_mm": 3.3022125439245276,
+      "same_level_mm": 3.694048598130841,
+      "fit_mm": 3.883894392523364
+    },
+    {
+      "case": "C3N-01536",
+      "vessel": "left",
+      "points": 6,
+      "mean_distance_mm": 0.3678817411454247,
+      "largest_distance_mm": 0.42598280117302817,
+      "mean_distance_without_smoothing_mm": 0.4745157141169153,
+      "inscribed_mm": 3.542744259150482,
+      "same_level_mm": 4.0093,
+      "fit_mm": 4.2185
+    },
+    {
+      "case": "C3L-02112",
+      "vessel": "right",
+      "points": 100,
+      "mean_distance_mm": 0.15600529071236147,
+      "largest_distance_mm": 0.44152637271875805,
+      "mean_distance_without_smoothing_mm": 0.1860427332433499,
+      "inscribed_mm": 2.995950698983479,
+      "same_level_mm": 3.3029820000000005,
+      "fit_mm": 3.3292040000000007
+    },
+    {
+      "case": "C3L-02112",
+      "vessel": "left",
+      "points": 40,
+      "mean_distance_mm": 0.27516085410608504,
+      "largest_distance_mm": 0.5398788232934176,
+      "mean_distance_without_smoothing_mm": 0.3030493534449748,
+      "inscribed_mm": 2.7520590380872036,
+      "same_level_mm": 3.0472349999999997,
+      "fit_mm": 3.0930575
+    },
+    {
+      "case": "C3N-00513",
+      "vessel": "right",
+      "points": 82,
+      "mean_distance_mm": 0.11483400026524203,
+      "largest_distance_mm": 0.3139787147358698,
+      "mean_distance_without_smoothing_mm": 0.125528625468416,
+      "inscribed_mm": 1.8758274684747558,
+      "same_level_mm": 2.1348256097560974,
+      "fit_mm": 2.3089195121951223
+    },
+    {
+      "case": "C3N-00513",
+      "vessel": "left",
+      "points": 50,
+      "mean_distance_mm": 0.22785205943380699,
+      "largest_distance_mm": 0.3708591462232912,
+      "mean_distance_without_smoothing_mm": 0.2778456282669344,
+      "inscribed_mm": 1.7433973366946274,
+      "same_level_mm": 1.996284,
+      "fit_mm": 2.26719
+    },
+    {
+      "case": "TCGA-KM-8440",
+      "vessel": "right",
+      "points": 71,
+      "mean_distance_mm": 0.18777520274951115,
+      "largest_distance_mm": 0.5643226514580861,
+      "mean_distance_without_smoothing_mm": 0.21575837652838978,
+      "inscribed_mm": 1.9875027624818424,
+      "same_level_mm": 2.248026760563381,
+      "fit_mm": 2.4143380281690137
+    },
+    {
+      "case": "TCGA-KM-8440",
+      "vessel": "left",
+      "points": 5,
+      "mean_distance_mm": 0.11917572055152478,
+      "largest_distance_mm": 0.19734014691623775,
+      "mean_distance_without_smoothing_mm": 0.10035427779259613,
+      "inscribed_mm": 2.5289867946317686,
+      "same_level_mm": 2.7552999999999996,
+      "fit_mm": 2.91018
+    },
+    {
+      "case": "TCGA-KM-8442",
+      "vessel": "right",
+      "points": 68,
+      "mean_distance_mm": 0.21297358859418558,
+      "largest_distance_mm": 0.46022384906146263,
+      "mean_distance_without_smoothing_mm": 0.2645233363617498,
+      "inscribed_mm": 1.862784944911541,
+      "same_level_mm": 2.1556897058823528,
+      "fit_mm": 2.36565
+    },
+    {
+      "case": "TCGA-KM-8442",
+      "vessel": "left",
+      "points": 35,
+      "mean_distance_mm": 0.14220642579920448,
+      "largest_distance_mm": 0.22407880279248588,
+      "mean_distance_without_smoothing_mm": 0.22011822380175652,
+      "inscribed_mm": 1.697532263232062,
+      "same_level_mm": 1.9830399999999997,
+      "fit_mm": 2.2684085714285707
+    }
+  ]
+}
