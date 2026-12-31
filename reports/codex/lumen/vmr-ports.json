@@ -1,0 +1,108 @@
+{
+  "clinical_use": false,
+  "key": "ordered ring of GlobalNodeID with reversed orientation between wall and cap",
+  "kind": "Published vascular model mesh annotations, not clinical ground truth",
+  "results": [
+    {
+      "all_caps": {
+        "count": 18,
+        "minimum_normal_cosine": 0.9999899174519419,
+        "triangles": 4072,
+        "worst_area_vector_residual": 3.181250905830616e-16,
+        "worst_projection_area_deficit": 9.334274643363945e-07,
+        "worst_relative_nonplanarity": 0.00035534415758904143
+      },
+      "area_closure": 6.655992170476734e-18,
+      "external_faces": 121070,
+      "inflow": {
+        "count": 1,
+        "minimum_normal_cosine": 0.9999999760924939,
+        "triangles": 687,
+        "worst_area_vector_residual": 9.132038669270226e-18,
+        "worst_projection_area_deficit": 1.708488421601205e-09,
+        "worst_relative_nonplanarity": 8.009272691587636e-06
+      },
+      "matched_opposite_cycles": 18,
+      "renal_caps": {
+        "count": 2,
+        "minimum_normal_cosine": 0.9999899174519419,
+        "triangles": 471,
+        "worst_area_vector_residual": 2.5642069670165537e-16,
+        "worst_projection_area_deficit": 8.387244469823299e-07,
+        "worst_relative_nonplanarity": 0.0002592253495266936
+      },
+      "repeated_volume_element_ids": 0,
+      "source": "https://doi.org/10.25740/yf229sh3846",
+      "wall_faces": 116998,
+      "wall_only_loops": 18
+    },
+    {
+      "all_caps": {
+        "count": 10,
+        "minimum_normal_cosine": 0.9999544508361401,
+        "triangles": 12411,
+        "worst_area_vector_residual": 6.037519708238163e-16,
+        "worst_projection_area_deficit": 1.690920219527578e-06,
+        "worst_relative_nonplanarity": 0.00016499204824785003
+      },
+      "area_closure": 1.3224865456051012e-17,
+      "external_faces": 233492,
+      "inflow": {
+        "count": 1,
+        "minimum_normal_cosine": 0.9999894255965941,
+        "triangles": 984,
+        "worst_area_vector_residual": 2.0272296865417487e-16,
+        "worst_projection_area_deficit": 4.1548341971962503e-07,
+        "worst_relative_nonplanarity": 6.604620252625625e-05
+      },
+      "matched_opposite_cycles": 10,
+      "renal_caps": {
+        "count": 2,
+        "minimum_normal_cosine": 0.999996384074919,
+        "triangles": 4656,
+        "worst_area_vector_residual": 6.037519708238163e-16,
+        "worst_projection_area_deficit": 1.6621662919299563e-07,
+        "worst_relative_nonplanarity": 3.664432458004884e-05
+      },
+      "repeated_volume_element_ids": 0,
+      "source": "https://doi.org/10.25740/ff136vw5791",
+      "wall_faces": 221081,
+      "wall_only_loops": 10
+    },
+    {
+      "all_caps": {
+        "count": 20,
+        "minimum_normal_cosine": 0.9999234033964655,
+        "triangles": 9407,
+        "worst_area_vector_residual": 2.3778550135682985e-16,
+        "worst_projection_area_deficit": 1.4901386717271622e-06,
+        "worst_relative_nonplanarity": 0.00016604851406817458
+      },
+      "area_closure": 1.009963583341148e-17,
+      "external_faces": 60708,
+      "inflow": {
+        "count": 1,
+        "minimum_normal_cosine": 0.9999978017160773,
+        "triangles": 803,
+        "worst_area_vector_residual": 2.3778550135682985e-16,
+        "worst_projection_area_deficit": 1.1420240977242488e-07,
+        "worst_relative_nonplanarity": 3.6464928673982057e-05
+      },
+      "matched_opposite_cycles": 20,
+      "renal_caps": {
+        "count": 4,
+        "minimum_normal_cosine": 0.9999991934243638,
+        "triangles": 2394,
+        "worst_area_vector_residual": 1.132256039689181e-16,
+        "worst_projection_area_deficit": 5.970214390652632e-08,
+        "worst_relative_nonplanarity": 4.088545323411527e-05
+      },
+      "repeated_volume_element_ids": 427,
+      "source": "https://doi.org/10.25740/ph191xd6718",
+      "wall_faces": 51301,
+      "wall_only_loops": 20
+    }
+  ],
+  "role_source": "model face names and IDs; no prediction of anatomical identity from geometry",
+  "schema": "healthhub.reference-port-benchmark.v1"
+}
