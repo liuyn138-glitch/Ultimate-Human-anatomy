@@ -1,0 +1,67 @@
+{
+  "glb_sha256": "07f8f6da76d1259c37700a0ec0958b3c68d318ddf62c02237f4594708553032d",
+  "pixels": 9436800,
+  "pixels_above_one": 258,
+  "views": [
+    {
+      "image": "LRA_IN.png",
+      "peak_8bit": 8.023529411764684,
+      "pixels": 777000,
+      "pixels_above_one": 36
+    },
+    {
+      "image": "LRA_OUT.png",
+      "peak_8bit": 8.219607843137283,
+      "pixels": 777000,
+      "pixels_above_one": 29
+    },
+    {
+      "image": "LRV_IN.png",
+      "peak_8bit": 8.0,
+      "pixels": 777000,
+      "pixels_above_one": 29
+    },
+    {
+      "image": "LRV_OUT.png",
+      "peak_8bit": 8.313725490196077,
+      "pixels": 777000,
+      "pixels_above_one": 22
+    },
+    {
+      "image": "RRA_IN.png",
+      "peak_8bit": 7.843137254901961,
+      "pixels": 777000,
+      "pixels_above_one": 25
+    },
+    {
+      "image": "RRA_OUT.png",
+      "peak_8bit": 8.0,
+      "pixels": 777000,
+      "pixels_above_one": 21
+    },
+    {
+      "image": "RRV_IN.png",
+      "peak_8bit": 8.490196078431325,
+      "pixels": 777000,
+      "pixels_above_one": 39
+    },
+    {
+      "image": "RRV_OUT.png",
+      "peak_8bit": 8.34117647058821,
+      "pixels": 777000,
+      "pixels_above_one": 34
+    },
+    {
+      "image": "atlas.png",
+      "peak_8bit": 7.247058823529414,
+      "pixels": 1600800,
+      "pixels_above_one": 2
+    },
+    {
+      "image": "overview.png",
+      "peak_8bit": 8.501960784313724,
+      "pixels": 1620000,
+      "pixels_above_one": 21
+    }
+  ]
+}

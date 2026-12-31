@@ -1,0 +1,88 @@
+{
+  "build": {
+    "arrows": 8,
+    "blend_sha256": "5105dc200bf2391db36fea539a05be9aea329191b1336fe429067e8058e69532",
+    "blender": "5.3.1",
+    "clips": 4,
+    "mesh_count": 35,
+    "native": 11,
+    "ports_sha256": "44e544a342a56ef2258d036257b896156ecdd7fcdd8e458e6127b2fc0f17de38",
+    "proxy_parts": 12
+  },
+  "checked_bytes": {
+    "renal-ports.blend": 3105484,
+    "renal-ports.glb": 442656
+  },
+  "plate_sha256": "9fd3a876d78af876ceeaa4a3e662635a3e3232f702872a7de90d2dbed127c1bc",
+  "reimported": {
+    "blender": "5.3.1",
+    "direct_and_blender_float32_exact": true,
+    "faces": 20736,
+    "glb_sha256": "07f8f6da76d1259c37700a0ec0958b3c68d318ddf62c02237f4594708553032d",
+    "max_error_mm": 0.00016684087813700899,
+    "meshes": 20,
+    "oriented_faces_match": true,
+    "pair_checks": 6,
+    "ports": {
+      "LRA_IN": {
+        "normal_cosine": 0.9999999999999891,
+        "relative_area_change": 8.330748351159656e-07
+      },
+      "LRA_OUT": {
+        "normal_cosine": 0.9999999999999989,
+        "relative_area_change": 1.5211774810897083e-06
+      },
+      "LRV_IN": {
+        "normal_cosine": 0.9999999999999282,
+        "relative_area_change": 2.7887073872356893e-06
+      },
+      "LRV_OUT": {
+        "normal_cosine": 0.9999999999999197,
+        "relative_area_change": 1.1551591927450033e-07
+      },
+      "RRA_IN": {
+        "normal_cosine": 0.999999999999608,
+        "relative_area_change": 1.5570747908810745e-06
+      },
+      "RRA_OUT": {
+        "normal_cosine": 0.999999999999849,
+        "relative_area_change": 1.438678459919629e-06
+      },
+      "RRV_IN": {
+        "normal_cosine": 0.9999999999999767,
+        "relative_area_change": 1.37031821523248e-06
+      },
+      "RRV_OUT": {
+        "normal_cosine": 0.9999999999999818,
+        "relative_area_change": 1.534410864145741e-06
+      }
+    },
+    "proxy_source_checks": 44,
+    "transform": "G = 0.001 (X, Z, -Y) m from BodyParts3D mm"
+  },
+  "reopened": {
+    "blender": "5.3.1",
+    "exact_float32_and_indices": true,
+    "faces": 42364,
+    "glb_sha256": "07f8f6da76d1259c37700a0ec0958b3c68d318ddf62c02237f4594708553032d",
+    "max_native_error_mm": 6.1034491864120355e-05,
+    "meshes": 35,
+    "no_external_files": true
+  },
+  "views": {
+    "device": "OPTIX",
+    "renderer": "CYCLES",
+    "sha256": {
+      "LRA_IN.png": "72daa5e02cfcebaee97dcea7c702462c952e9a8a480c715fd245fe76e7fd3d74",
+      "LRA_OUT.png": "e945aeb31123db11bcc72ba1718c9d7545f74161aa1ad5ac74c4abeeab104c7a",
+      "LRV_IN.png": "a26c0777591932b6a1c227b15415d2a97ec64a84bcbbf3cf510fb34ab03edb07",
+      "LRV_OUT.png": "4c63a3afdb808eb751def36cb6b8f6a8f8f6941ad267c9c5569c0c66d884dd25",
+      "RRA_IN.png": "06b37745e1bba19b9a5740660d530eae83291543afecb8c6592568979950970f",
+      "RRA_OUT.png": "b962a4176a278ca1d48b7a1bbd5341536b8c536dfb912050f95be572ad72acc1",
+      "RRV_IN.png": "30ccb497f026119f16fdc903f89129ef2128edef3961ea513ec1824bafd5ff7e",
+      "RRV_OUT.png": "8787bf95622fab2d37cbfa2bf507f8e3cf654f7052c39a24a9f02b5c38ff64ac",
+      "atlas.png": "1d41a569a40b0ca109e8108930cb81a67f8f1ec5c89ac08db58da08799177319",
+      "overview.png": "89519a12ebbc8bda12760f6b73c9d3246b25c5e56899e34beeda2b46f990abe6"
+    }
+  }
+}
