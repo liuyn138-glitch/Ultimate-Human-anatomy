@@ -31,10 +31,11 @@ class PortBundle(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         list(inventory(target))
 
-    def test_only_markdown_is_lf_normalized(self):
+    def test_reports_and_source_lock_are_lf_normalized(self):
         from tools.bundle_ports import evidence_bytes
         with tempfile.TemporaryDirectory() as d:
-            for name,expected in (("a.md",b"one\ntwo\n"),("a.csv",b"one\r\ntwo\n")):
+            for name,expected in (("a.md",b"one\ntwo\n"),("sources.lock.json",b"one\ntwo\n"),
+                                  ("a.csv",b"one\r\ntwo\n"),("ports.json",b"one\r\ntwo\n")):
                 f=Path(d)/name
                 f.write_bytes(b"one\r\ntwo\n")
                 self.assertEqual(evidence_bytes(f),expected)
