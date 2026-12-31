@@ -10,6 +10,9 @@ never as passed:
     --experiments F   examples/experiments.json written by the primary
     --bpy PYTHON      interpreter with bpy 5.3 for the .blend inspection
     --svzerod PYTHON  interpreter with svzerod for the third-party cross-check
+    --svoned FILE     svOneDSolver executable for the third-party check of the artery
+    --ct DIR          public CT volumes written by ct_fetch.py (needs SciPy)
+    --vmtk PYTHON     interpreter with vmtk for the third-party check of the lumen (needs --ct)
     --viewer          Node tests, build check and browser tests (needs npm ci, playwright)
 
 Independent stages run in parallel. Exit status 1 if any stage fails.
@@ -18,6 +21,7 @@ Independent stages run in parallel. Exit status 1 if any stage fails.
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import os
 import platform
 import re
@@ -61,6 +65,24 @@ def plan(args: argparse.Namespace) -> tuple[dict[str, tuple], dict[str, str]]:
         stages["cross_audit"] = (script("cross_audit.py", "--experiments", published, "--out", out / "cross_audit"), {}, normal)
     else:
         blocked["cross_audit"] = "BLOCKED_ASSET: examples/experiments.json not supplied"
+    if importlib.util.find_spec("numpy"):
+        stages["r3"] = (script("artery_study.py", "--out", out / "r3"), {}, normal)
+        if args.svoned:
+            stages["svoned"] = (script("crosscheck_svoned.py", "--solver", args.svoned.resolve(), "--out", out / "svoned"), {}, normal)
+        else:
+            blocked["svoned"] = "BLOCKED_TOOL: svOneDSolver not supplied"
+    else:
+        blocked["r3"] = blocked["svoned"] = "BLOCKED_TOOL: NumPy not installed"
+    if not importlib.util.find_spec("scipy"):
+        blocked["r4"] = "BLOCKED_TOOL: SciPy not installed"
+    elif not args.ct:
+        blocked["r4"] = "BLOCKED_ASSET: CT volumes not supplied, see ct_fetch.py"
+    else:
+        stages["r4"] = (script("lumen_study.py", "--ct", args.ct.resolve(), "--out", out / "r4"), {}, normal)
+    if args.vmtk and args.ct:
+        stages["vmtk"] = ([str(args.vmtk), str(HERE / "crosscheck_vmtk.py"), "--ct", str(args.ct.resolve()), "--courses", str(ROOT / "reports/claude/results/r4_courses.json"), "--out", str(out / "vmtk")], {}, normal)
+    else:
+        blocked["vmtk"] = "BLOCKED_TOOL: VMTK or CT volumes not supplied"
     if args.svzerod:
         stages["svzerod"] = ([str(args.svzerod), str(HERE / "crosscheck_svzerod.py"), "--out", str(out / "svzerod")], {}, normal)
     else:
@@ -96,7 +118,7 @@ def execute(item: tuple[str, tuple]) -> tuple[str, dict]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Reproduce the full verification evidence.")
     parser.add_argument("--out", type=Path, required=True)
-    for name in ("--candidate", "--sources", "--experiments", "--bpy", "--svzerod"):
+    for name in ("--candidate", "--sources", "--experiments", "--bpy", "--svzerod", "--svoned", "--ct", "--vmtk"):
         parser.add_argument(name, type=Path)
     parser.add_argument("--viewer", action="store_true")
     args = parser.parse_args(argv)

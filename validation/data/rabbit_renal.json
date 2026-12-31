@@ -1,0 +1,599 @@
+{
+ "title": "Data and code for \"Sympathetic vasomotion as an early marker of hemorrhage.\"",
+ "doi": "10.6084/m9.figshare.29737739.v1",
+ "authors": [
+  "Peter Pellegrino",
+  "Alicia Schiller",
+  "Iraklis Pipinos",
+  "Irving Zucker",
+  "Hanjun Wang"
+ ],
+ "article": "doi:10.3389/fphys.2025.1712566",
+ "license": "The Figshare record states no licence (the licence field is empty, seen 2026-12-31). The files are therefore downloaded for analysis only and are not redistributed here.",
+ "columns": "time (s), abdominal aortic pressure (mmHg, telemetry), renal blood flow (mL/min) of two kidneys; 1000 samples per second. The record does not say which flow column belongs to the denervated kidney.",
+ "segments": {
+  "1": "baseline",
+  "2": "hemorrhage 0-5 min",
+  "3": "hemorrhage 5-10 min",
+  "4": "hemorrhage 10-15 min",
+  "5": "hemorrhage 15-20 min",
+  "6": "recovery"
+ },
+ "segments_note": "Order and lengths agree with the protocol of the article; the record itself does not name the numbers.",
+ "development": [
+  "716"
+ ],
+ "confirmation": [
+  "816",
+  "916",
+  "3715",
+  "4115",
+  "4215"
+ ],
+ "rabbits": {
+  "716": {
+   "recordings": {
+    "1": {
+     "beats": {
+      "id": 57290117,
+      "name": "716 - intervals -1.txt",
+      "bytes": 19029,
+      "md5": "c4de94ae3ddcb7305ac70476b207ed8c"
+     },
+     "data": {
+      "id": 57290330,
+      "name": "rab 716 - raw data - 1.txt",
+      "bytes": 22003060,
+      "md5": "7a94cc36a1c7f95b88321d617218ddd2"
+     }
+    },
+    "2": {
+     "beats": {
+      "id": 57290108,
+      "name": "716 - intervals -2.txt",
+      "bytes": 9639,
+      "md5": "47171cbec514ba5f2555f80f0c310f0a"
+     },
+     "data": {
+      "id": 57290261,
+      "name": "rab 716 - raw data - 2.txt",
+      "bytes": 11003626,
+      "md5": "81e6751507cf87fce74053b4af014dfb"
+     }
+    },
+    "3": {
+     "beats": {
+      "id": 57290111,
+      "name": "716 - intervals -3.txt",
+      "bytes": 9778,
+      "md5": "e6c0e47a0b60435301513f62140f0bf7"
+     },
+     "data": {
+      "id": 57290273,
+      "name": "rab 716 - raw data - 3.txt",
+      "bytes": 11003294,
+      "md5": "e2c9223b5c33804b067fa9f76aa56ede"
+     }
+    },
+    "4": {
+     "beats": {
+      "id": 57290120,
+      "name": "716 - intervals -4.txt",
+      "bytes": 10239,
+      "md5": "982749b8a6fdf38665a578965e73f546"
+     },
+     "data": {
+      "id": 57290276,
+      "name": "rab 716 - raw data - 4.txt",
+      "bytes": 11009372,
+      "md5": "5bbc7e1dc41e0aae32007f42cbc2237e"
+     }
+    },
+    "5": {
+     "beats": {
+      "id": 57290126,
+      "name": "716 - intervals -5.txt",
+      "bytes": 10951,
+      "md5": "e4c10b907cbe6c49c65f149cd60ac282"
+     },
+     "data": {
+      "id": 57290279,
+      "name": "rab 716 - raw data - 5.txt",
+      "bytes": 11001003,
+      "md5": "495b7974a776bacda046cc2ad3529165"
+     }
+    },
+    "6": {
+     "beats": {
+      "id": 57290141,
+      "name": "716 - intervals -6.txt",
+      "bytes": 24561,
+      "md5": "486bb037c4b336f479901b0dd1618966"
+     },
+     "data": {
+      "id": 57290336,
+      "name": "rab 716 - raw data - 6.txt",
+      "bytes": 23148179,
+      "md5": "9b20d09dfbecb279e6352c4d9aca6a3d"
+     }
+    }
+   },
+   "reflex": {
+    "id": 57290258,
+    "name": "716 - smoke_TIMELOCKED.txt",
+    "bytes": 7950930,
+    "md5": "1c3ff87ab74291b849f1fcd3bbb58c97"
+   }
+  },
+  "816": {
+   "recordings": {
+    "1": {
+     "beats": {
+      "id": 57290150,
+      "name": "816 - intervals -1.txt",
+      "bytes": 22444,
+      "md5": "79073bcb87295c662533dae2dbf8c45d"
+     },
+     "data": {
+      "id": 57290333,
+      "name": "rab 816 - raw data - 1.txt",
+      "bytes": 21751685,
+      "md5": "2a0dc4d2c7918b3e774bb8e7a4d70e58"
+     }
+    },
+    "2": {
+     "beats": {
+      "id": 57290138,
+      "name": "816 - intervals -2.txt",
+      "bytes": 11484,
+      "md5": "72f8a8d7ee2b836e4c5887cee69ff2b6"
+     },
+     "data": {
+      "id": 57290270,
+      "name": "rab 816 - raw data - 2.txt",
+      "bytes": 10872855,
+      "md5": "6606f4b687ada0ec19d00083f445245a"
+     }
+    },
+    "3": {
+     "beats": {
+      "id": 57290144,
+      "name": "816 - intervals -3.txt",
+      "bytes": 11865,
+      "md5": "ca42f5df42737a4eea530a927defb89b"
+     },
+     "data": {
+      "id": 57290288,
+      "name": "rab 816 - raw data - 3.txt",
+      "bytes": 10876836,
+      "md5": "ca86746f093073c83f9965f7c9ff76fa"
+     }
+    },
+    "4": {
+     "beats": {
+      "id": 57290132,
+      "name": "816 - intervals -4.txt",
+      "bytes": 12036,
+      "md5": "7da3572e914563cdb5474d347caa869f"
+     },
+     "data": {
+      "id": 57290282,
+      "name": "rab 816 - raw data - 4.txt",
+      "bytes": 10873724,
+      "md5": "857d25b11cf9bfb3cf8085c5c4215289"
+     }
+    },
+    "5": {
+     "beats": {
+      "id": 57290135,
+      "name": "816 - intervals -5.txt",
+      "bytes": 12636,
+      "md5": "1c71455ec40e69c1b3d35660840bfa0b"
+     },
+     "data": {
+      "id": 57290291,
+      "name": "rab 816 - raw data - 5.txt",
+      "bytes": 10873716,
+      "md5": "1050a54fafad782d3727d8de1751c417"
+     }
+    },
+    "6": {
+     "beats": {
+      "id": 57290147,
+      "name": "816 - intervals -6.txt",
+      "bytes": 25286,
+      "md5": "c47f83eb3deaf21c2f6d679617c7cc4b"
+     },
+     "data": {
+      "id": 57290339,
+      "name": "rab 816 - raw data - 6.txt",
+      "bytes": 21719751,
+      "md5": "62b255cd65738af0aae856df02fe3fc7"
+     }
+    }
+   },
+   "reflex": {
+    "id": 57290249,
+    "name": "816 - smoke_TIMELOCKED.txt",
+    "bytes": 7082826,
+    "md5": "37d7e9239b8c45164d3eddebc6157f40"
+   }
+  },
+  "916": {
+   "recordings": {
+    "1": {
+     "beats": {
+      "id": 57290153,
+      "name": "916 - intervals -1.txt",
+      "bytes": 21352,
+      "md5": "0b763b841eba1aca33b08259c7e5771c"
+     },
+     "data": {
+      "id": 57290342,
+      "name": "rab 916 - raw data - 1.txt",
+      "bytes": 22002457,
+      "md5": "2be524e87e10d09ba49d18ad51e4f436"
+     }
+    },
+    "2": {
+     "beats": {
+      "id": 57290159,
+      "name": "916 - intervals -2.txt",
+      "bytes": 9845,
+      "md5": "4a656bbab9b389610a0437f41dbdf79f"
+     },
+     "data": {
+      "id": 57290285,
+      "name": "rab 916 - raw data - 2.txt",
+      "bytes": 11000356,
+      "md5": "27d9ee5133e15c466d1aad03fa13aff3"
+     }
+    },
+    "3": {
+     "beats": {
+      "id": 57290186,
+      "name": "916 - intervals -3.txt",
+      "bytes": 10645,
+      "md5": "7090c22235b3f84fa28e53060385b2bb"
+     },
+     "data": {
+      "id": 57290297,
+      "name": "rab 916 - raw data - 3.txt",
+      "bytes": 11001215,
+      "md5": "82da2bfbe9a946f55841a8af320d2846"
+     }
+    },
+    "4": {
+     "beats": {
+      "id": 57290180,
+      "name": "916 - intervals -4.txt",
+      "bytes": 11244,
+      "md5": "28f28810743e2209d86e10a3dbc64f3e"
+     },
+     "data": {
+      "id": 57290294,
+      "name": "rab 916 - raw data - 4.txt",
+      "bytes": 11001136,
+      "md5": "21ca5778897009dd3782a8260c523335"
+     }
+    },
+    "5": {
+     "beats": {
+      "id": 57290174,
+      "name": "916 - intervals -5.txt",
+      "bytes": 12487,
+      "md5": "312a5533b9b3abacb738dca5e951c72c"
+     },
+     "data": {
+      "id": 57290303,
+      "name": "rab 916 - raw data - 5.txt",
+      "bytes": 11001724,
+      "md5": "1951c6cd5b0a0173a4a235671fce8e98"
+     }
+    },
+    "6": {
+     "beats": {
+      "id": 57290165,
+      "name": "916 - intervals -6.txt",
+      "bytes": 24472,
+      "md5": "1d6d39b4fa3b787bff2af6b170bf29ee"
+     },
+     "data": {
+      "id": 57290345,
+      "name": "rab 916 - raw data - 6.txt",
+      "bytes": 22021792,
+      "md5": "62adfe44cbe1f668bcf6e507d9011dce"
+     }
+    }
+   },
+   "reflex": {
+    "id": 57290264,
+    "name": "916 - smoke_TIMELOCKED.txt",
+    "bytes": 6842908,
+    "md5": "c4904fa297a7b49d8a51bd9cdcf63b0b"
+   }
+  },
+  "3715": {
+   "recordings": {
+    "1": {
+     "beats": {
+      "id": 57290177,
+      "name": "3715 - intervals -1.txt",
+      "bytes": 22581,
+      "md5": "aa0176863acb1f4785781e0799be7113"
+     },
+     "data": {
+      "id": 57290348,
+      "name": "rab 3715 - raw data - 1.txt",
+      "bytes": 21758540,
+      "md5": "84a6e6008a5927fd72d059b52e77994c"
+     }
+    },
+    "2": {
+     "beats": {
+      "id": 57290183,
+      "name": "3715 - intervals -2.txt",
+      "bytes": 11150,
+      "md5": "f6a54e252c9f0c1059eff281a83d8263"
+     },
+     "data": {
+      "id": 57290300,
+      "name": "rab 3715 - raw data - 2.txt",
+      "bytes": 10873381,
+      "md5": "aae9e12c1ba4cf554d4e6481c485fedd"
+     }
+    },
+    "3": {
+     "beats": {
+      "id": 57290171,
+      "name": "3715 - intervals -3.txt",
+      "bytes": 12055,
+      "md5": "d59e3afcadb02a83fef80450a9ac57d7"
+     },
+     "data": {
+      "id": 57290306,
+      "name": "rab 3715 - raw data - 3.txt",
+      "bytes": 10871392,
+      "md5": "b72f3c3747facc84e8b36a164bac2375"
+     }
+    },
+    "4": {
+     "beats": {
+      "id": 57290207,
+      "name": "3715 - intervals -4.txt",
+      "bytes": 12768,
+      "md5": "dfb3886fd4a18bd5ca4acd5f56f238f6"
+     },
+     "data": {
+      "id": 57290312,
+      "name": "rab 3715 - raw data - 4.txt",
+      "bytes": 10883809,
+      "md5": "b0090942307eda0fe0f4065d36bab06b"
+     }
+    },
+    "5": {
+     "beats": {
+      "id": 57290216,
+      "name": "3715 - intervals -5.txt",
+      "bytes": 12969,
+      "md5": "6eeb0cc93256b0b07a7b3a33a9fed720"
+     },
+     "data": {
+      "id": 57290309,
+      "name": "rab 3715 - raw data - 5.txt",
+      "bytes": 10857368,
+      "md5": "34b92ab7e5010ef8324a5deefaa144bd"
+     }
+    },
+    "6": {
+     "beats": {
+      "id": 57290156,
+      "name": "3715 - intervals -6.txt",
+      "bytes": 24773,
+      "md5": "504454b8c3dc4b5d36d421b9aa9fb1e6"
+     },
+     "data": {
+      "id": 57290321,
+      "name": "rab 3715 - raw data - 6.txt",
+      "bytes": 21680833,
+      "md5": "6570df9d931f3794433306531d797afd"
+     }
+    }
+   },
+   "reflex": {
+    "id": 57290231,
+    "name": "3715 - smoke_TIMELOCKED.txt",
+    "bytes": 5739135,
+    "md5": "063656e5fc31f5055a3effd2d08251c0"
+   }
+  },
+  "4115": {
+   "recordings": {
+    "1": {
+     "beats": {
+      "id": 57290201,
+      "name": "4115 - intervals -1.txt",
+      "bytes": 16118,
+      "md5": "63da637a37c4a4129073c68e394b3547"
+     },
+     "data": {
+      "id": 57290318,
+      "name": "rab 4115 - raw data - 1.txt",
+      "bytes": 21024429,
+      "md5": "733a7a160c03cfedd01c07e45c11a88b"
+     }
+    },
+    "2": {
+     "beats": {
+      "id": 57290189,
+      "name": "4115 - intervals -2.txt",
+      "bytes": 7886,
+      "md5": "6f6ac5893e2b1d55150322d7babffddf"
+     },
+     "data": {
+      "id": 57290228,
+      "name": "rab 4115 - raw data - 2.txt",
+      "bytes": 10531645,
+      "md5": "a3607d23425fef3f9e6ff9d26e224980"
+     }
+    },
+    "3": {
+     "beats": {
+      "id": 57290210,
+      "name": "4115 - intervals -3.txt",
+      "bytes": 9020,
+      "md5": "28756c42920502bf3da779fa0a27de24"
+     },
+     "data": {
+      "id": 57290240,
+      "name": "rab 4115 - raw data - 3.txt",
+      "bytes": 10803843,
+      "md5": "6f99021beb0bdc55a94cfd28b8e335c4"
+     }
+    },
+    "4": {
+     "beats": {
+      "id": 57290192,
+      "name": "4115 - intervals -4.txt",
+      "bytes": 10872,
+      "md5": "0589d29b37308fa2ead6f18ad3d78a1f"
+     },
+     "data": {
+      "id": 57290234,
+      "name": "rab 4115 - raw data - 4.txt",
+      "bytes": 10839813,
+      "md5": "7a4cf23213d82cbfccbc5d62048e0204"
+     }
+    },
+    "5": {
+     "beats": {
+      "id": 57290198,
+      "name": "4115 - intervals -5.txt",
+      "bytes": 11664,
+      "md5": "773f8d860933ad4f2444afa20acab713"
+     },
+     "data": {
+      "id": 57290237,
+      "name": "rab 4115 - raw data - 5.txt",
+      "bytes": 10849154,
+      "md5": "923f016be669eba4082590f7e5bc1b12"
+     }
+    },
+    "6": {
+     "beats": {
+      "id": 57290168,
+      "name": "4115 - intervals -6.txt",
+      "bytes": 24061,
+      "md5": "033c86feef76d88d4614cb33b8bd5015"
+     },
+     "data": {
+      "id": 57290324,
+      "name": "rab 4115 - raw data - 6.txt",
+      "bytes": 21627280,
+      "md5": "28767a56ea81d3d5e95ba4ae3fedfda0"
+     }
+    }
+   },
+   "reflex": {
+    "id": 57290225,
+    "name": "4115 - smoke_TIMELOCKED.txt",
+    "bytes": 5722574,
+    "md5": "b6e94c3a17e1cdb754b8b979afac4a3e"
+   }
+  },
+  "4215": {
+   "recordings": {
+    "1": {
+     "beats": {
+      "id": 57290162,
+      "name": "4215 - intervals -1.txt",
+      "bytes": 19502,
+      "md5": "42d150e62fe3eb88d480c8c1dcb09601"
+     },
+     "data": {
+      "id": 57290327,
+      "name": "rab 4215 - raw data - 1.txt",
+      "bytes": 21703364,
+      "md5": "f80f6eabad9a91672b051f847edfbad3"
+     }
+    },
+    "2": {
+     "beats": {
+      "id": 57290195,
+      "name": "4215 - intervals -2.txt",
+      "bytes": 9594,
+      "md5": "3156195bcc6b188941f9ac4d43d191bd"
+     },
+     "data": {
+      "id": 57290243,
+      "name": "rab 4215 - raw data - 2.txt",
+      "bytes": 10847427,
+      "md5": "3b8a8d02883d3853c6875cc7bcacb418"
+     }
+    },
+    "3": {
+     "beats": {
+      "id": 57290204,
+      "name": "4215 - intervals -3.txt",
+      "bytes": 9788,
+      "md5": "024c85147e8b6ce318e1100201beb644"
+     },
+     "data": {
+      "id": 57290246,
+      "name": "rab 4215 - raw data - 3.txt",
+      "bytes": 10852430,
+      "md5": "53192c79570c15bfbf39e71b6e96ee2a"
+     }
+    },
+    "4": {
+     "beats": {
+      "id": 57290213,
+      "name": "4215 - intervals -4.txt",
+      "bytes": 11112,
+      "md5": "c25cf15d7cd55998abf285f427a24643"
+     },
+     "data": {
+      "id": 57290252,
+      "name": "rab 4215 - raw data - 4.txt",
+      "bytes": 10875265,
+      "md5": "420d2f4d41cfe2dc0a5f2a1313e88cb1"
+     }
+    },
+    "5": {
+     "beats": {
+      "id": 57290219,
+      "name": "4215 - intervals -5.txt",
+      "bytes": 12610,
+      "md5": "7fdf17767b3216ff46dd93cbecbdf233"
+     },
+     "data": {
+      "id": 57290255,
+      "name": "rab 4215 - raw data - 5.txt",
+      "bytes": 10843594,
+      "md5": "2f9dc7aefd165f929cd08143774df906"
+     }
+    },
+    "6": {
+     "beats": {
+      "id": 57290222,
+      "name": "4215 - intervals -6.txt",
+      "bytes": 20100,
+      "md5": "660017b7a681d7ef126e1453e313879f"
+     },
+     "data": {
+      "id": 57290315,
+      "name": "rab 4215 - raw data - 6.txt",
+      "bytes": 17286880,
+      "md5": "0406937fdc25cf68a7999da0b307016f"
+     }
+    }
+   },
+   "reflex": {
+    "id": 57290267,
+    "name": "4215 - smoke_TIMELOCKED.txt",
+    "bytes": 6254368,
+    "md5": "e9bedaaf2006034f1c4c8eb9aeee0d72"
+   }
+  }
+ }
+}
