@@ -30,6 +30,8 @@ python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
 
 [管腔开口与流体端面](reports/codex/lumen/VMR.md)复核三个公开工程的 48 个开口。[截面重建](reports/codex/lumen/CONTOURS.md)逐个隐藏 102 处标注，记录插值误差。独立几何研究不改变 v0.1.0 的波形、阻力或场景。
 
+[全身原始表面交叠](reports/codex/lumen/CROSS.md)解释为什么不能直接把图谱当成流体域。[双肾局部端面试验](reports/codex/lumen/PORTS.md)保留四段几何假设、八个候选标注、逐截面复核和失败样例。左肾静脉候选距原左肾动脉最近约 0.064 mm，需优先复核。
+
 ## 从哪里开始
 
 **本地只运行 Codex。Claude Code 仅在 Anthropic 托管的云端会话中工作。** Codex 使用中文任务书，Claude Code 使用英文任务书，两者可以并行启动。GitHub 负责交换版本、验收记录和经许可的模型文件。
