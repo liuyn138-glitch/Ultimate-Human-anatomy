@@ -30,6 +30,8 @@ python tools/offline_demo.py --glb renal.glb --out build/HealthHub-Renal-3D.html
 
 下载 HTML 后打开，选择右肾静脉的出口，将切面沿轴移动 2 mm，查看原截面面积怎样变化。八个进出口都在短段上，位置待独立标注。四段之间没有连接。
 
+**从端面追到体单元**　[四面体与逐面通量](reports/codex/lumen/volume/README.md) · [字段与单位](reports/codex/lumen/volume/FORMAT.txt) · [5,952 个端面三角形的数据](reports/codex/lumen/volume/face-flux.csv)。两种分配方式都能保证总量守恒，右肾静脉入口仍有约 6.12% 的流量分配到不同的三角面。结果只针对合成试样。
+
 **进出口一起移动**　下载[离线配对表](reports/codex/lumen/pairs/paired-ends.html)后在浏览器中打开，或直接看[截图](reports/codex/lumen/pairs/overview.png)和[数值复核](reports/codex/lumen/pairs/README.md)。将右肾静脉入口沿约定轴移 −2 mm，15 种出口选择都出现穿插。切换到左肾静脉，可以查看 165 个小间距组合。数据来自同一套人工试样。
 
 [合成参数估计与时钟实验](reports/codex/r2/README.md)复核 10 组 R2 实验。只测流出无法分开识别两个阻力。对单频输入，流量通道的时间错位可能被解释成参数变化。
