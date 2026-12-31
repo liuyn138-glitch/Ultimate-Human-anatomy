@@ -1,0 +1,22 @@
+{
+  "source": "UBERON multi-species anatomy ontology, src/ontology/uberon-edit.obo",
+  "url": "https://raw.githubusercontent.com/obophenotype/uberon/edc9de0759bdbdb0f6e0596a3d7ca66d9c3279be/src/ontology/uberon-edit.obo",
+  "commit": "edc9de0759bdbdb0f6e0596a3d7ca66d9c3279be",
+  "file_sha256": "845e9171845094fe1fc3fa1ef1cc98ef51beb61c3c48ceecfce2981f9a23d9ae",
+  "license": "CC BY 3.0, https://creativecommons.org/licenses/by/3.0/",
+  "note": "Excerpt of id, name, FMA cross-reference and stated relations. Connectivity here is textbook knowledge recorded by curators; it was not measured on the BodyParts3D geometry.",
+  "terms": {
+    "FMA3789": {"uberon": "UBERON:0001516", "name": "abdominal aorta", "relations": [["part_of", "UBERON:0001514", "descending aorta"]]},
+    "FMA10951": {"uberon": "UBERON:0001072", "name": "inferior vena cava", "relations": [["is_a", "UBERON:0004087", "vena cava"]]},
+    "FMA7205": {"uberon": "UBERON:0004538", "name": "left kidney", "relations": [["in_left_side_of", "UBERON:0000468", "multicellular organism"]]},
+    "FMA7204": {"uberon": "UBERON:0004539", "name": "right kidney", "relations": [["in_right_side_of", "UBERON:0000468", "multicellular organism"]]},
+    "FMA14753": {"uberon": "UBERON:0001186", "name": "left renal artery", "relations": [["is_a", "UBERON:0001184", "renal artery"], ["vessel_supplies_blood_to", "UBERON:0004538", "left kidney"]]},
+    "FMA14752": {"uberon": "UBERON:0001185", "name": "right renal artery", "relations": [["is_a", "UBERON:0001184", "renal artery"], ["vessel_supplies_blood_to", "UBERON:0004539", "right kidney"]]},
+    "FMA14336": {"uberon": "UBERON:0001142", "name": "left renal vein", "relations": [["is_a", "UBERON:0001140", "renal vein"], ["vessel_drains_blood_from", "UBERON:0004538", "left kidney"]]},
+    "FMA14335": {"uberon": "UBERON:0001141", "name": "right renal vein", "relations": [["is_a", "UBERON:0001140", "renal vein"], ["vessel_drains_blood_from", "UBERON:0004539", "right kidney"]]}
+  },
+  "parents": {
+    "FMA14751": {"uberon": "UBERON:0001184", "name": "renal artery", "relations": [["branching_part_of", "UBERON:0001516", "abdominal aorta"]]},
+    "FMA14334": {"uberon": "UBERON:0001140", "name": "renal vein", "relations": [["tributary_of", "UBERON:0001072", "inferior vena cava"]]}
+  }
+}

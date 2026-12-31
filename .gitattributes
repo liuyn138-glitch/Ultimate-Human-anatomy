@@ -3,3 +3,5 @@
 *.glb binary
 *.png binary
 *.jpg binary
+# Generated JS includes upstream GLSL template strings. Keep their exact bytes.
+viewer/index.html whitespace=-blank-at-eol,-space-before-tab

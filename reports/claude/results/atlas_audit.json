@@ -1,0 +1,906 @@
+{
+  "schema": "healthhub.claude.atlas-audit.v1",
+  "verdict": "INCOMPLETE",
+  "counts": {
+    "PASS": 40,
+    "NOT_APPLICABLE": 1,
+    "BLOCKED_ASSET": 20,
+    "WARN": 2,
+    "BLOCKED_TOOL": 0,
+    "NOT_RUN": 0,
+    "FAIL": 0
+  },
+  "scope": "renal",
+  "checks": [
+    {
+      "code": "A_CONTRACT",
+      "status": "PASS",
+      "scope": "docs/MODEL.md",
+      "evidence": "independent",
+      "structures": 8,
+      "components": 11
+    },
+    {
+      "code": "A_UBERON",
+      "status": "PASS",
+      "scope": "UBERON edc9de0759",
+      "evidence": "independent"
+    },
+    {
+      "code": "C_CONNECTIVITY",
+      "status": "NOT_APPLICABLE",
+      "scope": "geometry",
+      "evidence": "independent",
+      "detail": [
+        "血流连接只引用本体中的陈述，不由网格距离推断；BodyParts3D 网格不含拓扑",
+        "left renal artery vessel_supplies_blood_to left kidney",
+        "right renal artery vessel_supplies_blood_to right kidney",
+        "left renal vein vessel_drains_blood_from left kidney",
+        "right renal vein vessel_drains_blood_from right kidney",
+        "renal artery branching_part_of abdominal aorta",
+        "renal vein tributary_of inferior vena cava"
+      ]
+    },
+    {
+      "code": "A_SCHEMA",
+      "status": "PASS",
+      "scope": "atlas.json",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_FIXTURE",
+      "status": "PASS",
+      "scope": "atlas.json",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_COUNT",
+      "status": "PASS",
+      "scope": "atlas.json",
+      "evidence": "independent",
+      "items": 2234
+    },
+    {
+      "code": "A_DUPLICATE_ID",
+      "status": "PASS",
+      "scope": "atlas.json",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_MISSING_PART",
+      "status": "PASS",
+      "scope": "renal",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_UNEXPECTED_PART",
+      "status": "PASS",
+      "scope": "renal",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_MAPPING",
+      "status": "PASS",
+      "scope": "renal",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_LATERALITY_NAME",
+      "status": "PASS",
+      "scope": "renal",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_AMBIGUOUS",
+      "status": "PASS",
+      "scope": "renal",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_COMPOSITE",
+      "status": "PASS",
+      "scope": "renal",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_UNMAPPED",
+      "status": "PASS",
+      "scope": "atlas.json",
+      "evidence": "independent"
+    },
+    {
+      "code": "A_ISA_GRAPH",
+      "status": "PASS",
+      "scope": "atlas.json",
+      "evidence": "independent",
+      "concepts": 2905,
+      "edges": 2904
+    },
+    {
+      "code": "T_MAPPING",
+      "status": "PASS",
+      "scope": "isa_element_parts.txt",
+      "evidence": "independent",
+      "geometry_ids": 2234,
+      "concepts": 2905,
+      "geometry_with_several_concepts": 2234,
+      "concepts_with_several_geometries": 1441
+    },
+    {
+      "code": "T_ATLAS",
+      "status": "PASS",
+      "scope": "atlas.json",
+      "evidence": "independent",
+      "compared": 2234
+    },
+    {
+      "code": "T_CHECKSUM",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "T_CHECKSUM",
+      "status": "PASS",
+      "scope": "isa_element_parts.txt",
+      "evidence": "independent",
+      "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf"
+    },
+    {
+      "code": "T_CHECKSUM",
+      "status": "PASS",
+      "scope": "isa_parts_list_e.txt",
+      "evidence": "independent",
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "code": "T_CHECKSUM",
+      "status": "PASS",
+      "scope": "isa_inclusion_relation_list.txt",
+      "evidence": "independent",
+      "sha256": "26e7d818e03a8c909fe09c561f38d0d513423c87681f9450a803bc38f5b07564"
+    },
+    {
+      "code": "R_CHECKSUM",
+      "status": "PASS",
+      "scope": "available files",
+      "evidence": "independent",
+      "files": 7
+    },
+    {
+      "code": "R_CHECKSUM",
+      "status": "BLOCKED_ASSET",
+      "scope": "missing files",
+      "evidence": "independent",
+      "detail": [
+        "body.blend is listed but not available",
+        "body.glb is listed but not available",
+        "BodyParts3D-IS-A-inputs.zip is listed but not available",
+        "HealthHub-atlas.zip is listed but not available"
+      ]
+    },
+    {
+      "code": "G_COVERAGE",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "G_PARSE",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "G_HEADER",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "G_QUALITY",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "G_NONMANIFOLD",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "G_ORIENTATION",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "G_CLOSED",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "G_DUPLICATE",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "G_SIDE",
+      "status": "BLOCKED_ASSET",
+      "scope": "isa_BP3D_4.0_obj_99.zip",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_PARSE",
+      "status": "PASS",
+      "scope": "renal.glb",
+      "evidence": "independent",
+      "sha256": "328eaeee3e7ed6b7c1364839b98f6e6395b2174973ca7e02bd43568f43bffd54",
+      "nodes": 11,
+      "animations": 0,
+      "copyright": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International | https://creativecommons.org/licenses/by/4.0/ | HealthHub: labels, colors, mm to m, Y up."
+    },
+    {
+      "code": "L_COVERAGE",
+      "status": "PASS",
+      "scope": "renal.glb",
+      "evidence": "independent",
+      "components": 11
+    },
+    {
+      "code": "L_IDENTITY",
+      "status": "PASS",
+      "scope": "renal.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_TRANSFORM",
+      "status": "PASS",
+      "scope": "renal.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_BOUNDS",
+      "status": "BLOCKED_ASSET",
+      "scope": "renal.glb",
+      "evidence": "independent",
+      "detail": [
+        "needs isa_BP3D_4.0_obj_99.zip"
+      ]
+    },
+    {
+      "code": "L_SIDE",
+      "status": "PASS",
+      "scope": "renal.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_SURFACE",
+      "status": "PASS",
+      "scope": "renal.glb",
+      "evidence": "independent",
+      "detail": [
+        "FJ3659 inferior_vena_cava: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ3578 renal_vein_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ3577 renal_vein_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ3478 renal_vein_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ3477 renal_vein_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ3441 inferior_vena_cava: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ3147 kidney_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ3145 kidney_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ2046 renal_artery_L: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ2038 renal_artery_R: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented",
+        "FJ1932 abdominal_aorta: 0 boundary edges, 1 components, 0 non-manifold, 0 misoriented"
+      ]
+    },
+    {
+      "code": "L_INVENTORY",
+      "status": "PASS",
+      "scope": "renal.glb",
+      "evidence": "GLB parsed independently, inventory from the producer",
+      "compared": 11
+    },
+    {
+      "code": "G_LUMEN",
+      "status": "WARN",
+      "scope": "vessels in renal.glb",
+      "evidence": "independent",
+      "detail": [
+        "FJ1932: closed outer surface, no inlet or outlet, 1 component(s)",
+        "FJ3441: closed outer surface, no inlet or outlet, 1 component(s)",
+        "FJ3659: closed outer surface, no inlet or outlet, 1 component(s)",
+        "FJ2046: closed outer surface, no inlet or outlet, 1 component(s)",
+        "FJ2038: closed outer surface, no inlet or outlet, 1 component(s)",
+        "FJ3477: closed outer surface, no inlet or outlet, 1 component(s)",
+        "FJ3478: closed outer surface, no inlet or outlet, 1 component(s)",
+        "FJ3577: closed outer surface, no inlet or outlet, 1 component(s)",
+        "FJ3578: closed outer surface, no inlet or outlet, 1 component(s)",
+        "wall thickness, lumen and caps are not annotated; not usable for CFD without a separate lumen model"
+      ],
+      "cfd_ready": false
+    },
+    {
+      "code": "L_PARSE",
+      "status": "BLOCKED_ASSET",
+      "scope": "body.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_COVERAGE",
+      "status": "BLOCKED_ASSET",
+      "scope": "body.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_IDENTITY",
+      "status": "BLOCKED_ASSET",
+      "scope": "body.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_TRANSFORM",
+      "status": "BLOCKED_ASSET",
+      "scope": "body.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_BOUNDS",
+      "status": "BLOCKED_ASSET",
+      "scope": "body.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_SIDE",
+      "status": "BLOCKED_ASSET",
+      "scope": "body.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_INVENTORY",
+      "status": "BLOCKED_ASSET",
+      "scope": "body.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "L_SURFACE",
+      "status": "BLOCKED_ASSET",
+      "scope": "body.glb",
+      "evidence": "independent"
+    },
+    {
+      "code": "B_MAPPING",
+      "status": "PASS",
+      "scope": "bindings.json",
+      "evidence": "independent"
+    },
+    {
+      "code": "B_FIELD",
+      "status": "PASS",
+      "scope": "bindings.json",
+      "evidence": "independent"
+    },
+    {
+      "code": "B_CONTEXT",
+      "status": "PASS",
+      "scope": "bindings.json",
+      "evidence": "independent"
+    },
+    {
+      "code": "B_FRAMES",
+      "status": "PASS",
+      "scope": "bindings.json",
+      "evidence": "independent"
+    },
+    {
+      "code": "F_FRAMES",
+      "status": "PASS",
+      "scope": "frames.json",
+      "evidence": "values exported by the producer, compared independently",
+      "samples": 240
+    },
+    {
+      "code": "F_COLOR",
+      "status": "PASS",
+      "scope": "frames.json",
+      "evidence": "values exported by the producer, compared independently",
+      "samples": 248
+    },
+    {
+      "code": "P_BOUNDS",
+      "status": "PASS",
+      "scope": "renal_geometry.json",
+      "evidence": "producer"
+    },
+    {
+      "code": "P_GEOMETRY",
+      "status": "WARN",
+      "scope": "renal_geometry.json",
+      "evidence": "producer",
+      "detail": [
+        "FJ1932 abdominal_aorta: 186 boundary edges, 4 vertex components",
+        "FJ2038 renal_artery_R: 54 boundary edges, 1 vertex components",
+        "FJ2046 renal_artery_L: 36 boundary edges, 5 vertex components",
+        "FJ3145 kidney_L: 10 boundary edges, 1 vertex components",
+        "FJ3147 kidney_R: 22 boundary edges, 1 vertex components",
+        "FJ3441 inferior_vena_cava: 168 boundary edges, 10 vertex components",
+        "FJ3477 renal_vein_L: 20 boundary edges, 1 vertex components",
+        "FJ3478 renal_vein_L: 2944 boundary edges, 139 vertex components",
+        "FJ3577 renal_vein_R: 12 boundary edges, 1 vertex components",
+        "FJ3578 renal_vein_R: 2960 boundary edges, 139 vertex components",
+        "FJ3659 inferior_vena_cava: 244 boundary edges, 14 vertex components"
+      ],
+      "boundary_edges": 6656,
+      "vertex_components": 316
+    },
+    {
+      "code": "P_INDEX",
+      "status": "PASS",
+      "scope": "organs.csv",
+      "evidence": "producer",
+      "rows": 2234,
+      "concepts": 2905
+    },
+    {
+      "code": "R_RECORD",
+      "status": "PASS",
+      "scope": "renal_build.json",
+      "evidence": "producer"
+    },
+    {
+      "code": "R_RECORD",
+      "status": "PASS",
+      "scope": "renal_verified.json",
+      "evidence": "producer"
+    },
+    {
+      "code": "R_RECORD",
+      "status": "PASS",
+      "scope": "body_build.json",
+      "evidence": "producer"
+    },
+    {
+      "code": "R_RECORD",
+      "status": "PASS",
+      "scope": "body_verified.json",
+      "evidence": "producer"
+    },
+    {
+      "code": "S_BLEND",
+      "status": "PASS",
+      "scope": "renal.blend",
+      "evidence": "independent",
+      "blender": "5.3.1",
+      "sha256": "19a63227f3de533be4ff0a4c1bca92ef612109802d24342c97ca63c973f1075a",
+      "frames": 30
+    }
+  ],
+  "geometry": {
+    "FJ3659": {
+      "vertices": 968,
+      "welded_vertices": 837,
+      "faces": 1670,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 244,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 31552.85943506893,
+      "inward_components": 0,
+      "area": 8004.384751049885,
+      "bounds": [
+        [
+          -23.796001449227333,
+          -128.7900060415268,
+          950.8920907974243
+        ],
+        [
+          -2.0585001911967993,
+          -105.58200627565384,
+          1095.0300693511963
+        ]
+      ],
+      "centroid": [
+        -10.414090076530421,
+        -117.07913346828953,
+        995.6338576518507
+      ],
+      "digest": "5e377c71b8b07c47684d675bba5c560c625dfe184a4059408cc9a8cf8bea3589"
+    },
+    "FJ3578": {
+      "vertices": 3865,
+      "welded_vertices": 2343,
+      "faces": 4682,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 2960,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 536.0120642676286,
+      "inward_components": 0,
+      "area": 1488.762471393651,
+      "bounds": [
+        [
+          -73.35570454597473,
+          -101.46800428628922,
+          980.8810353279114
+        ],
+        [
+          -23.745302110910416,
+          -78.65709811449051,
+          1058.2600831985474
+        ]
+      ],
+      "centroid": [
+        -52.98793244815972,
+        -87.1333636906327,
+        1021.6005513467597
+      ],
+      "digest": "9b99bc2bfa7cd7b274677444e761eb2d11c02382274aec9b6683dd9a0d63f8d3"
+    },
+    "FJ3577": {
+      "vertices": 172,
+      "welded_vertices": 168,
+      "faces": 332,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 12,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 1043.4188408547245,
+      "inward_components": 0,
+      "area": 699.1149517024342,
+      "bounds": [
+        [
+          -31.3539020717144,
+          -117.22300201654434,
+          1021.090030670166
+        ],
+        [
+          -8.98892991244793,
+          -92.22950786352158,
+          1033.2000255584717
+        ]
+      ],
+      "centroid": [
+        -19.523065609280906,
+        -105.47043303293842,
+        1026.0264192308698
+      ],
+      "digest": "349762060e211cf1a14715296ba7134bf73060e546bbbc6e0dcb7e5cd4c7144a"
+    },
+    "FJ3478": {
+      "vertices": 3657,
+      "welded_vertices": 2132,
+      "faces": 4260,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 2944,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 652.8364682463055,
+      "inward_components": 0,
+      "area": 1672.38436662847,
+      "bounds": [
+        [
+          24.56440031528473,
+          -97.39730507135391,
+          997.588038444519
+        ],
+        [
+          81.04750514030457,
+          -67.70730018615723,
+          1074.5999813079834
+        ]
+      ],
+      "centroid": [
+        60.53313235341664,
+        -78.29600779119508,
+        1035.9327235655758
+      ],
+      "digest": "2ba5003aebf2c1be7d304a3419689c09c053f67a199017d8a6c0f0dfeda5ed51"
+    },
+    "FJ3477": {
+      "vertices": 334,
+      "welded_vertices": 328,
+      "faces": 652,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 20,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 3006.6914609544237,
+      "inward_components": 0,
+      "area": 1744.1970858224831,
+      "bounds": [
+        [
+          -15.76860062777996,
+          -132.42600858211517,
+          1023.2900381088257
+        ],
+        [
+          31.69650211930275,
+          -89.58060294389725,
+          1039.750099182129
+        ]
+      ],
+      "centroid": [
+        10.669037982751899,
+        -114.98655885367131,
+        1032.813129628577
+      ],
+      "digest": "6cae923bcef629478b48ee960d342e32b6a1fa2cbd08734099eabf5c215ac0a8"
+    },
+    "FJ3441": {
+      "vertices": 793,
+      "welded_vertices": 707,
+      "faces": 1410,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 168,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 33722.364864990835,
+      "inward_components": 0,
+      "area": 6990.146635722078,
+      "bounds": [
+        [
+          -26.82560123503208,
+          -126.53800845146179,
+          1094.939947128296
+        ],
+        [
+          -3.9695301093161106,
+          -103.55200618505478,
+          1190.5300617218018
+        ]
+      ],
+      "centroid": [
+        -15.161270669581107,
+        -115.55429407865694,
+        1156.1899822537262
+      ],
+      "digest": "da4772c2ad11aa1e644af81c62e560d395656f8f652207489303da653f9a0a32"
+    },
+    "FJ3147": {
+      "vertices": 1163,
+      "welded_vertices": 1157,
+      "faces": 2310,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 22,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 106877.7137744878,
+      "inward_components": 0,
+      "area": 14020.739934684467,
+      "bounds": [
+        [
+          -87.57540583610535,
+          -111.85500770807266,
+          966.8120741844177
+        ],
+        [
+          -30.4276030510664,
+          -64.70010429620743,
+          1071.2400674819946
+        ]
+      ],
+      "centroid": [
+        -53.033834997831796,
+        -91.97444027626216,
+        1020.5242883674832
+      ],
+      "digest": "08efdede696063d3b1947a2a7939f3685f5073bc764fd64eb1278ccbc3831450"
+    },
+    "FJ3145": {
+      "vertices": 1497,
+      "welded_vertices": 1493,
+      "faces": 2982,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 10,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 103741.17843611883,
+      "inward_components": 0,
+      "area": 14043.664355701401,
+      "bounds": [
+        [
+          32.83990174531937,
+          -100.18499940633774,
+          984.4940900802612
+        ],
+        [
+          90.38300812244415,
+          -59.59140136837959,
+          1090.440034866333
+        ]
+      ],
+      "centroid": [
+        57.74296818666624,
+        -81.09973236289666,
+        1036.1637649564877
+      ],
+      "digest": "cff20c4e6e1ef6601935c159493fe118d3678856dc22c670f9828614c8aabf04"
+    },
+    "FJ2046": {
+      "vertices": 166,
+      "welded_vertices": 146,
+      "faces": 288,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 36,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 2289.011009819255,
+      "inward_components": 0,
+      "area": 1131.5877812951785,
+      "bounds": [
+        [
+          3.650899976491928,
+          -120.30700594186783,
+          1036.5500450134277
+        ],
+        [
+          39.461202919483185,
+          -96.76200896501541,
+          1049.7500896453857
+        ]
+      ],
+      "centroid": [
+        18.45650075717944,
+        -109.92359732315965,
+        1041.9745763687238
+      ],
+      "digest": "7044f9795fb35b909b1c6bb7ea124749f358b7385fb9094b21d607b4488d7728"
+    },
+    "FJ2038": {
+      "vertices": 124,
+      "welded_vertices": 105,
+      "faces": 206,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 54,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 2566.0329387762768,
+      "inward_components": 0,
+      "area": 1450.7997886626101,
+      "bounds": [
+        [
+          -42.3441044986248,
+          -119.56100165843964,
+          1025.1801013946533
+        ],
+        [
+          12.711300514638424,
+          -97.25840389728546,
+          1048.7200021743774
+        ]
+      ],
+      "centroid": [
+        -14.572760108525731,
+        -107.82069315512975,
+        1036.0221431368873
+      ],
+      "digest": "f0380e0f32ae729f0d9310b8933522eeff2e7c90622de581cfb1a31f77c1a49e"
+    },
+    "FJ1932": {
+      "vertices": 1226,
+      "welded_vertices": 1137,
+      "faces": 2270,
+      "components": 1,
+      "degenerate_faces": 0,
+      "zero_area_triangles": 0,
+      "duplicate_faces": 0,
+      "unreferenced_vertices": 0,
+      "boundary_edges": 0,
+      "boundary_edges_stored": 186,
+      "nonmanifold_edges": 0,
+      "misoriented_edges": 0,
+      "euler_characteristic": 2,
+      "closed": true,
+      "consistently_oriented": true,
+      "signed_volume": 38868.88868722926,
+      "inward_components": 0,
+      "area": 9974.554749636662,
+      "bounds": [
+        [
+          -0.9028740460053086,
+          -132.77600705623627,
+          948.6910104751587
+        ],
+        [
+          20.054800435900688,
+          -82.47610181570053,
+          1135.9100341796875
+        ]
+      ],
+      "centroid": [
+        7.6298121426171654,
+        -115.40439188244476,
+        1021.914878642234
+      ],
+      "digest": "d8d7b388c45de899769c7957290d8edb24b5cda6faf14b7f18f526a48c42d93b"
+    }
+  },
+  "geometry_source": "renal.glb",
+  "conclusions": {
+    "file_completeness": "见 G_COVERAGE、A_COUNT、L_COVERAGE",
+    "anatomical_correctness": "只核对编号、名称与左右关系；形态是否正确需要解剖专业审阅",
+    "cfd_suitability": "不成立：缺少管腔、壁厚与进出口标注"
+  }
+}
