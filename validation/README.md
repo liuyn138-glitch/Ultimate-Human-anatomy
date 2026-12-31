@@ -32,10 +32,11 @@ Output directories must be new or empty, so earlier evidence is never overwritte
 | `cross_audit.py` | recomputes the statistics in `examples/experiments.json` |
 | `crosscheck_svzerod.py` | third-party check; needs svZeroDSolver |
 | `identifiability.py` | which measurements determine Rp, Rd and C |
+| `regulation_study.py` | R1: pressure-dependent resistance and autoregulation, eleven experiments |
 | `fixtures.py`, `blend_fixture.py` | synthetic, labelled test assets |
 
 Shared modules: `spec.py` (contract constants), `analytical_reference.py`,
-`discrete_reference.py`, `conservation.py`, `dataset.py`, `mesh.py`.
+`discrete_reference.py`, `conservation.py`, `dataset.py`, `mesh.py`, `regulation.py`.
 `primary_driver.py` is the only file that starts the primary solver; no reference
 module imports it.
 
