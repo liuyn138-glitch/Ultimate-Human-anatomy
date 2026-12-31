@@ -42,6 +42,7 @@ Output directories must be new or empty, so earlier evidence is never overwritte
 | `lumen_study.py` | R4: centreline and lumen radius of 24 renal arteries, nine experiments; needs NumPy and SciPy, about three minutes on four cores |
 | `lumen_review.py` | R4: offline page for the human check |
 | `crosscheck_vmtk.py` | R4: third-party check; needs vmtk |
+| `renal_pulse.py` | R5: tools and pilot for measured renal pressure and flow; downloads 22 MB from Figshare; needs NumPy and SciPy |
 | `self_intersection.py` | exact self-intersection count of the source meshes; needs NumPy, about two minutes on four cores |
 | `fixtures.py`, `blend_fixture.py` | synthetic, labelled test assets |
 
@@ -79,3 +80,7 @@ error measures of six codes from the data supplement of Boileau et al. 2015
 `data/idc_ct.json` lists the CT series used for R4 with identifiers, licence
 (CC BY 3.0 or 4.0), DOI and digest. The images are de-identified, come from the NCI
 Imaging Data Commons and are not stored in this repository.
+
+`data/rabbit_renal.json` lists the files of doi:10.6084/m9.figshare.29737739 with their
+digests and the split into one development and five confirmation animals. The record
+states no licence, so the recordings are downloaded for analysis and never stored here.
