@@ -1,0 +1,78 @@
+{
+  "centre_to_centre_chord_length_fractional_reduction": {
+    "high": 0.12527084332343696,
+    "low": 0.017628723958904503,
+    "median": 0.037929946069851825
+  },
+  "clinical_validation": false,
+  "cloud_commit": "c13bb0775bc8a62d8fbc103c99d6efd1945ce75d",
+  "cloud_profile_complete": true,
+  "cloud_statuses": {
+    "R4-1": "PASS",
+    "R4-2": "PASS",
+    "R4-3": "PASS",
+    "R4-4": "PASS",
+    "R4-5": "REPORTED",
+    "R4-6": "PASS",
+    "R4-7": "PASS",
+    "R4-8": "PASS",
+    "R4-9": "PASS"
+  },
+  "fields": {
+    "rays": 16,
+    "threshold": 1
+  },
+  "fields_in_used_rows": {
+    "threshold": 1
+  },
+  "groups": 12,
+  "human_review": "PENDING",
+  "images_replayed": false,
+  "labels": {
+    "left": 11,
+    "left accessory": 1,
+    "right": 12
+  },
+  "local_omissions": {
+    "r4": "BLOCKED_ASSET: CT volumes not supplied, see ct_fetch.py",
+    "scene": "BLOCKED: needs --candidate with renal.blend and --bpy",
+    "svoned": "BLOCKED_TOOL: svOneDSolver not supplied",
+    "viewer": "NOT_RUN: pass --viewer",
+    "vmtk": "BLOCKED_TOOL: VMTK or CT volumes not supplied"
+  },
+  "local_skips": 0,
+  "local_unit_tests": 162,
+  "maximum_relative_difference": {
+    "inertance_mmHg_s2_ml": 3.3306690738754696e-16,
+    "length_mm": 2.220446049250313e-16,
+    "mean_radius_mm": 2.220446049250313e-16,
+    "resistance_from_mean_radius": 9.992007221626409e-16,
+    "resistance_mmHg_s_ml": 3.3306690738754696e-16,
+    "smallest_radius_mm": 0
+  },
+  "primary_stations": 665,
+  "recomputed_quantities": 144,
+  "sha256": {
+    "r4.json": "be689ca941838d2f67b9e45f540c9ce85293e93f3546b1ef682dee65263cd68e",
+    "r4_courses.json": "b1abc35e0f042a3d58ab750985d4ac3af6b5a1688492897380f13d2311396b41",
+    "r4_reproduction.json": "fb45c7564609013dee58f32af0822c8fee944465c7f0d95981de27cbc176970e",
+    "vmtk.json": "d565e7764f69fe8ff94c076f86d8ce771fcc10224c86df7b6dbedebd0dafe53f"
+  },
+  "strict_json_failure": {
+    "r4": {
+      "NaN": 2
+    },
+    "r4_courses": {
+      "NaN": 17
+    }
+  },
+  "strict_rejection": "missing independent stage",
+  "total_stations": 879,
+  "trapezoid_resistance_fractional_reduction": {
+    "high": 0.13908990373536723,
+    "low": 0.013756790460226055,
+    "median": 0.032013693450942925
+  },
+  "vmtk_replayed": false,
+  "vmtk_table_pearson": 0.9928066395160355
+}

@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "hh/pulse/solver.py", line 194, in solve
+    end = integrate(y, pc, forcing, constants, flags, diag, trace, receipts, frames, indices)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hh/pulse/kernel.py", line 96, in ends
+    raise ValueError("characteristic or load mismatch")
+ValueError: characteristic or load mismatch
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "build/probe.py", line 11, in <module>
+    w=solve(t,l,'q',drive,initial(t,l,200),.045,9.,snapshots=[0,.01,.045])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hh/pulse/solver.py", line 199, in solve
+    raise SimulationError(str(exc), dict(cycle=cycle, index=int(diag[8]), time_s=float(diag[8]*dt),
+hh.pulse.solver.SimulationError: characteristic or load mismatch

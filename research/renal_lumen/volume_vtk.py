@@ -5,7 +5,7 @@ import numpy as np
 from vtkmodules.vtkCommonCore import vtkPoints
 from vtkmodules.vtkCommonDataModel import vtkCellArray, vtkUnstructuredGrid, vtkPolyData, VTK_TETRA
 from vtkmodules.vtkFiltersGeometry import vtkDataSetSurfaceFilter
-from vtkmodules.vtkFiltersVerdict import vtkMeshQuality
+from .verdict_mean import probe, measure, compare_ratio
 from vtkmodules.vtkFiltersCore import vtkMassProperties
 from vtkmodules.vtkIOXML import (vtkXMLUnstructuredGridWriter, vtkXMLPolyDataWriter,
                                   vtkXMLUnstructuredGridReader, vtkXMLPolyDataReader)
@@ -116,19 +116,12 @@ def extract(ds, expected, owners):
 def check_grid(ds, grid, owners, vol, q, closed):
     value, area = extract(ds, grid.expected, owners)
 
-    def measure(setter):
-        quality = vtkMeshQuality()
-        quality.SetInputData(ds)
-        getattr(quality, "SetTetQualityMeasureTo"+setter)()
-        quality.Update()
-        return vtk_to_numpy(quality.GetOutput().GetCellData().GetArray("Quality")).copy()
-
-    measured = measure("Volume")
-    ratio = measure("MeanRatio")
-    angle = measure("MinAngle")
+    convention = probe(encode)["convention"]
+    measured = measure(ds, "Volume")
+    ratio = measure(ds, "MeanRatio")
+    angle = measure(ds, "MinAngle")
     delta_v = float(np.max(abs(measured/vol-1)))
-    # VTK's four-node MeanRatio equals the 3/2 power of our shape metric.
-    delta_q = float(np.max(abs(ratio-q**1.5)))
+    delta_q = compare_ratio(ratio, q, convention)
     low, high, verdict, angle_error = dihedrals(grid)
     delta_a = float(np.max(abs(angle-verdict)))
     require(measured.min() > 0 and delta_v < 1e-10 and delta_q < 1e-10 and delta_a < 1e-8,

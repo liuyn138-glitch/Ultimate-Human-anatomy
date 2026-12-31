@@ -1,0 +1,370 @@
+{
+  "aorta": {
+    "base_ms": 19045,
+    "candidate_ms": 57,
+    "n": 955,
+    "origins_ms": [
+      0,
+      55,
+      57
+    ]
+  },
+  "author_copy_sha256": "37e50f972336227be2105058d2e7002036488402a881b429e8d46b8da53ccbf0",
+  "carotid": {
+    "base_ms": 8800,
+    "candidate_ms": 56,
+    "n": 1100,
+    "origins_ms": [
+      0,
+      55,
+      56
+    ]
+  },
+  "cloud_commit": "97da092f48a77b826f2794b58d3b10685c11a30f",
+  "doi": "10.1002/cnm.2732",
+  "exploratory_only": true,
+  "paper": {
+    "aorta": {
+      "page": 20,
+      "values_pct": {
+        "DCG": {
+          "dp": {
+            "DIAS": 7.32,
+            "MAX": 31.83,
+            "RMS": 7.7,
+            "SYS": -8.92
+          },
+          "dr": {
+            "DIAS": 1.85,
+            "MAX": 7.8,
+            "RMS": 2.32,
+            "SYS": -2.54
+          },
+          "p": {
+            "DIAS": 0.85,
+            "MAX": 3.54,
+            "RMS": 1.09,
+            "SYS": -0.57
+          },
+          "q": {
+            "DIAS": 2.75,
+            "MAX": 9.13,
+            "RMS": 2.55,
+            "SYS": -5.56
+          }
+        },
+        "FEM": {
+          "dp": {
+            "DIAS": 7.6,
+            "MAX": 29.15,
+            "RMS": 7.23,
+            "SYS": -9.29
+          },
+          "dr": {
+            "DIAS": 1.89,
+            "MAX": 7.32,
+            "RMS": 2.33,
+            "SYS": -2.5
+          },
+          "p": {
+            "DIAS": 0.88,
+            "MAX": 3.26,
+            "RMS": 1.09,
+            "SYS": -0.56
+          },
+          "q": {
+            "DIAS": 3.09,
+            "MAX": 7.04,
+            "RMS": 2.23,
+            "SYS": -5.63
+          }
+        },
+        "FVM": {
+          "dp": {
+            "DIAS": 6.37,
+            "MAX": 29.13,
+            "RMS": 7.14,
+            "SYS": -8.53
+          },
+          "dr": {
+            "DIAS": 2.05,
+            "MAX": 7.2,
+            "RMS": 2.44,
+            "SYS": -2.86
+          },
+          "p": {
+            "DIAS": 0.99,
+            "MAX": 3.18,
+            "RMS": 1.14,
+            "SYS": -0.71
+          },
+          "q": {
+            "DIAS": 3.48,
+            "MAX": 7.07,
+            "RMS": 2.17,
+            "SYS": -5.29
+          }
+        },
+        "LCG": {
+          "dp": {
+            "DIAS": 7.24,
+            "MAX": 29.31,
+            "RMS": 7.23,
+            "SYS": -8.89
+          },
+          "dr": {
+            "DIAS": 2.24,
+            "MAX": 7.67,
+            "RMS": 2.41,
+            "SYS": -1.93
+          },
+          "p": {
+            "DIAS": 1.12,
+            "MAX": 3.55,
+            "RMS": 1.21,
+            "SYS": -0.32
+          },
+          "q": {
+            "DIAS": 2.67,
+            "MAX": 7.2,
+            "RMS": 2.19,
+            "SYS": -5.36
+          }
+        },
+        "McC": {
+          "dp": {
+            "DIAS": 7.32,
+            "MAX": 29.31,
+            "RMS": 7.23,
+            "SYS": -9.04
+          },
+          "dr": {
+            "DIAS": 1.89,
+            "MAX": 7.09,
+            "RMS": 2.33,
+            "SYS": -2.49
+          },
+          "p": {
+            "DIAS": 0.87,
+            "MAX": 3.27,
+            "RMS": 1.08,
+            "SYS": -0.55
+          },
+          "q": {
+            "DIAS": 2.67,
+            "MAX": 7.04,
+            "RMS": 2.22,
+            "SYS": -5.58
+          }
+        },
+        "STM": {
+          "dp": {
+            "DIAS": 7.47,
+            "MAX": 31.19,
+            "RMS": 7.52,
+            "SYS": -9.7
+          },
+          "dr": {
+            "DIAS": 0.0,
+            "MAX": 8.04,
+            "RMS": 2.9,
+            "SYS": -4.48
+          },
+          "p": {
+            "DIAS": 0.85,
+            "MAX": 3.3,
+            "RMS": 1.12,
+            "SYS": -0.59
+          },
+          "q": {
+            "DIAS": 2.95,
+            "MAX": 7.4,
+            "RMS": 2.28,
+            "SYS": -5.56
+          }
+        }
+      }
+    },
+    "carotid": {
+      "page": 19,
+      "values_pct": {
+        "DCG": {
+          "dp": {
+            "DIAS": 4.99,
+            "MAX": 16.69,
+            "RMS": 4.42,
+            "SYS": -15.05
+          },
+          "dr": {
+            "DIAS": 0.08,
+            "MAX": 1.75,
+            "RMS": 0.96,
+            "SYS": -1.65
+          },
+          "p": {
+            "DIAS": 0.28,
+            "MAX": 0.34,
+            "RMS": 0.2,
+            "SYS": -0.27
+          },
+          "q": {
+            "DIAS": 0.25,
+            "MAX": 1.23,
+            "RMS": 0.39,
+            "SYS": -0.55
+          }
+        },
+        "FEM": {
+          "dp": {
+            "DIAS": 5.03,
+            "MAX": 15.88,
+            "RMS": 4.27,
+            "SYS": -15.16
+          },
+          "dr": {
+            "DIAS": 0.08,
+            "MAX": 1.88,
+            "RMS": 1.0,
+            "SYS": -1.61
+          },
+          "p": {
+            "DIAS": 0.27,
+            "MAX": 0.5,
+            "RMS": 0.23,
+            "SYS": -0.26
+          },
+          "q": {
+            "DIAS": 0.26,
+            "MAX": 1.12,
+            "RMS": 0.28,
+            "SYS": -0.54
+          }
+        },
+        "FVM": {
+          "dp": {
+            "DIAS": 4.91,
+            "MAX": 15.6,
+            "RMS": 4.21,
+            "SYS": -14.83
+          },
+          "dr": {
+            "DIAS": 0.12,
+            "MAX": 2.28,
+            "RMS": 1.07,
+            "SYS": -1.68
+          },
+          "p": {
+            "DIAS": 0.29,
+            "MAX": 0.66,
+            "RMS": 0.28,
+            "SYS": -0.29
+          },
+          "q": {
+            "DIAS": 0.24,
+            "MAX": 1.07,
+            "RMS": 0.29,
+            "SYS": -0.58
+          }
+        },
+        "LCG": {
+          "dp": {
+            "DIAS": 4.76,
+            "MAX": 16.17,
+            "RMS": 4.35,
+            "SYS": -15.37
+          },
+          "dr": {
+            "DIAS": 0.11,
+            "MAX": 1.93,
+            "RMS": 1.0,
+            "SYS": -1.63
+          },
+          "p": {
+            "DIAS": 0.28,
+            "MAX": 0.52,
+            "RMS": 0.24,
+            "SYS": -0.27
+          },
+          "q": {
+            "DIAS": 0.22,
+            "MAX": 1.02,
+            "RMS": 0.26,
+            "SYS": -0.46
+          }
+        },
+        "McC": {
+          "dp": {
+            "DIAS": 4.45,
+            "MAX": 16.58,
+            "RMS": 4.47,
+            "SYS": -15.73
+          },
+          "dr": {
+            "DIAS": 0.09,
+            "MAX": 1.93,
+            "RMS": 1.01,
+            "SYS": -1.63
+          },
+          "p": {
+            "DIAS": 0.28,
+            "MAX": 0.52,
+            "RMS": 0.24,
+            "SYS": -0.27
+          },
+          "q": {
+            "DIAS": 0.23,
+            "MAX": 1.2,
+            "RMS": 0.3,
+            "SYS": -0.62
+          }
+        },
+        "STM": {
+          "dp": {
+            "DIAS": 4.85,
+            "MAX": 16.9,
+            "RMS": 4.47,
+            "SYS": -15.76
+          },
+          "dr": {
+            "DIAS": 0.08,
+            "MAX": 1.96,
+            "RMS": 0.98,
+            "SYS": -1.63
+          },
+          "p": {
+            "DIAS": 0.27,
+            "MAX": 0.53,
+            "RMS": 0.24,
+            "SYS": -0.26
+          },
+          "q": {
+            "DIAS": 0.27,
+            "MAX": 1.13,
+            "RMS": 0.29,
+            "SYS": -0.55
+          }
+        }
+      }
+    }
+  },
+  "secondary_input": {
+    "bytes": 2880833,
+    "members": {
+      "Benchmark3_UpperThoracicAorta/NumData/3D.txt": "e7f61f37273e26adfe23c76a582cefebe03c35283f2b1b7d8b602aad79dadc0f",
+      "Benchmark3_UpperThoracicAorta/NumData/DCG.txt": "d4af316870a5f6be9b0b4da84880eb350262a5ce39240892608202235dcee047",
+      "Benchmark3_UpperThoracicAorta/NumData/FEM.txt": "0087d4cbc6d37a2b647f9175a67e323bbca7cfa8992f2c72973fd4ede19b0af7",
+      "Benchmark3_UpperThoracicAorta/NumData/FVM.txt": "28eaafb04b7dcb5e208e8981a1735fcd64ef27881f9fea95a00adbbfe97c3eea",
+      "Benchmark3_UpperThoracicAorta/NumData/LCG.txt": "1df961690930a0332cc3e248c854d4ca9ba754a74f24d0de65763d8b26a31e88",
+      "Benchmark3_UpperThoracicAorta/NumData/McC.txt": "eaac1a019f92b8a4c77b40690a2a5d8446b979ecc8943192f41bc20cc851a2f8",
+      "Benchmark3_UpperThoracicAorta/NumData/STM.txt": "29ee6537fac0e0e420456976c5fbe5d6de346f2becdb06dc1cfa5110bd957e1d",
+      "Benchmark3_UpperThoracicAorta/README.txt": "1fc5c681651363d376801872362b16d2534d531b1529e2b78b2c72d9d9399f40",
+      "Benchmark3_UpperThoracicAorta/inflow.txt": "6f1bceebc6875f2e42014fa09c7824088b2e64a9f2426cfbb07182050ba563e0"
+    },
+    "name": "Benchmark3_UpperThoracicAorta.zip",
+    "reference": "10.6084/m9.figshare.1586944.v1",
+    "rights": "CC0 1.0",
+    "sha256": "a7017509e77f6f744a9b6bc74ad8e0ec1f5b0944692050daaabc570ea2647c1c",
+    "units": "s, kPa, mL/s, mm, kPa",
+    "url": "https://ndownloader.figshare.com/files/2386681"
+  }
+}

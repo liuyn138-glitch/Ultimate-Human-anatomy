@@ -1,0 +1,352 @@
+{
+  "checked_clean": 38,
+  "checked_noisy": 19456,
+  "max_cost_difference": 2.0055068716828828e-12,
+  "max_holdout_difference": 2.6201263381153694e-14,
+  "method": "complex incident/reflected amplitudes and direct trigonometric sums",
+  "results": {
+    "240-0-inlet_terminal-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 3.3717295595730177e-25,
+      "clean_holdout_difference": 6.627369865100715e-15,
+      "failed": 0,
+      "max_cost_difference": 7.718270467194088e-13,
+      "max_holdout_difference": 3.0531133177191805e-15,
+      "successful": 512
+    },
+    "240-0-inlet_terminal-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 7.953098431211936e-26,
+      "clean_holdout_difference": 3.6892979638660564e-15,
+      "failed": 0,
+      "max_cost_difference": 5.03597163969971e-13,
+      "max_holdout_difference": 7.389922007661198e-15,
+      "successful": 512
+    },
+    "240-0.25-duplicate_inlet-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 4.480485579664003e-26,
+      "clean_holdout_difference": 5.9602744342402395e-15,
+      "failed": 0,
+      "max_cost_difference": 4.742872761198669e-13,
+      "max_holdout_difference": 6.89162268918686e-15,
+      "successful": 512
+    },
+    "240-0.25-duplicate_inlet-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 2.7265012740421005e-27,
+      "clean_holdout_difference": 7.634005127633433e-15,
+      "failed": 0,
+      "max_cost_difference": 4.973799150320701e-13,
+      "max_holdout_difference": 2.4868995751603507e-14,
+      "successful": 512
+    },
+    "240-0.25-inlet-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 2.7871969562394635e-27,
+      "clean_holdout_difference": 6.2543823007705144e-15,
+      "failed": 0,
+      "max_cost_difference": 1.2434497875801753e-13,
+      "max_holdout_difference": 6.47203644843497e-15,
+      "successful": 512
+    },
+    "240-0.25-inlet-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 1.6023071535913022e-26,
+      "clean_holdout_difference": 7.121054392063774e-15,
+      "failed": 0,
+      "max_cost_difference": 1.0835776720341528e-13,
+      "max_holdout_difference": 2.6201263381153694e-14,
+      "successful": 512
+    },
+    "240-0.25-inlet_terminal-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 5.93790963614127e-26,
+      "clean_holdout_difference": 3.867416733528559e-15,
+      "failed": 0,
+      "max_cost_difference": 6.323830348264892e-13,
+      "max_holdout_difference": 3.3673151073054797e-15,
+      "successful": 512
+    },
+    "240-0.25-inlet_terminal-1--1-0": {
+      "clean": 1,
+      "clean_cost_difference": 1.5432100042289676e-14,
+      "clean_holdout_difference": 8.881784197001252e-16,
+      "failed": 0,
+      "max_cost_difference": 4.902744876744691e-13,
+      "max_holdout_difference": 6.522560269672795e-15,
+      "successful": 512
+    },
+    "240-0.25-inlet_terminal-1--1-1": {
+      "clean": 1,
+      "clean_cost_difference": 3.935583568047628e-26,
+      "clean_holdout_difference": 5.766967844613254e-16,
+      "failed": 0,
+      "max_cost_difference": 5.302425165609748e-13,
+      "max_holdout_difference": 6.900729987435739e-15,
+      "successful": 512
+    },
+    "240-0.25-inlet_terminal-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 4.483331737593208e-28,
+      "clean_holdout_difference": 4.233998586745402e-15,
+      "failed": 0,
+      "max_cost_difference": 5.39124300757976e-13,
+      "max_holdout_difference": 7.150530167976399e-15,
+      "successful": 512
+    },
+    "240-0.25-inlet_terminal-1-0-1": {
+      "clean": 1,
+      "clean_cost_difference": 6.609986027876065e-26,
+      "clean_holdout_difference": 6.394775407333186e-15,
+      "failed": 0,
+      "max_cost_difference": 5.240252676230739e-13,
+      "max_holdout_difference": 6.8209327075408055e-15,
+      "successful": 512
+    },
+    "240-0.25-inlet_terminal-1-1-0": {
+      "clean": 1,
+      "clean_cost_difference": 1.1386724896311762e-14,
+      "clean_holdout_difference": 2.3592239273284576e-16,
+      "failed": 0,
+      "max_cost_difference": 5.266898028821743e-13,
+      "max_holdout_difference": 6.626643678231403e-15,
+      "successful": 512
+    },
+    "240-0.25-inlet_terminal-1-1-1": {
+      "clean": 1,
+      "clean_cost_difference": 1.341553864840917e-28,
+      "clean_holdout_difference": 6.274141702070217e-15,
+      "failed": 0,
+      "max_cost_difference": 5.32018873400375e-13,
+      "max_holdout_difference": 6.8833827526759706e-15,
+      "successful": 512
+    },
+    "240-4-duplicate_inlet-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 4.209854828325083e-26,
+      "clean_holdout_difference": 6.254382300770516e-15,
+      "failed": 0,
+      "max_cost_difference": 1.9966250874858815e-12,
+      "max_holdout_difference": 7.756490762178547e-15,
+      "successful": 512
+    },
+    "240-4-duplicate_inlet-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 5.541590086996564e-26,
+      "clean_holdout_difference": 5.756540324767655e-15,
+      "failed": 0,
+      "max_cost_difference": 5.062616992290714e-13,
+      "max_holdout_difference": 8.756884106730922e-15,
+      "successful": 512
+    },
+    "240-4-inlet-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 3.22537614013189e-26,
+      "clean_holdout_difference": 5.953253614658989e-15,
+      "failed": 0,
+      "max_cost_difference": 2.0055068716828828e-12,
+      "max_holdout_difference": 7.66205675295506e-15,
+      "successful": 512
+    },
+    "240-4-inlet-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 1.0414689582147527e-25,
+      "clean_holdout_difference": 5.9464903251816645e-15,
+      "failed": 0,
+      "max_cost_difference": 3.3613495639336287e-25,
+      "max_holdout_difference": 9.353628982466944e-15,
+      "successful": 512
+    },
+    "240-4-inlet_terminal-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 3.15979113810331e-26,
+      "clean_holdout_difference": 5.251079207744793e-15,
+      "failed": 0,
+      "max_cost_difference": 1.9824142327706795e-12,
+      "max_holdout_difference": 4.5845488863549555e-15,
+      "successful": 512
+    },
+    "240-4-inlet_terminal-1--1-0": {
+      "clean": 1,
+      "clean_cost_difference": 2.814415367424772e-13,
+      "clean_holdout_difference": 4.586608870482678e-15,
+      "failed": 0,
+      "max_cost_difference": 1.9344525981068728e-12,
+      "max_holdout_difference": 6.6682770416548465e-15,
+      "successful": 512
+    },
+    "240-4-inlet_terminal-1--1-1": {
+      "clean": 1,
+      "clean_cost_difference": 2.0080429690497567e-26,
+      "clean_holdout_difference": 1.4261971118750466e-15,
+      "failed": 0,
+      "max_cost_difference": 1.4477308241112041e-12,
+      "max_holdout_difference": 7.0811412289373266e-15,
+      "successful": 512
+    },
+    "240-4-inlet_terminal-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 3.220933092935526e-25,
+      "clean_holdout_difference": 3.4796595566072724e-15,
+      "failed": 0,
+      "max_cost_difference": 1.7283952047364437e-12,
+      "max_holdout_difference": 7.419412306752804e-15,
+      "successful": 512
+    },
+    "240-4-inlet_terminal-1-0-1": {
+      "clean": 1,
+      "clean_cost_difference": 3.244983031412125e-25,
+      "clean_holdout_difference": 6.379050561210607e-16,
+      "failed": 0,
+      "max_cost_difference": 1.787014980436652e-12,
+      "max_holdout_difference": 7.152264891452376e-15,
+      "successful": 512
+    },
+    "240-4-inlet_terminal-1-1-0": {
+      "clean": 1,
+      "clean_cost_difference": 2.219335826225688e-13,
+      "clean_holdout_difference": 4.583139423530724e-15,
+      "failed": 0,
+      "max_cost_difference": 1.7390533457728452e-12,
+      "max_holdout_difference": 7.0013439490423934e-15,
+      "successful": 512
+    },
+    "240-4-inlet_terminal-1-1-1": {
+      "clean": 1,
+      "clean_cost_difference": 6.556636287857906e-27,
+      "clean_holdout_difference": 1.0339137897505902e-15,
+      "failed": 0,
+      "max_cost_difference": 1.4992451724538114e-12,
+      "max_holdout_difference": 7.382983113757291e-15,
+      "successful": 512
+    },
+    "60-0-inlet_terminal-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 8.429323898932544e-26,
+      "clean_holdout_difference": 6.627369865100715e-15,
+      "failed": 0,
+      "max_cost_difference": 3.4994229736184934e-13,
+      "max_holdout_difference": 4.6629367034256575e-15,
+      "successful": 512
+    },
+    "60-0-inlet_terminal-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 1.988274607802984e-26,
+      "clean_holdout_difference": 3.6892979638660564e-15,
+      "failed": 0,
+      "max_cost_difference": 3.4372504842394846e-13,
+      "max_holdout_difference": 7.598088824778415e-15,
+      "successful": 512
+    },
+    "60-0.25-duplicate_inlet-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 5.776010273893101e-28,
+      "clean_holdout_difference": 5.489385082517471e-15,
+      "failed": 0,
+      "max_cost_difference": 3.055333763768431e-13,
+      "max_holdout_difference": 5.773159728050814e-15,
+      "successful": 512
+    },
+    "60-0.25-duplicate_inlet-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 6.816253185105251e-28,
+      "clean_holdout_difference": 7.634005127633433e-15,
+      "failed": 0,
+      "max_cost_difference": 2.984279490192421e-13,
+      "max_holdout_difference": 2.5757174171303632e-14,
+      "successful": 512
+    },
+    "60-0.25-inlet-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 6.967992390598659e-28,
+      "clean_holdout_difference": 6.2543823007705144e-15,
+      "failed": 0,
+      "max_cost_difference": 5.1514348342607263e-14,
+      "max_holdout_difference": 5.773159728050814e-15,
+      "successful": 512
+    },
+    "60-0.25-inlet-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 4.0057678839782555e-27,
+      "clean_holdout_difference": 7.121054392063774e-15,
+      "failed": 0,
+      "max_cost_difference": 4.3520742565306136e-14,
+      "max_holdout_difference": 2.6201263381153694e-14,
+      "successful": 512
+    },
+    "60-0.25-inlet_terminal-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 1.4844774090353176e-26,
+      "clean_holdout_difference": 3.867416733528559e-15,
+      "failed": 0,
+      "max_cost_difference": 3.552713678800501e-13,
+      "max_holdout_difference": 4.3298697960381105e-15,
+      "successful": 512
+    },
+    "60-0.25-inlet_terminal-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 1.120832934398302e-28,
+      "clean_holdout_difference": 4.233998586745402e-15,
+      "failed": 0,
+      "max_cost_difference": 3.552713678800501e-13,
+      "max_holdout_difference": 7.278899705198683e-15,
+      "successful": 512
+    },
+    "60-4-duplicate_inlet-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 1.0524637070812708e-26,
+      "clean_holdout_difference": 6.254382300770516e-15,
+      "failed": 0,
+      "max_cost_difference": 1.199040866595169e-12,
+      "max_holdout_difference": 7.802135673640187e-15,
+      "successful": 512
+    },
+    "60-4-duplicate_inlet-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 5.75661384823718e-26,
+      "clean_holdout_difference": 5.716310015230719e-15,
+      "failed": 0,
+      "max_cost_difference": 3.0020430585864233e-13,
+      "max_holdout_difference": 9.270362255620057e-15,
+      "successful": 512
+    },
+    "60-4-inlet-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 8.063440350329725e-27,
+      "clean_holdout_difference": 5.953253614658989e-15,
+      "failed": 0,
+      "max_cost_difference": 8.93507490218326e-13,
+      "max_holdout_difference": 7.723639436352236e-15,
+      "successful": 512
+    },
+    "60-4-inlet-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 2.6036723955368817e-26,
+      "clean_holdout_difference": 5.9464903251816645e-15,
+      "failed": 0,
+      "max_cost_difference": 6.036837696399289e-14,
+      "max_holdout_difference": 1.0880185641326534e-14,
+      "successful": 512
+    },
+    "60-4-inlet_terminal-0-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 8.413235835735102e-27,
+      "clean_holdout_difference": 5.577543803392953e-15,
+      "failed": 0,
+      "max_cost_difference": 8.917311333789257e-13,
+      "max_holdout_difference": 3.0489933494637356e-15,
+      "successful": 512
+    },
+    "60-4-inlet_terminal-1-0-0": {
+      "clean": 1,
+      "clean_cost_difference": 1.4922143727711191e-28,
+      "clean_holdout_difference": 3.056827813252496e-15,
+      "failed": 0,
+      "max_cost_difference": 8.881784197001252e-13,
+      "max_holdout_difference": 7.896461262646426e-15,
+      "successful": 512
+    }
+  },
+  "scope": "recompute at accepted parameters only, no claim of global optimality"
+}

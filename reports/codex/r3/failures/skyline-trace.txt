@@ -1,0 +1,18 @@
+  Time = 2.3505, Mass = 0.0886918, Tot iters = 3
+    iter: 0 normf: 0.0500711 norms: 0.000126822 time: 0
+    iter: 1 normf: 0.00567888 norms: 1.65247e-05 time: 0.001
+    iter: 2 normf: 1.34685e-06 norms: 3.38598e-09 time: 0
+    iter: 3 normf: 1.33562e-09 norms: 1.63508e-11 time: 0
+  Time = 2.351, Mass = 0.0900847, Tot iters = 3
+CHECK 4703 iter=0 solution bad 0 range -1..-1 peak 11.6459
+CHECK 4703 iter=0 rhsPre bad 0 range -1..-1 peak 14.8576
+CHECK 4703 iter=0 rhsPost bad 0 range -1..-1 peak 0.00466521
+REJECT PIVOT 131 val=7.8493100907905955e-11 eps=1e-10
+    iter: 0 normf: 0.0497134 norms: 0.000127106 time: 0.003
+DECOMPOSITION status=0 threshold=1e-10
+CHECK 4703 iter=0 increment bad 0 range -1..-1 peak 2.45441e+21
+CHECK 4703 iter=1 solution bad 0 range -1..-1 peak 2.45441e+21
+CHECK 4703 iter=1 rhsPre bad 90 range 132..221 peak 7.76977e+29
+CHECK 4703 iter=1 rhsPost bad 90 range 132..221 peak 7.76977e+29
+Calculated a NaN for the residual.
+Terminated.

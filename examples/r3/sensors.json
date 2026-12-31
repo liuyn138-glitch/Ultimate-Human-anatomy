@@ -1,0 +1,81 @@
+{
+  "schema": "healthhub.r3.sensor-study.v1",
+  "exploratory": true,
+  "primary_sha256": "5ab4960f98fc7558701cdbff30c4a160064cb4f047acf436200474e12867ee67",
+  "seed": 31032029,
+  "layout": [
+    "inlet",
+    "duplicate_inlet",
+    "inlet_terminal"
+  ],
+  "base_lag_ms": 5,
+  "stress_hz": 240,
+  "stress_extra_terminal_ms": [
+    -1,
+    0,
+    1
+  ],
+  "stress_second_mmHg": [
+    0.25,
+    4
+  ],
+  "parameter_order": [
+    "Rp",
+    "Rd",
+    "C",
+    "lag1_ms",
+    "c_m_s",
+    "lag2_ms"
+  ],
+  "lower": [
+    0.1,
+    0.1,
+    0.01,
+    -30,
+    3,
+    -30
+  ],
+  "upper": [
+    20,
+    20,
+    1,
+    30,
+    12,
+    30
+  ],
+  "initial": [
+    [
+      3,
+      9,
+      0.08,
+      0,
+      5,
+      0
+    ],
+    [
+      6,
+      6,
+      0.2,
+      -15,
+      9,
+      -15
+    ],
+    [
+      2,
+      10,
+      0.18,
+      15,
+      4,
+      15
+    ]
+  ],
+  "max_nfev": 160,
+  "tolerance": 1e-10,
+  "near_box_fraction": 0.000001,
+  "criterion": "2 ms is the primary SD target, used only as context. No additional pass condition on noise or bias.",
+  "diagnostics": {
+    "jacobian_relative": 0.000001,
+    "noiseless_forward_q_ml_s": 1e-8,
+    "baseline_bound_relative": 0.00001
+  }
+}

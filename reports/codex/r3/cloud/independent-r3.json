@@ -1,0 +1,93 @@
+{
+  "author_copy_discrepancies": [
+    {
+      "author_copy_pct": 2.95,
+      "case": "aorta",
+      "cloud_pct": 12.95,
+      "field": "q",
+      "metric": "dias",
+      "scheme": "STM"
+    }
+  ],
+  "carotid_56ms_comparison": {
+    "dp": {
+      "cloud_RMS_pct": 4.268022859589861,
+      "codex_RMS_pct": 4.2683623087451865,
+      "max_abs": 1.3915685592613691e-05,
+      "rms_abs": 4.168584188365489e-06,
+      "unit": "kPa"
+    },
+    "dr": {
+      "cloud_RMS_pct": 0.9997746979613383,
+      "codex_RMS_pct": 0.9994234245034657,
+      "max_abs": 6.225550198413199e-06,
+      "rms_abs": 3.030888719237009e-06,
+      "unit": "mm"
+    },
+    "p": {
+      "cloud_RMS_pct": 0.23715382457186385,
+      "codex_RMS_pct": 0.2372561921937062,
+      "max_abs": 4.033772499312249e-05,
+      "rms_abs": 1.804877583896301e-05,
+      "unit": "kPa"
+    },
+    "q": {
+      "cloud_RMS_pct": 0.28314350591177767,
+      "codex_RMS_pct": 0.2831840297878736,
+      "max_abs": 2.3387500126759164e-05,
+      "rms_abs": 7.182023106171684e-06,
+      "unit": "mL/s"
+    }
+  },
+  "changed": 601,
+  "cloud_profile_complete": true,
+  "cloud_sha": "97da092f48a77b826f2794b58d3b10685c11a30f",
+  "cloud_tests": 148,
+  "isolated_replay_r3_sha256": "e4a77618a8f99c61af840773a217c269491df39885edd132534a4c8f846dd300",
+  "largest_abs_difference": [
+    "/experiments/0/rows/0/orders/1",
+    7.984081593548353e-05,
+    1.9976930111498339,
+    1.9976131703338984
+  ],
+  "local_atlas_stage": "INCOMPLETE",
+  "local_complete_rejection": "missing independent stage",
+  "local_omissions": {
+    "scene": "BLOCKED: needs --candidate with renal.blend and --bpy",
+    "svoned": "BLOCKED_TOOL: svOneDSolver not supplied",
+    "viewer": "NOT_RUN: pass --viewer"
+  },
+  "local_summary": "PASS",
+  "matched_study_ids": [
+    "R3-1",
+    "R3-2",
+    "R3-3",
+    "R3-4",
+    "R3-5",
+    "R3-6",
+    "R3-7",
+    "R3-8",
+    "R3-9"
+  ],
+  "measurements": 9363,
+  "official_3D_max_abs_diff": {
+    "aorta": {
+      "dp": 0.0,
+      "dr": 0.0,
+      "p": 0.0,
+      "q": 0.0
+    },
+    "carotid": {
+      "dp": 0.0,
+      "dr": 0.0,
+      "p": 0.0,
+      "q": 0.0
+    }
+  },
+  "release_assessed": false,
+  "replay_tests": 148,
+  "same_bytes": false,
+  "skipped": 0,
+  "submitted_benchmark_sha256": "6a4927e565eb2dec1ae19716a97ab4858887bbff52c3f2e910a763d182b7f673",
+  "submitted_r3_sha256": "82637d4846fb0f23beb108bbcdfbc887ecc19a7e1c98821508a1be1b8868c986"
+}

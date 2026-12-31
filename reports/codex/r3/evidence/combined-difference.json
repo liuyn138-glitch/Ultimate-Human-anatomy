@@ -1,0 +1,15 @@
+{
+  "propagation.png": {
+    "box_inclusive_xy": [
+      964,
+      741,
+      964,
+      741
+    ],
+    "changed_pixels": 1,
+    "combined": "1100e9b89e2d40674e3f6fd71156b3bd9a1ed8f2d75670f755166a12b8f6fd37",
+    "max_abs_channel": 1,
+    "mean_abs_channel": 1.382804548873844e-07,
+    "original": "7c58b65c1274df790af8a05d3f96154465bf2788db685c9bbbb8cb3618dd5bf8"
+  }
+}

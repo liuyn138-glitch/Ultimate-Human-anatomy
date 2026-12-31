@@ -1,0 +1,10 @@
+test_closed (__main__.TestDenominator.test_closed) ... ok
+test_disjoint (__main__.TestDenominator.test_disjoint) ... ok
+test_pressure_normalization (__main__.TestDenominator.test_pressure_normalization) ... ok
+test_small (__main__.TestDenominator.test_small) ... ok
+test_strictly_between_integers (__main__.TestDenominator.test_strictly_between_integers) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

@@ -1,0 +1,47 @@
+{
+  "equal_export_audit_sha256": "8f7e8db209c4281ef74ad0cacd49747084e10cae6a1160213a9967bf85185e32",
+  "identical_downloads": 14,
+  "matching_layout_records": 16,
+  "offline_browsers": {
+    "chrome": "159.0.8154.113",
+    "edge": "159.0.4402.78"
+  },
+  "screenshot_comparison": {
+    "clock-flow.png": {
+      "changed_pixels": 0,
+      "edge_reference": "platform/clock-flow.png",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0
+    },
+    "identifiability.png": {
+      "changed_pixels": 0,
+      "edge_reference": "platform/identifiability.png",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0
+    },
+    "mobile.png": {
+      "changed_pixels": 33098,
+      "edge_reference": "evidence/second-mobile.png",
+      "max_abs_channel": 2,
+      "mean_abs_channel": 0.010373116397212783
+    },
+    "models.png": {
+      "changed_pixels": 0,
+      "edge_reference": "platform/models.png",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0
+    },
+    "propagation.png": {
+      "changed_pixels": 0,
+      "edge_reference": "platform/propagation.png",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0
+    },
+    "validation.png": {
+      "changed_pixels": 0,
+      "edge_reference": "platform/validation.png",
+      "max_abs_channel": 0,
+      "mean_abs_channel": 0.0
+    }
+  }
+}

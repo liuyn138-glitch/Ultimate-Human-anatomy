@@ -1,0 +1,4 @@
+Time = 2.351, Mass = 0.0900847, Tot iters = 3
+    iter: 0 normf: 0.0497134 norms: 0.000127106 time: 0.001
+Calculated a NaN for the residual.
+Terminated.

@@ -1,0 +1,172 @@
+{
+  "compared": 4256,
+  "complete": [
+    {
+      "benchmark": "carotid",
+      "common_max": "1100.21634641005055610617885963",
+      "common_min": "1098.82934946544016793129851458",
+      "cycles_back": 0,
+      "empty": false,
+      "gained": [],
+      "greatest_integer": 1100,
+      "least_positive_integer": 1099,
+      "lost": [],
+      "max_source": "McC.dp",
+      "min_source": "STM.dp",
+      "mode": "circular",
+      "n": 1100,
+      "n_count": 24,
+      "n_minus_one_count": 24,
+      "shift": 56
+    },
+    {
+      "benchmark": "carotid",
+      "common_max": "1100.21634669688466136279069659",
+      "common_min": "1098.87000142265976897640143665",
+      "cycles_back": 0,
+      "empty": false,
+      "gained": [],
+      "greatest_integer": 1100,
+      "least_positive_integer": 1099,
+      "lost": [],
+      "max_source": "McC.dp",
+      "min_source": "STM.dp",
+      "mode": "contiguous",
+      "n": 1100,
+      "n_count": 24,
+      "n_minus_one_count": 24,
+      "shift": 56
+    },
+    {
+      "benchmark": "carotid",
+      "common_max": "1100.21619434552148979201380647",
+      "common_min": "1098.85560004199523615943629508",
+      "cycles_back": 1,
+      "empty": false,
+      "gained": [],
+      "greatest_integer": 1100,
+      "least_positive_integer": 1099,
+      "lost": [],
+      "max_source": "McC.dp",
+      "min_source": "STM.dp",
+      "mode": "circular",
+      "n": 1100,
+      "n_count": 24,
+      "n_minus_one_count": 24,
+      "shift": 56
+    },
+    {
+      "benchmark": "carotid",
+      "common_max": "1100.21619716644477989352788981",
+      "common_min": "1098.85560004199523615943629508",
+      "cycles_back": 1,
+      "empty": false,
+      "gained": [],
+      "greatest_integer": 1100,
+      "least_positive_integer": 1099,
+      "lost": [],
+      "max_source": "McC.dp",
+      "min_source": "STM.dp",
+      "mode": "contiguous",
+      "n": 1100,
+      "n_count": 24,
+      "n_minus_one_count": 24,
+      "shift": 56
+    },
+    {
+      "benchmark": "aorta",
+      "common_max": "954.388180230411405082914282990",
+      "common_min": "954.373389454544613268060853543",
+      "cycles_back": 0,
+      "empty": false,
+      "gained": [
+        "FEM.q",
+        "LCG.dr",
+        "LCG.dp",
+        "McC.dp",
+        "STM.q"
+      ],
+      "greatest_integer": null,
+      "least_positive_integer": null,
+      "lost": [
+        "FVM.dr",
+        "McC.p"
+      ],
+      "max_source": "McC.dp",
+      "min_source": "McC.p",
+      "mode": "circular",
+      "n": 955,
+      "n_count": 19,
+      "n_minus_one_count": 22,
+      "shift": 57
+    },
+    {
+      "benchmark": "aorta",
+      "common_max": "954.388117111183278318302713351",
+      "common_min": "954.371713662006183906261598764",
+      "cycles_back": 1,
+      "empty": false,
+      "gained": [
+        "FEM.q",
+        "LCG.dr",
+        "LCG.dp",
+        "McC.dp",
+        "STM.q"
+      ],
+      "greatest_integer": null,
+      "least_positive_integer": null,
+      "lost": [
+        "FVM.dr",
+        "McC.p"
+      ],
+      "max_source": "McC.dp",
+      "min_source": "McC.p",
+      "mode": "circular",
+      "n": 955,
+      "n_count": 19,
+      "n_minus_one_count": 22,
+      "shift": 57
+    },
+    {
+      "benchmark": "aorta",
+      "common_max": "954.388117112552729728781802203",
+      "common_min": "954.372077916828759588618677621",
+      "cycles_back": 1,
+      "empty": false,
+      "gained": [
+        "FEM.q",
+        "LCG.dr",
+        "LCG.dp",
+        "McC.dp",
+        "STM.q"
+      ],
+      "greatest_integer": null,
+      "least_positive_integer": null,
+      "lost": [
+        "FVM.dr",
+        "McC.p"
+      ],
+      "max_source": "McC.dp",
+      "min_source": "McC.p",
+      "mode": "contiguous",
+      "n": 955,
+      "n_count": 19,
+      "n_minus_one_count": 22,
+      "shift": 57
+    }
+  ],
+  "exploratory": true,
+  "gaps_confirmed": 22,
+  "incomplete": [
+    {
+      "available_rms": 0,
+      "benchmark": "aorta",
+      "cycles_back": 0,
+      "mode": "contiguous",
+      "n": 955,
+      "shift": 57
+    }
+  ],
+  "max_abs_diff_pp": 6.394884621840902e-14,
+  "units": "percent errors, denominator dimensionless, rational tests with decimal display"
+}

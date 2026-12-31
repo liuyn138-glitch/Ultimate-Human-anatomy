@@ -1,0 +1,284 @@
+{
+  "schema": "healthhub.r3.protocol.v1",
+  "base": "13543359d8a6a542e168f71dfe03ff4abfd4b856",
+  "units": {
+    "Pa_per_mmHg": 133.322387415,
+    "m3_per_mL": 0.000001,
+    "m_per_mm": 0.001
+  },
+  "solver": {
+    "cells": [
+      50,
+      100,
+      200,
+      400
+    ],
+    "design_cfl": 0.55,
+    "fail_cfl": 0.85,
+    "dt_divisors": [
+      1,
+      2,
+      4
+    ],
+    "max_relaxation_step": 0.3,
+    "limit_mach": 0.95,
+    "bc_scaled_abs": 1e-12,
+    "max_newton": 16,
+    "periodic_scaled": 1e-8,
+    "max_cycles": 32,
+    "volume_relative": 0.000001,
+    "prefix_relative": 0.000001,
+    "step_relative": 0.000001
+  },
+  "pulse": {
+    "name": "Boileau 2015 single pulse",
+    "L_m": 10,
+    "rd_m": 0.01,
+    "rho": 1050,
+    "h_m": 0.0015,
+    "E_Pa": 400000,
+    "mu_Pa_s": [
+      0,
+      0.004
+    ],
+    "zeta": 9,
+    "pd_Pa": 0,
+    "pe_Pa": 0,
+    "pv_Pa": 0,
+    "peak_m3_s": 0.000001,
+    "peak_s": 0.05,
+    "gamma_per_s2": 10000,
+    "until_s": 2,
+    "design_speed": 6.5,
+    "cells": [
+      800,
+      1600,
+      3200,
+      6400
+    ],
+    "snapshot_s": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.1,
+      1.3,
+      1.5
+    ],
+    "arrival_rel": 0.01,
+    "reflection_ratio": 0.01,
+    "amplitude_loss_paper": 0.009,
+    "viscous_peak_vs_asymptote": 0.03
+  },
+  "carotid": {
+    "name": "Boileau 2015 common carotid artery",
+    "L_m": 0.126,
+    "rd_m": 0.003,
+    "h_m": 0.0003,
+    "rho": 1060,
+    "mu_Pa_s": 0.004,
+    "zeta": 2,
+    "E_Pa": 700000,
+    "pd_Pa": 10933,
+    "pe_Pa": 0,
+    "pv_Pa": 0,
+    "Rp_SI": 248750000,
+    "Rd_SI": 1869700000,
+    "C_SI": 1.7529e-10,
+    "design_speed": 9,
+    "period_s": 1.1,
+    "add_s": 0.055,
+    "negative_control_s": 0,
+    "reported_cycle": 9,
+    "n_samples": 1100,
+    "local_RMS_percent": {
+      "p": 1,
+      "q": 1,
+      "dr": 1.25,
+      "dp": 5
+    },
+    "printed_summary_percent": {
+      "p": 1,
+      "q": 1,
+      "dr": 1,
+      "dp": 5
+    }
+  },
+  "renal": {
+    "name": "C synthetic single branch",
+    "L_m": 0.08,
+    "rd_m": 0.003,
+    "h_m": 0.0003,
+    "rho": 1060,
+    "mu_Pa_s": 0.004,
+    "zeta": 2,
+    "c_d_m_s": 6,
+    "pd_mmHg": 95,
+    "pe_mmHg": 0,
+    "pv_mmHg": 5,
+    "mean_q_ml_s": 7.5,
+    "Rp": 4,
+    "Rd": 8,
+    "C": 0.12,
+    "period_s": 1,
+    "design_speed": 9,
+    "pressure_drive_mmHg": [
+      [
+        1,
+        15,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ],
+      [
+        7,
+        3,
+        0.4
+      ]
+    ],
+    "flow_drive_ml_s": [
+      [
+        1,
+        2.5,
+        0
+      ],
+      [
+        2,
+        0.8,
+        0
+      ],
+      [
+        7,
+        0.6,
+        0.4
+      ]
+    ],
+    "samples": 1200,
+    "small_signal_multiplier": 0.001,
+    "small_gain_error": 0.01,
+    "small_phase_deg": 1,
+    "reflection_factors": [
+      0.5,
+      1,
+      3
+    ],
+    "isolated_pulse_peak_s": 0.005,
+    "isolated_pulse_width_s": 0.0015,
+    "isolated_pulse_end_s": 0.045
+  },
+  "decision": {
+    "lengths_mm": [
+      5,
+      20,
+      80,
+      160,
+      320
+    ],
+    "frequencies_Hz": [
+      0.01,
+      0.1,
+      1,
+      2,
+      7,
+      15,
+      30
+    ],
+    "Rp": [
+      1,
+      4,
+      8
+    ],
+    "fraction_x": [
+      0,
+      0.5,
+      1
+    ],
+    "gain_relative": 0.03,
+    "phase_deg": 3,
+    "mean_relative": 0.01,
+    "delay_uncertainty_ms": [
+      0,
+      5
+    ],
+    "zero_abs": 1e-12
+  },
+  "clock": {
+    "old_seed": 30112026,
+    "seed": 31032027,
+    "repeat": 512,
+    "noise_q_ml_s": 0.1,
+    "delays_ms": [
+      0,
+      5
+    ],
+    "rates_Hz": [
+      60,
+      240
+    ],
+    "fit_frequencies_Hz": [
+      1,
+      2
+    ],
+    "holdout_Hz": 7,
+    "second_mmHg": [
+      0,
+      0.25,
+      4
+    ],
+    "svd_ratio": 1e-10,
+    "delay_scale_ms": 10,
+    "max_sd_ms": 2,
+    "range_ms": [
+      -30,
+      30
+    ],
+    "old_target_bias_percent": 12.05,
+    "old_abs_tolerance_pp": 0.02,
+    "old_fit_residual": 1e-12
+  },
+  "common_clock": {
+    "x_m": [
+      0.04,
+      0.08
+    ],
+    "speed_m_s": 6,
+    "delta_ms": 5,
+    "range_m_s": [
+      3,
+      12
+    ],
+    "pulse_t0_s": 0.05,
+    "gaussian_scale_s": 0.009,
+    "window_s": 0.2,
+    "rate_Hz": [
+      1000,
+      4000
+    ],
+    "noise_relative": 0.01,
+    "seed": 31032028,
+    "repeat": 1024,
+    "noiseless_error_ms": 0.02,
+    "wrap_Hz": 100
+  },
+  "lab": {
+    "samples": 401,
+    "locations": 81,
+    "spatial_cells": 240,
+    "pulse_separation_ms": 50,
+    "reflected_Rp_factors": [
+      0.25,
+      1,
+      3
+    ],
+    "clock_min_ms": -10,
+    "clock_max_ms": 10,
+    "speed_m_s": 6,
+    "gaussian_peak_s": 0.009,
+    "gaussian_width_s": 0.0035,
+    "gaussian_peak_ml_s": 3
+  }
+}

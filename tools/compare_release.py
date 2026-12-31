@@ -159,7 +159,11 @@ BASELINE = dict(atlas=31, conservation=18, cross_audit=2, fault_injection=12,
                 identifiability=5, reference=27)
 SUITES = {"cloud-rc": BASELINE, "v0.1.0": dict(BASELINE, regulation=16),
           "pr6": dict(BASELINE, regulation=20, self_intersection=4),
-          "r2": dict(BASELINE, regulation=20, self_intersection=4, bayes=13)}
+          "r2": dict(BASELINE, regulation=20, self_intersection=4, bayes=13),
+          "r3": dict(BASELINE, regulation=20, self_intersection=4, bayes=13, artery=11, boileau=5),
+          "r4": dict(BASELINE, regulation=20, self_intersection=4, bayes=13, artery=11, boileau=5, lumen=14)}
+# Only the additional synthetic tests in the planning commit. No measured R5 stage.
+SUITES["r5-pilot"] = dict(SUITES["r4"], renal_pulse=5)
 
 
 def check_suite(obj, profile, *, preflight=False, complete=False):
@@ -169,10 +173,18 @@ def check_suite(obj, profile, *, preflight=False, complete=False):
             "faults", "identifiability", "scene"}
     if profile != "cloud-rc":
         core.add("r1")
-    if profile == "r2":
+    if profile in {"r2", "r3", "r4", "r5-pilot"}:
         core.add("r2")
+    if profile in {"r3", "r4", "r5-pilot"}:
+        core.add("r3")
     optional = {"svzerod": {"svzerod"}, "viewer": {"viewer/browser", "viewer/build", "viewer/unit"}}
+    if profile in {"r3", "r4", "r5-pilot"}:
+        optional["svoned"] = {"svoned"}
+    if profile in {"r4", "r5-pilot"}:
+        optional.update(r4={"r4"}, vmtk={"vmtk"})
     omissions = set(obj["not_run"])
+    if profile in {"r4", "r5-pilot"}:
+        require("r4" not in omissions or "vmtk" in omissions, "VMTK without CT study")
     require(omissions <= optional.keys() and not (complete and omissions), "missing independent stage")
     for task, group in optional.items():
         if task not in omissions:
@@ -221,7 +233,7 @@ def audit_set(folder, body_dir, renal_dir, body_scene, preflight, profile, compl
     reference = read(CLOUD/"reproduction.json")
     check_suite(reference, "cloud-rc", complete=True)
     check_suite(suite, profile, preflight=preflight, complete=complete)
-    if profile == "r2" and "viewer" not in suite["not_run"]:
+    if profile in {"r2", "r3", "r4", "r5-pilot"} and "viewer" not in suite["not_run"]:
         check_r2_browser(read(renal_dir/"browser.json"))
     require(not reference["not_run"] and read(CLOUD/"browser.json")["passed"] == 28
             and not read(CLOUD/"body-viewer.json")["errors"], "cloud coverage")
@@ -236,10 +248,10 @@ def main():
     for name in ["rc", "build", "body", "renal", "body-scene", "out"]:
         parser.add_argument("--"+name, type=Path, required=True)
     parser.add_argument("--packaged", type=Path, help="Omit only during preflight, before SHA256SUMS exists")
-    parser.add_argument("--suite", choices=("v0.1.0", "pr6", "r2"),
+    parser.add_argument("--suite", choices=("v0.1.0", "pr6", "r2", "r3", "r4", "r5-pilot"),
                         default="r2" if (ROOT/"validation/test_bayes.py").is_file() else "pr6",
-                        help="Match a reviewed suite. Use v0.1.0 for 111 tests, pr6 for 119 or r2 for 132.")
-    parser.add_argument("--complete", action="store_true", help="Require svZeroDSolver and all viewer stages")
+                        help="Match a reviewed suite of 111, 119, 132, 148, 162 or 167 tests in order.")
+    parser.add_argument("--complete", action="store_true", help="Require all optional stages including svoned from r3, plus r4/vmtk from r4")
     a = parser.parse_args()
     report = compare_files(a.rc, a.build)
     if a.packaged is not None:

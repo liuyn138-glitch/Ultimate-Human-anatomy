@@ -1,0 +1,224 @@
+{
+  "assumed_flow_sd_ml_s": 0.1,
+  "clinical_use": false,
+  "drive": "90 + 15 sin(2πt) [+ 4 sin(4πt)] mmHg",
+  "dt_s": 0.004166666666666667,
+  "local_information": [
+    {
+      "delay_sd_ms": null,
+      "log_parameter_sd_x100": null,
+      "rank": 3,
+      "second_amplitude_mmHg": 0.0
+    },
+    {
+      "delay_sd_ms": 16.456548461440217,
+      "log_parameter_sd_x100": [
+        6.863616356391519,
+        3.4341022304281745,
+        35.49220675659553
+      ],
+      "rank": 4,
+      "second_amplitude_mmHg": 0.25
+    },
+    {
+      "delay_sd_ms": 4.117092734313685,
+      "log_parameter_sd_x100": [
+        1.7419751911442953,
+        0.8799852535077858,
+        8.96172058362057
+      ],
+      "rank": 4,
+      "second_amplitude_mmHg": 1.0
+    },
+    {
+      "delay_sd_ms": 2.0632682445332273,
+      "log_parameter_sd_x100": [
+        0.910559839347601,
+        0.4722781367059634,
+        4.619696942193857
+      ],
+      "rank": 4,
+      "second_amplitude_mmHg": 2.0
+    },
+    {
+      "delay_sd_ms": 1.0410243346768338,
+      "log_parameter_sd_x100": [
+        0.5216848612641087,
+        0.2895690559629183,
+        2.567735637140971
+      ],
+      "rank": 4,
+      "second_amplitude_mmHg": 4.0
+    },
+    {
+      "delay_sd_ms": 0.5388836790179069,
+      "log_parameter_sd_x100": [
+        0.3415552038835774,
+        0.21238594951572928,
+        1.6999790624721849
+      ],
+      "rank": 4,
+      "second_amplitude_mmHg": 8.0
+    }
+  ],
+  "noise_free": [
+    {
+      "single_tone_impedance_residual": 9.930136612989092e-16,
+      "single_tone_zero_delay_bias_percent": [
+        -4.53902332376015,
+        2.269511661880075,
+        -17.787134876589008
+      ],
+      "true_delay_ms": -10,
+      "two_tone_free_delay_max_error": 4.440892098500626e-16,
+      "two_tone_free_delay_misfit": 8.153617012557802e-26,
+      "two_tone_zero_delay_misfit": 93.27223459134932
+    },
+    {
+      "single_tone_impedance_residual": 0.0,
+      "single_tone_zero_delay_bias_percent": [
+        -2.1778929721977924,
+        1.0889464860988962,
+        -9.746104911344066
+      ],
+      "true_delay_ms": -5,
+      "two_tone_free_delay_max_error": 4.440892098500626e-16,
+      "two_tone_free_delay_misfit": 2.1927867974815313e-26,
+      "two_tone_zero_delay_misfit": 23.19391773195855
+    },
+    {
+      "single_tone_impedance_residual": 4.440892098500626e-16,
+      "single_tone_zero_delay_bias_percent": [
+        -0.8486004920265966,
+        0.4243002460132983,
+        -4.135888356630546
+      ],
+      "true_delay_ms": -2,
+      "two_tone_free_delay_max_error": 4.440892098500626e-16,
+      "two_tone_free_delay_misfit": 7.839305245633805e-26,
+      "two_tone_zero_delay_misfit": 3.69898331320442
+    },
+    {
+      "single_tone_impedance_residual": 2.220446049250313e-16,
+      "single_tone_zero_delay_bias_percent": [
+        -0.42049476884633563,
+        0.21024738442316782,
+        -2.110765017293692
+      ],
+      "true_delay_ms": -1,
+      "two_tone_free_delay_max_error": 4.440892098500626e-16,
+      "two_tone_free_delay_misfit": 0.0,
+      "two_tone_zero_delay_misfit": 0.9237413792878975
+    },
+    {
+      "single_tone_impedance_residual": 0.0,
+      "single_tone_zero_delay_bias_percent": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "true_delay_ms": 0,
+      "two_tone_free_delay_max_error": 2.220446049250313e-16,
+      "two_tone_free_delay_misfit": 7.788460695101982e-26,
+      "two_tone_zero_delay_misfit": 1.9672218823948982e-26
+    },
+    {
+      "single_tone_impedance_residual": 8.881784197001252e-16,
+      "single_tone_zero_delay_bias_percent": [
+        0.4128161803368613,
+        -0.20640809016843065,
+        2.201907595625574
+      ],
+      "true_delay_ms": 1,
+      "two_tone_free_delay_max_error": 1.0842021724855044e-18,
+      "two_tone_free_delay_misfit": 0.0,
+      "two_tone_zero_delay_misfit": 0.9217352487693344
+    },
+    {
+      "single_tone_impedance_residual": 9.930136612989092e-16,
+      "single_tone_zero_delay_bias_percent": [
+        0.8178871114317365,
+        -0.40894355571586827,
+        4.500944561630638
+      ],
+      "true_delay_ms": 2,
+      "two_tone_free_delay_max_error": 4.440892098500626e-16,
+      "two_tone_free_delay_misfit": 6.748458525132872e-28,
+      "two_tone_zero_delay_misfit": 3.682939267810754
+    },
+    {
+      "single_tone_impedance_residual": 2.220446049250313e-16,
+      "single_tone_zero_delay_bias_percent": [
+        1.985976924358246,
+        -0.992988462179123,
+        12.049194661502582
+      ],
+      "true_delay_ms": 5,
+      "two_tone_free_delay_max_error": 4.440892098500626e-16,
+      "two_tone_free_delay_misfit": 2.2038801539612017e-26,
+      "two_tone_zero_delay_misfit": 22.943777048431574
+    },
+    {
+      "single_tone_impedance_residual": 0.0,
+      "single_tone_zero_delay_bias_percent": [
+        3.771967016524802,
+        -1.885983508262401,
+        27.32026575894
+      ],
+      "true_delay_ms": 10,
+      "two_tone_free_delay_max_error": 4.440892098500626e-16,
+      "two_tone_free_delay_misfit": 7.713176093575885e-26,
+      "two_tone_zero_delay_misfit": 91.28684282027488
+    }
+  ],
+  "parameters": [
+    "ln Rp",
+    "ln Rd",
+    "ln C",
+    "delay_s"
+  ],
+  "repetitions": {
+    "delay_error_mean_ms": -0.011239278891591013,
+    "delay_sd_ms": 1.045174178678414,
+    "fixed_width_coverage": [
+      0.955810546875,
+      0.955078125,
+      0.947998046875,
+      0.943115234375
+    ],
+    "fixed_zero_delay_median_bias_percent": [
+      1.989437116334214,
+      -0.9954751189902855,
+      12.857216037053876
+    ],
+    "fixed_zero_delay_median_misfit": 23.910341576274714,
+    "frequency_pair_Hz": [
+      1,
+      2
+    ],
+    "iterations": 8,
+    "log_parameter_sd_x100": [
+      0.5099809367270866,
+      0.28399168956605253,
+      2.573220329212293
+    ],
+    "median_misfit": 0.4572280878776628,
+    "samples": 4096,
+    "sd_over_local_bound": [
+      0.977565144388775,
+      0.9807390800846483,
+      1.002136003407823,
+      1.0039863083535587
+    ],
+    "truth_delay_ms": 5
+  },
+  "schema": "healthhub.delay.v1",
+  "scope": "Known pressure and amplitudes, continuous impedances, one synthetic cycle. Local fits only.",
+  "seed": 30112026,
+  "synthetic": true,
+  "theta": [
+    4.0,
+    8.0,
+    0.12
+  ]
+}

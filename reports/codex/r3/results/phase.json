@@ -1,0 +1,653 @@
+{
+  "full_resolution_truth_sha256": "d95c7440277163a1ef26cf10ae8c714e055282b9b050d83c77e9ebf3b4123d9b",
+  "max_abs_refined_time_ms": 7.946634699193713e-08,
+  "max_abs_vs_fine_ms": 4.473601327332272e-06,
+  "max_composition_residual_ms": 9.93598107436322e-15,
+  "max_sampled_lag_error_ms": 2.9711396987153194e-07,
+  "nonlinear_device": [
+    {
+      "assumed_sync": [
+        3.8892007548040084,
+        8.032392728624108,
+        0.1164950552530044,
+        0.0
+      ],
+      "delta_ms": 0,
+      "estimate": [
+        3.8895626477955867,
+        8.032030072849611,
+        0.11659210517291627,
+        -0.03380447989928071
+      ],
+      "estimated_minus_device_ms": -0.03380447989928071,
+      "fit": "converged",
+      "fit_assumed_sync": "converged",
+      "forecast_rel": 0.04131550760448837,
+      "hz": 60,
+      "physical_hash": "371e4c616e18c5dde09e6384a96dfd3494b35ef6cd015b337ff07a41f027cdf6",
+      "recorded_hash": "371e4c616e18c5dde09e6384a96dfd3494b35ef6cd015b337ff07a41f027cdf6",
+      "score": 0.9280417326451449,
+      "score_assumed_sync": 0.9284819784819599,
+      "shifts": {
+        "in_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 26.625361203270923
+        },
+        "in_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 26.148644029011486
+        },
+        "in_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 43.68750254733578
+        },
+        "mid_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0003664275046302,
+            "lag_ms": 2.469534700288251,
+            "magnitude_abs": 31.044563858692236,
+            "phase_deg": -0.8890324921037704
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 22.19352378144392
+        },
+        "mid_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0119452385783068,
+            "lag_ms": 2.5330245645078664,
+            "magnitude_abs": 18.225032653935916,
+            "phase_deg": -1.8237776864456636
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": 3.797226458184341e-15,
+            "magnitude_abs": 0.0,
+            "phase_deg": -2.7340030498927257e-15
+          },
+          "relative_qp_deg": 18.45700952535267
+        },
+        "mid_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.1162331701906116,
+            "lag_ms": 3.0174857382844698,
+            "magnitude_abs": 72.81391757636929,
+            "phase_deg": -7.604064060476865
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 30.736145982112305
+        },
+        "out_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 0.9992636728786884,
+            "lag_ms": 4.803212093450091,
+            "magnitude_abs": 60.34744261274473,
+            "phase_deg": -1.7291563536420325
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 17.323897517247556
+        },
+        "out_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0178474292544064,
+            "lag_ms": 4.904823373770812,
+            "magnitude_abs": 34.49556562299174,
+            "phase_deg": -3.531472829114985
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 9.39898282170211
+        },
+        "out_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.1556737637152208,
+            "lag_ms": 5.448121890303798,
+            "magnitude_abs": 120.17273126978671,
+            "phase_deg": -13.72926716356557
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 2.7595093037913783
+        }
+      }
+    },
+    {
+      "assumed_sync": [
+        3.9376657639002453,
+        7.983843597002401,
+        0.13258574151774716,
+        0.0
+      ],
+      "delta_ms": 5,
+      "estimate": [
+        3.889562647160326,
+        8.032030070461921,
+        0.11659210544310308,
+        4.966195292364996
+      ],
+      "estimated_minus_device_ms": -0.03380470763500387,
+      "fit": "converged",
+      "fit_assumed_sync": "converged",
+      "forecast_rel": 0.041315500919342045,
+      "hz": 60,
+      "physical_hash": "371e4c616e18c5dde09e6384a96dfd3494b35ef6cd015b337ff07a41f027cdf6",
+      "recorded_hash": "319a24790b40b809b3cafd6354109f742838cd8c73f9c94e3ac8b158f7bfde6e",
+      "score": 0.9280419052884752,
+      "score_assumed_sync": 10.266654584348412,
+      "shifts": {
+        "in_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000002778675,
+            "lag_ms": 4.999999870551344,
+            "magnitude_abs": 1.1734565746863478e-07,
+            "phase_deg": -1.7999999533984838
+          },
+          "relative_qp_deg": 24.825361249872437
+        },
+        "in_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000014276558,
+            "lag_ms": 4.99999977024865,
+            "magnitude_abs": 7.184829119462111e-08,
+            "phase_deg": -3.5999998345790276
+          },
+          "relative_qp_deg": 22.548644194432455
+        },
+        "in_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000020483377,
+            "lag_ms": 4.999999969554737,
+            "magnitude_abs": 3.081427464308025e-07,
+            "phase_deg": -12.599999923277936
+          },
+          "relative_qp_deg": 31.08750262405785
+        },
+        "mid_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0003664275046302,
+            "lag_ms": 2.469534700288251,
+            "magnitude_abs": 31.044563858692236,
+            "phase_deg": -0.8890324921037704
+          },
+          "q_instrument": {
+            "gain_ratio": 1.000000000242071,
+            "lag_ms": 4.999999849224294,
+            "magnitude_abs": 1.1254224010303285e-07,
+            "phase_deg": -1.7999999457207458
+          },
+          "relative_qp_deg": 20.393523835723173
+        },
+        "mid_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0119452385783068,
+            "lag_ms": 2.5330245645078664,
+            "magnitude_abs": 18.225032653935916,
+            "phase_deg": -1.8237776864456636
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000010036671,
+            "lag_ms": 4.99999973228481,
+            "magnitude_abs": 6.6780383609363e-08,
+            "phase_deg": -3.599999807245063
+          },
+          "relative_qp_deg": 14.857009718107618
+        },
+        "mid_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.1162331701906116,
+            "lag_ms": 3.0174857382844698,
+            "magnitude_abs": 72.81391757636929,
+            "phase_deg": -7.604064060476865
+          },
+          "q_instrument": {
+            "gain_ratio": 1.000000002016548,
+            "lag_ms": 4.999999939994654,
+            "magnitude_abs": 2.3297119860394868e-07,
+            "phase_deg": -12.59999984878653
+          },
+          "relative_qp_deg": 18.136146133325774
+        },
+        "out_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 0.9992636728786884,
+            "lag_ms": 4.803212093450091,
+            "magnitude_abs": 60.34744261274473,
+            "phase_deg": -1.7291563536420325
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000001881422,
+            "lag_ms": 4.999999826693611,
+            "magnitude_abs": 1.0862391036822002e-07,
+            "phase_deg": -1.7999999376097
+          },
+          "relative_qp_deg": 15.523897579637858
+        },
+        "out_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0178474292544064,
+            "lag_ms": 4.904823373770812,
+            "magnitude_abs": 34.49556562299174,
+            "phase_deg": -3.531472829114985
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000003622453,
+            "lag_ms": 4.99999970288603,
+            "magnitude_abs": 6.341978951081173e-08,
+            "phase_deg": -3.5999997860779414
+          },
+          "relative_qp_deg": 5.798983035624168
+        },
+        "out_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.1556737637152208,
+            "lag_ms": 5.448121890303798,
+            "magnitude_abs": 120.17273126978671,
+            "phase_deg": -13.72926716356557
+          },
+          "q_instrument": {
+            "gain_ratio": 1.000000000442823,
+            "lag_ms": 4.999999905732937,
+            "magnitude_abs": 1.93451877426589e-07,
+            "phase_deg": -12.599999762447004
+          },
+          "relative_qp_deg": -9.840490458655625
+        }
+      }
+    },
+    {
+      "assumed_sync": [
+        3.889200753084624,
+        8.03239272870129,
+        0.11649505505040407,
+        0.0
+      ],
+      "delta_ms": 0,
+      "estimate": [
+        3.889562647308252,
+        8.032030071692152,
+        0.11659210530059934,
+        -0.033804594965680536
+      ],
+      "estimated_minus_device_ms": -0.033804594965680536,
+      "fit": "converged",
+      "fit_assumed_sync": "converged",
+      "forecast_rel": 0.041315504393840206,
+      "hz": 240,
+      "physical_hash": "7f0d3f415f89b33135a56b7114b82f0da49017c10d40aa2a22bd23a6d1ccb5f8",
+      "recorded_hash": "7f0d3f415f89b33135a56b7114b82f0da49017c10d40aa2a22bd23a6d1ccb5f8",
+      "score": 3.7121672698633117,
+      "score_assumed_sync": 3.7139282652004546,
+      "shifts": {
+        "in_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -8.065690339137698e-15,
+            "magnitude_abs": 0.0,
+            "phase_deg": 2.903648522089571e-15
+          },
+          "relative_qp_deg": 26.625361227923005
+        },
+        "in_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 26.14864411360148
+        },
+        "in_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 43.687502591251594
+        },
+        "mid_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0003664274980357,
+            "lag_ms": 2.469534699071101,
+            "magnitude_abs": 31.0445638420275,
+            "phase_deg": -0.8890324916655963
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 22.193523810150086
+        },
+        "mid_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0119452385873837,
+            "lag_ms": 2.533024562565715,
+            "magnitude_abs": 18.225032646050522,
+            "phase_deg": -1.8237776850473149
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 18.457009624548814
+        },
+        "mid_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.116233170198073,
+            "lag_ms": 3.0174857380913305,
+            "magnitude_abs": 72.8139175707425,
+            "phase_deg": -7.6040640599901534
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 30.73614606945601
+        },
+        "out_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 0.9992636728696859,
+            "lag_ms": 4.803212090845091,
+            "magnitude_abs": 60.34744257834063,
+            "phase_deg": -1.7291563527042326
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": 4.6940502660624976e-15,
+            "magnitude_abs": 0.0,
+            "phase_deg": -1.689858095782499e-15
+          },
+          "relative_qp_deg": 17.323897550175822
+        },
+        "out_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0178474292637416,
+            "lag_ms": 4.904823369761434,
+            "magnitude_abs": 34.49556560342051,
+            "phase_deg": -3.5314728262282324
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 9.398982933924044
+        },
+        "out_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.1556737637267815,
+            "lag_ms": 5.44812188986393,
+            "magnitude_abs": 120.1727312574389,
+            "phase_deg": -13.729267162457102
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "relative_qp_deg": 2.7595094365507666
+        }
+      }
+    },
+    {
+      "assumed_sync": [
+        3.937665764140089,
+        7.983843597305832,
+        0.13258574161427056,
+        0.0
+      ],
+      "delta_ms": 5,
+      "estimate": [
+        3.8895626469846003,
+        8.032030071182083,
+        0.11659210539422966,
+        4.966195336491058
+      ],
+      "estimated_minus_device_ms": -0.03380466350894196,
+      "fit": "converged",
+      "fit_assumed_sync": "converged",
+      "forecast_rel": 0.041315502235640955,
+      "hz": 240,
+      "physical_hash": "7f0d3f415f89b33135a56b7114b82f0da49017c10d40aa2a22bd23a6d1ccb5f8",
+      "recorded_hash": "951e58a0edcc890c4ae8138a5c0b893c8a875d59a2d2ff9964ea14e6a69a99f4",
+      "score": 3.712167447742282,
+      "score_assumed_sync": 41.06661882439227,
+      "shifts": {
+        "in_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000001246525,
+            "lag_ms": 4.999999959066372,
+            "magnitude_abs": 1.1734565955706159e-07,
+            "phase_deg": -1.799999985263894
+          },
+          "relative_qp_deg": 24.82536124265911
+        },
+        "in_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.000000000411672,
+            "lag_ms": 4.999999932945383,
+            "magnitude_abs": 7.184829354776702e-08,
+            "phase_deg": -3.599999951720676
+          },
+          "relative_qp_deg": 22.548644161880805
+        },
+        "in_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0,
+            "lag_ms": -0.0,
+            "magnitude_abs": 0.0,
+            "phase_deg": 0.0
+          },
+          "q_instrument": {
+            "gain_ratio": 1.000000000405278,
+            "lag_ms": 4.999999992805622,
+            "magnitude_abs": 3.081427479688827e-07,
+            "phase_deg": -12.599999981870166
+          },
+          "relative_qp_deg": 31.087502609381424
+        },
+        "mid_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0003664274980357,
+            "lag_ms": 2.469534699071101,
+            "magnitude_abs": 31.0445638420275,
+            "phase_deg": -0.8890324916655963
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000001053544,
+            "lag_ms": 4.9999999552497885,
+            "magnitude_abs": 1.1254224249763231e-07,
+            "phase_deg": -1.7999999838899237
+          },
+          "relative_qp_deg": 20.39352382626016
+        },
+        "mid_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0119452385873837,
+            "lag_ms": 2.533024562565715,
+            "magnitude_abs": 18.225032646050522,
+            "phase_deg": -1.8237776850473149
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000002887937,
+            "lag_ms": 4.999999922737527,
+            "magnitude_abs": 6.678038616576084e-08,
+            "phase_deg": -3.59999994437102
+          },
+          "relative_qp_deg": 14.857009680177795
+        },
+        "mid_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.116233170198073,
+            "lag_ms": 3.0174857380913305,
+            "magnitude_abs": 72.8139175707425,
+            "phase_deg": -7.6040640599901534
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000004504868,
+            "lag_ms": 4.999999986675404,
+            "magnitude_abs": 2.3297120084887152e-07,
+            "phase_deg": -12.599999966422018
+          },
+          "relative_qp_deg": 18.136146103033994
+        },
+        "out_1Hz": {
+          "p_transfer": {
+            "gain_ratio": 0.9992636728696859,
+            "lag_ms": 4.803212090845091,
+            "magnitude_abs": 60.34744257834063,
+            "phase_deg": -1.7291563527042326
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000000805938,
+            "lag_ms": 4.999999951727383,
+            "magnitude_abs": 1.0862391308940536e-07,
+            "phase_deg": -1.7999999826218578
+          },
+          "relative_qp_deg": 15.52389756755397
+        },
+        "out_2Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.0178474292637416,
+            "lag_ms": 4.904823369761434,
+            "magnitude_abs": 34.49556560342051,
+            "phase_deg": -3.5314728262282324
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000001082172,
+            "lag_ms": 4.999999915117797,
+            "magnitude_abs": 6.341979221064086e-08,
+            "phase_deg": -3.5999999388848143
+          },
+          "relative_qp_deg": 5.798982995039231
+        },
+        "out_7Hz": {
+          "p_transfer": {
+            "gain_ratio": 1.1556737637267815,
+            "lag_ms": 5.44812188986393,
+            "magnitude_abs": 120.1727312574389,
+            "phase_deg": -13.729267162457102
+          },
+          "q_instrument": {
+            "gain_ratio": 1.0000000002751428,
+            "lag_ms": 4.99999997713164,
+            "magnitude_abs": 1.9345188017657092e-07,
+            "phase_deg": -12.599999942371731
+          },
+          "relative_qp_deg": -9.840490505820961
+        }
+      }
+    }
+  ]
+}

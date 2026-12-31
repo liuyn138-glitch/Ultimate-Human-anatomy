@@ -1,0 +1,1477 @@
+{
+  "jobs": [
+    {
+      "cells": 400,
+      "cycles": 9,
+      "dt_divisor": 4,
+      "dt_s": 4.812487968780078e-06,
+      "fields_sha256": "e777ca6bdf7367dd6ab437bb7754ab9fbdbd1a70ecf0ed07adb2610dfd685cc5",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 1.7529e-10,
+        "kind": "rcr",
+        "pv": 0,
+        "rd": 1869700000,
+        "rp": 248750000
+      },
+      "name": "B-400-t4",
+      "receipts_sha256": "897c15f321cebbb0e448810100e29585784eb2abdba8facc376c2aa25ddd5c1c",
+      "scenario": "B",
+      "state_sha256": "5159c99df62ed4c394b4316f0b2beddcbb9b5133c3142a706242b1ffac6118d9",
+      "steps_per_window": 228572,
+      "tube": {
+        "density": 1060,
+        "length": 0.126,
+        "modulus": 700000,
+        "pd": 10933,
+        "pe": 0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 6,
+      "dt_divisor": 4,
+      "dt_s": 3.0555250003055526e-06,
+      "fields_sha256": "ebd87bdcf22a561ca4126efda4bb33ce30bf1e48446f6c638f75d9da19027146",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 666.611937075,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-pressure-400-t4",
+      "receipts_sha256": "24f3817a7433bf872afa66372c03b2ad31a134431ac374d580c958a5aad81f3a",
+      "scenario": "C-pressure",
+      "state_sha256": "305fbc16e5124dce74705fbb29dc60b413b4f2397428aca8dd6634fc4bebb971",
+      "steps_per_window": 327276,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 9,
+      "dt_divisor": 4,
+      "dt_s": 3.0555250003055526e-06,
+      "fields_sha256": "be302f812aae595f0e7ea15ece7e707a5e666f46ad953016628847a76df8b335",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-small-400-t4",
+      "receipts_sha256": "710096c020ffaa4a3fefdb326f566ab2e370e3828d92e09af97d252369da1caa",
+      "scenario": "C-small",
+      "state_sha256": "30b10fba292e208bae4ab471d422915781564d0a2b62de558bdd36c4251f002c",
+      "steps_per_window": 327276,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 9,
+      "dt_divisor": 2,
+      "dt_s": 9.624975937560156e-06,
+      "fields_sha256": "826688376c8f7caf3ca306061d62e3fb4e798a64fad79dd56977d4adb6867105",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 1.7529e-10,
+        "kind": "rcr",
+        "pv": 0,
+        "rd": 1869700000,
+        "rp": 248750000
+      },
+      "name": "B-400-t2",
+      "receipts_sha256": "5e5a842e378c4ba23acfa64d1bb5b130f387ecfd5ec093c6ca66ed5a8271cc3e",
+      "scenario": "B",
+      "state_sha256": "9f40ea7214a31af71a82621c6ecbcc9aec2a834b2a815b7341359bfd55649ad4",
+      "steps_per_window": 114286,
+      "tube": {
+        "density": 1060,
+        "length": 0.126,
+        "modulus": 700000,
+        "pd": 10933,
+        "pe": 0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 6,
+      "dt_divisor": 2,
+      "dt_s": 6.111050000611105e-06,
+      "fields_sha256": "377029cd2d1bd2efa5f2cb00cdab123ce3f30fab7953430ac4879edf0fcf157f",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 666.611937075,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-pressure-400-t2",
+      "receipts_sha256": "3375d2e32c945bce6290495b056868a30d948bc3856cc5862856b8a681252886",
+      "scenario": "C-pressure",
+      "state_sha256": "bef9472b0fda49b020c69d3d6d749f512baacdf64607fc9e08c980447d627fd2",
+      "steps_per_window": 163638,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 9,
+      "dt_divisor": 2,
+      "dt_s": 6.111050000611105e-06,
+      "fields_sha256": "2a0f3383d8098a08aa752ba3abc9e6c1c6bd3d9e93c429f12397f5352f508ad5",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-small-400-t2",
+      "receipts_sha256": "18280e758da6c6bf3a8102832959929f8ea9eb6bfe5dc48d8850c6e6e6977704",
+      "scenario": "C-small",
+      "state_sha256": "d6ef33454b3b1589f0d6437386db2e51baa46c687bd5cc4f12ce18628c83c170",
+      "steps_per_window": 163638,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 1.9249951875120312e-05,
+      "fields_sha256": "865929647a601e97363c207de6f18b6428933730906ae196bc4f4198a559de63",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 1.7529e-10,
+        "kind": "rcr",
+        "pv": 0,
+        "rd": 1869700000,
+        "rp": 248750000
+      },
+      "name": "B-400-t1",
+      "receipts_sha256": "75fc7c0ca80f3868e26f1bb9468980ad9ed2e325534083a7653124d1825a1aa7",
+      "scenario": "B",
+      "state_sha256": "198fa37cc3cca2d26342b4d18440f8591fc1cf6ee5070289559828104cc1f0fb",
+      "steps_per_window": 57143,
+      "tube": {
+        "density": 1060,
+        "length": 0.126,
+        "modulus": 700000,
+        "pd": 10933,
+        "pe": 0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 6,
+      "dt_divisor": 1,
+      "dt_s": 1.222210000122221e-05,
+      "fields_sha256": "d95c7440277163a1ef26cf10ae8c714e055282b9b050d83c77e9ebf3b4123d9b",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 666.611937075,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-pressure-400-t1",
+      "receipts_sha256": "ecf1c43bbb3bd48524a9f9387c4a3d699cc30695c26cdc542b8aeeacb880b76a",
+      "scenario": "C-pressure",
+      "state_sha256": "5db005fec15c8d9dcb8e744e3f30b020cac877e21c67bb086084aad9b8cbe6fa",
+      "steps_per_window": 81819,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 1.222210000122221e-05,
+      "fields_sha256": "d98a0de53539e8f69cc4f2ac8af509fab7c87d6b5c0ff89749c48e0af22e5fc7",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-small-400-t1",
+      "receipts_sha256": "dff1d21ba3bbb942f3eaf2a9f566ecd823d2a63369bcc8097fc89f91bcccf269",
+      "scenario": "C-small",
+      "state_sha256": "206f787911401fdce4466f6827c96d6de1724c97efe99d68f4c503cd0cea2011",
+      "steps_per_window": 81819,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 50,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 0.0001539969200615988,
+      "fields_sha256": "95d0b9af2ac4464ee7348fdf55805df4f6f07a7eab0478c064db758524b03c7e",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 1.7529e-10,
+        "kind": "rcr",
+        "pv": 0,
+        "rd": 1869700000,
+        "rp": 248750000
+      },
+      "name": "B-50-t1",
+      "receipts_sha256": "045c8475fc3e6b907d3c6488f7e46cbdd1961f6f874679e973a7062c428e2219",
+      "scenario": "B",
+      "state_sha256": "36127f55ed5c7cdcf1bbdff8894811d5530ce3ca634fc18cfb453ca7536c9a92",
+      "steps_per_window": 7143,
+      "tube": {
+        "density": 1060,
+        "length": 0.126,
+        "modulus": 700000,
+        "pd": 10933,
+        "pe": 0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 50,
+      "cycles": 6,
+      "dt_divisor": 1,
+      "dt_s": 9.777082518576456e-05,
+      "fields_sha256": "7ff9f26b7594e0f28028a35b9b03b5bf8146944c44bd21e15f6103e87932cfb7",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 666.611937075,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-pressure-50-t1",
+      "receipts_sha256": "721ab183369a54c8d2a89b0935637f74bc81feff0cb8876e160d66220e01feae",
+      "scenario": "C-pressure",
+      "state_sha256": "266b8232743ecaab9833ccbcaa8eb94d06b99b399bb8b94aa26b0ace34df85ec",
+      "steps_per_window": 10228,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 50,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 9.777082518576456e-05,
+      "fields_sha256": "fdafd8bfc3f95e6146203fd1bdd927bf4c82370866733b1d0b1ee7fdba1936bc",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-small-50-t1",
+      "receipts_sha256": "7b1cb302691818654e176ad7cb727af355b41b2d0d20be62af60169d2f243154",
+      "scenario": "C-small",
+      "state_sha256": "beee3865d724b6c34f19e8f40b7e9ce671b18dd4ef2efaefd9a08fe4c94fc8e2",
+      "steps_per_window": 10228,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 100,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 7.69984600307994e-05,
+      "fields_sha256": "01617fafffd4442ba867f89ef4ec017b7295212545b54a2651ba96c65a76de62",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 1.7529e-10,
+        "kind": "rcr",
+        "pv": 0,
+        "rd": 1869700000,
+        "rp": 248750000
+      },
+      "name": "B-100-t1",
+      "receipts_sha256": "3a50a888a509ef4f308a94c9ea61bad50b429be95d0c72cef0eafac125367828",
+      "scenario": "B",
+      "state_sha256": "9c44a8c61a473b82be1ad200a4c4dcde509e88c99e356d4ac5ce7f2b58c4f0cd",
+      "steps_per_window": 14286,
+      "tube": {
+        "density": 1060,
+        "length": 0.126,
+        "modulus": 700000,
+        "pd": 10933,
+        "pe": 0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 100,
+      "cycles": 6,
+      "dt_divisor": 1,
+      "dt_s": 4.8887802493277926e-05,
+      "fields_sha256": "847f407a4837d009b3f1b6f61609c3c94bde551094708687631f83a1d4467101",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 666.611937075,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-pressure-100-t1",
+      "receipts_sha256": "98b19269b48f7a381afb3711b5931be07d99d8f19194f23f05aca6bcbf36603e",
+      "scenario": "C-pressure",
+      "state_sha256": "8e8daf42a26f71fd22726be90c967b7964b4b4e162f54d5d4918f357038523ee",
+      "steps_per_window": 20455,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 100,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 4.8887802493277926e-05,
+      "fields_sha256": "82a878db0c0b0776d9ab9131930df870ffea61cdc3bdabfb4210265be6fb0811",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-small-100-t1",
+      "receipts_sha256": "d2a43d7a209598cc3abbc614dbf20cc5c937f52ee1879a1cbfd1bb9e48e07d28",
+      "scenario": "C-small",
+      "state_sha256": "6139da61eb56a80bb5c89ab9872e0231d1fe6da9bbc4f0d97dc4253fa4cbdd93",
+      "steps_per_window": 20455,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 200,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 3.84992300153997e-05,
+      "fields_sha256": "eacdd1453fbff760fbe795f9418ab3560095d58420b23f1eea145ebe7e792d29",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 1.7529e-10,
+        "kind": "rcr",
+        "pv": 0,
+        "rd": 1869700000,
+        "rp": 248750000
+      },
+      "name": "B-200-t1",
+      "receipts_sha256": "83fb90ad8c9ca574409800d4eeafb79a30ca856c40e034cc1fbb43963cab01b9",
+      "scenario": "B",
+      "state_sha256": "c63a2094520aa2cebd6b467b05b6a991b4ed1b2dd69417f69830a2339fc5cdfd",
+      "steps_per_window": 28572,
+      "tube": {
+        "density": 1060,
+        "length": 0.126,
+        "modulus": 700000,
+        "pd": 10933,
+        "pe": 0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 200,
+      "cycles": 6,
+      "dt_divisor": 1,
+      "dt_s": 2.4443901246638963e-05,
+      "fields_sha256": "a68f12957507b4b97f2c3432890e5a8f94d3a143a67ae4afca96fefc7c83be4e",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 666.611937075,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-pressure-200-t1",
+      "receipts_sha256": "bf712a93bd681008cbfa672d867938c61e0e2b55acd97bb665c50e7c8702a811",
+      "scenario": "C-pressure",
+      "state_sha256": "f78c0b7c5c6298e9b00d3a9a3f78a40d554c4752d331ec79e228753ac4cd13a5",
+      "steps_per_window": 40910,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 200,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 2.4443901246638963e-05,
+      "fields_sha256": "73fe0a601091d126eb5022d8c1ae906b89cbd5bda30f1af41a54d4197bb6e4f1",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-small-200-t1",
+      "receipts_sha256": "491fce50f6524ab80945504c21fe1ef626f364e9223c19356d76daf5b702d29d",
+      "scenario": "C-small",
+      "state_sha256": "27fa7a07ecb81986fcea941c85aa33cb390fc4f3d4bc3a3c4a74f0c0865ce9aa",
+      "steps_per_window": 40910,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 6400,
+      "cycles": 1,
+      "dt_divisor": 4,
+      "dt_s": 3.305129561078794e-05,
+      "fields_sha256": "907c01de98f51517fa0630bdc59a52cabe8f4e60dc14e2dc9cb6e98a39b2f3af",
+      "frames_sha256": "f94aae424b73ad8f3107647b9d151f88ac00257c67b2d36829b10676a0e4ae76",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-dry-6400-t4",
+      "receipts_sha256": "94a108399d955e40b5d1ea1bb6d7194cca387b59f7f6e539ae9d09871566793d",
+      "scenario": "A-dry",
+      "state_sha256": "42ac3fcb13e4fd81cedd99dacfaa6ab69f0b9d8d2dc05d961980596759e0a33b",
+      "steps_per_window": 60512,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 6400,
+      "cycles": 1,
+      "dt_divisor": 4,
+      "dt_s": 3.305129561078794e-05,
+      "fields_sha256": "307c6beb31b3344dae1fbcd298e75eab0706fa543244fbb50a9a424a3f116b62",
+      "frames_sha256": "eb0b110fb0625b5fce7eafc0b3a86c3b5abf06946f747f9d22b6dae2aebbc79d",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-wet-6400-t4",
+      "receipts_sha256": "8f7ed430dd602027f9460bee041b218762997e24b600bf4a57e52d572fea5d56",
+      "scenario": "A-wet",
+      "state_sha256": "f69574725b28b45bf2c46fb73b6e62f39df4ebbdcdef97abc94909e991bbed15",
+      "steps_per_window": 60512,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0.004,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 6400,
+      "cycles": 1,
+      "dt_divisor": 2,
+      "dt_s": 6.610259122157589e-05,
+      "fields_sha256": "765430435d30c4453d24684078455627fe8b03411a91e9c8f725bae440d22b50",
+      "frames_sha256": "fc1c4993b2eb2b593f58f82081167d4d29daacede987233c175b65958db05ee9",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-dry-6400-t2",
+      "receipts_sha256": "ed4de6b1f599135974d01bd81c519b0c4a7fc039bcccc227ead95a76783bd2e0",
+      "scenario": "A-dry",
+      "state_sha256": "1fe3aeae21c158946a27584134344ad567f3cb004d9adb7cc622344e2610a628",
+      "steps_per_window": 30256,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 6400,
+      "cycles": 1,
+      "dt_divisor": 2,
+      "dt_s": 6.610259122157589e-05,
+      "fields_sha256": "678d197598edfbd4fa4886a974838eec1797d15670178c5426f388eadba913f8",
+      "frames_sha256": "797d9feed99ebc3c4604155ac7c744a7cbdb3ac9bec986feff39e466ed7fc1a0",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-wet-6400-t2",
+      "receipts_sha256": "095bd453ab88682da2674c82ecfc0d25ccc479e3a1067fce734d1952c586180d",
+      "scenario": "A-wet",
+      "state_sha256": "a140f589b449c9f276f38800e8291a3a9bb97eaca379314f5f102cdae595b2f6",
+      "steps_per_window": 30256,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0.004,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 6400,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 0.00013220518244315177,
+      "fields_sha256": "9426384ef63cedaa015eef2a087853ba7f824f0ee6e4ca49048098f587e406d6",
+      "frames_sha256": "b1d587e2bac4bd988c3d1ee892d823d868a20b48f1948b572dc0fe96fb72d78a",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-dry-6400-t1",
+      "receipts_sha256": "f120e79a2bc4d81d1f96c840a5a48d1860dff90936ab15446c8149385ea13d92",
+      "scenario": "A-dry",
+      "state_sha256": "c3902513f250cb50ea3b7ec81c485556b9f300c9638ec0a931cff9a86dd6fe1e",
+      "steps_per_window": 15128,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 6400,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 0.00013220518244315177,
+      "fields_sha256": "e44c52fa02af40e34431c57be3913b1dd9df2a8feff45b660b3b5b2d5c69f07f",
+      "frames_sha256": "d8a96328032ef11f8f0819c4ceba3615dec9bfb17f302c69af6c4abcfffccd6b",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-wet-6400-t1",
+      "receipts_sha256": "51b0b79fdae9f8981b778b2bd573671ada9710b3745f580d7fae79691da6a3b3",
+      "scenario": "A-wet",
+      "state_sha256": "c88aeb8edb4c4e1f9591da6a59a682f05620fa5787350115cdb2c29771046a3d",
+      "steps_per_window": 15128,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0.004,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 800,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 0.0010576414595452142,
+      "fields_sha256": "4f60c8c740f689042baa6b116505dbb92393606611d8e1012767915fa7191eb4",
+      "frames_sha256": "724acef9894f2ae1b0e0b4defbb54df67e1e06eb559887ad1f0eaa3c9eba65a9",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-dry-800-t1",
+      "receipts_sha256": "953173c76648e9e47a1d7a0aae401cdb52994daf9cfa9d5a119a12ec2e099f31",
+      "scenario": "A-dry",
+      "state_sha256": "8a76bb016c364e35820a3e1729a39defccd3cb86e0cc4314b16d231274d0f309",
+      "steps_per_window": 1891,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 800,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 0.0010576414595452142,
+      "fields_sha256": "c91fdac7dfd53c74269838f75042aec40242dcde9d79f4f2a4ddd3b0d6cbe654",
+      "frames_sha256": "e848789258aad08d89a6d57d644320c1a48a6a4b465dc0ca2b314b9a4a017750",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-wet-800-t1",
+      "receipts_sha256": "f3d95a617dc8ee49d93f83ae7a3665399852b353d9a20a5e7daff4032d6524c2",
+      "scenario": "A-wet",
+      "state_sha256": "44df531f680c282eea1d06c345710799971250de4bf727df140b64704d7cfa41",
+      "steps_per_window": 1891,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0.004,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 1600,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 0.0005288207297726071,
+      "fields_sha256": "5b7559418be2c11227752d1fd5ff543397a68e075693baf707c01b79df18ff28",
+      "frames_sha256": "0571e4ec8f9f33a4725718e5ae6fb83557317f17ffa352a0ad9232f2abaf7398",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-dry-1600-t1",
+      "receipts_sha256": "1658fb581909f5c52ed8d8f7dd1a149a1a35c9011cf752a4c94d9570218c67fa",
+      "scenario": "A-dry",
+      "state_sha256": "54421b96f20ab4f79e1375c1dbefd8f4d3ffc70271a9c0312b559958acfd6f1d",
+      "steps_per_window": 3782,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 1600,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 0.0005288207297726071,
+      "fields_sha256": "40216699dd2ee52316105d1006f1f14336edf26f16bd9bd9fd490ad7e0501784",
+      "frames_sha256": "df648d6b0eda05b891a024cd8ed73f5d61ab5b241e845ae93127f8a2889191d2",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-wet-1600-t1",
+      "receipts_sha256": "21b65b758c380d3d6b3c7d5a208dd4ff94340f254a2ab9cd3907d67828142c3e",
+      "scenario": "A-wet",
+      "state_sha256": "990c3c5b6f8f9fdb05d457976cc7780f937ad5c6d3259f39086ba47f7a8dec7c",
+      "steps_per_window": 3782,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0.004,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 3200,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 0.00026441036488630354,
+      "fields_sha256": "ef05e72fdcf77b98ac7bdabbc7b34fa1f9880648da711663b058815f2b79efe8",
+      "frames_sha256": "51c7e75ee81f731cea6d2a21888780b2e62cb4473fdecf141989c48cdff2fed6",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-dry-3200-t1",
+      "receipts_sha256": "2e00325e4f06126af76035cce713a004d5a1a795918432bf7805c349c7bd9a76",
+      "scenario": "A-dry",
+      "state_sha256": "af3d7ce1e08d491ad5aedbe419f03fe0ab36a110b7c9f13099b9c167846885d6",
+      "steps_per_window": 7564,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 3200,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 0.00026441036488630354,
+      "fields_sha256": "30c78f0cb7359d777b3bea5e26049e31702041804db41fa9745c9a33221b86a0",
+      "frames_sha256": "056f5a891b15ad9c675ccf8852232e3e22551804040b208f3a72245dce17e9f0",
+      "load": {
+        "cap": 0.0,
+        "kind": "absorb",
+        "pv": 0.0,
+        "rd": 0.0,
+        "rp": 0.0
+      },
+      "name": "A-wet-3200-t1",
+      "receipts_sha256": "3f511b61b1c025a376ebf839beadb24acb89281c8d7bae2cf7d7aea555422916",
+      "scenario": "A-wet",
+      "state_sha256": "2aa411797023f52cb0d81c7d27df486669bdddab240e862d9791efdc025618ed",
+      "steps_per_window": 7564,
+      "tube": {
+        "density": 1050,
+        "length": 10,
+        "modulus": 400000,
+        "pd": 0,
+        "pe": 0,
+        "radius": 0.01,
+        "thickness": 0.0015,
+        "viscosity": 0.004,
+        "zeta": 9
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 15,
+      "dt_divisor": 1,
+      "dt_s": 1.222210000122221e-05,
+      "fields_sha256": "314637c4e48c433a3b6d13b61b9793ffc980279b6648e6ca9d0253e0ce6cc591",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 666.611937075,
+        "rd": 1066579099.3200002,
+        "rp": 533289549.6600001
+      },
+      "name": "C-raw-400-t1",
+      "receipts_sha256": "ad5abd0260882d54ee39b58e4be0956ed23886594b8d88830c3ca3ad63789eac",
+      "scenario": "C-raw",
+      "state_sha256": "d8237dec849285b77459cf26974c24b0ef40667cd4980f272141c358ed5178a6",
+      "steps_per_window": 81819,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 15,
+      "dt_divisor": 1,
+      "dt_s": 1.222210000122221e-05,
+      "fields_sha256": "b0b631b4373425cba2b6f14f0387e68760405e4e292fdee16da3135ebb370733",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 666.611937075,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-match-400-t1",
+      "receipts_sha256": "232a8b385f6ff2aa2485622bd48dc2b7bc13cf74c2d5fb8d0fbda8e13d815772",
+      "scenario": "C-match",
+      "state_sha256": "c9898973de8dab88a56cde9c877c7f4d1fed4b0df54ae34cf16a71af2dcdc66a",
+      "steps_per_window": 81819,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 1.222210000122221e-05,
+      "fields_sha256": "18fdee83bc1c6f01fe15cd0d36a7aed35b87f4acbbc771bdd84bb004f1d6dff0",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 523189606.21082795
+      },
+      "name": "C-smaller-400-t1",
+      "receipts_sha256": "41d0a885ad7e5fefaf41708d84a96c31ce27711a733ead7f1ba81d5ea92533e9",
+      "scenario": "C-smaller",
+      "state_sha256": "bbd956013bef9f2e29dfe2dba62c101e8890ccbb981506a5c5fb5e9d29f8a01e",
+      "steps_per_window": 81819,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 9,
+      "dt_divisor": 1,
+      "dt_s": 1.9249951875120312e-05,
+      "fields_sha256": "8942d1f7f02ed484ad25f5cf853be83c492c6ba3fce4b6c757598706c9e62143",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 1.7529e-10,
+        "kind": "rcr",
+        "pv": 0,
+        "rd": 1869700000,
+        "rp": 248750000
+      },
+      "name": "B-no-origin-400-t1",
+      "receipts_sha256": "39811f7f72bb05ee686951fbdc599fbf56c91f1d757e76c4d2bd050d14f90b5a",
+      "scenario": "B-no-origin",
+      "state_sha256": "70d9a10be7c11e2489917bff15b1408176ff595cf683ac7c93553405ee218d52",
+      "steps_per_window": 57143,
+      "tube": {
+        "density": 1060,
+        "length": 0.126,
+        "modulus": 700000,
+        "pd": 10933,
+        "pe": 0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.004,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 1.2221618685497013e-05,
+      "fields_sha256": "790e2297bf8e12c5918b6e9a4e6c0a9b204cce50f91aecb63fe8b956c2628bd3",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 0.0,
+        "kind": "resistor",
+        "pv": 12665.626804425001,
+        "rd": 0.0,
+        "rp": 112469493.1182727
+      },
+      "name": "echo-0-400-t1",
+      "receipts_sha256": "f467be7ae460e0e13d7133c231a85c9f03017c2725c942b768ad7413cefebf7b",
+      "scenario": "echo-0",
+      "state_sha256": "ac8d60e8ce8d7a15945819d361947d40773dbd0e415257076d649700a132388d",
+      "steps_per_window": 3682,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.0,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 1.2221618685497013e-05,
+      "fields_sha256": "31cfc017750d515a14d033dc1696cd7d09e26f7f652aaf48fb619dc1313c43af",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 0.0,
+        "kind": "resistor",
+        "pv": 12665.626804425001,
+        "rd": 0.0,
+        "rp": 224938986.2365454
+      },
+      "name": "echo-1-400-t1",
+      "receipts_sha256": "80022ab9bf706c5128010ac3b1b058f5ede757be677b27527b5a6e18682f1434",
+      "scenario": "echo-1",
+      "state_sha256": "6edf3df0b7b7642f5476b1748ffa4842de5a571b82b8989325228f517e09bee9",
+      "steps_per_window": 3682,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.0,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 400,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 1.2221618685497013e-05,
+      "fields_sha256": "1f6c3e4d3510ccea99513005bff2378d228f80e6b3409657d22d2ef6d25b79bb",
+      "frames_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "load": {
+        "cap": 0.0,
+        "kind": "resistor",
+        "pv": 12665.626804425001,
+        "rd": 0.0,
+        "rp": 674816958.7096362
+      },
+      "name": "echo-2-400-t1",
+      "receipts_sha256": "9f9c56eeba2dcc5c49f60db366c858e225bdf4b3225479b864210efc5ad50e17",
+      "scenario": "echo-2",
+      "state_sha256": "bbe8922e11e50e25de71811af1e76240e6eecbd90a9d38b4e350f443e1412fce",
+      "steps_per_window": 3682,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.0,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 240,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 2.0366598778004075e-05,
+      "fields_sha256": "f8ca488d9a3f09f789efb28b94b9bd6232f34a9accd1e6504d95ff75be539445",
+      "frames_sha256": "11f1902a430bfc052b4340c0cf82350d54312e97bfd6278585a8bc05359122f8",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 56234746.55913635
+      },
+      "name": "lab-0-240-t1",
+      "receipts_sha256": "b4bddd5c2df70b5b8edd9bec5666a4ffd3a45fff3f0de0aea358de0d73158a77",
+      "scenario": "lab-0",
+      "state_sha256": "712e94c53ba527ba0fdaf14928044276173552ef9ee716b26b7faedfa730f939",
+      "steps_per_window": 2455,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.0,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 240,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 2.0366598778004075e-05,
+      "fields_sha256": "4f2e390692036ca2cb92fda5aeb515046e3d1c6c507b817c6ffa98520a72c7b7",
+      "frames_sha256": "49d2fc50d62b81f5dc204c6c43fecd63a7bb9f52eaefe2037253a4fe9aa3e4ce",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 224938986.2365454
+      },
+      "name": "lab-1-240-t1",
+      "receipts_sha256": "7c385ead679123cdec843982279cb3edb085581da787ba8d4b18fad8ad46951d",
+      "scenario": "lab-1",
+      "state_sha256": "c4366009f45cf860105aff99338da46845b52c8d2241affe36abfeee2c9f5911",
+      "steps_per_window": 2455,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.0,
+        "zeta": 2
+      }
+    },
+    {
+      "cells": 240,
+      "cycles": 1,
+      "dt_divisor": 1,
+      "dt_s": 2.0366598778004075e-05,
+      "fields_sha256": "0d689216bfd231152d6736a493610be0d1268dbae0021a4394d1ce7fb541fb2b",
+      "frames_sha256": "83e03d0ccdb4316a1b92e598be61f783a76e2847f395ec02385f949789cb17c4",
+      "load": {
+        "cap": 9.000738910147876e-10,
+        "kind": "rcr",
+        "pv": 12665.626804425001,
+        "rd": 1066579099.3200002,
+        "rp": 674816958.7096362
+      },
+      "name": "lab-2-240-t1",
+      "receipts_sha256": "d5a677e8ec6edf123c61c8077882d09cba351a64b0f9c1b55317a4c0232be4b4",
+      "scenario": "lab-2",
+      "state_sha256": "a094df9adb70d781769d9953bf52d71239a4a1d25ec7ea6a43950cb3cd358dc4",
+      "steps_per_window": 2455,
+      "tube": {
+        "density": 1060,
+        "length": 0.08,
+        "modulus": 572400.0000000001,
+        "pd": 12665.626804425001,
+        "pe": 0.0,
+        "radius": 0.003,
+        "thickness": 0.0003,
+        "viscosity": 0.0,
+        "zeta": 2
+      }
+    }
+  ],
+  "max_abs": {
+    "final_rel": 1.2692031443762287e-08,
+    "l1_rel": 2.3580882142720316e-07,
+    "max_bc": 1.259049245813263e-13,
+    "max_cfl": 0.5225696864677675,
+    "max_drag_dt": 0.0008864132472412643,
+    "max_iterations": 5,
+    "max_mach": 0.08060351195366791,
+    "prefix_rel": 1.2692534796698655e-08,
+    "step_rel": 5.8028653737778716e-11
+  },
+  "min_area_m2": 2.1969391214966793e-05,
+  "run_inputs": {
+    "blocked": [],
+    "configuration": "5ab4960f98fc7558701cdbff30c4a160064cb4f047acf436200474e12867ee67",
+    "jobs": [
+      [
+        "B",
+        400,
+        4
+      ],
+      [
+        "C-pressure",
+        400,
+        4
+      ],
+      [
+        "C-small",
+        400,
+        4
+      ],
+      [
+        "B",
+        400,
+        2
+      ],
+      [
+        "C-pressure",
+        400,
+        2
+      ],
+      [
+        "C-small",
+        400,
+        2
+      ],
+      [
+        "B",
+        400,
+        1
+      ],
+      [
+        "C-pressure",
+        400,
+        1
+      ],
+      [
+        "C-small",
+        400,
+        1
+      ],
+      [
+        "B",
+        50,
+        1
+      ],
+      [
+        "C-pressure",
+        50,
+        1
+      ],
+      [
+        "C-small",
+        50,
+        1
+      ],
+      [
+        "B",
+        100,
+        1
+      ],
+      [
+        "C-pressure",
+        100,
+        1
+      ],
+      [
+        "C-small",
+        100,
+        1
+      ],
+      [
+        "B",
+        200,
+        1
+      ],
+      [
+        "C-pressure",
+        200,
+        1
+      ],
+      [
+        "C-small",
+        200,
+        1
+      ],
+      [
+        "A-dry",
+        6400,
+        4
+      ],
+      [
+        "A-wet",
+        6400,
+        4
+      ],
+      [
+        "A-dry",
+        6400,
+        2
+      ],
+      [
+        "A-wet",
+        6400,
+        2
+      ],
+      [
+        "A-dry",
+        6400,
+        1
+      ],
+      [
+        "A-wet",
+        6400,
+        1
+      ],
+      [
+        "A-dry",
+        800,
+        1
+      ],
+      [
+        "A-wet",
+        800,
+        1
+      ],
+      [
+        "A-dry",
+        1600,
+        1
+      ],
+      [
+        "A-wet",
+        1600,
+        1
+      ],
+      [
+        "A-dry",
+        3200,
+        1
+      ],
+      [
+        "A-wet",
+        3200,
+        1
+      ],
+      [
+        "C-raw",
+        400,
+        1
+      ],
+      [
+        "C-match",
+        400,
+        1
+      ],
+      [
+        "C-smaller",
+        400,
+        1
+      ],
+      [
+        "B-no-origin",
+        400,
+        1
+      ],
+      [
+        "echo-0",
+        400,
+        1
+      ],
+      [
+        "echo-1",
+        400,
+        1
+      ],
+      [
+        "echo-2",
+        400,
+        1
+      ],
+      [
+        "lab-0",
+        240,
+        1
+      ],
+      [
+        "lab-1",
+        240,
+        1
+      ],
+      [
+        "lab-2",
+        240,
+        1
+      ]
+    ],
+    "manifest": "ca138d12387b4775dc645a64a9cfecfc0aa493fcbb76698ab7155764fe8b6504",
+    "modules": {
+      "__init__.py": "657dd4eaa2bba6567ebf0be0d78fad9d3d37536fd8b71b259672e667852666bb",
+      "__main__.py": "fefcc7c18ff147a722f38123f5e87820c9b5e1b5f000720c5728ba3d34b95f3c",
+      "boileau.py": "0ec99104afc60d82ab7db5f72eb5116fda98747f9411d298801a37bfecaadd5f",
+      "cases.py": "71d764ab771df2daa392a750f66c49d7fd9a204a8056d7f461af9255c8d583aa",
+      "kernel.py": "5f87a8c7ff0195474a0e230b40a74356331eb7a7655dac586c0c3dad567280d0",
+      "physics.py": "0da5c24e4324ee4638d468ff5ec087c21647d9c5a11a2f80b92ad35b9b50cc33",
+      "reference.py": "f0cef5bf5fa57d0d65401d33a522fd44521a8e0f6dc3e31a7fdddd960a4a5c7d",
+      "solver.py": "ea8548d4a4e801131b27987a13dd4c0b0ccbdf129131803cc4a5f9696c5e0018"
+    },
+    "python": "3.12.14",
+    "workers": 5
+  },
+  "total_steps": 17676813,
+  "windows": 210
+}

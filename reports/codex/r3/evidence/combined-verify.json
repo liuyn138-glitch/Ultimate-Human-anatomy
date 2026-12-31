@@ -1,0 +1,37 @@
+{
+  "clinical": false,
+  "compared_checkout": {
+    "clean": true,
+    "head": "4262329acfd9b788e4cd4f7cab3a52fb7d79690c"
+  },
+  "compared_replay": true,
+  "csv_rows": 43520,
+  "failed_noisy_starts": 1,
+  "files": 194,
+  "linear_decisions": {
+    "0D": 455,
+    "1D": 669,
+    "ambiguous": 136
+  },
+  "paper_table": false,
+  "published_rms": {
+    "dp": true,
+    "dr": false,
+    "p": true,
+    "q": true
+  },
+  "scope": "record integrity only",
+  "steps": 17676813,
+  "tests": {
+    "full": {
+      "count": 201,
+      "passed": 201,
+      "skipped": 0
+    },
+    "minimal": {
+      "count": 201,
+      "passed": 83,
+      "skipped": 118
+    }
+  }
+}

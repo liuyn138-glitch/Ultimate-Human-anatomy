@@ -1,0 +1,27 @@
+test_different_dc_limits_and_steady_loss (tests.test_r3_reference.Reference.test_different_dc_limits_and_steady_loss) ... ok
+test_exact_simple_wave_linear_limit (tests.test_r3_reference.Reference.test_exact_simple_wave_linear_limit) ... ok
+test_load_return_wave_from_geometric_series (tests.test_r3_reference.Reference.test_load_return_wave_from_geometric_series) ... ok
+test_matched_propagation_is_only_a_delay (tests.test_r3_reference.Reference.test_matched_propagation_is_only_a_delay) ... ok
+test_reference_areas_and_actual_characteristic (tests.test_r3_reference.Reference.test_reference_areas_and_actual_characteristic) ... ok
+test_reject_out_of_scope_inputs (tests.test_r3_reference.Reference.test_reject_out_of_scope_inputs) ... ok
+test_unit_round_trips_and_reciprocals (tests.test_r3_reference.Reference.test_unit_round_trips_and_reciprocals) ... ok
+test_faults_against_real_trajectory (tests.test_r3_solver.Solver.test_faults_against_real_trajectory) ... ok
+test_invalid_drive_nonpositive_area_oversized_step (tests.test_r3_solver.Solver.test_invalid_drive_nonpositive_area_oversized_step) ... ok
+test_rcr_outlet_identity_feedback_and_profile (tests.test_r3_solver.Solver.test_rcr_outlet_identity_feedback_and_profile) ... ok
+test_refuse_non_convergence (tests.test_r3_solver.Solver.test_refuse_non_convergence) ... ok
+test_registered_grid_and_pinned_inputs (tests.test_r3_solver.Solver.test_registered_grid_and_pinned_inputs) ... ok
+test_rest_and_no_mutation (tests.test_r3_solver.Solver.test_rest_and_no_mutation) ... FAIL
+test_sign_of_first_return_and_causality (tests.test_r3_solver.Solver.test_sign_of_first_return_and_causality) ... ok
+
+======================================================================
+FAIL: test_rest_and_no_mutation (tests.test_r3_solver.Solver.test_rest_and_no_mutation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_r3_solver.py", line 35, in test_rest_and_no_mutation
+    self.assertEqual(pc, w.pc)
+AssertionError: 12665.626804425001 != 12665.626804425006
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.873s
+
+FAILED (failures=1)
