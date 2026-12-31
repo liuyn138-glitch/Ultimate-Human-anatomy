@@ -1,0 +1,76 @@
+{
+  "draft-ui01": {
+    "browser_record_equal": true,
+    "map.png": {
+      "baseline": "e01ee6878fab37de99faa107f44ecedf858ed0bbc5aa865d218b4922bc901092",
+      "bounds_zero_based_inclusive": null,
+      "height": 1050,
+      "identical_bytes": true,
+      "max_abs_channel_difference": 0,
+      "mismatched_pixels": 0,
+      "sha256": "e01ee6878fab37de99faa107f44ecedf858ed0bbc5aa865d218b4922bc901092",
+      "width": 1280
+    },
+    "wave.png": {
+      "baseline": "221065532fd060877a1f9499399773fd5d93f33ade8dfbb2d87720e21573fb60",
+      "bounds_zero_based_inclusive": [
+        655,
+        423,
+        680,
+        445
+      ],
+      "height": 1050,
+      "identical_bytes": false,
+      "max_abs_channel_difference": 1,
+      "mismatched_pixels": 4,
+      "sha256": "ff756d00a6373d3ee9ded7b7cf5b5f7a336262e9d5959739521b89af042bd65a",
+      "width": 1280
+    }
+  },
+  "draft-ui02": {
+    "browser_record_equal": true,
+    "map.png": {
+      "baseline": "e01ee6878fab37de99faa107f44ecedf858ed0bbc5aa865d218b4922bc901092",
+      "bounds_zero_based_inclusive": null,
+      "height": 1050,
+      "identical_bytes": true,
+      "max_abs_channel_difference": 0,
+      "mismatched_pixels": 0,
+      "sha256": "e01ee6878fab37de99faa107f44ecedf858ed0bbc5aa865d218b4922bc901092",
+      "width": 1280
+    },
+    "wave.png": {
+      "baseline": "221065532fd060877a1f9499399773fd5d93f33ade8dfbb2d87720e21573fb60",
+      "bounds_zero_based_inclusive": null,
+      "height": 1050,
+      "identical_bytes": true,
+      "max_abs_channel_difference": 0,
+      "mismatched_pixels": 0,
+      "sha256": "221065532fd060877a1f9499399773fd5d93f33ade8dfbb2d87720e21573fb60",
+      "width": 1280
+    }
+  },
+  "public-ui01": {
+    "browser_record_equal": true,
+    "map.png": {
+      "baseline": "e01ee6878fab37de99faa107f44ecedf858ed0bbc5aa865d218b4922bc901092",
+      "bounds_zero_based_inclusive": null,
+      "height": 1050,
+      "identical_bytes": true,
+      "max_abs_channel_difference": 0,
+      "mismatched_pixels": 0,
+      "sha256": "e01ee6878fab37de99faa107f44ecedf858ed0bbc5aa865d218b4922bc901092",
+      "width": 1280
+    },
+    "wave.png": {
+      "baseline": "221065532fd060877a1f9499399773fd5d93f33ade8dfbb2d87720e21573fb60",
+      "bounds_zero_based_inclusive": null,
+      "height": 1050,
+      "identical_bytes": true,
+      "max_abs_channel_difference": 0,
+      "mismatched_pixels": 0,
+      "sha256": "221065532fd060877a1f9499399773fd5d93f33ade8dfbb2d87720e21573fb60",
+      "width": 1280
+    }
+  }
+}

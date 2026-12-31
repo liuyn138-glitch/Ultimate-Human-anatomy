@@ -1,0 +1,56 @@
+{
+  "draft": false,
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 726,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/ATTRIBUTION.txt",
+      "draft_matches": true,
+      "id": 976880836,
+      "public_matches": true,
+      "sha256": "e7036b51be77334cbf7ce435af3fb0b005d88f5a0824a5e0e1add0be2d709073"
+    },
+    "HealthHub-Mesh-Review.html": {
+      "bytes": 933831,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/HealthHub-Mesh-Review.html",
+      "draft_matches": true,
+      "id": 976880826,
+      "public_matches": true,
+      "sha256": "4368964a57927263053c54230111a612a7c466002cca9e39f9e074707e0054e9"
+    },
+    "HealthHub-Tetrahedra.zip": {
+      "bytes": 6820049,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/HealthHub-Tetrahedra.zip",
+      "draft_matches": true,
+      "id": 976880831,
+      "public_matches": true,
+      "sha256": "39bc65b343ce1f8252976c92431af10f7c9ba522a4f6bf083e31c59af476ef28"
+    },
+    "SHA256SUMS": {
+      "bytes": 343,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/SHA256SUMS",
+      "draft_matches": true,
+      "id": 976880825,
+      "public_matches": true,
+      "sha256": "25ae638cb2a94504aa66bc7883f6bda0fc5fd7acedb0d35a81e4d4d137124d55"
+    },
+    "batch.json": {
+      "bytes": 2252,
+      "download": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/batch.json",
+      "draft_matches": true,
+      "id": 976880830,
+      "public_matches": true,
+      "sha256": "63eeeceaf87eca3540362d98bf5554e01abfb3581163771c4585551102b0113f"
+    }
+  },
+  "manifest_sha256": "25ae638cb2a94504aa66bc7883f6bda0fc5fd7acedb0d35a81e4d4d137124d55",
+  "prerelease": true,
+  "published_utc": "2026-12-31T08:33:32Z",
+  "release": "https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-renal-mesh-v0.2.0-alpha.1",
+  "release_id": 505100711,
+  "replay_sha256": "a23a05c2ca0f0ff7c4805dcb24f786af1d0a99ee54e0dfd334896f3d93fee5ee",
+  "schema": "healthhub.receipt.v1",
+  "source_commit": "63b6e16405806f1638a758cbb7ffdf31220d1d9a",
+  "tag": "healthhub-renal-mesh-v0.2.0-alpha.1",
+  "total_bytes": 7757201,
+  "verification": "GitHub draft download and fresh anonymous public download. All files match the local package. Per-cell, per-face and browser results match. The first draft wave screenshot differed at four pixels. See screenshot-comparison.json."
+}

@@ -4,6 +4,10 @@
 
 ### 体网格与端面标记
 
+[体网格研究预览](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/tag/healthhub-renal-mesh-v0.2.0-alpha.1) · [离线检查页](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/HealthHub-Mesh-Review.html) · [四段网格 ZIP](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/releases/download/healthhub-renal-mesh-v0.2.0-alpha.1/HealthHub-Tetrahedra.zip) · [下载复验](../reports/codex/lumen/volume/RELEASE.md) · [逐件回执](../reports/codex/lumen/volume/release.json)
+
+2026-12-31 08:33:32 UTC，主仓库预发行 505100711 已公开，标签指向 [63b6e16](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/commit/63b6e16405806f1638a758cbb7ffdf31220d1d9a)。5 件共 7,757,201 字节。SHA256SUMS 的 SHA-256 为 `25ae638cb2a94504aa66bc7883f6bda0fc5fd7acedb0d35a81e4d4d137124d55`。草稿下载、公开匿名下载和[独立目录重建](../reports/codex/lumen/volume/clean-check.json)均逐件一致。浏览器首轮另有[四个像素的截图差异](../reports/codex/lumen/volume/screenshot-comparison.json)，复测与公开版相同。完整项目 151 项、[独立套件](../reports/codex/lumen/volume/formal-suite.json) 132 项均通过，零跳过，浏览器采用单上下文。保留 v0.1.0 为最新正式版。
+
 研究分支 codex/renal-ports 的 320557c、2019e19 引入[带边界标记的四面体网格](../reports/codex/lumen/volume/README.md)和[逐面查看器](../reports/codex/lumen/volume/map.png)。四段共 214,272 个正向四面体、18,432 个原壁面和 5,952 个端面三角形。回读时独立检查邻接与[合成通量投影](../reports/codex/lumen/volume/audit.json)。项目回归通过 [151 项](../reports/codex/lumen/volume/tests.txt)。未赋予体内速度、压力或实际流体边界条件。
 
 ### 两端联动的几何筛查

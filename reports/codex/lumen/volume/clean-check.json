@@ -1,0 +1,48 @@
+{
+  "audit": "0f7f996dcb779889e5cd72a5263a947d9bbdabff18707f631cdeb39a6ee9880d",
+  "byte_identical_assets": {
+    "ATTRIBUTION.txt": "e7036b51be77334cbf7ce435af3fb0b005d88f5a0824a5e0e1add0be2d709073",
+    "HealthHub-Mesh-Review.html": "4368964a57927263053c54230111a612a7c466002cca9e39f9e074707e0054e9",
+    "HealthHub-Tetrahedra.zip": "39bc65b343ce1f8252976c92431af10f7c9ba522a4f6bf083e31c59af476ef28",
+    "SHA256SUMS": "25ae638cb2a94504aa66bc7883f6bda0fc5fd7acedb0d35a81e4d4d137124d55",
+    "batch.json": "63eeeceaf87eca3540362d98bf5554e01abfb3581163771c4585551102b0113f"
+  },
+  "core": {
+    "demo_same_as_formal_build": {
+      "bindings.json": "80af7a0184b9f1a7e3adaae9c7ec2a1a6514f3db60336f50375ed86812f1db79",
+      "experiments.json": "320b6300c78047221f1210edb36f8693bc2baad3b4ce1885303f02f2097fdfb0",
+      "renal.csv": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38",
+      "renal.svg": "f3e2de18b7e33860802b98920865a9a7a84be03a71a511a0f8c9141083e03a5e",
+      "summary.json": "aeea2284fb2165750ef03c1087bd287ff543b5b15c00ce9ef6bbd73dfa699298"
+    },
+    "discovered": 151,
+    "example_summary_sha256": "582f731fa282446216b68aa10d8c616a768b4e2755d7e21857fb83439529ba01",
+    "log": "9b77282621163b182fdf391f1099d96b5590a8e39f6c79403678daf67201c763",
+    "passed": 67,
+    "skipped": 84,
+    "summary_crlf_pairs": 64,
+    "summary_same_after_newline_normalization": true
+  },
+  "lock": "3364d3001f801d796593d20e88fcc1a995bde8f5dd4ed57a88d641d0003d14ab",
+  "mode": "Fresh anonymous shallow checkout and venv on producer host. No other machine or independent operator.",
+  "numerical_replay": "a23a05c2ca0f0ff7c4805dcb24f786af1d0a99ee54e0dfd334896f3d93fee5ee",
+  "python": "CPython 3.12.14 Windows x64",
+  "research": {
+    "discovered": 151,
+    "log": "7e7e1291d8eec319f2781f65a04225928d2ef41f10cd1076c21ccbcdab108368",
+    "passed": 151,
+    "skipped": 0,
+    "wheels": {
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "scipy": "1.16.3",
+      "vtk": "9.5.2"
+    }
+  },
+  "schema": "healthhub.clean-mesh-rebuild.v1",
+  "source": "63b6e16405806f1638a758cbb7ffdf31220d1d9a",
+  "source_tag": "healthhub-renal-mesh-v0.2.0-alpha.1",
+  "tree": "d72e4a2ce2828560832b89607985e26b5c7a1872",
+  "unmodified_tracked_tree": true,
+  "volumes": "cdb4cace55b264c1d3c4e318092d2927eb4c79979301a4692d8da93b13942983"
+}
