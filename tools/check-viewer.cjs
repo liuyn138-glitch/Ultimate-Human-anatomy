@@ -70,7 +70,10 @@ async function test(browser, html, model, out) {
   const version = /摘要与 (release-0[34]) 的登记值一致/.exec(provenance)?.[1];
   assert.ok(version, 'body GLB is not registered');
   const warnings = {};
-  if (version === 'release-04') {
+  {
+    await page.click('.source-alert');
+    assert.equal(await page.locator('#list li .source-caution').count(), 8);
+    assert.equal(await page.inputValue('#search'), '侧别冲突');
     for (const [label, n] of Object.entries({'侧别冲突': 8, '跨中线待核': 2, '同形重复': 10, '表面有边界': 1})) {
       await page.fill('#search', label);
       warnings[label] = await page.locator('#list li').count();
@@ -84,6 +87,7 @@ async function test(browser, html, model, out) {
     }
     await page.screenshot({path: join(out, 'cautions.png')});
     await page.fill('#search', '');
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   }
   await page.screenshot({path: join(out, 'body.png')});
   await page.fill('#search', 'FJ3145');

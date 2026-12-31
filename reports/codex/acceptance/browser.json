@@ -1,0 +1,159 @@
+{
+  "schema": "healthhub.claude.browser.v1",
+  "browser": "Chromium 159.0.8154.113",
+  "renderer": "SwiftShader software rendering; timings are not GPU performance",
+  "passed": 28,
+  "failed": 0,
+  "metrics": {
+    "assetTriangles": 21062,
+    "syntheticBodyLoadMs": 390,
+    "syntheticBodyDrawCalls": 1345,
+    "geometriesBaseline": 24,
+    "geometriesAfter": 24,
+    "heapBeforeMiB": 6.3,
+    "heapAfterMiB": 7.3,
+    "frameUpdateMs": 0.26
+  },
+  "results": [
+    {
+      "name": "all 30 frames: values, table, colours and cursor follow the CSV",
+      "status": "PASS",
+      "ms": 11176
+    },
+    {
+      "name": "anatomical left is on the reader's right in front view and flips from behind",
+      "status": "PASS",
+      "ms": 11344
+    },
+    {
+      "name": "case and side switching",
+      "status": "PASS",
+      "ms": 8464
+    },
+    {
+      "name": "content security policy blocks injected scripts and all network use",
+      "status": "PASS",
+      "ms": 8742
+    },
+    {
+      "name": "context vessels keep a static colour and show no flow",
+      "status": "PASS",
+      "ms": 11092
+    },
+    {
+      "name": "cycle means match the benchmark expectation",
+      "status": "PASS",
+      "ms": 9472
+    },
+    {
+      "name": "desktop layout: one screen, no overflow, timeline does not cover charts",
+      "status": "PASS",
+      "ms": 8714
+    },
+    {
+      "name": "existing steady-state page agrees with the analytical split",
+      "status": "PASS",
+      "ms": 10592
+    },
+    {
+      "name": "exports reproduce the source values",
+      "status": "PASS",
+      "ms": 12124
+    },
+    {
+      "name": "GLB loading: eleven parts, provenance and fixture label",
+      "status": "PASS",
+      "ms": 13666
+    },
+    {
+      "name": "hover readout lists both sides and clicking moves the timeline",
+      "status": "PASS",
+      "ms": 13398
+    },
+    {
+      "name": "import of a different valid batch and of an inconsistent one",
+      "status": "PASS",
+      "ms": 11215
+    },
+    {
+      "name": "invalid files keep the previous state and explain why",
+      "status": "PASS",
+      "ms": 12595
+    },
+    {
+      "name": "losing the graphics context falls back to the 2D diagram",
+      "status": "PASS",
+      "ms": 13742
+    },
+    {
+      "name": "missing component and conflicting identity are reported, never filled",
+      "status": "PASS",
+      "ms": 9778
+    },
+    {
+      "name": "narrow layout 320px: stacked, no horizontal overflow",
+      "status": "PASS",
+      "ms": 5199
+    },
+    {
+      "name": "narrow layout 390px: stacked, no horizontal overflow",
+      "status": "PASS",
+      "ms": 8720
+    },
+    {
+      "name": "narrow layout 820px: stacked, no horizontal overflow",
+      "status": "PASS",
+      "ms": 2743
+    },
+    {
+      "name": "no leak over 15 load/remove cycles; frame update time",
+      "status": "PASS",
+      "ms": 9977
+    },
+    {
+      "name": "no WebGL: complete 2D fallback",
+      "status": "PASS",
+      "ms": 1834
+    },
+    {
+      "name": "OBJ needs an explicit identity",
+      "status": "PASS",
+      "ms": 4011
+    },
+    {
+      "name": "picking a surface selects its structure",
+      "status": "PASS",
+      "ms": 9985
+    },
+    {
+      "name": "play, pause, single steps and wrap-around",
+      "status": "PASS",
+      "ms": 2283
+    },
+    {
+      "name": "published renal.glb: identity, side, colours and attribution",
+      "status": "PASS",
+      "ms": 10133
+    },
+    {
+      "name": "rotation, zoom and keyboard control",
+      "status": "PASS",
+      "ms": 16905
+    },
+    {
+      "name": "search by Chinese, English, FJ and FMA, with an empty state",
+      "status": "PASS",
+      "ms": 7317
+    },
+    {
+      "name": "visibility, isolation and transparency",
+      "status": "PASS",
+      "ms": 11447
+    },
+    {
+      "name": "whole-body scale load (synthetic 2,234 nodes), layers and region view",
+      "status": "PASS",
+      "ms": 3595
+    }
+  ]
+}

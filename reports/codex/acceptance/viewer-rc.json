@@ -1,0 +1,20 @@
+{
+  "browser": "159.0.8154.113",
+  "frames": {
+    "first": 1,
+    "next": 2,
+    "outstanding": 1,
+    "paused": 2
+  },
+  "version": "release-03",
+  "warnings": {
+    "侧别冲突": 8,
+    "跨中线待核": 2,
+    "同形重复": 10,
+    "表面有边界": 1
+  },
+  "meshes": 2234,
+  "muscleToggle": 437,
+  "regionMeshes": 11,
+  "problems": []
+}
