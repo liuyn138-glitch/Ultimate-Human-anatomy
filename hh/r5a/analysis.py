@@ -4,7 +4,7 @@ from hashlib import sha256
 
 import numpy as np
 
-from . import CFG, CHANNELS, MODELS, Unavailable, encode, fingerprint, require
+from . import CHANNELS, MODELS, Unavailable, encode, fingerprint, require
 from .beats import state_flow, test_harmonics, train_harmonics
 from .fit import Trained, fit
 from .score import Evaluation, bootstrap, gather, summarize

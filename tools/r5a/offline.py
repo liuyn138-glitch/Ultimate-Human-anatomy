@@ -33,7 +33,7 @@ def main():
                     "--disable-pip-version-check", "install", "--no-index", "--no-deps", "--no-cache-dir",
                     "--only-binary=:all:", "--no-input", "--require-hashes", "--find-links",
                     a.wheels.resolve(), "-r", ROOT/"examples/r5a/windows-py312.lock"], **options)
-    subprocess.run([python, "-B", "-m", "hh.r5a", "synthetic", "--out", target/"results",
+    subprocess.run([python, "-B", "-m", "tools.r5a.replay", "--out", target/"study",
                     "--workers", str(a.workers)], **options)
 
 

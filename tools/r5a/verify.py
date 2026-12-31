@@ -1,0 +1,156 @@
+"""Offline evidence checks, independent of NumPy, SciPy, browser and animal inputs."""
+import argparse
+from hashlib import sha256
+from pathlib import Path
+import re
+import subprocess
+
+from hh.r5a import CFG, CHANNELS, CONFIG_HASH, MODELS, ROOT, encode, require, strict_load
+from .exchange import read_csv
+from .lab import DATA, OUTPUT, render
+
+REPORT = ROOT/"reports/codex/r5a"
+SUMS = REPORT/"SHA256SUMS"
+SCOPE = ("hh/r5a/", "tools/r5a/", "examples/r5a/", "tests/test_r5a*.py",
+         "docs/r5/", "reports/codex/r5a/")
+SAFE = re.compile(r"^(?:(?:hh|tools|examples)/r5a/|docs/r5/|reports/codex/r5a/|tests/test_r5a)"
+                  r"[a-zA-Z0-9._/-]+$")
+
+
+def file_set():
+    names = set()
+    for pattern in SCOPE:
+        if pattern.endswith("/"):
+            files = (ROOT/pattern).rglob("*")
+        else:
+            files = ROOT.glob(pattern)
+        for f in files:
+            if f == SUMS or "__pycache__" in f.parts or f.suffix == ".pyc":
+                continue
+            require(not f.is_symlink(), "linked file")
+            if f.is_file():
+                names.add(f.relative_to(ROOT).as_posix())
+    return names
+
+
+def generate():
+    paths = subprocess.check_output(["git", "ls-files", "-z", "--", *SCOPE], cwd=ROOT).decode().split("\0")
+    paths = set(paths)-{"", SUMS.relative_to(ROOT).as_posix()}
+    require(paths == file_set(), "stage all reviewed R5A files first")
+    return "".join(sha256((ROOT/name).read_bytes()).hexdigest()+"  "+name+"\n"
+                   for name in sorted(paths)).encode()
+
+
+def verify_list(payload):
+    expected = {}
+    for row in payload.decode().splitlines():
+        h, sep, name = row.partition("  ")
+        require(sep and re.fullmatch("[0-9a-f]{64}", h) and SAFE.fullmatch(name) and
+                ".." not in name and name not in expected, "unsafe or duplicate manifest entry")
+        expected[name] = h
+    actual = file_set()
+    require(actual == set(expected) and len(actual) > 0, "unlisted or missing R5A artifact")
+    for name in sorted(actual):
+        require(sha256((ROOT/name).read_bytes()).hexdigest() == expected[name], "changed "+name)
+    return len(actual)
+
+
+def check_studies():
+    count = {}
+    for name in ("synthetic", "development", "ambiguity"):
+        data = strict_load((DATA/(name+"-metrics.json")).read_bytes())
+        require(encode(data) == encode(read_csv((DATA/(name+"-metrics.csv")).read_bytes())),
+                "inconsistent exchange")
+        count[name] = len(data)
+        if name != "ambiguity":
+            doc = strict_load((DATA/(name+"-index.json")).read_bytes())
+            require(doc["metric_rows"] == len(data) and doc["config_sha256"] == CONFIG_HASH, "index")
+            for f, info in doc["files"].items():
+                require(Path(f).name == f, "not a result file")
+                raw = (DATA/f).read_bytes()
+                require(len(raw) == info["bytes"] and sha256(raw).hexdigest() == info["sha256"], f)
+    synth = strict_load((DATA/"synthetic.json").read_bytes())
+    require(set(synth["cases"]) == {"high", "low", "independent"}, "case list")
+    trials = strict_load((DATA/"sweep.json").read_bytes())["trials"]
+    s = CFG["synthetic"]
+    c = s["challenge"]
+    levels = {k: vals for k, vals in c.items() if type(vals) is list}
+    levels["clean"] = [0]
+    design = {(k, level, n+100+s["seed"]) for k, vals in levels.items()
+              for level in vals for n in range(c["seeds"])}
+    require(len(trials) == len(design) and {(x["factor"], x["level"], x["seed"]) for x in trials} == design,
+            "incomplete or duplicate synthetic trial")
+    require(all(x["status"] == "OK" for x in trials), "incomplete trial")
+    attempts = {}
+    for name, cases in (("fixtures", [r["training"] for case in synth["cases"].values()
+                                     for r in case["channels"].values()]),
+                        ("sweep", [r["fit"] for r in trials])):
+        count_failed = total = 0
+        for training in cases:
+            required = {"RCR", "delay"} if name == "sweep" else set(MODELS)
+            require(set(training["models"]) >= required, "omitted fit")
+            for model in required & {"RCR", "delay", "split", "inertia"}:
+                row = training["models"][model]
+                starts = row["starts"]
+                require(len(starts) == CFG["fitting"]["starts"] and row["status"] == "OK", "start coverage")
+                selected = starts[row["chosen"]]
+                require(selected["accepted"] and selected["cost"] ==
+                        min(t["cost"] for t in starts if t["accepted"]), "invalid chosen start")
+                require(all(t["accepted"] or t.get("reason") for t in starts), "missing failure reason")
+                total += len(starts)
+                count_failed += sum(not t["accepted"] for t in starts)
+        attempts[name] = dict(total=total, rejected=count_failed)
+    require(all(v["value"] is None and v["reason"] for v in synth["failures"].values()) and
+            len(synth["failures"]) == 8, "failure coverage")
+    require(all(set(case["channels"]) == set(CHANNELS) for case in synth["cases"].values()), "missing channel")
+    require(OUTPUT.read_bytes() == render(), "page differs from reviewed inputs")
+    return dict(metric_rows=count, synthetic_trials=len(trials), starts=attempts)
+
+
+def evidence():
+    folder = REPORT/"evidence"
+    replay = strict_load((folder/"full-replay.json").read_bytes())
+    digests = replay["receipt"]["identical"]
+    require(replay["clean_before"] and replay["clean_after"] and replay["exit"] == 0 and
+            replay["receipt"]["complete"] and not replay["receipt"]["mismatched"] and len(digests) == 10,
+            "missing full replay evidence")
+    for name, digest in digests.items():
+        require(Path(name).name == name, "wrong output path")
+        path = OUTPUT if name == OUTPUT.name else DATA/name
+        require(sha256(path.read_bytes()).hexdigest() == digest, "different exact replay")
+    for k in ("chrome", "edge"):
+        browser = strict_load((folder/(k+".json")).read_bytes())
+        check = strict_load((folder/(k+"-check.json")).read_bytes())
+        require(browser["html_sha256"] == check["page"] == digests[OUTPUT.name] and
+                browser["offline"] and not browser["errors"] and not browser["external"] and
+                check["status"] == "OK" and check["downloads"] == len(browser["files"]) == 22 and
+                check["live_metrics"] == 2352 and check["waveform_readouts"] == 84 and
+                len(browser["geometry"]) == 25 and check["max_scaled_difference"] < 1.e-10, "browser evidence")
+        for image in browser["screens"]:
+            if k == "chrome":
+                require(re.fullmatch("[a-z]+", image["name"]), "bad screenshot name")
+                png = (REPORT/"figures"/(image["name"]+".png")).read_bytes()
+                require(sha256(png).hexdigest() == image["sha256"], "screenshot changed")
+    access = strict_load((ROOT/"examples/r5a/access.json").read_bytes())
+    require(all(access[k] is False for k in ("confirmation_fetch", "confirmation_read", "development_fetch",
+                                            "development_read")), "records must stay closed")
+
+
+def main():
+    ap = argparse.ArgumentParser(allow_abbrev=False)
+    ap.add_argument("--prepare", type=Path, help="Maintainer only, write new manifest to a fresh file")
+    args = ap.parse_args()
+    checks = check_studies()
+    evidence()
+    if args.prepare:
+        body = generate()
+        verify_list(body)
+        with args.prepare.open("xb") as writer:
+            writer.write(body)
+    else:
+        checks["verified_files"] = verify_list(SUMS.read_bytes())
+    print(encode(dict(artifacts="VERIFIED", gate="CLOSED", confirmation=False, **checks)).decode(), end="")
+
+
+if __name__ == "__main__":
+    main()

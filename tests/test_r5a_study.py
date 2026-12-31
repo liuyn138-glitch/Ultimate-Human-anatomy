@@ -41,7 +41,7 @@ class Exchange(unittest.TestCase):
         rows = self.table.rows
         with self.assertRaises(Unavailable):
             check(rows+rows[:1])
-        for update in (dict(value=np_nan()), dict(status="INVALID", reason="failure", value=0),
+        for update in (dict(value=float("nan")), dict(status="INVALID", reason="failure", value=0),
                        dict(subject="716"), dict(model="=@"), dict(config_sha256="a"*64),
                        dict(status="MISSING"), dict(other="bad"), dict(channel="side")):
             with self.subTest(field=update), self.assertRaises(Unavailable):
@@ -59,10 +59,6 @@ class Exchange(unittest.TestCase):
             self.assertEqual(out.returncode, 2)
             self.assertIn("fresh", strict_load(out.stderr)["reason"])
             self.assertEqual(list(Path(target).iterdir()), [])
-
-
-def np_nan():
-    return float("nan")
 
 
 @unittest.skipUnless(HAVE, "requires NumPy and SciPy")

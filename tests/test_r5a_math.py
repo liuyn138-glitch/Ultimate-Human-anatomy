@@ -3,7 +3,7 @@ import importlib.util
 from types import SimpleNamespace
 import unittest
 
-from hh.r5a import CFG, CHANNELS, MODELS, Unavailable, config, encode, strict_load
+from hh.r5a import CFG, CHANNELS, Unavailable, config, encode, strict_load
 
 HAVE = all(importlib.util.find_spec(k) for k in ("numpy", "scipy"))
 if HAVE:
@@ -13,7 +13,7 @@ if HAVE:
     from hh.r5a import beats
     from hh.r5a.fit import F, fit, response, selection
     from hh.r5a.analysis import analyze_spectra, compare_locks, sample_locks
-    from hh.r5a.score import (center, diagnostic, direction, gather, pairing, resample_stats,
+    from hh.r5a.score import (direction, gather, pairing, resample_stats,
                               score, Evaluation)
     from hh.r5a.synthetic import challenge, common_clock, example, row_test
 
