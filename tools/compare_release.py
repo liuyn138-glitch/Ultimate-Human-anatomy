@@ -191,6 +191,25 @@ def check_suite(obj, profile, *, preflight=False, complete=False):
             "benchmark mismatch")
 
 
+def check_r2_browser(report):
+    """Require the reviewed 28 distinct cases on the real renal geometry."""
+    require(report.get("schema") == "healthhub.claude.browser.v1"
+            and report.get("passed") == 28 and report.get("failed") == 0
+            and report.get("metrics", {}).get("assetTriangles") == 21062,
+            "incomplete browser run or wrong asset")
+    rows = report.get("results")
+    require(isinstance(rows, list) and len(rows) == 28 and
+            all(isinstance(r, dict) and isinstance(r.get("name"), str)
+                and r.get("status") == "PASS" for r in rows),
+            "missing or failed browser case")
+    # Canonical names only. Timestamps and execution order may vary.
+    ids = sorted(r["name"] for r in rows)
+    raw = json.dumps(ids, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    require(len(set(ids)) == 28 and hashlib.sha256(raw).hexdigest() ==
+            "d3e07cac8121245884214082d38ec33770714c94fc88a8ccdd92aa22af11b0aa",
+            "browser case list changed: review required")
+
+
 def audit_set(folder, body_dir, renal_dir, body_scene, preflight, profile, complete):
     result = {}
     for scope, local, report in (("body", body_dir, body_scene),
@@ -202,6 +221,8 @@ def audit_set(folder, body_dir, renal_dir, body_scene, preflight, profile, compl
     reference = read(CLOUD/"reproduction.json")
     check_suite(reference, "cloud-rc", complete=True)
     check_suite(suite, profile, preflight=preflight, complete=complete)
+    if profile == "r2" and "viewer" not in suite["not_run"]:
+        check_r2_browser(read(renal_dir/"browser.json"))
     require(not reference["not_run"] and read(CLOUD/"browser.json")["passed"] == 28
             and not read(CLOUD/"body-viewer.json")["errors"], "cloud coverage")
     result["local_suite"] = profile

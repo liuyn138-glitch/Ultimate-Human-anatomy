@@ -1,0 +1,16 @@
+{
+  "blend_meshes": 35,
+  "blender": "5.3.1",
+  "files": 11,
+  "glb_meshes": 20,
+  "manifest_sha256": "eb1573ad4aaf0b06ecbe76eaa3613afed7ad2b364c22a625bcba74aa1d0c17dc",
+  "reexport_matches": true,
+  "sections_recut": 212,
+  "source_commit": "b580d391ab565bf7a7b6cec24f7fd4386dce738c",
+  "static_views": 10,
+  "tag": "healthhub-renal-ports-v0.2.0-alpha.1",
+  "tagged_surfaces": 8,
+  "unit_profiles": 8,
+  "vtk": "9.5.2",
+  "zip_members": 73
+}
