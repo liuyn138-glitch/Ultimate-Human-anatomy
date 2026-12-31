@@ -33,11 +33,13 @@ Output directories must be new or empty, so earlier evidence is never overwritte
 | `crosscheck_svzerod.py` | third-party check; needs svZeroDSolver |
 | `identifiability.py` | which measurements determine Rp, Rd and C |
 | `regulation_study.py` | R1: pressure-dependent resistance and autoregulation, eleven experiments |
+| `bayes_study.py` | R2: posterior intervals for Rp, Rd and C, their coverage and typical failures, ten experiments, about one minute on four cores |
 | `self_intersection.py` | exact self-intersection count of the source meshes; needs NumPy, about two minutes on four cores |
 | `fixtures.py`, `blend_fixture.py` | synthetic, labelled test assets |
 
 Shared modules: `spec.py` (contract constants), `analytical_reference.py`,
-`discrete_reference.py`, `conservation.py`, `dataset.py`, `mesh.py`, `regulation.py`.
+`discrete_reference.py`, `conservation.py`, `dataset.py`, `mesh.py`, `regulation.py`,
+`bayes.py`.
 `primary_driver.py` is the only file that starts the primary solver; no reference
 module imports it.
 
