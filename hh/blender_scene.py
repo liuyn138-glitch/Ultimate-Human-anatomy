@@ -10,6 +10,7 @@ import bpy
 from mathutils import Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from hh.source_flags import object_label, source_props
 from hh.experiments import validate_wave, discrete_step, flow_color
 from hh.mesh_audit import stats, check_axes, signature
 from hh.atlas import ARCHIVE, ROI, read_obj, write_json, sha
@@ -86,6 +87,9 @@ def build(raw,out,atlas,scope):
                "Renal scene only: solid material color encodes synthetic left_rp_x2 flow (mL/s),\n"
                "inlet on arteries and kidneys, outlet on veins. Blue=0, amber=18; scale clipped.\n"
                "Aorta and vena cava are static context. One cycle = 30 frames. No diagnosis.\n")
+    if scope == "body" and atlas.get("audit", {}).get("source_exceptions"):
+        note.write("Bracketed names indicate source cautions. Never infer side from conflicting labels.\n"
+                   "Original ID, labels and coordinates kept. Exclude flagged objects from quantitative sums.\n")
     cols={}
     materials={}
     corrected=[]
@@ -119,7 +123,9 @@ def build(raw,out,atlas,scope):
             mesh.polygons.foreach_set("use_smooth", [True]*len(mesh.polygons))
             mesh.materials.append(materials[group])
             inventory[fj]=stats(mesh)
-            obj=bpy.data.objects.new(fj+" "+(role or item["name"])[:45],mesh)
+            obj=bpy.data.objects.new(object_label(item),mesh)
+            for prop, value in source_props(item).items():
+                obj[prop]=value
             cols[group].objects.link(obj)
             obj["hh_fj"]=fj
             obj["hh_fma"]=",".join(item["fma"])
@@ -214,6 +220,10 @@ def verify(out,atlas,scope):
                 or obj["hh_role"]!=role or obj["hh_fma"]!=",".join(item["fma"])
                 or [c.name for c in obj.users_collection]!=[group]):
             raise RuntimeError("geometry, ID or collection mismatch "+fj)
+        if source_props(item) and (obj.name != object_label(item) or
+                any(obj.get(k) != v for k, v in source_props(item).items()) or
+                obj.get("hh_zh") != item["zh"] or obj.get("hh_name") != item["name"]):
+            raise RuntimeError("source caution not preserved "+fj)
         if scope=="renal" and role.endswith(("_L","_R")):
             seq=wave[role[-1]]
             field="qout_ml_s" if "vein" in role else "qin_ml_s"

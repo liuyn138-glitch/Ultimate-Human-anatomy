@@ -6,6 +6,7 @@ from collections import Counter, defaultdict
 from functools import lru_cache
 
 from .atlas import ARCHIVE, PARTS, ROI, table, write_json
+from .source_flags import label_atlas
 
 SYSTEMS = {"Arterial": "动脉", "Venous": "静脉", "Neural": "神经",
            "Skeletal": "骨骼与软骨", "Muscle": "肌肉与肌腱", "Viscera": "内脏",
@@ -106,10 +107,11 @@ def enrich(raw, atlas):
             item.update(primary=key, name=name, system=layer, system_basis=basis,
                         zh=" / ".join(terms), header_fma=header["Concept ID"] or None,
                         representation_id=rep[key])
+    exceptions = label_atlas(atlas["items"])
     atlas.update(source_units="mm", axes=["left","posterior","superior"],
                  coordinate_source=COORD, version="BodyParts3D 4.0 IS-A 99%",
                  system_labels=SYSTEMS,
-                 audit=dict(concepts=len(names), edges=len(edges),
+                 audit=dict(source_exceptions=exceptions, concepts=len(names), edges=len(edges),
                             links=sum(len(i["fma"]) for i in atlas["items"]),
                             m_suffix=sum(i["fj"].endswith("M") for i in atlas["items"]),
                             empty_headers=empty, bp_header_vs_table=differences,
@@ -122,8 +124,9 @@ def export_lookup(atlas, out):
     write_json(out/"source_audit.json", atlas["audit"])
     with (out/"organs.csv").open("w", encoding="utf-8-sig", newline="") as stream:
         w = csv.writer(stream, lineterminator="\n")
-        w.writerow(["FJ","系统","中文检索词","English","FMA","BP","分类依据","FMA aliases"])
+        w.writerow(["FJ","系统","中文检索词","English","FMA","BP","分类依据","FMA aliases","来源警告","关联FJ"])
         for item in atlas["items"]:
             w.writerow([item["fj"], SYSTEMS[item["system"]], item["zh"], item["name"],
                         item["primary"], item["representation_id"], item["system_basis"],
-                        " ".join(item["fma"])])
+                        " ".join(item["fma"]), item.get("source_warning", {}).get("kind", ""),
+                        item.get("source_warning", {}).get("related_fj", "")])

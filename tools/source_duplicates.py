@@ -10,10 +10,9 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from hh.atlas import ARCHIVE, EXPECTED, ROI, members, read_obj, sha
+from hh.source_flags import DUPLICATES as PAIRS
 
 LOCK = ROOT / "reports/codex/sources.lock.json"
-PAIRS = {("FJ1846", "FJ2013"), ("FJ1916", "FJ2386"), ("FJ1924", "FJ2394"),
-         ("FJ2440", "FJ2769"), ("FJ2772", "FJ3201")}
 
 
 def groups(inventory):

@@ -11,6 +11,7 @@ from mathutils import Matrix
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from hh.atlas import CREDIT, sha, write_json
 from hh.blender_scene import static_color
+from hh.source_flags import source_props
 
 
 def exchange_color(item):
@@ -69,6 +70,8 @@ def gltf_check(path, reference, items):
         fj = node["extras"]["hh_fj"]
         if (fj in ids or not node["name"].startswith(fj+" ") or
                 node["extras"]["hh_fma"] != ",".join(items[fj]["fma"]) or
+                any(node["extras"].get(k) != v for k,v in source_props(items[fj]).items()) or
+                node["extras"].get("hh_zh", "") != items[fj].get("zh", "") or
                 any(k in node for k in ("matrix","scale","rotation","translation","children"))):
             raise ValueError("unexpected ID, hierarchy or transform "+fj)
         ids.add(fj)
@@ -100,6 +103,7 @@ def reimport(path, reference, items):
         fj = obj["hh_fj"]
         if (obj.type!="MESH" or not obj.name.startswith(fj+" ") or fj in errors or
                 obj["hh_fma"]!=",".join(items[fj]["fma"]) or
+                any(obj.get(k) != v for k,v in source_props(items[fj]).items()) or
                 obj.matrix_world.to_3x3().determinant() <= 0 or
                 len(obj.data.polygons)!=reference[fj]["faces"]):
             raise ValueError("GLB reimport signature "+fj)
