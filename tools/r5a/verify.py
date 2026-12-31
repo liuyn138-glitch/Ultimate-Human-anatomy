@@ -118,9 +118,20 @@ def evidence():
         require(Path(name).name == name, "wrong output path")
         path = OUTPUT if name == OUTPUT.name else DATA/name
         require(sha256(path.read_bytes()).hexdigest() == digest, "different exact replay")
+    fresh = strict_load((folder/"direct-replay.json").read_bytes())
+    r = fresh["receipt"]
+    require(fresh["clean_before"] and fresh["clean_after"] and fresh["fresh_venv"] and
+            fresh["exit"] == 0 and r["complete"] and r["identical"] == digests and not r["mismatched"] and
+            r["page_inputs"] == {"synthetic": "this_run", "development": "frozen_aggregates"} and
+            r["external_record_read"] is False and r["config_sha256"] == CONFIG_HASH, "direct replay")
+    retest = strict_load((folder/"direct-browsers.json").read_bytes())
+    require(retest["checkout"] == fresh["checkout"] and retest["non_screen_fields_equal"] and
+            retest["input"] == "this_run", "unmatched browser replay")
     for k in ("chrome", "edge"):
         browser = strict_load((folder/(k+".json")).read_bytes())
         check = strict_load((folder/(k+"-check.json")).read_bytes())
+        require(retest["results"][k]["check.json"]["sha256"] ==
+                sha256((folder/(k+"-check.json")).read_bytes()).hexdigest(), "different browser metrics")
         require(browser["html_sha256"] == check["page"] == digests[OUTPUT.name] and
                 browser["offline"] and not browser["errors"] and not browser["external"] and
                 check["status"] == "OK" and check["downloads"] == len(browser["files"]) == 22 and
@@ -134,6 +145,32 @@ def evidence():
     access = strict_load((ROOT/"examples/r5a/access.json").read_bytes())
     require(all(access[k] is False for k in ("confirmation_fetch", "confirmation_read", "development_fetch",
                                             "development_read")), "records must stay closed")
+    pdf = strict_load((folder/"print.json").read_bytes())
+    require(pdf["sha256"] == sha256((REPORT/"HealthHub-R5A.pdf").read_bytes()).hexdigest() and
+            pdf["embedded_truetype"] and pdf["pages"] == pdf["bookmarks"] == 8, "report")
+    cases = strict_load((folder/"case-inventory.json").read_bytes())
+    suite = strict_load((folder/"direct-suite.json").read_bytes())
+    require(cases["checkout"] == suite["checkout"] == fresh["checkout"] and
+            suite["clean_before"] and suite["clean_after"], "inconsistent test evidence")
+    table = {}
+    for key in ("tests", "validation", "viewer"):
+        ids = cases["suites"][key]
+        command = suite["commands"][key]
+        passed = set(ids["passed"])
+        blocked = set(ids.get("blocked_by_error", []))
+        require(command["log_sha256"] == ids["log_sha256"] and passed and
+                len(passed) == len(ids["passed"]) and not passed & blocked, "test identity")
+        if key == "viewer":
+            require(any(row.endswith(" pass "+str(len(passed))) for row in command["summary"]), "viewer")
+        else:
+            require(command["ran"] == command["passed"] + len(command["skipped"]) and
+                    len(passed) == command["passed"] and ids["skipped"] == command["skipped"] and
+                    len(blocked) == command.get("unexecuted", 0) and
+                    command["ran"]+len(blocked) == command.get("expected", command["ran"]), "test totals")
+        require((command["exit"] == 0) == (not blocked and not command.get("errors")), "test exit")
+        table[key] = dict(exit=command["exit"], passed=len(passed), skipped=len(ids["skipped"]),
+                          not_run=len(blocked), errors=command.get("errors", []))
+    return table
 
 
 def main():
@@ -141,7 +178,7 @@ def main():
     ap.add_argument("--prepare", type=Path, help="Maintainer only, write new manifest to a fresh file")
     args = ap.parse_args()
     checks = check_studies()
-    evidence()
+    checks["observed_suites"] = evidence()
     if args.prepare:
         body = generate()
         verify_list(body)

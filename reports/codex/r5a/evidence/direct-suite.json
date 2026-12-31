@@ -1,0 +1,68 @@
+{
+  "python": "3.12.14",
+  "system": "Windows 11 AMD64",
+  "dependencies": {
+    "llvmlite": "0.46.0",
+    "numba": "0.63.1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "psutil": "7.2.2",
+    "pydicom": "3.0.1",
+    "scipy": "1.16.3",
+    "vtk": "9.5.2"
+  },
+  "node": "v24.24.0",
+  "checkout": "51c60d58d472f521f9146ad7e86f911c33aeecc1",
+  "clean_before": true,
+  "commands": {
+    "tests": {
+      "command": "python -m unittest discover -s tests -v",
+      "exit": 0,
+      "seconds": 46.167,
+      "log_sha256": "5cc8150a21be4a93d99ab1176869516aec4183a1c1742470de9e8455ea9b1319",
+      "ran": 261,
+      "passed": 261,
+      "skipped": [],
+      "errors": [],
+      "initial_single_line_count": 261,
+      "standalone_ok": 0
+    },
+    "validation": {
+      "command": "python -m unittest discover -s validation -v",
+      "exit": 1,
+      "seconds": 204.459,
+      "log_sha256": "4a3acc13467e996ca6a20c19f13a4d6d37bd4ea0bdda01706a2a8374348e6c54",
+      "ran": 158,
+      "passed": 158,
+      "skipped": [],
+      "errors": [
+        "ERROR: setUpClass (test_fault_injection.Campaign)"
+      ],
+      "initial_single_line_count": 154,
+      "standalone_ok": 4,
+      "unexecuted": 9,
+      "expected": 167,
+      "reason": "PermissionError errno 13 opening directory examples/r3 in test_fault_injection.py:21",
+      "adapter": "HEALTHHUB_BPY points to this checkout's tools/blender-python.cmd"
+    },
+    "viewer": {
+      "command": "node --test viewer/test/*.test.mjs",
+      "exit": 0,
+      "seconds": 0.406,
+      "log_sha256": "c2df5a3de664ae3faae25e914e86c43229f739225fe390e4732b2af27f74d158",
+      "summary": [
+        "✔ exports round-trip without loss (6.3908ms)",
+        "ℹ tests 15",
+        "ℹ suites 0",
+        "ℹ pass 15",
+        "ℹ fail 0",
+        "ℹ cancelled 0",
+        "ℹ skipped 0",
+        "ℹ todo 0",
+        "ℹ duration_ms 275.6648"
+      ]
+    }
+  },
+  "clean_after": true,
+  "review": "Cross-checked distinct test IDs, successes including standalone ok, unittest summary and separator-delimited error blocks against raw logs. Application fixture output is not a unittest failure."
+}
