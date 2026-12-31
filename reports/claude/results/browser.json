@@ -6,154 +6,154 @@
   "failed": 0,
   "metrics": {
     "assetTriangles": 21062,
-    "syntheticBodyLoadMs": 562,
+    "syntheticBodyLoadMs": 428,
     "syntheticBodyDrawCalls": 1345,
     "geometriesBaseline": 24,
     "geometriesAfter": 24,
     "heapBeforeMiB": 6.3,
     "heapAfterMiB": 7.2,
-    "frameUpdateMs": 0.11
+    "frameUpdateMs": 0.14
   },
   "results": [
     {
       "name": "all 30 frames: values, table, colours and cursor follow the CSV",
       "status": "PASS",
-      "ms": 5108
+      "ms": 5369
     },
     {
       "name": "anatomical left is on the reader's right in front view and flips from behind",
       "status": "PASS",
-      "ms": 1577
+      "ms": 1642
     },
     {
       "name": "case and side switching",
       "status": "PASS",
-      "ms": 1241
+      "ms": 1411
     },
     {
       "name": "content security policy blocks injected scripts and all network use",
       "status": "PASS",
-      "ms": 1043
+      "ms": 700
     },
     {
       "name": "context vessels keep a static colour and show no flow",
       "status": "PASS",
-      "ms": 1535
+      "ms": 1471
     },
     {
       "name": "cycle means match the benchmark expectation",
       "status": "PASS",
-      "ms": 910
+      "ms": 921
     },
     {
       "name": "desktop layout: one screen, no overflow, timeline does not cover charts",
       "status": "PASS",
-      "ms": 1239
+      "ms": 1338
     },
     {
       "name": "existing steady-state page agrees with the analytical split",
       "status": "PASS",
-      "ms": 1465
+      "ms": 1345
     },
     {
       "name": "exports reproduce the source values",
       "status": "PASS",
-      "ms": 838
+      "ms": 963
     },
     {
       "name": "GLB loading: eleven parts, provenance and fixture label",
       "status": "PASS",
-      "ms": 2160
+      "ms": 2014
     },
     {
       "name": "hover readout lists both sides and clicking moves the timeline",
       "status": "PASS",
-      "ms": 1185
+      "ms": 1059
     },
     {
       "name": "import of a different valid batch and of an inconsistent one",
       "status": "PASS",
-      "ms": 1271
+      "ms": 1375
     },
     {
       "name": "invalid files keep the previous state and explain why",
       "status": "PASS",
-      "ms": 3479
+      "ms": 3268
     },
     {
       "name": "losing the graphics context falls back to the 2D diagram",
       "status": "PASS",
-      "ms": 1133
+      "ms": 1018
     },
     {
       "name": "missing component and conflicting identity are reported, never filled",
       "status": "PASS",
-      "ms": 2144
+      "ms": 1870
     },
     {
       "name": "narrow layout 320px: stacked, no horizontal overflow",
       "status": "PASS",
-      "ms": 968
+      "ms": 1069
     },
     {
       "name": "narrow layout 390px: stacked, no horizontal overflow",
       "status": "PASS",
-      "ms": 1174
+      "ms": 1350
     },
     {
       "name": "narrow layout 820px: stacked, no horizontal overflow",
       "status": "PASS",
-      "ms": 590
+      "ms": 674
     },
     {
       "name": "no leak over 15 load/remove cycles; frame update time",
       "status": "PASS",
-      "ms": 6559
+      "ms": 5846
     },
     {
       "name": "no WebGL: complete 2D fallback",
       "status": "PASS",
-      "ms": 519
+      "ms": 466
     },
     {
       "name": "OBJ needs an explicit identity",
       "status": "PASS",
-      "ms": 2005
+      "ms": 1995
     },
     {
       "name": "picking a surface selects its structure",
       "status": "PASS",
-      "ms": 1081
+      "ms": 1289
     },
     {
       "name": "play, pause, single steps and wrap-around",
       "status": "PASS",
-      "ms": 1754
+      "ms": 1676
     },
     {
       "name": "published renal.glb: identity, side, colours and attribution",
       "status": "PASS",
-      "ms": 2822
+      "ms": 2377
     },
     {
       "name": "rotation, zoom and keyboard control",
       "status": "PASS",
-      "ms": 2759
+      "ms": 2568
     },
     {
       "name": "search by Chinese, English, FJ and FMA, with an empty state",
       "status": "PASS",
-      "ms": 709
+      "ms": 736
     },
     {
       "name": "visibility, isolation and transparency",
       "status": "PASS",
-      "ms": 1505
+      "ms": 1316
     },
     {
       "name": "whole-body scale load (synthetic 2,234 nodes), layers and region view",
       "status": "PASS",
-      "ms": 2336
+      "ms": 2055
     }
   ]
 }

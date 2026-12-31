@@ -6,6 +6,7 @@ They are reported as skipped, never as passed, when it is absent.
 
 from __future__ import annotations
 
+import io
 import json
 import math
 import os
@@ -231,6 +232,65 @@ class AtlasAudit(unittest.TestCase):
         fixtures.write_candidate(self.folder, meshes)
         self.assertIn("G_DUPLICATE", self.failures())
         self.assertEqual({r["status"] for r in self.result["checks"] if r["code"] == "G_CLOSED"}, {"WARN"})
+
+    def test_large_archives_are_measured_in_parallel_with_identical_results(self):
+        buffer, members = io.BytesIO(), []
+        with zipfile.ZipFile(buffer, "w") as archive:
+            for i in range(60):
+                name = f"FJ{8000 + i}"
+                members.append((name, f"{name}.obj"))
+                archive.writestr(f"{name}.obj", "v broken\n" if i == 7 else fixtures.to_obj(name, "FMA7203", fixtures.box((i, 0, 0), (1, 1, 1 + i))))
+        parallel = atlas.measure_all(buffer.getvalue(), members)
+        atlas._open_archive(buffer.getvalue())
+        self.assertEqual(parallel, [atlas._measure(m) for m in members])
+        self.assertIsNone(parallel[7][1])
+        self.assertAlmostEqual(parallel[59][1]["signed_volume"], 60.0, places=9)
+
+    def body(self, meshes: dict | None = None) -> dict:
+        fixtures.write_candidate(self.folder, meshes)
+        return {r["code"]: r for r in atlas.run(self.folder, CSV, "body")["checks"]}
+
+    def test_whole_body_pairs(self):
+        self.assertEqual((self.body()["G_PAIRS"]["status"], self.body()["G_PAIRS"]["pairs"]), ("PASS", 3))
+
+    def test_whole_body_pair_with_exchanged_labels(self):
+        meshes = fixtures.renal_meshes()
+        a, b = meshes["FJ3145"], meshes["FJ3147"]
+        meshes["FJ3145"], meshes["FJ3147"] = (*a[:2], b[2]), (*b[:2], a[2])
+        record = self.body(meshes)["G_PAIRS"]
+        self.assertEqual(record["status"], "FAIL")
+        self.assertEqual(len(record["detail"]), 1)
+        self.assertIn("left FJ3145 at X=-88.0", record["detail"][0])
+
+    def test_reversal_near_the_midline_is_inconclusive(self):
+        meshes = fixtures.renal_meshes()
+        meshes["FJ3145"] = (*meshes["FJ3145"][:2], fixtures.box((-0.5, 0, 0), (10, 4, 4)))
+        meshes["FJ3147"] = (*meshes["FJ3147"][:2], fixtures.box((0.5, 0, 0), (10, 4, 4)))
+        record = self.body(meshes)["G_PAIRS"]
+        self.assertEqual((record["status"], len(record["inconclusive"])), ("PASS", 1))
+
+    def test_mirrored_copies_and_stated_volumes(self):
+        solid = fixtures.box((40, 5, 6), (2, 3, 4))
+        copy = Mesh([(-x, y, z) for x, y, z in solid.vertices], [f[::-1] for f in solid.faces])
+        metrics = {"FJ10": audit_mesh(solid), "FJ10M": audit_mesh(copy)}
+        fixtures.write_candidate(self.folder)
+        audit = atlas.Audit()
+        atlas.audit_pairs(audit, atlas.Candidate(self.folder), metrics)
+        self.assertEqual({r["code"]: r["status"] for r in audit.records}["G_MIRROR"], "WARN")
+        with zipfile.ZipFile(self.folder / atlas.ARCHIVE, "a") as archive:
+            for fj, volume in (("FJ20", 0.024), ("FJ21", 0.030)):
+                archive.writestr(f"x/{fj}.obj", f"# Volume(cm3): {volume}\n".encode() + fixtures.to_obj(fj, "FMA7203", fixtures.box((0, 0, 0), (2, 3, 4))))
+        record = next(r for r in atlas.run(self.folder, CSV, "body")["checks"] if r["code"] == "G_VOLUME")
+        self.assertEqual((record["compared"], record["within_0_1_percent"], record["over_5_percent"]), (2, 1, 1))
+
+    def test_official_sources_from_a_separate_directory(self):
+        fixtures.write_candidate(self.folder)
+        sources = Path(self.dir.name) / "official"
+        sources.mkdir()
+        for name in (atlas.ARCHIVE, *atlas.TABLES):
+            (self.folder / name).rename(sources / name)
+        codes = {r["code"]: r["status"] for r in atlas.run(self.folder, CSV, sources=sources)["checks"]}
+        self.assertEqual((codes["G_COVERAGE"], codes["T_ATLAS"], codes["L_BOUNDS"]), ("PASS", "PASS", "PASS"))
 
     def test_checksums(self):
         fixtures.write_candidate(self.folder)

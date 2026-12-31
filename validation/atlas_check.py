@@ -1,8 +1,9 @@
 """Independent audit of anatomical metadata, geometry, exchange files and bindings.
 
-    python validation/atlas_check.py --candidate DIR --out build/claude/atlas-01
+    python validation/atlas_check.py --candidate DIR [--sources DIR] --out build/claude/atlas-01
 
-DIR holds files from one GitHub release or one source commit. Without
+DIR holds files from one GitHub release or one source commit; --sources holds the
+official BodyParts3D archive and tables when the release lacks them. Without
 --candidate only the checks that need no asset are run. Exit status: 0 all
 checks passed, 1 at least one FAIL, 3 no failure but something is BLOCKED,
 2 unusable arguments.
@@ -21,9 +22,11 @@ import hashlib
 import io
 import json
 import math
+import os
 import sys
 import zipfile
 from collections import defaultdict
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path, PurePosixPath
 
 if __package__ in (None, ""):
@@ -83,8 +86,12 @@ CODES = {
     "G_NONMANIFOLD": "非流形边",
     "G_ORIENTATION": "面朝向不一致或整体朝内",
     "G_CLOSED": "表面不封闭",
+    "G_SEAMS": "重复顶点造成的接缝与真实开口的区分",
     "G_DUPLICATE": "两个部件几何完全相同",
     "G_SIDE": "左右部件的几何位置与标签矛盾",
+    "G_VOLUME": "网格体积与官方文件头所列体积相差超过 5%",
+    "G_PAIRS": "全身左右成对结构的位置与标签矛盾",
+    "G_MIRROR": "左右网格互为镜像，不是独立的解剖观察",
     "G_LUMEN": "外表面不能作为血管管腔",
     "L_PARSE": "GLB 无法解析",
     "L_COVERAGE": "GLB 部件集合不符",
@@ -134,7 +141,8 @@ class Candidate:
 
     BUNDLES = ("HealthHub-reports.zip", "HealthHub-evidence.zip", "HealthHub-atlas.zip", "BodyParts3D-IS-A-inputs.zip")
 
-    def __init__(self, root: Path) -> None:
+    def __init__(self, root: Path, sources: Path | None = None) -> None:
+        self.sources = {p.name: p for p in sources.iterdir() if p.name in (ARCHIVE, *TABLES)} if sources else {}
         if not root.is_dir():
             raise InputError(f"candidate directory {root} does not exist")
         self.root = root
@@ -154,7 +162,7 @@ class Candidate:
             path, member = self.bundled[name]
             with zipfile.ZipFile(path) as archive:
                 return archive.read(member)
-        return None
+        return self.sources[name].read_bytes() if name in self.sources else None
 
     def json(self, name: str) -> dict | None:
         data = self.read(name)
@@ -400,6 +408,33 @@ def side_problems(boxes: dict[str, list[list[float]]]) -> list[str]:
     return problems
 
 
+_archive: zipfile.ZipFile | None = None
+
+
+def _open_archive(data: bytes) -> None:
+    global _archive
+    _archive = zipfile.ZipFile(io.BytesIO(data))
+
+
+def _measure(item: tuple[str, str]) -> tuple[str, dict | None, dict | str]:
+    """Metrics and header of one member, or None and the reason it cannot be read."""
+    fj, member = item
+    try:
+        mesh = read_obj(_archive.read(member))  # type: ignore[union-attr]
+        return fj, audit_mesh(mesh), mesh.header
+    except (MeshError, UnicodeDecodeError) as error:
+        return fj, None, str(error)
+
+
+def measure_all(data: bytes, members: list[tuple[str, str]]) -> list[tuple[str, dict | None, dict | str]]:
+    """Large archives are analysed in parallel; the order of results is fixed."""
+    if len(members) < 50:
+        _open_archive(data)
+        return [_measure(m) for m in members]
+    with ProcessPoolExecutor(os.cpu_count(), initializer=_open_archive, initargs=(data,)) as pool:
+        return list(pool.map(_measure, members, chunksize=8))
+
+
 def audit_geometry(audit: Audit, candidate: Candidate, scope: str) -> dict[str, dict]:
     """Renal source meshes by default; every mesh of the archive with scope body."""
     codes = ("G_COVERAGE", "G_PARSE", "G_HEADER", "G_QUALITY", "G_NONMANIFOLD", "G_ORIENTATION",
@@ -419,19 +454,26 @@ def audit_geometry(audit: Audit, candidate: Candidate, scope: str) -> dict[str, 
                 members[path.stem].append(info.filename)
         problems = [f"{fj} absent" for fj in ROLE_OF if fj not in members]
         problems += [f"{fj} stored {len(v)} times" for fj, v in members.items() if len(v) > 1]
-        audit.verdict("G_COVERAGE", problems, ARCHIVE, meshes=len(members))
-        for fj in sorted(members if scope == "body" else set(ROLE_OF) & set(members)):
-            try:
-                mesh = read_obj(archive.read(members[fj][0]))
-            except (MeshError, UnicodeDecodeError) as error:
-                parse.append(f"{fj}: {error}")
-                continue
-            metrics[fj] = audit_mesh(mesh)
-            stated = mesh.header.get("Concept ID"), mesh.header.get("File ID")
-            if fj in ROLE_OF and stated[0] and (stated[0] != CONTRACT[ROLE_OF[fj]][0] or stated[1] not in (None, fj)):
-                header.append(f"{fj}: header says {stated}")
+        if scope == "body" and candidate.json("atlas.json"):
+            listed = {i["fj"] for i in candidate.json("atlas.json")["items"]}  # type: ignore[index]
+            problems += [f"{fj} is in the archive but not in atlas.json" for fj in sorted(set(members) - listed)]
+            problems += [f"{fj} is in atlas.json but not in the archive" for fj in sorted(listed - set(members))]
+    wanted = sorted(members if scope == "body" else set(ROLE_OF) & set(members))
+    for fj, measured, found in measure_all(data, [(fj, members[fj][0]) for fj in wanted]):
+        if measured is None:
+            parse.append(f"{fj}: {found}")
+            continue
+        metrics[fj] = measured
+        try:
+            measured["stated_volume_cm3"] = float(found.get("Volume(cm3)", ""))
+        except ValueError:
+            measured["stated_volume_cm3"] = None
+        stated = found.get("Concept ID"), found.get("File ID")
+        if stated[1] not in (None, "", fj) or (fj in ROLE_OF and stated[0] and stated[0] != CONTRACT[ROLE_OF[fj]][0]):
+            header.append(f"{fj}: header says {stated}")
+    audit.verdict("G_COVERAGE", problems, ARCHIVE, meshes=len(members))
     audit.verdict("G_PARSE", parse, scope, parsed=len(metrics))
-    audit.verdict("G_HEADER", header, "renal")
+    audit.verdict("G_HEADER", header, scope)
 
     def listing(test) -> list[str]:
         return [text for fj, m in metrics.items() if (text := test(m)) and (text := f"{fj}: {text}")]
@@ -444,15 +486,78 @@ def audit_geometry(audit: Audit, candidate: Candidate, scope: str) -> dict[str, 
     audit.verdict("G_ORIENTATION", listing(
         lambda m: (m["misoriented_edges"] and f"{m['misoriented_edges']} misoriented edges")
         or (m["inward_components"] and f"{m['inward_components']} of {m['components']} components face inwards")), scope, bad=WARN)
+    if metrics:
+        audit.add("G_SEAMS", PASS, scope, [
+            f"{sum(m['boundary_edges_stored'] > 0 for m in metrics.values())} meshes with "
+            f"{sum(m['boundary_edges_stored'] for m in metrics.values())} boundary edges as stored; "
+            f"{sum(m['boundary_edges'] > 0 for m in metrics.values())} meshes with "
+            f"{sum(m['boundary_edges'] for m in metrics.values())} after merging identical coordinates"],
+            meshes=len(metrics), closed=sum(m["closed"] for m in metrics.values()))
     seen: dict[str, str] = {}
     twins = []
     for fj, m in metrics.items():
         if m["digest"] in seen:
             twins.append(f"{fj} equals {seen[m['digest']]}")
         seen.setdefault(m["digest"], fj)
-    audit.verdict("G_DUPLICATE", twins, scope)
+    stated = {fj: abs(abs(m["signed_volume"]) / 1000 / m["stated_volume_cm3"] - 1) for fj, m in metrics.items() if m["stated_volume_cm3"]}
+    if stated:
+        far = sorted((gap, fj) for fj, gap in stated.items() if gap > 0.05)[::-1]
+        audit.add("G_VOLUME", WARN if far else PASS, scope, [f"{fj}: {100 * gap:.1f}%" for gap, fj in far], compared=len(stated),
+                  within_0_1_percent=sum(g < 1e-3 for g in stated.values()), within_1_percent=sum(g < 1e-2 for g in stated.values()),
+                  over_5_percent=len(far), renal={fj: stated[fj] for fj in ROLE_OF if fj in stated})
+    # Shared geometry inside the renal contract would double count a structure.
+    renal = [t for t in twins if any(word in ROLE_OF for word in t.split())]
+    audit.verdict("G_DUPLICATE", renal or twins, scope, bad=FAIL if renal else WARN)
+    if scope == "body":
+        audit_pairs(audit, candidate, metrics)
     audit.verdict("G_SIDE", side_problems({fj: metrics[fj]["bounds"] for fj in ROLE_OF if fj in metrics}), "renal")
     return metrics
+
+
+def audit_pairs(audit: Audit, candidate: Candidate, metrics: dict[str, dict]) -> None:
+    """Whole-body laterality: each left part must lie to the left of its right twin.
+
+    Names come from the official element table: the most specific concept that
+    states a side. A pair fails only when both parts lie clearly (over 2 mm) on the
+    opposite side of the midline; other reversals near the midline are inconclusive.
+    """
+    raw = candidate.read(TABLES[0])
+    if raw is None:
+        audit.add("G_PAIRS", BLOCKED_ASSET, TABLES[0])
+        return
+    size: dict[str, int] = defaultdict(int)
+    sided: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    for fma, name, fj, *_ in parse_table(raw):
+        size[fma] += 1
+        words = name.lower().split()
+        if ("left" in words) != ("right" in words):
+            sided[fj].append((fma, name.lower()))
+    groups: dict[str, dict[str, list[str]]] = defaultdict(lambda: {"left": [], "right": []})
+    for fj, concepts in sided.items():
+        if fj in metrics:
+            _, name = min(concepts, key=lambda c: (size[c[0]], -len(c[1]), c[1]))
+            side = "left" if "left" in name.split() else "right"
+            groups[" ".join(w for w in name.split() if w != side)][side].append(fj)
+    wrong, unclear, pairs = [], [], 0
+    for name, both in sorted(groups.items()):
+        if not both["left"] or not both["right"]:
+            continue
+        pairs += 1
+        left, right = (sum(center(metrics[fj]["bounds"])[0] for fj in both[s]) / len(both[s]) for s in ("left", "right"))
+        if left <= right:
+            text = f"{name}: left {', '.join(both['left'])} at X={left:.1f}, right {', '.join(both['right'])} at X={right:.1f}"
+            (wrong if left < -2 and right > 2 else unclear).append(text)
+    audit.verdict("G_PAIRS", wrong, TABLES[0], pairs=pairs, inconclusive=unclear)
+    mirrored = []
+    twins = [(fj, fj + "M") for fj in metrics if fj + "M" in metrics]
+    for a, b in twins:
+        p, q = metrics[a]["bounds"], metrics[b]["bounds"]
+        gap = max(abs(p[0][0] + q[1][0]), abs(p[1][0] + q[0][0]), *(abs(p[i][j] - q[i][j]) for i in (0, 1) for j in (1, 2)))
+        if gap < 0.1 and metrics[a]["faces"] == metrics[b]["faces"]:
+            mirrored.append(a)
+    audit.add("G_MIRROR", WARN if mirrored else PASS, f"{len(twins)} FJ/FJ-M pairs",
+              [f"{len(mirrored)} of {len(twins)} FJ/FJ-M pairs have equal face counts and bounds mirrored about X=0 within 0.1 mm"] if twins else None,
+              mirrored=len(mirrored), pairs=len(twins))
 
 
 def audit_lumen(audit: Audit, metrics: dict[str, dict], source: str) -> None:
@@ -708,12 +813,13 @@ def audit_scene(audit: Audit, candidate: Candidate | None, report: Path | None) 
 
 # --------------------------------------------------------------------------
 
-def run(candidate_dir: Path | None, csv_path: Path, scope: str = "renal", scene_report: Path | None = None) -> dict:
+def run(candidate_dir: Path | None, csv_path: Path, scope: str = "renal", scene_report: Path | None = None,
+        sources: Path | None = None) -> dict:
     audit = Audit()
     audit_contract(audit)
     metrics: dict[str, dict] = {}
     surfaces: dict[str, dict] = {}
-    candidate = Candidate(candidate_dir) if candidate_dir else None
+    candidate = Candidate(candidate_dir, sources) if candidate_dir else None
     if candidate is None:
         for code in CODES:
             if code not in {r["code"] for r in audit.records} and code != "S_BLEND":
@@ -767,12 +873,17 @@ def render(result: dict) -> str:
     if result["geometry"]:
         lines += ["", f"## 网格指标（来自 {result['geometry_source']}，坐标相同的顶点已合并）", "", "| FJ | 角色 | 顶点 | 面 | 连通块 | 边界边 | 非流形边 | 欧拉数 | 封闭 | 体积 (cm³) | X 范围 (mm) |",
                   "|---|---|---:|---:|---:|---:|---:|---:|---|---:|---|"]
-        for fj, m in list(result["geometry"].items())[:60]:
+        shown = [fj for fj in ROLE_OF if fj in result["geometry"]]
+        shown += [fj for fj, m in result["geometry"].items() if fj not in ROLE_OF and not m["closed"]]
+        for fj in shown[:60]:
+            m = result["geometry"][fj]
             lo, hi = m["bounds"]
             volume = f"{m['signed_volume'] / 1000:.2f}" if m["closed"] else "—"
             lines.append(f"| {fj} | {ROLE_OF.get(fj, '')} | {m['welded_vertices']} | {m['faces']} | {m['components']} "
                          f"| {m['boundary_edges']} | {m['nonmanifold_edges']} | {m['euler_characteristic']} "
                          f"| {'是' if m['closed'] else '否'} | {volume} | {lo[0]:.1f} … {hi[0]:.1f} |")
+        if len(result["geometry"]) > len(shown):
+            lines += ["", f"共分析 {len(result['geometry'])} 个网格，上表列出肾区部件和不封闭或含非流形边的网格。"]
         lines += ["", "体积由外表面计算，不是管腔容积，不能换算为血容量。"]
     lines += ["", "## 三种结论要分开", ""] + [f"- {k}：{v}" for k, v in (
         ("文件完整性", result["conclusions"]["file_completeness"]),
@@ -784,6 +895,7 @@ def render(result: dict) -> str:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Independent audit of anatomical assets.")
     parser.add_argument("--candidate", type=Path, help="directory with files of one release or commit")
+    parser.add_argument("--sources", type=Path, help="directory with the official BodyParts3D archive and tables")
     parser.add_argument("--csv", type=Path, default=HERE.parent / "examples" / "renal.csv")
     parser.add_argument("--scope", choices=("renal", "body"), default="renal", help="meshes to analyse")
     parser.add_argument("--scene-report", type=Path, help="JSON written by blend_inspect.py")
@@ -791,7 +903,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         prepare_output(args.out)
-        result = run(args.candidate, args.csv, args.scope, args.scene_report)
+        result = run(args.candidate, args.csv, args.scope, args.scene_report, args.sources)
     except (InputError, OSError, zipfile.BadZipFile, json.JSONDecodeError, UnicodeDecodeError) as error:
         print(f"ERROR: {error}", file=sys.stderr)
         return 2
