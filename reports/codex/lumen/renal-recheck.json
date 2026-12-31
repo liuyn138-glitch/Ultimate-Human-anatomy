@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793",
+  "candidates": 9069,
+  "classification_checked": false,
+  "clinical_use": false,
+  "different_rows": 0,
+  "excluded_zero_area": 0,
+  "hits": 944,
+  "mesh_boxes_overlap": 21,
+  "method": "independent Fraction parsing, per-FJ interval sweep, determinant edge test",
+  "rows": 16,
+  "schema": "healthhub.cross.replay.v1",
+  "scope": "renal",
+  "table_sha256": "28ad110fa71a0f608ad17553bb1f7320f8c68c6431e9a5a3072edd35bd15fbba",
+  "triangles": 21062
+}

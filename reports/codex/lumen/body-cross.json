@@ -1,0 +1,25 @@
+{
+  "all_fj_pairs": 2494261,
+  "excluded": "Zero-area triangles. Surface tests do not rule out containment.",
+  "fj_count": 2234,
+  "fj_pairs_with_box_candidates": 16776,
+  "fj_pairs_with_hits": 10628,
+  "fj_with_hits": 2233,
+  "inference": "No connectivity or physiologic meaning inferred.",
+  "schema": "healthhub.atlas.cross.v1",
+  "scope": "body",
+  "source_sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793",
+  "table_sha256": "10a10d2e628525834ee6299bbc1edc01bcb8228a925d892f228a35622af32319",
+  "triangle_pairs": {
+    "candidates": 42409528,
+    "contact": 134261,
+    "coplanar": 7769,
+    "crossing": 2158878,
+    "degenerate_pairs": 594,
+    "edge_contact": 31493,
+    "identical_triangles": 7767,
+    "sat_checked": 2380658,
+    "tested": 42408934
+  },
+  "units_per_mm": 1000000000000
+}
