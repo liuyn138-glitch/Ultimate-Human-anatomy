@@ -153,7 +153,42 @@ def compare_files(rc, build):
                 independent_review=CLOUD_COMMIT, independent_manifest=sha(rc/"SHA256SUMS"))
 
 
-def audit_set(folder, body_dir, renal_dir, body_scene, preflight):
+# Pinned module counts distinguish historical runs from the current reviewed suite.
+# A new suite gets a separate profile after its source and tests have been inspected.
+BASELINE = dict(atlas=31, conservation=18, cross_audit=2, fault_injection=12,
+                identifiability=5, reference=27)
+SUITES = {"cloud-rc": BASELINE, "v0.1.0": dict(BASELINE, regulation=16),
+          "pr6": dict(BASELINE, regulation=20, self_intersection=4)}
+
+
+def check_suite(obj, profile, *, preflight=False, complete=False):
+    expected = {"unit/test_"+name: n for name, n in SUITES[profile].items()}
+    stages = obj["stages"]
+    core = {"atlas", "audit", "convergence", "cross_audit", "experiments",
+            "faults", "identifiability", "scene"}
+    if profile != "cloud-rc":
+        core.add("r1")
+    optional = {"svzerod": {"svzerod"}, "viewer": {"viewer/browser", "viewer/build", "viewer/unit"}}
+    omissions = set(obj["not_run"])
+    require(omissions <= optional.keys() and not (complete and omissions), "missing independent stage")
+    for task, group in optional.items():
+        if task not in omissions:
+            core.update(group)
+    require(set(stages) == core | expected.keys(), "incorrect suite or missing stage")
+    for module, count in expected.items():
+        row = stages[module]
+        require(row["tests"] == count and row["skipped"] == 0, "changed module: "+module)
+    require(obj["unit_tests"] == sum(expected.values()) and obj["unit_tests_skipped"] == 0
+            and obj["verdict"] == "PASS" and not obj["failed"], "incomplete regression")
+    for name, row in stages.items():
+        require((row["status"] == "PASS" and row["exit"] == 0) or
+                (preflight and name == "atlas" and row["status"] == "INCOMPLETE" and row["exit"] == 3),
+                "stage failed: "+name)
+    require(obj["inputs"] == {name: sha(ROOT/name) for name in ("examples/renal.csv", "examples/summary.json")},
+            "benchmark mismatch")
+
+
+def audit_set(folder, body_dir, renal_dir, body_scene, preflight, profile, complete):
     result = {}
     for scope, local, report in (("body", body_dir, body_scene),
                                  ("renal", renal_dir/"atlas", renal_dir/"scene.json")):
@@ -162,22 +197,11 @@ def audit_set(folder, body_dir, renal_dir, body_scene, preflight):
                                        scope, folder, preflight)
     suite = read(renal_dir/"reproduction.json")
     reference = read(CLOUD/"reproduction.json")
-    for obj in [suite, reference]:
-        has_r1 = "r1" in obj["stages"]
-        if has_r1:
-            require(obj is suite and obj["stages"]["unit/test_regulation"]["tests"] == 16 and
-                    obj["stages"]["r1"]["status"] == "PASS", "R1 regression")
-        require(obj["unit_tests"] == (111 if has_r1 else 95) and obj["unit_tests_skipped"] == 0
-                and obj["verdict"] == "PASS" and not obj["failed"], "incomplete regression")
-        require(all(s["status"] == "PASS" or
-                    (preflight and stage == "atlas" and s["status"] == "INCOMPLETE" and obj is suite)
-                    for stage,s in obj["stages"].items()), "one or more stages did not complete")
-        require(obj["inputs"] == {name: sha(ROOT/name) for name in ("examples/renal.csv", "examples/summary.json")},
-                "benchmark mismatch")
+    check_suite(reference, "cloud-rc", complete=True)
+    check_suite(suite, profile, preflight=preflight, complete=complete)
     require(not reference["not_run"] and read(CLOUD/"browser.json")["passed"] == 28
             and not read(CLOUD/"body-viewer.json")["errors"], "cloud coverage")
-    if not preflight:
-        require("r1" in suite["stages"] and suite["unit_tests"] == 111, "missing integrated R1 suite")
+    result["local_suite"] = profile
     result["local_tests"] = suite["unit_tests"]
     result["local_script_omissions"] = suite["not_run"]
     return result
@@ -188,6 +212,9 @@ def main():
     for name in ["rc", "build", "body", "renal", "body-scene", "out"]:
         parser.add_argument("--"+name, type=Path, required=True)
     parser.add_argument("--packaged", type=Path, help="Omit only during preflight, before SHA256SUMS exists")
+    parser.add_argument("--suite", choices=("v0.1.0", "pr6"), default="pr6",
+                        help="Explicitly select v0.1.0 only for archived 111-test executions")
+    parser.add_argument("--complete", action="store_true", help="Require svZeroDSolver and all viewer stages")
     a = parser.parse_args()
     report = compare_files(a.rc, a.build)
     if a.packaged is not None:
@@ -196,7 +223,8 @@ def main():
         report.update(manifest=sha(a.packaged/"SHA256SUMS"), files=len(verify(a.packaged)))
     report.update(
         preflight=a.packaged is None, raw_laterality="FAIL",
-        local_replay=audit_set(a.packaged or a.build, a.body, a.renal, a.body_scene, a.packaged is None))
+        local_replay=audit_set(a.packaged or a.build, a.body, a.renal, a.body_scene, a.packaged is None,
+                               a.suite, a.complete))
     with a.out.open("x", encoding="utf-8", newline="\n") as f:
         json.dump(report, f, indent=2, ensure_ascii=False, sort_keys=True)
         f.write("\n")
