@@ -1,0 +1,49 @@
+{
+  "identical_sha256": {
+    "atlas.json": "57d1dbe9f611ea67853483edb636eca790355ab469eec5ad02c7e74cfa64ab3b",
+    "bindings.json": "80af7a0184b9f1a7e3adaae9c7ec2a1a6514f3db60336f50375ed86812f1db79",
+    "body.glb": "3ce4807b479eb36dbf214de5dfe18969c92cd27e0b0f7c96c439a4c33882f156",
+    "body_build.json": "a7b2d5bf4bfa1140f83d57c33982c056a007426c8b79a649b3fcfcdef7bc974b",
+    "body_geometry.json": "56ef54684d4c3e31b8423e1c3d6c9ebc6bcad3bbf3bdc27cbba7cd48f63020c1",
+    "coordinates.json": "eeed409af4626c65a20aab5477f68fb921c4f415d8723f047d3f7f82d1d701ca",
+    "experiments.json": "320b6300c78047221f1210edb36f8693bc2baad3b4ce1885303f02f2097fdfb0",
+    "frames.json": "b44b463614de6ce78045ef97d6c8c7e14f283d8f8007b33e33cf29022e9e68a7",
+    "organs.csv": "bff9ac7a93de38d49175ce558e79fcda0052e63c136d8e70c071fe2a03286d8c",
+    "renal.csv": "c1444189775284e3ae5702209d6a04e15e93209473450f51e2c2e346c8c8ee38",
+    "renal.glb": "328eaeee3e7ed6b7c1364839b98f6e6395b2174973ca7e02bd43568f43bffd54",
+    "renal.svg": "f3e2de18b7e33860802b98920865a9a7a84be03a71a511a0f8c9141083e03a5e",
+    "renal_build.json": "a72201276899ab779386d9f0be66c08b7ae2cbd4fdbde95760bc430a92331174",
+    "renal_geometry.json": "87ae78394bcc6981852a37c1cc02a3ce62e02ffe38943e9252312eccb84d602f",
+    "sources.lock.json": "361ad6b2c19063ab7f3fe6d02d8c89f37e03a6311480896a42079eef5ec48321",
+    "summary.json": "aeea2284fb2165750ef03c1087bd287ff543b5b15c00ce9ef6bbd73dfa699298"
+  },
+  "input_sha256": "52b1c70fcad5d7cfe65a993ca1131742b24b74dc30502299d20b3e45ae113a1b",
+  "release": "healthhub-v0.1.0",
+  "release_commit": "aca5ab771d13e4b262ff5c427ba51c3d805af4c8",
+  "scenes": {
+    "body": {
+      "blender": "5.3.1",
+      "bytes_equal": false,
+      "checked_frames": 0,
+      "faces": 6681030,
+      "glb_readback_fields_match_except_bound_scene_hash": true,
+      "objects": 2234,
+      "original": "87ed60395cb7cb5bc0936540f546afe905d8650f7d9dc68608194d90bcc5f8b5",
+      "rebuilt": "f38cd0a37c654820ef67edc148c1632ac92b3dd808f03402e885f00453d49421",
+      "verified_fields_match_except_bound_scene_hash": true
+    },
+    "renal": {
+      "blender": "5.3.1",
+      "bytes_equal": false,
+      "checked_frames": 30,
+      "faces": 21062,
+      "glb_readback_fields_match_except_bound_scene_hash": true,
+      "objects": 11,
+      "original": "2df9fa063dca16d9596a81345bc72f9bd6faac71699d8895f7122a98c1ca5b94",
+      "rebuilt": "cfde9a1ae049b72e7f3fbb207cab2ccac6ba3e653d7c6fba05b1ed0dda33080e",
+      "verified_fields_match_except_bound_scene_hash": true
+    }
+  },
+  "schema": "healthhub.offline-drill.v1",
+  "scope": "Model and signals only. No publication, renders or independent anatomical review."
+}

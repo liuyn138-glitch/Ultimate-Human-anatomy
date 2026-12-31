@@ -1,0 +1,131 @@
+{
+  "attempts": [
+    {
+      "browser_failed": 0,
+      "browser_passed": 28,
+      "detail": "Isolated checkout lacked the locked esbuild package. No file paths retained.",
+      "failed": [
+        "viewer/build"
+      ],
+      "local_sequence": 13,
+      "scheduling": "upstream default",
+      "scope": "premerge",
+      "skipped": 0,
+      "unit_tests": 132,
+      "verdict": "FAIL"
+    },
+    {
+      "browser_failed": 1,
+      "browser_passed": 27,
+      "detail": [
+        {
+          "error": "Expected values to be strictly deep-equal: + actual - expected [ + '左', + '右' - '前', - '后' ] ",
+          "ms": 11325,
+          "name": "anatomical left is on the reader's right in front view and flips from behind",
+          "status": "FAIL"
+        }
+      ],
+      "failed": [
+        "viewer/browser"
+      ],
+      "local_sequence": 15,
+      "scheduling": "upstream default",
+      "scope": "premerge",
+      "skipped": 0,
+      "unit_tests": 132,
+      "verdict": "FAIL"
+    },
+    {
+      "browser_failed": 0,
+      "browser_passed": 28,
+      "failed": [],
+      "local_sequence": 16,
+      "scheduling": "upstream default",
+      "scope": "premerge",
+      "skipped": 0,
+      "unit_tests": 132,
+      "verdict": "PASS"
+    },
+    {
+      "browser_failed": 1,
+      "browser_passed": 27,
+      "detail": [
+        {
+          "error": "Expected values to be strictly deep-equal: + actual - expected [ + '左', + '右' - '前', - '后' ] ",
+          "ms": 13954,
+          "name": "anatomical left is on the reader's right in front view and flips from behind",
+          "status": "FAIL"
+        }
+      ],
+      "failed": [
+        "viewer/browser"
+      ],
+      "local_sequence": 17,
+      "scheduling": "upstream default",
+      "scope": "postmerge",
+      "skipped": 0,
+      "unit_tests": 132,
+      "verdict": "FAIL"
+    },
+    {
+      "browser_failed": 1,
+      "browser_passed": 27,
+      "detail": [
+        {
+          "error": "The expression evaluated to a falsy value: assert.ok(await left('kidney_L') < await left('kidney_R')) ",
+          "ms": 10023,
+          "name": "anatomical left is on the reader's right in front view and flips from behind",
+          "status": "FAIL"
+        }
+      ],
+      "failed": [
+        "viewer/browser"
+      ],
+      "local_sequence": 18,
+      "scheduling": "upstream default",
+      "scope": "postmerge",
+      "skipped": 0,
+      "unit_tests": 132,
+      "verdict": "FAIL"
+    },
+    {
+      "browser_failed": 0,
+      "browser_passed": 28,
+      "failed": [],
+      "local_sequence": 19,
+      "scheduling": "one context",
+      "scope": "postmerge",
+      "skipped": 0,
+      "unit_tests": 132,
+      "verdict": "PASS"
+    }
+  ],
+  "cloud_commit": "a78545595358cef1c79d854c5a2390e4b5611d5f",
+  "cloud_comparison_same_as": "formal-comparison.json",
+  "context_policy_run19": {
+    "active": 0,
+    "closed": 28,
+    "created": 28,
+    "limit": 1,
+    "peak": 1,
+    "queued": 0,
+    "sha": "43e1a07f06a9c5a93645f3715c3f3e8fdc8dda707e5891f6950eacc96808119a"
+  },
+  "first_render": {
+    "concurrent": {
+      "max_ms": 234,
+      "over_150ms": 6,
+      "views": 90
+    },
+    "serial": {
+      "max_ms": 69.2,
+      "over_150ms": 0,
+      "views": 36
+    }
+  },
+  "merge": "f9943c37c39fc6e1f467b13fd3b33f01c5670e04",
+  "r2_replay_sha256": "c8a81f483094a69e1880eb75d52270b1d00974435b8a6b29146e56d769527ddf",
+  "release": "healthhub-v0.1.0",
+  "release_proof_same_as": "r2-proof.json",
+  "reviewed_tree": "e1650e1f88684f4d4d787e8dd513509bf5763ca4"
+}

@@ -52,6 +52,25 @@ class ReleaseComparison(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_suite(obj, "pr6")
 
+    def test_r2_browser_evidence_preserves_coverage(self):
+        from tools.compare_release import ROOT, read, check_r2_browser
+        for name in ("r2-browser.json", "merged-browser.json"):
+            report = read(ROOT/"reports/codex/r2"/name)
+            check_r2_browser(report)
+            report["results"].reverse()
+            check_r2_browser(report)
+
+    def test_r2_browser_rejects_forged_total_and_case_substitution(self):
+        from tools.compare_release import ROOT, read, check_r2_browser
+        report = read(ROOT/"reports/codex/r2/merged-browser.json")
+        cases = report["results"]
+        for delta in (dict(failed=1), dict(passed=29), dict(metrics=dict(assetTriangles=4)),
+                      dict(results=cases[:-1]), dict(results=cases[:-1]+[cases[0]]),
+                      dict(results=cases[:-1]+[dict(cases[-1], name="unreviewed")]),
+                      dict(results=cases[:-1]+[dict(cases[-1], status="FAIL")])):
+            with self.subTest(fields=list(delta)), self.assertRaises(ValueError):
+                check_r2_browser(dict(report, **delta))
+
     def test_suite_modules_cannot_compensate_for_omissions(self):
         from tools.compare_release import read, CLOUD, check_suite
         r = read(CLOUD/"reproduction.json")

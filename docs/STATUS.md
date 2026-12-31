@@ -20,6 +20,10 @@
 
 云端[正式复核](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/blob/a78545595358cef1c79d854c5a2390e4b5611d5f/reports/claude/RELEASE_V010.md)覆盖 14 件文件，结论通过。原始 G_PAIRS 的失败保留。整合方对照 130 条审计、场景和 2,234 行拓扑表。[PR 10](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/10) 提交 a785455 在本机完成 132 项测试及所有可选阶段，无跳过。这一版的结果单独记录，不改变历史计数。[R2 复算与时钟实验](../reports/codex/r2/README.md)列出合成条件、观察结果和未解决的输入边界。
 
+[PR 10 合并与重建记录](../reports/codex/r2/MERGED.md) · [含失败的复测记录](../reports/codex/r2/integration-attempts.json) · [离线恢复](../reports/codex/r2/offline-drill.json)
+
+主线 f9943c3 已合入云端 a785455。整合前同一内容树通过默认浏览器调度。合并后 107 项项目测试、132 项验证、15 项 Node 和单上下文下 28 项浏览器测试通过，保留默认并发出现的切换视图读数失败。新增复核测试后项目测试为 112 项。从正式包重建的两份 GLB 和 14 份数据逐字节一致。两份 BLEND 哈希改变，绑定各自哈希后回读受检字段一致。正式发布物保持原样。
+
 ### 正式资产与 SHA-256
 
 SHA256SUMS 登记其余 13 件。清单自身的摘要也列在下表。下载后可运行 `python tools/check_download.py 下载目录`，以可信的 Git 回执为准，无需本机重新生成原始发行件。
