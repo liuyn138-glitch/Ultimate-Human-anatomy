@@ -1,0 +1,28 @@
+{
+  "chromium": "159.0.8154.113",
+  "page_sha256": "4368964a57927263053c54230111a612a7c466002cca9e39f9e074707e0054e9",
+  "csv_sha256": "c68d01e5420040d3bc5d9e4eb175b0eec5ef1d8683e96e1fd745785b89204b62",
+  "volume_report_sha256": "cdb4cace55b264c1d3c4e318092d2927eb4c79979301a4692d8da93b13942983",
+  "simulated_widths": [
+    320,
+    360,
+    375,
+    430,
+    580,
+    581,
+    640,
+    770,
+    771,
+    850,
+    960,
+    961,
+    1070,
+    1071,
+    1280,
+    1440
+  ],
+  "faces_activated": 5952,
+  "pointer_clicks": 16,
+  "phase_samples": 3840,
+  "errors_or_network_requests": []
+}

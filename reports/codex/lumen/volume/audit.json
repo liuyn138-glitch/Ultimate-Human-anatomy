@@ -1,0 +1,126 @@
+{
+  "schema": "healthhub.volume-audit.v1",
+  "segments": [
+    {
+      "id": "LRA",
+      "port_checks": {
+        "LRA_IN": {
+          "dropped_coordinate": "X",
+          "faces": 768,
+          "integrated_ml_s": -1.0000000000000138,
+          "max_face_diff_ml_s": 3.5128150388530344e-16,
+          "max_relative_area": 1.8474111129762605e-13,
+          "source_triangles": 98304,
+          "total_abs_difference_ml_s": 2.5281209417582495e-14
+        },
+        "LRA_OUT": {
+          "dropped_coordinate": "X",
+          "faces": 768,
+          "integrated_ml_s": 1.0000000000000029,
+          "max_face_diff_ml_s": 2.5175174445113413e-16,
+          "max_relative_area": 2.355893258254582e-13,
+          "source_triangles": 98304,
+          "total_abs_difference_ml_s": 3.4520156915254785e-14
+        }
+      },
+      "topology": {
+        "cells": 55296,
+        "exterior_faces": 6144,
+        "interior_faces": 107520,
+        "max_volume_diff_relative": 1.1102230246251565e-15,
+        "summed_volume_mm3": 577.8166177288266
+      }
+    },
+    {
+      "id": "RRA",
+      "port_checks": {
+        "RRA_IN": {
+          "dropped_coordinate": "X",
+          "faces": 384,
+          "integrated_ml_s": -1.00000000000002,
+          "max_face_diff_ml_s": 6.804452834519026e-16,
+          "max_relative_area": 2.1582735598713043e-13,
+          "source_triangles": 98304,
+          "total_abs_difference_ml_s": 5.362366366917781e-14
+        },
+        "RRA_OUT": {
+          "dropped_coordinate": "X",
+          "faces": 384,
+          "integrated_ml_s": 1.0000000000000175,
+          "max_face_diff_ml_s": 9.983333604246525e-16,
+          "max_relative_area": 2.278177646530821e-13,
+          "source_triangles": 98304,
+          "total_abs_difference_ml_s": 4.7386899092172197e-14
+        }
+      },
+      "topology": {
+        "cells": 27648,
+        "exterior_faces": 5376,
+        "interior_faces": 52608,
+        "max_volume_diff_relative": 1.5543122344752192e-15,
+        "summed_volume_mm3": 516.4443920183471
+      }
+    },
+    {
+      "id": "LRV",
+      "port_checks": {
+        "LRV_IN": {
+          "dropped_coordinate": "Y",
+          "faces": 672,
+          "integrated_ml_s": -0.999999999999999,
+          "max_face_diff_ml_s": 1.5005358067199381e-16,
+          "max_relative_area": 3.097522238704187e-13,
+          "source_triangles": 98304,
+          "total_abs_difference_ml_s": 2.997276905836177e-14
+        },
+        "LRV_OUT": {
+          "dropped_coordinate": "Y",
+          "faces": 672,
+          "integrated_ml_s": 1.0000000000000036,
+          "max_face_diff_ml_s": 5.234528088760015e-16,
+          "max_relative_area": 1.6986412276764895e-13,
+          "source_triangles": 98304,
+          "total_abs_difference_ml_s": 2.4963782126533052e-14
+        }
+      },
+      "topology": {
+        "cells": 48384,
+        "exterior_faces": 5952,
+        "interior_faces": 93792,
+        "max_volume_diff_relative": 1.2212453270876722e-15,
+        "summed_volume_mm3": 357.28219060005125
+      }
+    },
+    {
+      "id": "RRV",
+      "port_checks": {
+        "RRV_IN": {
+          "dropped_coordinate": "Y",
+          "faces": 1152,
+          "integrated_ml_s": -1.0000000000000142,
+          "max_face_diff_ml_s": 4.2869353900076845e-16,
+          "max_relative_area": 6.975531263719859e-13,
+          "source_triangles": 98304,
+          "total_abs_difference_ml_s": 7.68762766119313e-14
+        },
+        "RRV_OUT": {
+          "dropped_coordinate": "Y",
+          "faces": 1152,
+          "integrated_ml_s": 1.0000000000000335,
+          "max_face_diff_ml_s": 3.86843335142828e-16,
+          "max_relative_area": 5.627720511824919e-13,
+          "source_triangles": 98304,
+          "total_abs_difference_ml_s": 7.517977126253461e-14
+        }
+      },
+      "topology": {
+        "cells": 82944,
+        "exterior_faces": 6912,
+        "interior_faces": 162432,
+        "max_volume_diff_relative": 1.3322676295501878e-15,
+        "summed_volume_mm3": 130.6113889544334
+      }
+    }
+  ],
+  "source_sha256": "cdb4cace55b264c1d3c4e318092d2927eb4c79979301a4692d8da93b13942983"
+}

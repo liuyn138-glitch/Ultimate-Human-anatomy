@@ -2,6 +2,10 @@
 
 ## 下一阶段研究，独立于 v0.1.0
 
+### 体网格与端面标记
+
+研究分支 codex/renal-ports 的 320557c、2019e19 引入[带边界标记的四面体网格](../reports/codex/lumen/volume/README.md)和[逐面查看器](../reports/codex/lumen/volume/map.png)。四段共 214,272 个正向四面体、18,432 个原壁面和 5,952 个端面三角形。回读时独立检查邻接与[合成通量投影](../reports/codex/lumen/volume/audit.json)。项目回归通过 [151 项](../reports/codex/lumen/volume/tests.txt)。未赋予体内速度、压力或实际流体边界条件。
+
 ### 两端联动的几何筛查
 
 2026-12-31，研究分支 codex/renal-ports 的 c116b32、28281f9 提供[复算程序和结论](../reports/codex/lumen/pairs/README.md)、[表格数据](../reports/codex/lumen/pairs/trials.csv)与[单文件交互表](../reports/codex/lumen/pairs/paired-ends.html)。下载原始 HTML 后离线打开，SHA-256 为 `940cf464bd66a894e77d507979d6f95df6d4ac8de58f5df229eed48f326b3fb3`。共 900 组端面、三档 2,700 次重建。每档 15 组右肾静脉与 FJ3578 穿插，另有 165 组左肾静脉距指定参照小于 0.10 mm。小间距只用于算例筛选。两种相交判定、238,680 次 VTK 积分切面、[浏览器逐格复核](../reports/codex/lumen/pairs/browser.json)和[合并主线后的 133 项项目测试](../reports/codex/lumen/pairs/project-tests.txt)均已执行。研究依旧缺少独立管腔分割和双人标注。该增量随源码分发，未更改已有发行物。
