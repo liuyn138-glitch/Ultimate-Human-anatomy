@@ -78,6 +78,41 @@ class Evidence(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_suite(x, "r3")
 
+    def test_cloud_r4_keeps_previous_stages_and_ct_boundary(self):
+        def fixture():
+            x = read(ROOT/"reports/codex/lumen/volume/formal-suite.json")
+            for name, n in (("artery", 11), ("boileau", 5), ("lumen", 14)):
+                x["stages"]["unit/test_"+name] = dict(status="PASS", exit=0, tests=n, skipped=0)
+                x["unit_tests"] += n
+            for name in ("r3", "svoned", "r4", "vmtk"):
+                x["stages"][name] = dict(status="PASS", exit=0)
+            return x
+
+        check_suite(fixture(), "r4", complete=True)
+        with self.assertRaises(ValueError):
+            check_suite(fixture(), "r3")
+        for key in ("r3", "r4", "vmtk", "svoned", "unit/test_lumen"):
+            x = fixture()
+            del x["stages"][key]
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                check_suite(x, "r4")
+            x["not_run"][key] = "omitted"
+            with self.assertRaises(ValueError):
+                check_suite(x, "r4", complete=True)
+            if key in {"vmtk", "svoned"}:
+                check_suite(x, "r4")
+            else:
+                with self.assertRaises(ValueError):
+                    check_suite(x, "r4")
+        x = fixture()
+        for name in ("vmtk", "r4"):
+            del x["stages"][name]
+            x["not_run"][name] = "no CT"
+        check_suite(x, "r4")
+        x["stages"]["unit/test_lumen"]["skipped"] = 1
+        with self.assertRaises(ValueError):
+            check_suite(x, "r4")
+
     def test_wrong_scope_before_reading_files(self):
         doc = read(ROOT/"reports/claude/results/v010/body_scene.json")
         with self.assertRaises(ValueError):
