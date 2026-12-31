@@ -342,24 +342,40 @@ def unstable_roots(bed: Bed, reg: Regulation, x: float, q: float) -> int:
     """Number of growth rates with positive real part (argument principle).
 
     chi has no poles for Re s >= 0. Outside the radius used here C s dominates,
-    so a half disc encloses every unstable root.
+    so a half disc encloses every unstable root. Segments are halved until a bound
+    on |chi'| shows that chi cannot turn by more than about half a radian; sampling
+    by the observed turn alone would miss full rotations of exp(-s delay).
     """
     chi = characteristic(bed, reg, x, q)
     dm, dw = abs(reg.myogenic(x)[1]), reg.feedback(q)[1]
     radius = 2 * max(2 * q * dw / reg.tau_w, 2 * ((1 + q * dw) / bed.rp + q / x + q * dm) / bed.c)
-    path = [lambda u: complex(0, radius * (1 - 2 * u)), lambda u: radius * cmath.exp(1j * math.pi * (u - 0.5))]
+
+    def steepest(low: float, high: float) -> float:
+        """Upper bound of |chi'| for low <= |s| <= high and Re s >= 0."""
+        kw, km = 1 / math.hypot(1, reg.tau_w * low), 1 / math.hypot(1, reg.tau_m * low)
+        return (bed.c * (1 + q * dw) + (bed.c * high + 1 / bed.rp) * q * dw * kw * (reg.delay + reg.tau_w * kw)
+                + q * dm * reg.tau_m * km * km)
+
+    def on_axis(u: float) -> complex:
+        return complex(0, radius * (1 - 2 * u))
+
+    def on_arc(u: float) -> complex:
+        return radius * cmath.exp(1j * math.pi * (u - 0.5))
+
     total = 0.0
-    for leg in path:
-        stack = [(0.0, 1.0, chi(leg(0.0)), chi(leg(1.0)), 0)]
+    for leg, length in ((on_axis, 2 * radius), (on_arc, math.pi * radius)):
+        stack = [(0.0, 0.5, chi(leg(0.0)), chi(leg(0.5))), (0.5, 1.0, chi(leg(0.5)), chi(leg(1.0)))]
         while stack:
-            a, b, fa, fb, depth = stack.pop()
-            turn = cmath.phase(fb / fa)
-            if depth < 9 or (abs(turn) > 0.3 and depth < 40):
+            a, b, fa, fb = stack.pop()
+            ends = sorted((abs(leg(a)), abs(leg(b))))
+            if (b - a) * length * steepest(*ends) > 0.5 * min(abs(fa), abs(fb)):
+                if b - a < 1e-13:
+                    raise ArithmeticError("a root lies on the stability boundary")
                 c = 0.5 * (a + b)
                 fc = chi(leg(c))
-                stack += [(a, c, fa, fc, depth + 1), (c, b, fc, fb, depth + 1)]
+                stack += [(a, c, fa, fc), (c, b, fc, fb)]
             else:
-                total += turn
+                total += cmath.phase(fb / fa)
     return round(total / (2 * math.pi))
 
 

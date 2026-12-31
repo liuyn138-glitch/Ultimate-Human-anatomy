@@ -110,6 +110,16 @@ class Stability(unittest.TestCase):
         for gw in (1.0, 10.0, 100.0):
             self.assertEqual(reg.unstable_roots(SYM, replace(reg.DEFAULT, delay=0.0, gain_w=gw), 72.0, 9.0), 0)
 
+    def test_long_delays_are_counted_correctly(self):
+        """Once unstable, a longer delay only adds roots; checked against simulation."""
+        counts = [reg.unstable_roots(SYM, replace(reg.DEFAULT, delay=d), 72.0, 9.0) for d in (10, 20, 25, 30, 40, 80, 160)]
+        self.assertEqual(counts[:2], [0, 0])
+        self.assertTrue(all(b >= a for a, b in zip(counts, counts[1:])), counts)
+        self.assertGreaterEqual(counts[2], 2)
+        r = replace(reg.DEFAULT, delay=30.0)
+        q = reg.simulate(SYM, r, flat, 0.1, 12000, (72.0, 0.0, 1e-4), 0.5).qout
+        self.assertGreater(max(abs(v - 9) for v in q[-1500:]), 10 * max(abs(v - 9) for v in q[600:2100]))
+
     def test_growth_rate_estimator(self):
         samples = [math.exp(-0.01 * k * 2) * math.cos(0.2 * k * 2 + 0.3) for k in range(60)]
         s = study.prony(samples, 2.0)

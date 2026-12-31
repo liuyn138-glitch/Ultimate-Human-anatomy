@@ -93,4 +93,4 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 5. 若重新生成 `renal.glb` 或 `body.glb`，同样更新该文件中的登记摘要，否则界面会显示“来源未核验”。
 6. 完整发行的复核已完成，见 RECHECK.md。
 
-后续研究 R1（压力依赖阻力与自身调节）在独立分支 `claude/healthhub-r1`。
+后续研究 R1（压力依赖阻力与自身调节）已完成，在独立分支 `claude/healthhub-r1`，见 [R1.md](R1.md)。该分支另有 16 项单元测试。

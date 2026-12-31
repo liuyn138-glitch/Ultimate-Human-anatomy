@@ -171,10 +171,15 @@ def stability() -> dict:
                      "predicted_period_s": 2 * math.pi / predicted.imag, "measured_period_s": 2 * math.pi / measured.imag})
     ok = all(abs(r["predicted_growth_per_s"] - r["measured_growth_per_s"]) < 1e-5 and abs(r["predicted_period_s"] / r["measured_period_s"] - 1) < 1e-3
              and r["unstable_roots"] == (0 if r["gain_over_critical"] < 1 else 2) for r in rows)
+    # Longest delay the default gain tolerates on the symmetric branch.
+    low, high = DEFAULT.delay, 60.0
+    while high - low > 0.01:
+        middle = 0.5 * (low + high)
+        low, high = (middle, high) if unstable_roots(SYM, replace(DEFAULT, delay=middle), 72.0, 9.0) == 0 else (low, middle)
     x, q = steady(LEFT, DEFAULT, DRIVE.mean)
     delays = [{"delay_s": d, "critical_gain": g, "period_s": 2 * math.pi / w} for d in (2.5, 5.0, 10.0, 15.0) for g, w in [hopf_point(SYM, replace(DEFAULT, delay=d))]]
     return result("R1-8", "什么时候会自发振荡", "实测增长率与预测差小于 1e-5 /s，周期差小于 0.1%，不稳定根计数正确", ok, critical_gain=critical,
-                  critical_period_s=2 * math.pi / omega, rows=rows, delay_table=delays,
+                  critical_period_s=2 * math.pi / omega, longest_stable_delay_s=high, rows=rows, delay_table=delays,
                   default_gain_unstable_roots={"symmetric": unstable_roots(SYM, DEFAULT, DEFAULT.x_ref, DEFAULT.q_ref), "left_rp_x2": unstable_roots(LEFT, DEFAULT, x, q)},
                   critical_gain_left_rp_x2_at_reference=hopf_point(LEFT, DEFAULT)[0])
 
