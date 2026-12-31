@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 import sys
 
-from hh.r5a import CONFIG_HASH, encode, no_network, require, strict_load
+from hh.r5a import CONFIG_HASH, Unavailable, encode, no_network, require, strict_load
 from .lab import DATA, OUTPUT, render
 
 PRIMARY = {"synthetic.json", "fixtures.json", "sweep.json", "synthetic-index.json",
@@ -13,11 +13,17 @@ PRIMARY = {"synthetic.json", "fixtures.json", "sweep.json", "synthetic-index.jso
 ADDITIONAL = {"ambiguity.json", "ambiguity-metrics.csv", "ambiguity-metrics.json"}
 
 
-def receipt(results, page):
-    require(set(f.name for f in results.iterdir()) == PRIMARY | ADDITIONAL, "incomplete coverage")
+def receipt(results, page, *, blocked=None):
+    files = list(results.iterdir())
+    require({f.name for f in files} == PRIMARY | ADDITIONAL and
+            all(not f.is_symlink() and f.is_file() for f in files), "incomplete coverage")
     matched, changed = {}, {}
     for name in sorted(PRIMARY | ADDITIONAL | {OUTPUT.name}):
         produced, reference = ((page, OUTPUT) if name == OUTPUT.name else (results/name, DATA/name))
+        if name == OUTPUT.name and blocked:
+            changed[name] = dict(want=sha256(reference.read_bytes()).hexdigest(), got=None,
+                                 reason=blocked)
+            continue
         got = sha256(produced.read_bytes()).hexdigest()
         want = sha256(reference.read_bytes()).hexdigest()
         if got == want:
@@ -41,13 +47,25 @@ def execute(out, workers):
     for name, raw in outputs(study()).items():
         with (results/name).open("xb") as fp:
             fp.write(raw)
-    with (out/OUTPUT.name).open("xb") as fp:
-        fp.write(render())
-    note = receipt(results, out/OUTPUT.name)
+    note = build_page(results, out/OUTPUT.name)
     note.update(workers=workers, base_rows=info["metrics"],
                 supplement_rows=len(strict_load((results/"ambiguity-metrics.json").read_bytes())))
     with (out/"receipt.json").open("xb") as fp:
         fp.write(encode(note))
+    return note
+
+
+def build_page(results, page):
+    """Require new synthetic inputs. Never substitute an old page on a failed replay."""
+    try:
+        raw = render(synthetic_dir=results)
+    except Unavailable as exc:
+        note = receipt(results, page, blocked=str(exc))
+    else:
+        with page.open("xb") as fp:
+            fp.write(raw)
+        note = receipt(results, page)
+    note["page_inputs"] = {"synthetic": "this_run", "development": "frozen_aggregates"}
     return note
 
 

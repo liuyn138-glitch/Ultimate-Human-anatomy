@@ -47,3 +47,31 @@ class Replay(unittest.TestCase):
                      valid.replace("reports/codex/r5a", "elsewhere")):
             with self.assertRaisesRegex(Unavailable, "duplicate"):
                 verify.verify_list(data.encode())
+
+    def test_page_uses_this_run_and_never_substitutes_older_data(self):
+        with tempfile.TemporaryDirectory() as folder:
+            page = Path(folder)/"lab.html"
+            root = Path(folder)/"run"
+            root.mkdir()
+            for name in replay.PRIMARY | replay.ADDITIONAL:
+                (root/name).write_bytes((replay.DATA/name).read_bytes())
+            target = root/"fixtures.json"
+            raw = target.read_bytes()
+            target.write_bytes(raw+b"\n")
+            note = replay.build_page(root, page)
+            self.assertFalse(note["complete"])
+            self.assertFalse(page.exists())
+            self.assertEqual(set(note["mismatched"]), {"fixtures.json", replay.OUTPUT.name})
+            self.assertIsNone(note["mismatched"][replay.OUTPUT.name]["got"])
+            target.write_bytes(raw)
+            self.assertTrue(replay.build_page(root, page)["complete"])
+            self.assertEqual(page.read_bytes(), replay.OUTPUT.read_bytes())
+
+    def test_absent_synthetic_input_cannot_be_read_from_checkout(self):
+        with tempfile.TemporaryDirectory() as folder:
+            target = Path(folder)
+            for stem in ("synthetic", "ambiguity", "fixtures"):
+                with self.assertRaisesRegex(Unavailable, "missing or linked page input: "+stem):
+                    replay.render(synthetic_dir=target)
+                (target/(stem+".json")).write_bytes((replay.DATA/(stem+".json")).read_bytes())
+            self.assertEqual(replay.render(synthetic_dir=target), replay.OUTPUT.read_bytes())

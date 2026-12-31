@@ -20,8 +20,13 @@ APPROVED = {
 }
 
 
-def reviewed(name, kind):
-    data = (DATA/(name+".json")).read_bytes()
+def reviewed(name, kind, *, synthetic_dir=DATA):
+    # A replay may supply its own synthetic files. Frozen aggregate paths never change.
+    require(name in APPROVED, "unknown page input")
+    source = synthetic_dir if kind == "synthetic" else DATA
+    path = source/(name+".json")
+    require(not path.is_symlink() and path.is_file(), "missing or linked page input: "+name)
+    data = path.read_bytes()
     require(sha256(data).hexdigest() == APPROVED[name], "review new data first")
     obj = strict_load(data)
     if name == "development-metrics":
@@ -34,7 +39,7 @@ def reviewed(name, kind):
     return obj
 
 
-def payload():
+def payload(*, synthetic_dir=DATA):
     # Whitelist scalars for 716. No time series, Fourier coefficients or animal model parameters.
     dev, post = reviewed("development", "development"), reviewed("supplement", "development")
     pre_pause = reviewed("development-metrics", "development")
@@ -56,9 +61,9 @@ def payload():
                   r["channel"] == "equal" and r["metric"] == "E"}
         summary[key] = dict(channels=columns, equal=src["equal"], split=src["partition"], anchored=post_E,
                             interval=src["paired_resampling"]["durations_beats"]["30"])
-    synth = reviewed("synthetic", "synthetic")
-    wideband = reviewed("ambiguity", "synthetic")
-    data = reviewed("fixtures", "synthetic")
+    synth = reviewed("synthetic", "synthetic", synthetic_dir=synthetic_dir)
+    wideband = reviewed("ambiguity", "synthetic", synthetic_dir=synthetic_dir)
+    data = reviewed("fixtures", "synthetic", synthetic_dir=synthetic_dir)
     return dict(sha=CONFIG_HASH, plan=PLAN, columns=COLUMNS, channels=CHANNELS, models=CFG["models"],
                 weak=CFG["assessment"]["beat_signal_floor"], eps=CFG["mask"]["relative_norm_floor"],
                 cases=data["cases"], pair=data["pairing"], row=synth["row_fixture"]["errors"],
@@ -71,11 +76,11 @@ def payload():
                 development=summary)
 
 
-def render():
+def render(*, synthetic_dir=DATA):
     template, css = [(FOLDER/f).read_text(encoding="utf8") for f in ("lab.html", "lab.css")]
     js = "\n".join((FOLDER/f).read_text(encoding="utf8")
                    for f in ("math.js", "charts.js", "tables.js", "instrument.js", "summary.js", "lab.js"))
-    data = encode(payload()).decode().replace("<", "\\u003c")
+    data = encode(payload(synthetic_dir=synthetic_dir)).decode().replace("<", "\\u003c")
     require("</script" not in js.lower() and "</style" not in css.lower(), "unsafe resource")
     code_hash = b64encode(sha256(js.encode()).digest()).decode()
     for name, body in (("HASH", code_hash), ("CSS", css), ("JS", js), ("DATA", data)):
