@@ -48,14 +48,23 @@ readiness INCOMPLETE is not an approval.
 | `crosscheck_vmtk.py` | R4: third-party check; needs vmtk |
 | `renal_pulse.py` | R5: array mathematics for pressure and flow, tested on synthetic signals; its record operations are closed; needs NumPy and SciPy |
 | `record_access.py` | the closed gate for animal recordings, access policy 1.1.0 |
+| `reproduce_audit.py` | one offline command for the audit of 2027-01-02 (R2 to R5B) |
+| `forecast_study.py` | R5B: synthetic forecasting challenge, frozen on 2027-01-02, see `reports/claude/R5B_PROTOCOL.md`; `--candidate` tests another forecaster; needs NumPy and SciPy |
+| `forecast_adapter.py` | R5B: how a candidate process receives pressure and returns sealed forecasts |
+| `forecast_summary.py` | R5B: compact record of a run, or `--check` against the stored one |
+| `r5a_review.py` | independent review of R5A from its protocol and published summaries; needs NumPy and SciPy |
+| `r3_review.py` | review of the Codex artery solver; `--checkout` of the revision; needs NumPy, faster with Numba |
+| `r4_records.py`, `strict_json.mjs` | strict JSON copies of the R4 records and both endpoint conventions |
 | `self_intersection.py` | exact self-intersection count of the source meshes; needs NumPy, about two minutes on four cores |
 | `fixtures.py`, `blend_fixture.py` | synthetic, labelled test assets |
 
 Shared modules: `spec.py` (contract constants), `analytical_reference.py`,
 `discrete_reference.py`, `conservation.py`, `dataset.py`, `mesh.py`, `regulation.py`,
-`bayes.py`, `artery.py`, `lumen.py`.
+`bayes.py`, `artery.py`, `lumen.py`, `forecast_cases.py`, `forecast_reference.py`,
+`forecast_score.py`.
 `primary_driver.py` is the only file that starts the primary solver; no reference
-module imports it.
+module imports it. `r3_review.py` loads `hh.pulse` and `reproduce_audit.py --replay` starts
+`hh.r5a`, both only as the object under review.
 
 ## Exit status
 
