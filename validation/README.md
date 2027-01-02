@@ -20,6 +20,10 @@ python validation/reproduce.py --out build/claude/full-01 [--candidate DIR] [--s
 
 Output directories must be new or empty, so earlier evidence is never overwritten.
 
+The last lines give a verdict for the stages that ran and, separately, the readiness.
+Readiness is COMPLETE only if every stage ran and no test was skipped. A PASS with
+readiness INCOMPLETE is not an approval.
+
 ## Programs
 
 | File | Purpose |
