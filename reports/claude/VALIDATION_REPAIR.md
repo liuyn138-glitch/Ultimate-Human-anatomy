@@ -58,11 +58,25 @@ The assertion that inputs stay unchanged is kept and now covers the subdirectori
 
 ## 3. Counts
 
-FINAL_TABLE
+Tested commit `8564fe64af8eb0b6c2ad22bae79797f4ba8cdd4c`; only this report, the status page and the evidence file changed afterwards.
+
+| Suite | main `cd9bac4` | This branch | Exit |
+|---|---|---|---:|
+| Fault injection | 12 found, 3 run, **9 never started**, 1 class error | 12 run, 12 pass | 0 |
+| All of `validation/` | 167 found, suite fails | 189 run, 189 pass, 0 skipped | 0 |
+| Viewer, Node | not run here, same code | 15 pass | 0 |
+| Main's own `tests/` | 266 pass | 266 pass | 0 |
+
+167 − 2 replaced + 24 new = 189 unique test names. The results of R1, R2 and R3 are byte-identical to the archived files.
 
 Stages executed, skipped and pending are listed separately:
 
-FINAL_STAGES
+- **Executed and passed:** every unit test module, `audit`, `convergence`, `cross_audit`, `experiments`, `faults`, `identifiability`, `r1`, `r2`, `r3`, `svzerod`, `svoned`, and the three viewer stages with 27 browser checks. Two unit tests inspect synthetic Blender scenes with Blender 5.3.1.
+- **Failed:** none.
+- **Skipped tests:** none.
+- **Pending:** `r4` and `vmtk` need CT volumes, which were not supplied or downloaded for this assignment. `scene` and the full `atlas` check need release files.
+
+Readiness is therefore **INCOMPLETE**. This is not an approval of a release.
 
 The earlier statement "167 tests passed" described the old branch before `examples/` had subdirectories. It never held for the integrated main.
 
