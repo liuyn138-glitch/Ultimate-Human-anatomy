@@ -9,7 +9,8 @@ from pathlib import Path
 
 import fault_injection as fi
 from check import CODES
-from dataset import read_csv, sha256
+from dataset import read_csv
+from snapshot import snapshot
 from spec import CASES, DRIVE
 
 EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
@@ -18,7 +19,7 @@ EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
 class Campaign(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.before = {p.name: sha256(p) for p in sorted(EXAMPLES.iterdir())}
+        cls.before = snapshot(EXAMPLES)
         cls.result = fi.run(EXAMPLES / "renal.csv", EXAMPLES / "summary.json")
         cls.by_id = {r["id"]: r for r in cls.result["records"]}
 
@@ -41,7 +42,7 @@ class Campaign(unittest.TestCase):
 
     def test_originals_are_untouched(self):
         self.assertTrue(self.result["originals_untouched"])
-        self.assertEqual(self.before, {p.name: sha256(p) for p in sorted(EXAMPLES.iterdir())})
+        self.assertEqual(self.before, snapshot(EXAMPLES))
 
     def test_conservation_alone_misses_self_consistent_errors(self):
         """Why the reference solution is needed: these faults balance perfectly."""
