@@ -16,7 +16,7 @@ Updated 2027-01-02. New entries are in English. The Chinese text below is the re
 |---|---|
 | Baseline | main `cd9bac4`, pull requests 1 to 23 merged |
 | Repair | [pull request 24](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/24), draft, head `4e72977`, [VALIDATION_REPAIR.md](VALIDATION_REPAIR.md) |
-| Audit branch | `claude/healthhub-r5b-audit`, built on the repair |
+| Audit | [pull request 25](https://github.com/liuyn138-glitch/Ultimate-Human-anatomy/pull/25), draft, branch `claude/healthhub-r5b-audit`, built on the repair |
 | Independent freeze | `b73b4f18208990a2202218b0046685b39a9a6a3c`, [R5B_PROTOCOL.md](R5B_PROTOCOL.md) |
 | R5B audit | [R5B_AUDIT.md](R5B_AUDIT.md) |
 | R5A review | [R5A_REVIEW.md](R5A_REVIEW.md) |
@@ -24,6 +24,18 @@ Updated 2027-01-02. New entries are in English. The Chinese text below is the re
 | R2, R3 and R4 corrections | notes of 2027-01-02 at the top of [R2.md](R2.md), [R3.md](R3.md), [R4.md](R4.md) |
 | Discrepancies, machine-readable | [results/discrepancies_20270102.json](results/discrepancies_20270102.json) |
 | Release v0.1.0 | unchanged |
+
+## Tests
+
+| Suite, commit `775168a` | Result |
+|---|---|
+| `validation/` | 234 of 234 passed, 0 skipped |
+| `tests/` of main | 266 of 266 passed |
+| Node, browser | 15 of 15, 27 of 27 |
+| Audit command, commit `80b0325`, other library versions | all ten stages passed |
+| R4 on CT, VMTK, Blender scene, full atlas | **not run**, inputs not supplied; readiness is INCOMPLETE |
+
+Every test name and three earlier failures with their causes: [results/audit_tests.json](results/audit_tests.json).
 
 ## Open
 
@@ -41,7 +53,7 @@ Updated 2027-01-02. New entries are in English. The Chinese text below is the re
 python validation/reproduce_audit.py --out build/claude/audit-new --replay --forecast
 ```
 
-About 15 minutes on four cores. Without `--forecast` about 2 minutes. Needs NumPy and SciPy.
+About 18 minutes on four cores. Without `--forecast` about 2 minutes. Needs NumPy and SciPy. The R3 review needs Numba and `--r3-checkout`.
 
 ---
 
