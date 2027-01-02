@@ -4,7 +4,8 @@
 
 DIR is a checkout of ed9c3bc40fc8d1802b2714f2a7fe1d49b379f781. Checks and limits are in
 reports/claude/R3_REVIEW.md. This is the only file here that loads hh.pulse. Nothing is
-downloaded. The code under review runs much faster with Numba.
+downloaded. Needs NumPy, and Numba for the code under review: without it that code runs as plain
+Python and would take hours, so the program stops with status 3.
 """
 
 from __future__ import annotations
@@ -12,6 +13,7 @@ from __future__ import annotations
 import argparse
 import cmath
 import hashlib
+import importlib.util
 import json
 import math
 import subprocess
@@ -256,6 +258,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--checkout", type=Path, required=True)
     parser.add_argument("--out", type=Path, default=Path("build/claude/r3-review"))
     args = parser.parse_args(argv)
+    if importlib.util.find_spec("numba") is None:
+        print("BLOCKED_TOOL: Numba not installed", file=sys.stderr)
+        return 3
     rows = [pins(args.checkout)]
     h, cfg = reviewed(args.checkout)
     with ProcessPoolExecutor(4) as pool:

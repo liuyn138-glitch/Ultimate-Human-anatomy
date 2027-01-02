@@ -5,12 +5,13 @@
 Always: contract tests, strict R4 records, R5A review. --forecast repeats the released R5B
 evaluation, about 13 minutes on four cores. --replay first repeats the R5A synthetic study of
 the main branch and compares it trial by trial, about one minute. --r3-checkout is a checkout
-of the R3 revision under review. Needs NumPy and SciPy. Nothing uses the network or a recording.
+of the R3 revision under review and needs Numba. Needs NumPy and SciPy. Nothing uses the network or a recording.
 """
 
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import os
 import shutil
@@ -56,7 +57,9 @@ def main(argv: list[str] | None = None) -> int:
     review = [HERE / "r5a_review.py", "--out", out / "r5a"]
     jobs["r5a_review"] = [["-m", "hh.r5a", "synthetic", "--out", out / "r5a-replay", "--workers", "2"], [*review, "--replay", f"this machine={out / 'r5a-replay'}"]] if args.replay else [review]
     open_points = {} if args.replay else {"R5A replay": "NOT_RUN: pass --replay"}
-    if args.r3_checkout:
+    if args.r3_checkout and importlib.util.find_spec("numba") is None:      # plain Python would need hours
+        open_points["r3_review"] = "BLOCKED_TOOL: Numba not installed"
+    elif args.r3_checkout:
         jobs["r3_review"] = [[HERE / "r3_review.py", "--checkout", args.r3_checkout.resolve(), "--out", out / "r3"]]
     else:
         open_points["r3_review"] = "NOT_RUN: pass --r3-checkout"

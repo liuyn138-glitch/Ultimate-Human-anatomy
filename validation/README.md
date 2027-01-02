@@ -53,7 +53,7 @@ readiness INCOMPLETE is not an approval.
 | `forecast_adapter.py` | R5B: how a candidate process receives pressure and returns sealed forecasts |
 | `forecast_summary.py` | R5B: compact record of a run, or `--check` against the stored one |
 | `r5a_review.py` | independent review of R5A from its protocol and published summaries; needs NumPy and SciPy |
-| `r3_review.py` | review of the Codex artery solver; `--checkout` of the revision; needs NumPy, faster with Numba |
+| `r3_review.py` | review of the Codex artery solver; `--checkout` of the revision; needs NumPy and Numba |
 | `r4_records.py`, `strict_json.mjs` | strict JSON copies of the R4 records and both endpoint conventions |
 | `self_intersection.py` | exact self-intersection count of the source meshes; needs NumPy, about two minutes on four cores |
 | `fixtures.py`, `blend_fixture.py` | synthetic, labelled test assets |
@@ -72,7 +72,7 @@ module imports it. `r3_review.py` loads `hh.pulse` and `reproduce_audit.py --rep
 |---|---|---|---|---|
 | `check.py` | all checks passed | a check failed | unusable input or output directory | |
 | `atlas_check.py` | all checks passed | a check failed | unusable arguments | something is BLOCKED |
-| `blend_inspect.py`, `crosscheck_svzerod.py`, `crosscheck_svoned.py`, `crosscheck_vmtk.py`, `lumen_study.py` | passed | failed | output exists | tool or data missing |
+| `blend_inspect.py`, `crosscheck_svzerod.py`, `crosscheck_svoned.py`, `crosscheck_vmtk.py`, `lumen_study.py`, `r3_review.py` | passed | failed | output exists | tool or data missing |
 | others | passed | failed | unusable arguments | |
 
 `renal_pulse.py` always ends with status 4 and one JSON line on stderr: every record
