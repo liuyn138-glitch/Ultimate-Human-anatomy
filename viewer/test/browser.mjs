@@ -60,8 +60,14 @@ const metrics = {};
 const test = (name, run, options = {}) => tests.push({ name, run, options });
 const snap = (page) => page.evaluate(() => window.healthhub.snapshot());
 const shot = (page, name, extra = {}) => (shots ? page.screenshot({ path: join(shots, `${name}.png`), ...extra }) : null);
-const loadModel = async (page, ...files) => { await page.setInputFiles('#model-input', files); await page.waitForTimeout(350); };
-const loadData = async (page, ...files) => { await page.setInputFiles('#data-input', files); await page.waitForTimeout(150); };
+// The page empties the input when it has finished with the files, so this does not depend on the speed of the machine.
+const choose = async (page, input, files) => {
+  await page.setInputFiles(input, files);
+  await page.waitForFunction((q) => document.querySelector(q).files.length === 0, input);
+  await page.waitForTimeout(100);
+};
+const loadModel = (page, ...files) => choose(page, '#model-input', files);
+const loadData = (page, ...files) => choose(page, '#data-input', files);
 const notice = (page) => page.locator('#notice p').textContent();
 const near = (a, b, tolerance = 1e-9) => assert.ok(Math.abs(a - b) <= tolerance, `${a} vs ${b}`);
 
@@ -259,8 +265,7 @@ test('import of a different valid batch and of an inconsistent one', async (page
 import sys, json; sys.path.insert(0, sys.argv[1] + '/validation')
 from dataset import reference_dataset, write_csv
 rows, summary = reference_dataset(480); write_csv(sys.argv[2] + '/r480.csv', rows); open(sys.argv[2] + '/r480.json', 'w').write(json.dumps(summary))`, root, temp]);
-  await page.setInputFiles('#data-input', [join(temp, 'r480.csv'), join(temp, 'r480.json')]);
-  await page.waitForTimeout(200);
+  await loadData(page, join(temp, 'r480.csv'), join(temp, 'r480.json'));
   assert.equal((await snap(page)).step, 480);
   assert.match(await page.textContent('#origin'), /r480\.csv/);
   assert.ok(await page.locator('#notice').isHidden());
