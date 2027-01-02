@@ -20,6 +20,10 @@ python validation/reproduce.py --out build/claude/full-01 [--candidate DIR] [--s
 
 Output directories must be new or empty, so earlier evidence is never overwritten.
 
+The last lines give a verdict for the stages that ran and, separately, the readiness.
+Readiness is COMPLETE only if every stage ran and no test was skipped. A PASS with
+readiness INCOMPLETE is not an approval.
+
 ## Programs
 
 | File | Purpose |
@@ -42,7 +46,8 @@ Output directories must be new or empty, so earlier evidence is never overwritte
 | `lumen_study.py` | R4: centreline and lumen radius of 24 renal arteries, nine experiments; needs NumPy and SciPy, about three minutes on four cores |
 | `lumen_review.py` | R4: offline page for the human check |
 | `crosscheck_vmtk.py` | R4: third-party check; needs vmtk |
-| `renal_pulse.py` | R5: tools and pilot for measured renal pressure and flow; downloads 22 MB from Figshare; needs NumPy and SciPy |
+| `renal_pulse.py` | R5: array mathematics for pressure and flow, tested on synthetic signals; its record operations are closed; needs NumPy and SciPy |
+| `record_access.py` | the closed gate for animal recordings, access policy 1.1.0 |
 | `self_intersection.py` | exact self-intersection count of the source meshes; needs NumPy, about two minutes on four cores |
 | `fixtures.py`, `blend_fixture.py` | synthetic, labelled test assets |
 
@@ -60,6 +65,9 @@ module imports it.
 | `atlas_check.py` | all checks passed | a check failed | unusable arguments | something is BLOCKED |
 | `blend_inspect.py`, `crosscheck_svzerod.py`, `crosscheck_svoned.py`, `crosscheck_vmtk.py`, `lumen_study.py` | passed | failed | output exists | tool or data missing |
 | others | passed | failed | unusable arguments | |
+
+`renal_pulse.py` always ends with status 4 and one JSON line on stderr: every record
+operation is closed.
 
 Statuses are PASS, FAIL, WARN, BLOCKED_ASSET, BLOCKED_TOOL, NOT_RUN and
 NOT_APPLICABLE. A missing prerequisite never becomes a pass. Error codes are listed
@@ -81,6 +89,8 @@ error measures of six codes from the data supplement of Boileau et al. 2015
 (CC BY 3.0 or 4.0), DOI and digest. The images are de-identified, come from the NCI
 Imaging Data Commons and are not stored in this repository.
 
-`data/rabbit_renal.json` lists the files of doi:10.6084/m9.figshare.29737739 with their
-digests and the split into one development and five confirmation animals. The record
-states no licence, so the recordings are downloaded for analysis and never stored here.
+`data/rabbit_renal.json` is public metadata of doi:10.6084/m9.figshare.29737739: file
+names, sizes, digests and the split into one development and five confirmation animals.
+It is kept unchanged because the main branch pins its digest. Its sentence about
+downloading for analysis is historical: since access policy 1.1.0 no recording, mark or
+cached copy may be requested or opened (corrected 2027-01-02).
