@@ -1,4 +1,24 @@
-# R5 计划：用实测的肾动脉压力与流量检验模型
+# R5: test the renal model on measured pressure and flow
+
+> **Correction of 2027-01-02, in force. It overrides everything below.**
+>
+> **All animal recordings are sealed**, rabbit 716 included, under access policy 1.1.0 ([docs/r5/ACCESS.md](../../docs/r5/ACCESS.md), [examples/r5a/access.json](../../examples/r5a/access.json)). Nothing in this repository may request, open, list, hash or process a recording or its beat marks. The record operations of `validation/renal_pulse.py` refuse before they look at any argument (`validation/record_access.py`).
+>
+> Three permissions are separate. None is granted, and one does not imply another.
+>
+> | Permission | Meaning | State |
+> |---|---|---|
+> | Development read | open the recording of rabbit 716 | closed, licence not clarified |
+> | Confirmation | open rabbits 816, 916, 3715, 4115, 4215 | closed, never opened |
+> | Scientific readiness | a frozen protocol whose checks have all passed | not reached |
+>
+> Network access that was once allowed for Figshare is not permission to use the data. Opening anything needs an explicit licence, an instruction from the repository owner and a new reviewed version of the gate.
+>
+> **Provenance.** On 2026-12-31 this plan was written after one segment of rabbit 716 (the ten-minute baseline and its beat marks, with the readme and one analysis script of the record) had been downloaded and analysed in the cloud session. The downloaded copies were deleted in that session the same day, when the owner decided to wait for the licence. The numbers in section 3 and `results/r5_pilot.json` come from that time. They stay as historical summaries and are not evidence.
+>
+> The text below is the historical plan. Its commands to obtain data have been removed.
+
+## Historical plan of 2026-12-31 (Chinese)
 
 状态：**暂停，等待数据许可**，2026-12-31。分支 `claude/healthhub-r5`。只打开过一只开发用动物的基线数据，其余数据尚未打开。结果不用于诊疗。
 
@@ -33,7 +53,7 @@ R1 至 R4 确认了方程解得对，参数怎样估计才可信，以及主干�
 
 作者公开了文件，论文也声明数据可获取，但 Figshare 记录的**许可栏是空的**。没有声明许可，不等于允许再分发。拿到许可后仍按以下方式处理，除非许可另有规定：
 
-- 程序按编号下载并核对 MD5，原始波形不进入 Git，也不进入发行包；
+- 原始波形不进入 Git，也不进入发行包；
 - 只发表我们自己的计算结果，并注明出处；
 - 由仓库所有者写信请通讯作者补上许可。
 
@@ -108,11 +128,10 @@ R1 至 R4 确认了方程解得对，参数怎样估计才可信，以及主干�
 
 `validation/renal_pulse.py` 与测试，`reports/claude/R5.md`，一张结果图，汇总数据，以及对合同的具体修改建议。不改动主求解器。
 
-## 复现开发动物的结果
+## 复现
+
+2027-01-02 起，本节原有的下载与运行命令已删除。记录读取功能已关闭。只有合成信号的测试可以运行：
 
 ```bash
-python validation/renal_pulse.py --data build/claude/rabbit --out build/claude/r5-pilot
-cd validation && python -m unittest test_renal_pulse
+cd validation && python -m unittest test_record_access test_renal_pulse
 ```
-
-第一条下载约 22 MB，需要 NumPy、SciPy 和对 Figshare 的网络访问。
