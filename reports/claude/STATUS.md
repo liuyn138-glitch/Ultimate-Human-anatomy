@@ -1,4 +1,20 @@
-# 当前状态
+# Current status
+
+Updated 2027-01-02. New entries are in English. The Chinese text below is the record of 2026-12-31 and earlier; where it differs, this section holds.
+
+| Item | State |
+|---|---|
+| Baseline | main `cd9bac4`, pull requests 1 to 23 merged |
+| Working branch | `claude/healthhub-validation-repair` |
+| Animal recordings | **all sealed**, rabbit 716 included, access policy 1.1.0. Nothing here may request or open them |
+| R5 on measured data | not started and not authorised. Only synthetic and mathematical work continues |
+| Validation repair | [VALIDATION_REPAIR.md](VALIDATION_REPAIR.md) |
+| R4 | side, end points and connection still await a person, see [r4_review.html](results/r4_review.html) |
+| Release v0.1.0 | unchanged |
+
+---
+
+# 历史记录：2026-12-31 的状态
 
 更新日期 2026-12-31。每次恢复工作时先读本文件，再读 [ISSUES.md](ISSUES.md)。
 
@@ -104,4 +120,4 @@ python validation/atlas_check.py --candidate <发行目录> --sources <官方文
 
 后续研究 R4（从公开影像得到管腔与中心线）的算法部分已完成，见 [R4.md](R4.md)。左右与连接的人工核对待完成，使用[复核单](results/r4_review.html)。
 
-后续研究 R5（用实测压力与流量检验模型）的计划见 [R5_PLAN.md](R5_PLAN.md)。已暂停，等待作者写明数据许可。
+后续研究 R5（用实测压力与流量检验模型）的计划见 [R5_PLAN.md](R5_PLAN.md)。已暂停，所有动物记录封存。
