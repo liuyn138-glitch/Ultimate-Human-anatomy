@@ -39,6 +39,21 @@ Coverage was complete in all units: 229,797 eligible beats, none missed, late or
 
 **Most important weakness.** With a drifting resistance the store model is on average 7.7 % better than the strong baseline. That is above the margin. It was not declared only because the units scatter widely. With about 45 units per study instead of six, a gain would be declared, although there is no store. The comparison with the reset model stays at +0.022 and protects the statement about state, but only by a moderate distance. **A gain over the baseline is no evidence of memory.**
 
+**Most of the error is the unknown next pressure, not the bed.** Root mean square error in 10⁻³ mL/s, mean over both channels and 144 units. The last column is a diagnostic that is given the true coming pressure and beat length.
+
+| System | Training mean | `strong` | No store | Reset | Continuous | True pressure given |
+|---|---:|---:|---:|---:|---:|---:|
+| `storage` | 168 | 98 | 113 | 111 | **87** | 15 |
+| `instrument` | 166 | 97 | 111 | 109 | **85** | 14 |
+| `storage_fast` | 70 | 34 | 34 | 34 | 34 | 10 |
+| `forcing` | 51 | 12 | 12 | 12 | 12 | 6 |
+| `innovation` | 60 | 60 | 60 | 60 | 60 | 60 |
+| `clock` | 7.7 | 6.8 | 6.9 | 6.9 | 6.9 | 6.1 |
+| `drift` | 92 | 75 | 73 | 73 | 72 | 71 |
+| `abrupt` | 150 | 140 | 140 | 140 | 140 | 140 |
+
+So a reconstruction with the measured pressure of the beat can look five times better than the best honest forecast of the same system. Results of the two kinds must not be compared. MAE and bias for every model, channel and horizon are in [r5b.json](results/r5b.json).
+
 ## 2. The five falsification tests
 
 | Test | Status | Result |

@@ -53,6 +53,7 @@ def compact(raw: bytes) -> dict:
             for row in e["rows"]:
                 mine = [u for u in units if u["mechanism"] == row["mechanism"]]
                 row["fixed_300_mean_skill"] = {s: sum(u["horizons"]["fixed_300"]["skills"][s] for u in mine) / len(mine) for s in SKILLS}
+                row["mean_errors_ml_s"] = {h: {c: {m: {k: sum(u["horizons"][h]["channels"][c]["models"][m][k] for u in mine) / len(mine) for k in ("mae", "rmse", "bias")} for m in mine[0]["horizons"][h]["channels"][c]["models"]} for c in ("a", "b")} for h in ("next_event", "fixed_300")}
                 row["upper_limit_of_rate"] = {s: highest_rate(row[s], row["studies"]) for s in ("predictive_gain", "state_attribution")}
         out["experiments"].append(short(e))
     return out
