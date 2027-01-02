@@ -1,0 +1,59 @@
+{
+ "schema": "healthhub.claude.r5b-amendment.v1",
+ "version": "1.1.0",
+ "date": "2027-01-02",
+ "amends": {
+  "protocol_version": "1.0.0",
+  "freeze_commit": "b73b4f18208990a2202218b0046685b39a9a6a3c",
+  "freeze_sha256": "7bb6319c0d2945df31a9d312cab139dcc945a511ddb68b2a817108c355b00865",
+  "protocol_sha256": "2c398939ae3a9d7fe4df8439f4f12c1430b964999cf28949892235fb970eb40e"
+ },
+ "text_sha256": "7b6209c52f235f0a2d255ba9cc61eea347b1640e7f4a55dd245af13ca19990b0",
+ "scope": "candidate evaluation only (F5b); replaces candidate(), candidate_unit() and candidate_seeds() of forecast_study.py and drive() of forecast_adapter.py for that purpose",
+ "principle": "may withhold a statement of the frozen rule, never add one",
+ "frozen_files": {
+  "forecast_cases.py": "f9f1765901b0c8c77dae2bb69b268afb6607e903fb72bbeee3dfa4aac1e4f117",
+  "forecast_reference.py": "50241d80b99838ade7f0ca38b36a52bc321e01112175f4056362d64a98318877",
+  "forecast_score.py": "0bf3862dbe908044e2aebcf64fe3d4bfa3251b9ac4cecfd8bd46d54794f37536",
+  "forecast_adapter.py": "510ec45c03800e5e33073f9991509ad9f49d378d5d3094794678ed44571884ef",
+  "forecast_study.py": "b127f0ba2296dfbd11dff0248dc954f1a68a0fac51f08368ee7c9c1d49caa9ef"
+ },
+ "thresholds": {
+  "margin": 0.05,
+  "one_sided_level": 0.95,
+  "units_per_study": 6,
+  "least_coverage": 0.95,
+  "most_false": 0.05,
+  "tie": 1e-09,
+  "primary": [
+   "continuous",
+   "strong",
+   "next_event"
+  ]
+ },
+ "preserved": {
+  "validation/data/r5b_freeze.json": "7bb6319c0d2945df31a9d312cab139dcc945a511ddb68b2a817108c355b00865",
+  "reports/claude/results/r5b.json": "82cfd9f1d590ab3210334573e001995f3e46893cfd541739cfa7336b4d34957a",
+  "reports/claude/results/r5b_withheld.json": "79e7eaafc001de57f9b52f58b022697773b7c1994665024f33f79b97e7c49cad"
+ },
+ "files": {
+  "candidate_process.py": "9f6b1ad4e5f7c8624cd07f17c29b769b4f9a76bc76aa29a6207d28b5ff0589fe",
+  "candidate_evaluation.py": "50a42cb6c9a8e74ba9b152004796766570a66174961668803029ebd73711c1b1",
+  "candidate_rounds.py": "264c1e86d367e0982f19c3bb55c750f81c0f3370332c170a88268801485bc6c2"
+ },
+ "design": {
+  "mechanisms": [
+   "storage",
+   "storage_fast",
+   "forcing",
+   "innovation",
+   "clock",
+   "instrument",
+   "drift",
+   "abrupt"
+  ],
+  "units": 6,
+  "samples": 120000,
+  "prefix_runs": 6
+ }
+}

@@ -44,6 +44,8 @@ def highest_rate(count: int, studies: int, level: float = 0.95) -> float:
 
 def compact(raw: bytes) -> dict:
     run = json.loads(raw)
+    if any(e["id"] == "F5b" and e["status"] != "PENDING" for e in run["experiments"]):
+        raise SystemExit("F5b of forecast_study.py is superseded and its result is not accepted; use candidate_rounds.py (reports/claude/R5B_AMENDMENT_1.md)")
     out = {**{k: v for k, v in run.items() if k != "experiments"}, "full_output_sha256": hashlib.sha256(raw).hexdigest(), "experiments": []}
     for e in run["experiments"]:
         if e["id"] == "F4":

@@ -1,0 +1,9 @@
+{
+ "schema": "healthhub.claude.r5b-rounds.v1",
+ "states": {
+  "open": "commitment published, not evaluated",
+  "revealed": "secret published, cases are spent",
+  "void": "abandoned, cases must not be used"
+ },
+ "rounds": []
+}

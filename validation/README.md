@@ -49,7 +49,10 @@ readiness INCOMPLETE is not an approval.
 | `renal_pulse.py` | R5: array mathematics for pressure and flow, tested on synthetic signals; its record operations are closed; needs NumPy and SciPy |
 | `record_access.py` | the closed gate for animal recordings, access policy 1.1.0 |
 | `reproduce_audit.py` | one offline command for the audit of 2027-01-02 (R2 to R5B) |
-| `forecast_study.py` | R5B: synthetic forecasting challenge, frozen on 2027-01-02, see `reports/claude/R5B_PROTOCOL.md`; `--candidate` tests another forecaster; needs NumPy and SciPy |
+| `forecast_study.py` | R5B: synthetic forecasting challenge, frozen on 2027-01-02, see `reports/claude/R5B_PROTOCOL.md`; needs NumPy and SciPy. Its `--candidate` is superseded: it accepts a candidate without any forecast |
+| `candidate_rounds.py` | R5B: evaluation of a candidate by commitment and reveal, see `reports/claude/R5B_AMENDMENT_1.md`; `smoke` tests the interface on public cases; needs NumPy, SciPy and Linux |
+| `candidate_evaluation.py`, `candidate_process.py` | R5B: six separate outcomes, and the closed box around a candidate |
+| `candidate_examples.py` | R5B: adversarial and compliant synthetic candidates for the tests |
 | `forecast_adapter.py` | R5B: how a candidate process receives pressure and returns sealed forecasts |
 | `forecast_summary.py` | R5B: compact record of a run, or `--check` against the stored one |
 | `r5a_review.py` | independent review of R5A from its protocol and published summaries; needs NumPy and SciPy |

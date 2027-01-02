@@ -23,7 +23,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-TESTS = ("test_record_access", "test_bayes", "test_boileau", "test_r4_records", "test_r5a_review", "test_forecast")
+TESTS = ("test_record_access", "test_bayes", "test_boileau", "test_r4_records", "test_r5a_review", "test_forecast", "test_candidate_evaluation")
 
 
 def execute(name: str, *commands: list, out: Path) -> dict:
@@ -65,7 +65,7 @@ def main(argv: list[str] | None = None) -> int:
         open_points["r3_review"] = "NOT_RUN: pass --r3-checkout"
     if not args.forecast:
         open_points["r5b"] = "NOT_RUN: pass --forecast"
-    open_points["candidate"] = "PENDING: no Codex R5B candidate"
+    open_points["candidate"] = "PENDING: no Codex R5B candidate; see candidate_rounds.py"
     if not shutil.which("node"):
         open_points["JavaScript"] = "BLOCKED_TOOL: node not found"
     with ThreadPoolExecutor(3) as pool:
