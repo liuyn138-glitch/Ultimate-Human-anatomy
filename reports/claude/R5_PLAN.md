@@ -12,6 +12,8 @@
 > | Confirmation | open rabbits 816, 916, 3715, 4115, 4215 | closed, never opened |
 > | Scientific readiness | a frozen protocol whose checks have all passed | not reached |
 >
+> **Scientific correction.** Sections 2 and 3 call the unstructured transfer the best possible result of any linear model, an upper limit of 16 to 17 %. That is wrong. It is the best fit of one class on the **training** beats only. On held-out beats a constrained model can be better. Derivation and counterexample: [R5A_REVIEW.md](R5A_REVIEW.md), section 2. The resistance ratio of 0.47 to 0.53 in section 3 is equally compatible with a constant pressure offset (section 3 there) and is no finding about the kidney.
+>
 > Network access that was once allowed for Figshare is not permission to use the data. Opening anything needs an explicit licence, an instruction from the repository owner and a new reviewed version of the gate.
 >
 > **Provenance.** On 2026-12-31 this plan was written after one segment of rabbit 716 (the ten-minute baseline and its beat marks, with the readme and one analysis script of the record) had been downloaded and analysed in the cloud session. The downloaded copies were deleted in that session the same day, when the owner decided to wait for the licence. The numbers in section 3 and `results/r5_pilot.json` come from that time. They stay as historical summaries and are not evidence.
