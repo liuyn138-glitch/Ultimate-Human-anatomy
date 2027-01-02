@@ -1,0 +1,140 @@
+{
+ "schema": "healthhub.claude.discrepancies.v1",
+ "date": "2027-01-02",
+ "baseline": "cd9bac4d992f52e441dbd86bea7f15714ae5aa3e",
+ "records": [
+  {
+   "id": "D01",
+   "where": "validation/bayes.py",
+   "owner": "Claude",
+   "state": "corrected",
+   "observed": "five invalid inputs were accepted or failed in the wrong way",
+   "resolution": "refused with ParameterError; finite reference results of R2 byte-identical",
+   "details": "R2.md"
+  },
+  {
+   "id": "D02",
+   "where": "validation/data/boileau2015.json",
+   "owner": "Claude",
+   "state": "corrected in version 1.1.0",
+   "observed": "aorta, STM, flow, diastolic: 12.95 % instead of 2.95 %, recomputed 2.947646 %",
+   "resolution": "value comes from a third-party transcription; import unchanged, correction file added",
+   "details": "R3.md"
+  },
+  {
+   "id": "D03",
+   "where": "reports/claude/results/r4.json",
+   "owner": "Claude",
+   "state": "strict copy added",
+   "observed": "2 NaN tokens, not valid JSON",
+   "resolution": "null with place and reason in r4_strict.json",
+   "details": "R4.md"
+  },
+  {
+   "id": "D04",
+   "where": "reports/claude/results/r4_courses.json",
+   "owner": "Claude",
+   "state": "strict copy added",
+   "observed": "17 NaN tokens, not valid JSON",
+   "resolution": "null with place and reason in r4_courses_strict.json",
+   "details": "R4.md"
+  },
+  {
+   "id": "D05",
+   "where": "reports/claude/R4.md",
+   "owner": "Claude",
+   "state": "documented",
+   "observed": "N bins against N-1 intervals: resistance -3.2 % (-13.9 to -1.4), inertance -3.4 % (-13.0 to -1.5)",
+   "resolution": "both conventions published",
+   "details": "R4.md"
+  },
+  {
+   "id": "D06",
+   "where": "reports/claude/R5_PLAN.md",
+   "owner": "Claude",
+   "state": "corrected",
+   "observed": "free transfer called the best of any linear model (16 to 17 %)",
+   "resolution": "true for training beats only; counterexample given",
+   "details": "R5A_REVIEW.md, section 2"
+  },
+  {
+   "id": "D07",
+   "where": "hh/r5a scorer, nested tracking decisions",
+   "owner": "Codex",
+   "state": "requested",
+   "observed": "independent/column 4/template/adjacent: published false, true in two replays on Linux (S_delta 4.440892098500626e-16)",
+   "resolution": "treat values below a stated tolerance as ties",
+   "details": "R5A_REVIEW.md, section 6"
+  },
+  {
+   "id": "D08",
+   "where": "reports/codex/r5a/data/synthetic.json and development.json",
+   "owner": "Codex",
+   "state": "requested",
+   "observed": "two decisions for the constant template are true at an exact tie: synthetic/high/column 3/blocks, development/pressure/column 3/centred",
+   "resolution": "report the template as NOT_APPLICABLE",
+   "details": "R5A_REVIEW.md, section 6"
+  },
+  {
+   "id": "D09",
+   "where": "reports/codex/r5a/data, direction.strict",
+   "owner": "Codex",
+   "state": "requested",
+   "observed": "strict is true in 18 exact ties",
+   "resolution": "write strict_excluding_tie next to it in nested records",
+   "details": "R5A_REVIEW.md, section 6"
+  },
+  {
+   "id": "D10",
+   "where": "reports/codex/r5a/data, six synthetic files",
+   "owner": "Codex",
+   "state": "recorded",
+   "observed": "0 of 6 files byte-identical on Linux with two sets of library versions; values agree within 5.2e-9 (scores)",
+   "resolution": "compare values, not digests, across platforms",
+   "details": "R5A_REVIEW.md, section 5"
+  },
+  {
+   "id": "D11",
+   "where": "tools/compare_release.py",
+   "owner": "Codex",
+   "state": "requested in pull request 24",
+   "observed": "the expected test counts do not know the new validation tests",
+   "resolution": "add a profile for the merged state",
+   "details": "VALIDATION_REPAIR.md"
+  },
+  {
+   "id": "D12",
+   "where": "tools/r5a/legacy.py",
+   "owner": "Codex",
+   "state": "requested in pull request 24",
+   "observed": "imports the former open version of renal_pulse",
+   "resolution": "close this route in its owner's code",
+   "details": "VALIDATION_REPAIR.md"
+  },
+  {
+   "id": "D13",
+   "where": "R5B challenge, drifting resistance",
+   "owner": "Claude",
+   "state": "open, negative finding",
+   "observed": "mean gain +0.077 over the strong baseline without any store",
+   "resolution": "a gain must not be read as memory",
+   "details": "R5B_AUDIT.md, section 1"
+  }
+ ],
+ "missed_criteria": [
+  {
+   "where": "R5A_REVIEW.md",
+   "parts": [
+    "E",
+    "F"
+   ]
+  },
+  {
+   "where": "R3_REVIEW.md",
+   "parts": [
+    "K3",
+    "K9"
+   ]
+  }
+ ]
+}

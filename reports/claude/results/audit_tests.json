@@ -1,0 +1,588 @@
+{
+ "schema": "healthhub.claude.audit-tests.v1",
+ "tested_commit": "775168a86bf1aaa1512010e28cbb3e16f02a1671",
+ "baseline": "cd9bac4d992f52e441dbd86bea7f15714ae5aa3e",
+ "repair": "4e72977b8b75880c687cfcf0efef18686b3d9009",
+ "independent_freeze": "b73b4f18208990a2202218b0046685b39a9a6a3c",
+ "candidate": null,
+ "environment": "Anthropic-hosted cloud container, Linux x86_64, CPython 3.13.18, NumPy 2.6.0, SciPy 1.18.1, Node 22.24.0, Chromium 159; unit tests, Node tests and the audit command ran in a network namespace without any connection",
+ "validation": {
+  "discovered": 234,
+  "executed": 234,
+  "passed": 234,
+  "skipped": 0,
+  "failed": 0,
+  "errors": 0,
+  "never_started": 0,
+  "modules": {
+   "test_artery": {
+    "discovered": 11,
+    "executed": 11,
+    "passed": 11,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_artery.Line.test_limits",
+     "test_artery.Parameters.test_contract_units",
+     "test_artery.Parameters.test_invalid_values_are_rejected",
+     "test_artery.Parameters.test_wall_law_is_consistent",
+     "test_artery.Solver.test_carotid_case_on_a_coarse_grid",
+     "test_artery.Solver.test_momentum_factor_changes_the_answer",
+     "test_artery.Solver.test_quick_experiments_pass",
+     "test_artery.Solver.test_rest_and_steady_flow_are_kept",
+     "test_artery.Solver.test_too_large_time_step_is_refused",
+     "test_artery.Tools.test_figure_is_valid_xml",
+     "test_artery.Tools.test_input_deck_and_missing_solver"
+    ]
+   },
+   "test_atlas": {
+    "discovered": 31,
+    "executed": 31,
+    "passed": 31,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_atlas.AtlasAudit.test_binding_defects",
+     "test_atlas.AtlasAudit.test_bundled_inputs_are_read_without_extraction",
+     "test_atlas.AtlasAudit.test_checksums",
+     "test_atlas.AtlasAudit.test_clean_fixture_has_no_failures_but_is_not_a_pass",
+     "test_atlas.AtlasAudit.test_duplicate_geometry_and_open_surface",
+     "test_atlas.AtlasAudit.test_every_code_is_documented",
+     "test_atlas.AtlasAudit.test_exit_codes",
+     "test_atlas.AtlasAudit.test_frame_mapping",
+     "test_atlas.AtlasAudit.test_glb_defects",
+     "test_atlas.AtlasAudit.test_globally_mirrored_body",
+     "test_atlas.AtlasAudit.test_index_defects",
+     "test_atlas.AtlasAudit.test_large_archives_are_measured_in_parallel_with_identical_results",
+     "test_atlas.AtlasAudit.test_mirrored_copies_and_stated_volumes",
+     "test_atlas.AtlasAudit.test_missing_part_of_a_two_mesh_vein",
+     "test_atlas.AtlasAudit.test_official_sources_from_a_separate_directory",
+     "test_atlas.AtlasAudit.test_official_table_disagrees",
+     "test_atlas.AtlasAudit.test_reversal_near_the_midline_is_inconclusive",
+     "test_atlas.AtlasAudit.test_swapped_labels_in_the_index",
+     "test_atlas.AtlasAudit.test_swapped_sides_are_caught_by_geometry_alone",
+     "test_atlas.AtlasAudit.test_whole_body_pair_with_exchanged_labels",
+     "test_atlas.AtlasAudit.test_whole_body_pairs",
+     "test_atlas.AtlasAudit.test_without_candidate_everything_else_is_blocked",
+     "test_atlas.MeshMetrics.test_box",
+     "test_atlas.MeshMetrics.test_defects_are_measured",
+     "test_atlas.MeshMetrics.test_glb_rejects_malformed_and_external_data",
+     "test_atlas.MeshMetrics.test_glb_round_trip",
+     "test_atlas.MeshMetrics.test_obj_reader",
+     "test_atlas.MeshMetrics.test_prism_volume",
+     "test_atlas.MeshMetrics.test_split_vertices_are_welded",
+     "test_atlas.SceneInspection.test_clean_scene",
+     "test_atlas.SceneInspection.test_every_scene_fault_is_detected"
+    ]
+   },
+   "test_bayes": {
+    "discovered": 18,
+    "executed": 18,
+    "passed": 18,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_bayes.Coordinates.test_equal_outflow_beds_differ_in_one_coordinate_only",
+     "test_bayes.Coordinates.test_round_trip_and_unit_volume",
+     "test_bayes.Data.test_partial_cycles_are_rejected",
+     "test_bayes.Data.test_residual_correlation_is_measured",
+     "test_bayes.Data.test_unknown_signal_and_noise_model",
+     "test_bayes.Inference.test_estimated_noise_approaches_known_noise",
+     "test_bayes.Inference.test_methods_agree_with_an_unknown_pressure_scale",
+     "test_bayes.Inference.test_mode_search_where_only_the_prior_acts",
+     "test_bayes.Inference.test_resampling_keeps_the_weights",
+     "test_bayes.Inference.test_without_data_both_methods_return_the_prior",
+     "test_bayes.Inputs.test_noise_cannot_be_estimated_without_a_residual",
+     "test_bayes.Inputs.test_noise_signals_and_samples",
+     "test_bayes.Inputs.test_quantile_levels",
+     "test_bayes.Inputs.test_scales",
+     "test_bayes.Inputs.test_step_counts",
+     "test_bayes.Study.test_calibration_reacts_to_a_wrong_noise_level",
+     "test_bayes.Study.test_cheap_experiments_pass",
+     "test_bayes.Study.test_chi_square_tail"
+    ]
+   },
+   "test_boileau": {
+    "discovered": 7,
+    "executed": 7,
+    "passed": 7,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_boileau.Benchmark.test_coarse_run_lies_among_the_codes",
+     "test_boileau.Benchmark.test_correction_is_versioned_and_the_import_untouched",
+     "test_boileau.Benchmark.test_correction_refuses_another_file",
+     "test_boileau.Benchmark.test_error_measures_by_hand",
+     "test_boileau.Benchmark.test_inflow_series",
+     "test_boileau.Benchmark.test_sampling_recovers_a_known_signal",
+     "test_boileau.Benchmark.test_stored_curves_return_the_printed_tables"
+    ]
+   },
+   "test_conservation": {
+    "discovered": 18,
+    "executed": 18,
+    "passed": 18,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_conservation.Conservation.test_exact_solution_balances",
+     "test_conservation.Conservation.test_implied_parameters_recover_the_bed",
+     "test_conservation.Conservation.test_instantaneous_inflow_and_outflow_differ",
+     "test_conservation.Conservation.test_startup_transient_is_not_periodic",
+     "test_conservation.Conservation.test_wrong_compliance_breaks_the_balance_but_not_the_mean",
+     "test_conservation.Reader.test_committed_file_is_clean",
+     "test_conservation.Reader.test_malformed_inputs",
+     "test_conservation.Reader.test_unreadable_inputs",
+     "test_conservation.Studies.test_committed_examples_are_reproducible_from_the_primary",
+     "test_conservation.Studies.test_convergence_study_detects_a_wrong_order",
+     "test_conservation.Studies.test_primary_black_box",
+     "test_conservation.Studies.test_reference_convergence_is_first_order",
+     "test_conservation.Studies.test_reference_experiments",
+     "test_conservation.Validator.test_committed_benchmark_passes",
+     "test_conservation.Validator.test_every_reported_code_is_documented",
+     "test_conservation.Validator.test_independently_generated_dataset_passes",
+     "test_conservation.Validator.test_reference_modules_never_import_the_primary",
+     "test_conservation.Validator.test_runs_without_the_primary_implementation"
+    ]
+   },
+   "test_cross_audit": {
+    "discovered": 2,
+    "executed": 2,
+    "passed": 2,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_cross_audit.CrossAudit.test_altered_or_unknown_statistics_fail",
+     "test_cross_audit.CrossAudit.test_consistent_file_passes"
+    ]
+   },
+   "test_fault_injection": {
+    "discovered": 12,
+    "executed": 12,
+    "passed": 12,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_fault_injection.Campaign.test_assignment_categories_are_covered",
+     "test_fault_injection.Campaign.test_conservation_alone_misses_self_consistent_errors",
+     "test_fault_injection.Campaign.test_detection_limits_bracket_the_tolerance",
+     "test_fault_injection.Campaign.test_diagnoses_name_the_root_cause",
+     "test_fault_injection.Campaign.test_every_fault_is_detected_with_its_expected_codes",
+     "test_fault_injection.Campaign.test_no_false_positives",
+     "test_fault_injection.Campaign.test_originals_are_untouched",
+     "test_fault_injection.Campaign.test_outflow_check_is_blind_to_resistance_exchange",
+     "test_fault_injection.Campaign.test_report_and_json",
+     "test_fault_injection.Harness.test_defective_solvers_are_really_different_schemes",
+     "test_fault_injection.Harness.test_harness_reports_an_undetected_fault",
+     "test_fault_injection.Harness.test_identifiers_unique_and_codes_known"
+    ]
+   },
+   "test_forecast": {
+    "discovered": 26,
+    "executed": 26,
+    "passed": 26,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_forecast.Forecasts.test_altered_ledgers_are_rejected",
+     "test_forecast.Forecasts.test_calibration_uses_no_window_that_crosses_the_cutoff",
+     "test_forecast.Forecasts.test_cases_are_reproducible_and_extendable",
+     "test_forecast.Forecasts.test_cutoff_does_not_move_with_the_length_of_the_record",
+     "test_forecast.Forecasts.test_decision_needs_all_units_and_coverage",
+     "test_forecast.Forecasts.test_digest_of_the_scorer_equals_that_of_the_engine",
+     "test_forecast.Forecasts.test_equality_with_the_margin_is_not_a_gain",
+     "test_forecast.Forecasts.test_every_origin_after_the_cutoff_is_sealed_at_its_announcement",
+     "test_forecast.Forecasts.test_fixed_experiments",
+     "test_forecast.Forecasts.test_flow_after_the_cutoff_is_refused",
+     "test_forecast.Forecasts.test_freeze_covers_these_files",
+     "test_forecast.Forecasts.test_invalid_denominators_give_null_and_a_reason",
+     "test_forecast.Forecasts.test_later_samples_never_change_a_sealed_record",
+     "test_forecast.Forecasts.test_margin_is_strict_and_physiology_is_never_decided",
+     "test_forecast.Forecasts.test_missed_false_and_late_announcements_are_counted",
+     "test_forecast.Forecasts.test_missing_pressure_makes_it_abstain_and_recover",
+     "test_forecast.Forecasts.test_one_sample_of_lookahead_is_noticed",
+     "test_forecast.Forecasts.test_online_store_follows_the_exact_solution",
+     "test_forecast.Forecasts.test_outcome_and_skill_by_hand",
+     "test_forecast.Forecasts.test_reference_and_scorer_import_no_production_code_and_not_each_other",
+     "test_forecast.Forecasts.test_same_ledger_for_every_chunk_size_and_after_a_snapshot",
+     "test_forecast.Forecasts.test_too_little_training_gives_no_forecast",
+     "test_forecast.Process.test_a_candidate_that_reads_to_the_end_of_the_message_is_caught",
+     "test_forecast.Process.test_a_well_behaved_candidate_is_scored_at_its_own_origins",
+     "test_forecast.Process.test_candidate_seeds_depend_on_the_full_commit",
+     "test_forecast.Process.test_late_or_early_records_and_bad_answers_stop_the_run"
+    ]
+   },
+   "test_identifiability": {
+    "discovered": 5,
+    "executed": 5,
+    "passed": 5,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_identifiability.Identifiability.test_bound_matches_a_simulated_estimator",
+     "test_identifiability.Identifiability.test_equal_outflow_family_is_exact_in_the_time_domain",
+     "test_identifiability.Identifiability.test_mean_flow_only_sees_the_total_resistance",
+     "test_identifiability.Identifiability.test_ranks",
+     "test_identifiability.Identifiability.test_report"
+    ]
+   },
+   "test_lumen": {
+    "discovered": 14,
+    "executed": 14,
+    "passed": 14,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_lumen.Data.test_figure_is_valid_xml",
+     "test_lumen.Data.test_listing_follows_pages_and_checks_digests",
+     "test_lumen.Data.test_manifest",
+     "test_lumen.Data.test_missing_volumes_block_the_study",
+     "test_lumen.Sections.test_blurred_ellipse_against_brute_force",
+     "test_lumen.Sections.test_known_tubes_are_recovered",
+     "test_lumen.Sections.test_section_without_vessel_is_refused",
+     "test_lumen.Vessel.test_blur_from_the_skin",
+     "test_lumen.Vessel.test_png_holds_the_pixels",
+     "test_lumen.Vessel.test_radius_length_and_course",
+     "test_lumen.Vessel.test_review_page_is_offline_and_unanswered",
+     "test_lumen.Vessel.test_second_measurement_from_a_known_course",
+     "test_lumen.Vessel.test_shift_between_two_scans",
+     "test_lumen.Vessel.test_weak_contrast_and_missing_lumen_are_refused"
+    ]
+   },
+   "test_r4_records": {
+    "discovered": 6,
+    "executed": 6,
+    "passed": 6,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_r4_records.Endpoints.test_difference_is_half_of_both_end_bins",
+     "test_r4_records.Endpoints.test_published_values_are_the_bin_convention",
+     "test_r4_records.Endpoints.test_straight_tube",
+     "test_r4_records.Strict.test_copies_are_strict_and_complete",
+     "test_r4_records.Strict.test_javascript_agrees",
+     "test_r4_records.Strict.test_stored_files_are_current"
+    ]
+   },
+   "test_r5a_review": {
+    "discovered": 6,
+    "executed": 6,
+    "passed": 6,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_r5a_review.Review.test_fits_recover_known_beds",
+     "test_r5a_review.Review.test_fixed_parts",
+     "test_r5a_review.Review.test_imports_nothing_under_review",
+     "test_r5a_review.Review.test_phase_controls_rebuilt_from_the_protocol",
+     "test_r5a_review.Review.test_replay_comparison_notices_changes",
+     "test_r5a_review.Review.test_scores_by_hand"
+    ]
+   },
+   "test_record_access": {
+    "discovered": 10,
+    "executed": 10,
+    "passed": 10,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_record_access.CommandLine.test_command_refuses_before_parsing_or_importing",
+     "test_record_access.CommandLine.test_exit_status_of_the_real_process",
+     "test_record_access.CommandLine.test_unguarded_commands_would_be_caught",
+     "test_record_access.DirectCalls.test_every_record_operation_refuses_before_touching_anything",
+     "test_record_access.DirectCalls.test_main_called_directly_refuses_with_json",
+     "test_record_access.DirectCalls.test_refusal_is_not_mistaken_for_a_missing_file",
+     "test_record_access.DirectCalls.test_unguarded_routes_would_be_caught",
+     "test_record_access.Policy.test_agrees_with_the_policy_of_the_main_branch",
+     "test_record_access.Policy.test_gate_has_no_switch",
+     "test_record_access.Policy.test_no_other_file_reaches_the_record"
+    ]
+   },
+   "test_reference": {
+    "discovered": 27,
+    "executed": 27,
+    "passed": 27,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_reference.ContinuousDynamics.test_dynamic_fixed_total_flow",
+     "test_reference.ContinuousDynamics.test_frequency_response_identities",
+     "test_reference.ContinuousDynamics.test_high_frequency_limits",
+     "test_reference.ContinuousDynamics.test_inflow_leads_and_outflow_lags",
+     "test_reference.ContinuousDynamics.test_outflow_is_invariant_under_resistance_exchange",
+     "test_reference.ContinuousDynamics.test_solution_satisfies_ode",
+     "test_reference.ContinuousDynamics.test_three_routes_to_periodic_initial_value",
+     "test_reference.ContinuousDynamics.test_time_constants",
+     "test_reference.ContinuousDynamics.test_transient_decays_with_tau",
+     "test_reference.DiscreteDynamics.test_backward_euler_equations_hold",
+     "test_reference.DiscreteDynamics.test_constant_drive_is_a_fixed_point",
+     "test_reference.DiscreteDynamics.test_linearity_with_arbitrary_periodic_drive",
+     "test_reference.DiscreteDynamics.test_mean_is_exact_at_any_resolution",
+     "test_reference.DiscreteDynamics.test_pressure_reference_translation",
+     "test_reference.DiscreteDynamics.test_three_discrete_routes_agree",
+     "test_reference.DiscreteDynamics.test_truncation_error_closed_form",
+     "test_reference.DiscreteDynamics.test_unconditional_stability",
+     "test_reference.ExtremeAndInvalid.test_extreme_valid_regimes_against_decimal",
+     "test_reference.ExtremeAndInvalid.test_invalid_parameters_are_rejected",
+     "test_reference.SteadyState.test_contract_mean_flows_follow_from_parameters",
+     "test_reference.SteadyState.test_fixed_pressure_decouples_and_fixed_flow_couples",
+     "test_reference.SteadyState.test_kirchhoff_current_and_voltage_laws",
+     "test_reference.SteadyState.test_left_right_exchange",
+     "test_reference.SteadyState.test_limits",
+     "test_reference.SteadyState.test_model_document_relative_example",
+     "test_reference.SteadyState.test_parallel_equivalence",
+     "test_reference.SteadyState.test_sensitivities_match_central_differences"
+    ]
+   },
+   "test_regulation": {
+    "discovered": 20,
+    "executed": 20,
+    "passed": 20,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_regulation.Dynamics.test_delay_between_samples_is_second_order",
+     "test_regulation.Dynamics.test_feedback_cannot_act_before_its_delay",
+     "test_regulation.Dynamics.test_feedback_without_delay_is_second_order",
+     "test_regulation.Dynamics.test_instant_pressure_dependence_is_the_limit_of_a_fast_response",
+     "test_regulation.Dynamics.test_mass_balance_of_the_contract_scheme",
+     "test_regulation.Parameters.test_invalid_integration_settings",
+     "test_regulation.Parameters.test_invalid_values_are_rejected",
+     "test_regulation.Parameters.test_step_counts_must_be_positive_integers",
+     "test_regulation.Stability.test_growth_rate_estimator",
+     "test_regulation.Stability.test_hopf_point_is_a_root",
+     "test_regulation.Stability.test_long_delays_are_counted_correctly",
+     "test_regulation.Stability.test_no_instability_without_delay",
+     "test_regulation.Steady.test_baseline_is_fixed_for_every_gain",
+     "test_regulation.Steady.test_cheap_experiments_pass",
+     "test_regulation.Steady.test_lambert_w",
+     "test_regulation.Steady.test_local_formula_does_not_guarantee_uniqueness",
+     "test_regulation.Steady.test_pair_and_tangent_at_a_fold",
+     "test_regulation.Steady.test_range_contains_every_state",
+     "test_regulation.Steady.test_states_below_the_former_scan_are_found",
+     "test_regulation.Steady.test_wrong_feedback_sign_is_visible"
+    ]
+   },
+   "test_renal_pulse": {
+    "discovered": 5,
+    "executed": 5,
+    "passed": 5,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_renal_pulse.Tools.test_coefficients_of_a_known_wave",
+     "test_renal_pulse.Tools.test_digest_of_bytes_in_memory",
+     "test_renal_pulse.Tools.test_known_bed_and_delay_are_recovered",
+     "test_renal_pulse.Tools.test_layout_of_arrays_in_memory",
+     "test_renal_pulse.Tools.test_pressure_floor_shows_as_lower_dynamic_resistance"
+    ]
+   },
+   "test_reproduce": {
+    "discovered": 3,
+    "executed": 3,
+    "passed": 3,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_reproduce.Readiness.test_a_failure_outweighs_every_gap",
+     "test_reproduce.Readiness.test_complete_only_if_everything_ran",
+     "test_reproduce.Readiness.test_each_gap_makes_it_incomplete"
+    ]
+   },
+   "test_self_intersection": {
+    "discovered": 4,
+    "executed": 4,
+    "passed": 4,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_self_intersection.Meshes.test_clean_and_overlapping_boxes",
+     "test_self_intersection.Meshes.test_scientific_notation_and_degenerate_faces",
+     "test_self_intersection.Predicate.test_known_configurations",
+     "test_self_intersection.Predicate.test_random_integer_triangles_against_separating_axes"
+    ]
+   },
+   "test_snapshot": {
+    "discovered": 9,
+    "executed": 9,
+    "passed": 9,
+    "skipped": 0,
+    "failed": 0,
+    "errors": 0,
+    "never_started": 0,
+    "ids": [
+     "test_snapshot.Snapshot.test_equal_names_in_different_directories_stay_apart",
+     "test_snapshot.Snapshot.test_every_kind_of_change_is_noticed",
+     "test_snapshot.Snapshot.test_link_is_recorded_and_not_followed",
+     "test_snapshot.Snapshot.test_link_to_itself_does_not_loop",
+     "test_snapshot.Snapshot.test_links_that_leave_the_directory_are_refused",
+     "test_snapshot.Snapshot.test_nested_directories_are_read",
+     "test_snapshot.Snapshot.test_root_must_be_a_real_directory",
+     "test_snapshot.Snapshot.test_same_content_gives_the_same_snapshot_in_the_same_order",
+     "test_snapshot.Snapshot.test_special_files_are_refused_without_being_opened"
+    ]
+   }
+  }
+ },
+ "main_tests": {
+  "executed": 266,
+  "passed": 266,
+  "skipped": 0
+ },
+ "node": {
+  "tests": 15,
+  "pass": 15,
+  "fail": 0,
+  "skipped": 0
+ },
+ "suite": {
+  "verdict": "PASS",
+  "readiness": "INCOMPLETE",
+  "stages": {
+   "atlas": "INCOMPLETE",
+   "audit": "PASS",
+   "convergence": "PASS",
+   "cross_audit": "PASS",
+   "experiments": "PASS",
+   "faults": "PASS",
+   "identifiability": "PASS",
+   "r1": "PASS",
+   "r2": "PASS",
+   "r3": "PASS",
+   "svoned": "PASS",
+   "svzerod": "PASS",
+   "unit/test_artery": "PASS",
+   "unit/test_atlas": "PASS",
+   "unit/test_bayes": "PASS",
+   "unit/test_boileau": "PASS",
+   "unit/test_conservation": "PASS",
+   "unit/test_cross_audit": "PASS",
+   "unit/test_fault_injection": "PASS",
+   "unit/test_forecast": "PASS",
+   "unit/test_identifiability": "PASS",
+   "unit/test_lumen": "PASS",
+   "unit/test_r4_records": "PASS",
+   "unit/test_r5a_review": "PASS",
+   "unit/test_record_access": "PASS",
+   "unit/test_reference": "PASS",
+   "unit/test_regulation": "PASS",
+   "unit/test_renal_pulse": "PASS",
+   "unit/test_reproduce": "PASS",
+   "unit/test_self_intersection": "PASS",
+   "unit/test_snapshot": "PASS",
+   "viewer/browser": "PASS",
+   "viewer/build": "PASS",
+   "viewer/unit": "PASS"
+  },
+  "not_run": {
+   "r4": "BLOCKED_ASSET: CT volumes not supplied, see ct_fetch.py",
+   "vmtk": "BLOCKED_TOOL: VMTK or CT volumes not supplied",
+   "scene": "BLOCKED: needs --candidate with renal.blend and --bpy"
+  }
+ },
+ "audit_command": {
+  "commit": "80b0325fa5364275abaf600c8f324ac0e5773d99",
+  "environment": "CPython 3.12.3, NumPy 2.3.5, SciPy 1.16.3, Numba 0.63.1, no network",
+  "verdict": "PASS",
+  "stages": {
+   "test_record_access": {
+    "status": "PASS",
+    "seconds": 0.7
+   },
+   "test_bayes": {
+    "status": "PASS",
+    "seconds": 10.7
+   },
+   "test_boileau": {
+    "status": "PASS",
+    "seconds": 1.0
+   },
+   "test_r4_records": {
+    "status": "PASS",
+    "seconds": 0.2
+   },
+   "test_r5a_review": {
+    "status": "PASS",
+    "seconds": 7.5
+   },
+   "test_forecast": {
+    "status": "PASS",
+    "seconds": 103.1
+   },
+   "r4_records": {
+    "status": "PASS",
+    "seconds": 0.1
+   },
+   "r5a_review": {
+    "status": "PASS",
+    "seconds": 42.5
+   },
+   "r3_review": {
+    "status": "PASS",
+    "seconds": 64.8
+   },
+   "r5b": {
+    "status": "PASS",
+    "seconds": 961.3
+   }
+  },
+  "open": {
+   "candidate": "PENDING: no Codex R5B candidate"
+  }
+ },
+ "earlier_failures": [
+  {
+   "commit": "09a8caca5cc80a95f7094a8e7a69f922c3b903d9",
+   "stage": "viewer/build",
+   "cause": "locked npm packages not installed in the new checkout"
+  },
+  {
+   "commit": "09a8caca5cc80a95f7094a8e7a69f922c3b903d9",
+   "stage": "viewer/browser",
+   "observed": "26 of 27, empty message instead of the expected one",
+   "cause": "fixed waiting time in the test; the same kind of failure appears in 8 of 27 checks when file reading is delayed by 600 ms; corrected in 775168a"
+  },
+  {
+   "commit": "775168a86bf1aaa1512010e28cbb3e16f02a1671",
+   "stage": "audit command, r3_review",
+   "observed": "stopped by hand after 13 minutes",
+   "cause": "Numba was missing in that environment, so the code under review ran as plain Python; corrected in 80b0325, which reports BLOCKED_TOOL"
+  }
+ ]
+}

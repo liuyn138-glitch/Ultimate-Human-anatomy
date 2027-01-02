@@ -1,10 +1,10 @@
-"""Closed-loop tests of the R5 tools on synthetic recordings; no animal data is needed."""
+"""Closed-loop tests of the R5 array functions on synthetic signals. No recording is used;
+the closed record operations are tested in test_record_access.py."""
 
+import hashlib
 import importlib.util
 import math
-import tempfile
 import unittest
-from pathlib import Path
 
 HAVE = importlib.util.find_spec("numpy") is not None and importlib.util.find_spec("scipy") is not None
 if HAVE:
@@ -75,28 +75,25 @@ class Tools(unittest.TestCase):
         self.assertAlmostEqual(free["dynamic_over_static"], 50 / 75, delta=0.05)
         self.assertGreater(tied["error"], 2 * free["error"])
 
-    def test_only_the_development_animal_is_opened(self):
-        s = rp.SOURCE
-        self.assertEqual(set(s["development"]) | set(s["confirmation"]), set(s["rabbits"]))
-        self.assertFalse(set(s["development"]) & set(s["confirmation"]))
-        for r in s["rabbits"].values():
-            self.assertEqual(sorted(r["recordings"]), list("123456"))
-            for e in [r["reflex"], *(x[k] for x in r["recordings"].values() for k in ("data", "beats"))]:
-                self.assertRegex(e["md5"], r"^[0-9a-f]{32}$")
-        asked, original = [], rp.fetch
-        rp.fetch = lambda entry, folder: asked.append(entry["name"]) or (_ for _ in ()).throw(ValueError("closed"))
-        try:
-            with tempfile.TemporaryDirectory() as folder:
-                self.assertEqual(rp.main(["--data", folder, "--out", folder + "/out"]), 3)
-        finally:
-            rp.fetch = original
-        self.assertTrue(asked and all("716" in name for name in asked))
+    def test_digest_of_bytes_in_memory(self):
+        raw = b"fabricated"
+        self.assertIs(rp.verified(raw, hashlib.md5(raw).hexdigest()), raw)
+        with self.assertRaisesRegex(ValueError, "checksum"):
+            rp.verified(raw + b".", hashlib.md5(raw).hexdigest())
 
-    def test_changed_file_is_refused(self):
-        with tempfile.TemporaryDirectory() as folder:
-            Path(folder, "1").write_text("other")
-            with self.assertRaisesRegex(ValueError, "checksum"):
-                rp.fetch({"id": 1, "name": "x", "md5": "0" * 32}, Path(folder))
+    def test_layout_of_arrays_in_memory(self):
+        t = 5 + np.arange(1501) / 1000
+        good = np.stack([t, 80 + 0 * t, 30 + 0 * t, 60 + 0 * t], axis=1)
+        a, edges, period = rp.recording(good, 5 + np.arange(6) * 0.3)
+        self.assertEqual((edges.tolist(), period), ([0, 300, 600, 900, 1200, 1500], 0.3))
+        self.assertEqual(a[0].tolist(), [5.0, 80.0, 0.5, 1.0])
+        self.assertEqual(good[0, 2], 30)  # the input stays as it was
+        gap, missing = good.copy(), good.copy()
+        gap[700:, 0] += 0.5
+        missing[3, 1] = np.nan
+        for samples, marks in ((gap, [5, 5.3]), (missing, [5, 5.3]), (good[:, :3], [5, 5.3]), (good, [4.9, 5.2]), (good, [5, 5.1]), (good, [6.3, 6.6])):
+            with self.assertRaises(ValueError):
+                rp.recording(samples, np.array(marks))
 
 
 if __name__ == "__main__":

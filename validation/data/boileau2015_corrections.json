@@ -1,0 +1,173 @@
+{
+ "schema": "healthhub.claude.boileau-corrections.v1",
+ "version": "1.1.0",
+ "date": "2027-01-02",
+ "applies_to_sha256": "6a4927e565eb2dec1ae19716a97ab4858887bbff52c3f2e910a763d182b7f673",
+ "corrections": [
+  {
+   "case": "aorta",
+   "table": "VI",
+   "page": 20,
+   "code": "STM",
+   "quantity": "q",
+   "metric": "dias",
+   "from": 12.95,
+   "to": 2.95,
+   "origin_of_the_old_value": "src/benchmark.jl, line 174, of github.com/mjmillard/dgsem-blood-flow-1d at ef9db7d49bc2d5a4da922dd479ed01d6b7c8b222, a third-party transcription of the paper's tables",
+   "evidence": [
+    "examples/r3/origins.json holds 2.95, read by the Codex agent from page 20 of the author copy with SHA-256 37e50f972336227be2105058d2e7002036488402a881b429e8d46b8da53ccbf0",
+    "the project owner's assignment of 2027-01-02 names 2.95 % on page 20",
+    "the value recomputed from the archived curve rounds to 2.95"
+   ],
+   "not_checked": "the publisher's page answered 403 in this session, so the reviewer has not seen page 20 itself",
+   "cause": "the error is in the third-party transcription or its source; nothing here shows an error in the published paper",
+   "recomputed": 2.9476460126338244
+  }
+ ],
+ "table_check": {
+  "carotid": {
+   "numbers_compared": 96,
+   "within_rounding": 93,
+   "largest_difference": 0.011414765877654887,
+   "mean_difference_by_offset_ms": {
+    "50": 0.8193,
+    "51": 0.6196,
+    "52": 0.5051,
+    "53": 0.3739,
+    "54": 0.2343,
+    "55": 0.112,
+    "56": 0.0028,
+    "57": 0.133,
+    "58": 0.3135,
+    "59": 0.5074,
+    "60": 0.724,
+    "61": 0.9635,
+    "62": 1.2363,
+    "63": 1.5179
+   }
+  },
+  "aorta": {
+   "numbers_compared": 96,
+   "within_rounding": 92,
+   "largest_difference": 0.007314954038753818,
+   "mean_difference_by_offset_ms": {
+    "50": 1.1237,
+    "51": 1.1626,
+    "52": 1.1661,
+    "53": 0.9935,
+    "54": 0.7841,
+    "55": 0.5786,
+    "56": 0.3326,
+    "57": 0.0027,
+    "58": 0.3867,
+    "59": 0.7829,
+    "60": 1.214,
+    "61": 1.6581,
+    "62": 2.1486,
+    "63": 2.6463
+   }
+  }
+ },
+ "alignments": {
+  "carotid": {
+   "timestamp": [
+    {
+     "offset_ms": 0,
+     "numbers_compared": null,
+     "reason": "at least one file of this copy holds no complete period from this origin"
+    },
+    {
+     "offset_ms": 55,
+     "numbers_compared": 96,
+     "within_rounding": 46,
+     "within_0.012": 48,
+     "mean_difference": 0.1259,
+     "largest_difference": 1.262943372515931
+    }
+   ],
+   "row": [
+    {
+     "offset_ms": 0,
+     "numbers_compared": null,
+     "reason": "at least one file of this copy holds no complete period from this origin"
+    },
+    {
+     "offset_ms": 55,
+     "numbers_compared": 96,
+     "within_rounding": 46,
+     "within_0.012": 48,
+     "mean_difference": 0.112,
+     "largest_difference": 0.8758566586711805
+    }
+   ],
+   "search": {
+    "equal times": {
+     "offset_ms": 56,
+     "numbers_compared": 96,
+     "within_rounding": 85,
+     "within_0.012": 88,
+     "mean_difference": 0.023,
+     "largest_difference": 0.8758566586711805
+    },
+    "equal rows": {
+     "offset_ms": 56,
+     "numbers_compared": 96,
+     "within_rounding": 93,
+     "within_0.012": 96,
+     "mean_difference": 0.0028,
+     "largest_difference": 0.011414765877654887
+    }
+   }
+  },
+  "aorta": {
+   "timestamp": [
+    {
+     "offset_ms": 0,
+     "numbers_compared": null,
+     "reason": "at least one file of this copy holds no complete period from this origin"
+    },
+    {
+     "offset_ms": 55,
+     "numbers_compared": 96,
+     "within_rounding": 48,
+     "within_0.012": 48,
+     "mean_difference": 0.6175,
+     "largest_difference": 7.666696123001515
+    }
+   ],
+   "row": [
+    {
+     "offset_ms": 0,
+     "numbers_compared": null,
+     "reason": "at least one file of this copy holds no complete period from this origin"
+    },
+    {
+     "offset_ms": 55,
+     "numbers_compared": 96,
+     "within_rounding": 48,
+     "within_0.012": 48,
+     "mean_difference": 0.5786,
+     "largest_difference": 5.159863535781817
+    }
+   ],
+   "search": {
+    "equal times": {
+     "offset_ms": 57,
+     "numbers_compared": 96,
+     "within_rounding": 85,
+     "within_0.012": 89,
+     "mean_difference": 0.0667,
+     "largest_difference": 2.5374628390370475
+    },
+    "equal rows": {
+     "offset_ms": 57,
+     "numbers_compared": 96,
+     "within_rounding": 92,
+     "within_0.012": 96,
+     "mean_difference": 0.0027,
+     "largest_difference": 0.007314954038753818
+    }
+   }
+  }
+ }
+}

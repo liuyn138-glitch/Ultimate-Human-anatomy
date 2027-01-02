@@ -1,6 +1,28 @@
-# R5 计划：用实测的肾动脉压力与流量检验模型
+# R5: test the renal model on measured pressure and flow
 
-状态：**计划，待确认**，2026-12-31。分支 `claude/healthhub-r5`。只打开过一只开发用动物的基线数据，其余数据尚未打开。结果不用于诊疗。
+> **Correction of 2027-01-02, in force. It overrides everything below.**
+>
+> **All animal recordings are sealed**, rabbit 716 included, under access policy 1.1.0 ([docs/r5/ACCESS.md](../../docs/r5/ACCESS.md), [examples/r5a/access.json](../../examples/r5a/access.json)). Nothing in this repository may request, open, list, hash or process a recording or its beat marks. The record operations of `validation/renal_pulse.py` refuse before they look at any argument (`validation/record_access.py`).
+>
+> Three permissions are separate. None is granted, and one does not imply another.
+>
+> | Permission | Meaning | State |
+> |---|---|---|
+> | Development read | open the recording of rabbit 716 | closed, licence not clarified |
+> | Confirmation | open rabbits 816, 916, 3715, 4115, 4215 | closed, never opened |
+> | Scientific readiness | a frozen protocol whose checks have all passed | not reached |
+>
+> **Scientific correction.** Sections 2 and 3 call the unstructured transfer the best possible result of any linear model, an upper limit of 16 to 17 %. That is wrong. It is the best fit of one class on the **training** beats only. On held-out beats a constrained model can be better. Derivation and counterexample: [R5A_REVIEW.md](R5A_REVIEW.md), section 2. The resistance ratio of 0.47 to 0.53 in section 3 is equally compatible with a constant pressure offset (section 3 there) and is no finding about the kidney.
+>
+> Network access that was once allowed for Figshare is not permission to use the data. Opening anything needs an explicit licence, an instruction from the repository owner and a new reviewed version of the gate.
+>
+> **Provenance.** On 2026-12-31 this plan was written after one segment of rabbit 716 (the ten-minute baseline and its beat marks, with the readme and one analysis script of the record) had been downloaded and analysed in the cloud session. The downloaded copies were deleted in that session the same day, when the owner decided to wait for the licence. The numbers in section 3 and `results/r5_pilot.json` come from that time. They stay as historical summaries and are not evidence.
+>
+> The text below is the historical plan. Its commands to obtain data have been removed.
+
+## Historical plan of 2026-12-31 (Chinese)
+
+状态：**暂停，等待数据许可**，2026-12-31。分支 `claude/healthhub-r5`。只打开过一只开发用动物的基线数据，其余数据尚未打开。结果不用于诊疗。
 
 ## 要回答的问题
 
@@ -27,19 +49,19 @@ R1 至 R4 确认了方程解得对，参数怎样估计才可信，以及主干�
 | VitalDB 1.0.0，CC BY 4.0，人 | 有动脉压与食管多普勒主动脉血流，但不是肾血流。留作备选 |
 | 人的肾动脉压力—流速导丝研究 | 没有找到公开的原始数据 |
 
-### 许可：需要决定
+### 许可：先等作者答复
 
-作者公开了文件，论文也声明数据可获取，但 Figshare 记录的**许可栏是空的**。没有声明许可，不等于允许再分发。建议：
+**仓库所有者的决定（2026-12-31）：在作者写明许可之前，不下载、不打开、不分析这份数据。** 云端已下载的副本已删除。下面第 3 节的数字是在这一决定之前得到的。
 
-- 程序按编号下载并核对 MD5，原始波形不进入 Git，也不进入发行包；
+作者公开了文件，论文也声明数据可获取，但 Figshare 记录的**许可栏是空的**。没有声明许可，不等于允许再分发。拿到许可后仍按以下方式处理，除非许可另有规定：
+
+- 原始波形不进入 Git，也不进入发行包；
 - 只发表我们自己的计算结果，并注明出处；
 - 由仓库所有者写信请通讯作者补上许可。
 
-在得到许可之前，不发布能还原原始记录的图或数据。
-
 ## 2. 防止自己骗自己
 
-- **开发与确认分开。** 兔 716 用于开发，已打开基线。816、916、3715、4115、4215 用于确认，本计划接受后才打开，只按本计划分析一次。
+- **开发与确认分开。** 兔 716 用于开发，已打开基线。816、916、3715、4115、4215 用于确认，许可明确后才打开，只按本计划分析一次。
 - **先过闭环检验。** 用已知参数生成记录，程序必须还原参数。已完成：$R_p$ 与时延的误差小于 1%，动态与静态阻力之比的误差小于 1%。
 - **有上限，也有下限。** 每个模型都与两个参照比较：纯电阻，以及不假设结构的传递函数。后者是任何线性模型在这份数据上的最好成绩。
 - **拟合与评价用同一目标。** 用前半段的心跳拟合，预测后半段的流量。
@@ -92,7 +114,7 @@ R1 至 R4 确认了方程解得对，参数怎样估计才可信，以及主干�
 
 ## 6. 停止条件
 
-- 许可方作出禁止使用的声明：停止并删除下载的文件。
+- 作者不同意使用：放弃这份数据，删除第 3 节与 `r5_pilot.json`，改找其他数据。
 - 确认动物中有 2 只以上不能通过 R5-1：结论降为描述性，不作确认。
 - 反向对照没有失败：说明方法有误，先修方法，不看结果。
 
@@ -108,11 +130,10 @@ R1 至 R4 确认了方程解得对，参数怎样估计才可信，以及主干�
 
 `validation/renal_pulse.py` 与测试，`reports/claude/R5.md`，一张结果图，汇总数据，以及对合同的具体修改建议。不改动主求解器。
 
-## 复现开发动物的结果
+## 复现
+
+2027-01-02 起，本节原有的下载与运行命令已删除。记录读取功能已关闭。只有合成信号的测试可以运行：
 
 ```bash
-python validation/renal_pulse.py --data build/claude/rabbit --out build/claude/r5-pilot
-cd validation && python -m unittest test_renal_pulse
+cd validation && python -m unittest test_record_access test_renal_pulse
 ```
-
-第一条下载约 22 MB，需要 NumPy、SciPy 和对 Figshare 的网络访问。

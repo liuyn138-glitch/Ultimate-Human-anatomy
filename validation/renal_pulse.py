@@ -1,53 +1,91 @@
-"""R5: does the renal bed model describe measured pressure and flow?
+"""R5: array mathematics for pressure and flow of a kidney.
 
-    python validation/renal_pulse.py --data build/claude/rabbit --out build/claude/r5-pilot
+    beats(), transfer(), fit(), prediction_error(), compare()
 
-Conscious rabbits with an aortic pressure telemeter and flow probes on both renal
-arteries (Pellegrino et al. 2025, see data/rabbit_renal.json). This file holds the
-tools and the pilot on the one development animal. The other animals stay closed
-until the plan in reports/claude/R5_PLAN.md has been accepted. Needs NumPy and SciPy.
+These functions work on arrays that are already in memory; the tests feed them
+synthetic signals. The four record operations fetch(), load(), pilot() and main()
+are closed: see record_access.py. Running this file prints the refusal as one
+JSON line and ends with status 4. No command of this repository obtains or opens
+an animal recording.
+
+History: until 2027-01-02 this file could download and read one recording of
+rabbit 716 (commit 5a3c58b). Its published summary is
+reports/claude/results/r5_pilot.json. Needs NumPy and SciPy.
 """
 
 from __future__ import annotations
 
-import argparse
-import hashlib
-import json
-import math
 import sys
-import urllib.request
+from typing import NoReturn
+
+import record_access
+
+if __name__ == "__main__":  # before any other import, argument or path
+    sys.exit(record_access.refuse_command("renal_pulse.main"))
+
+import hashlib
+import math
 from dataclasses import dataclass
-from pathlib import Path
-from typing import Callable
 
-try:
-    import numpy as np
-    from scipy.optimize import least_squares
-except ImportError as missing:
-    if __name__ == "__main__":
-        print(f"BLOCKED_TOOL: {missing.name} is not installed", file=sys.stderr)
-        sys.exit(3)
-    raise
+import numpy as np
+from scipy.optimize import least_squares
 
-from check import prepare_output, write_json
-from dataset import InputError
-
-HERE = Path(__file__).resolve().parent
-SOURCE = json.loads((HERE / "data/rabbit_renal.json").read_text(encoding="utf-8"))
 HARMONICS = 10
 
 
-def fetch(entry: dict, folder: Path) -> Path:
-    """One file of the record, checked against the MD5 that Figshare states."""
-    path = folder / str(entry["id"])
-    if not path.is_file():
-        folder.mkdir(parents=True, exist_ok=True)
-        with urllib.request.urlopen(f"https://ndownloader.figshare.com/files/{entry['id']}", timeout=120) as answer:
-            path.write_bytes(answer.read())
-    if hashlib.md5(path.read_bytes()).hexdigest() != entry["md5"]:
-        raise ValueError(f"checksum mismatch: {entry['name']}")
-    return path
+# --------------------------------------------------------------------------
+# Record operations: closed
+# --------------------------------------------------------------------------
 
+def fetch(*_: object, **__: object) -> NoReturn:
+    """Used to download one file of the Figshare record."""
+    record_access.refuse("renal_pulse.fetch")
+
+
+def load(*_: object, **__: object) -> NoReturn:
+    """Used to parse a recording and its beat marks."""
+    record_access.refuse("renal_pulse.load")
+
+
+def pilot(*_: object, **__: object) -> NoReturn:
+    """Used to analyse the development animal."""
+    record_access.refuse("renal_pulse.pilot")
+
+
+def main(*_: object, **__: object) -> int:
+    return record_access.refuse_command("renal_pulse.main")
+
+
+# --------------------------------------------------------------------------
+# Checks on values that are already in memory
+# --------------------------------------------------------------------------
+
+def verified(raw: bytes, md5: str) -> bytes:
+    """The same bytes if their digest is the stated one."""
+    if hashlib.md5(raw).hexdigest() != md5:
+        raise ValueError("checksum mismatch")
+    return raw
+
+
+def recording(samples: np.ndarray, marks: np.ndarray) -> tuple[np.ndarray, np.ndarray, float]:
+    """Samples (time, pressure, two flows in mL/s), beat edges and the median beat period.
+
+    samples holds time (s), pressure (mmHg) and two flows (mL/min) at 1 kHz; marks holds beat times (s).
+    """
+    a = np.array(samples, dtype=float)
+    if a.ndim != 2 or a.shape[1] != 4 or not np.isfinite(a).all() or np.abs(np.diff(a[:, 0]) - 1e-3).max() > 1e-5:
+        raise ValueError("unexpected layout or sampling")
+    edges = np.rint((np.asarray(marks, dtype=float) - a[0, 0]) * 1000).astype(int)
+    length = np.diff(edges)
+    if edges[0] < 0 or edges[-1] >= len(a) or (length < 150).any() or (length > 600).any():
+        raise ValueError("beat marks do not fit the recording")
+    a[:, 2:] /= 60
+    return a, edges, float(np.median(length)) / 1000
+
+
+# --------------------------------------------------------------------------
+# Transfer function and candidate models
+# --------------------------------------------------------------------------
 
 def beats(signal: np.ndarray, edges: np.ndarray, count: int = HARMONICS) -> np.ndarray:
     """Mean and Fourier coefficients of every beat after removing the drift from its start to its end.
@@ -169,50 +207,3 @@ def compare(p: np.ndarray, q: np.ndarray, period: float) -> dict:
     return {"beats": len(p), "heart_rate_hz": 1 / period, "mean_pressure": whole.pressure, "mean_flow_ml_min": 60 * whole.flow, "resistance": whole.resistance,
             "impedance_over_resistance": (1 / np.abs(whole.admittance) / whole.resistance).tolist(), "phase": (-np.angle(whole.admittance)).tolist(), "coherence": whole.coherence.tolist(),
             "without_structure": prediction_error(p[half:], q[half:], h.admittance), "models": rows}
-
-
-def load(data: Path, times: Path) -> tuple[np.ndarray, np.ndarray, float]:
-    """Samples (time, pressure, two flows in mL/s), beat edges and the median beat period."""
-    a, marks = np.loadtxt(data, delimiter="\t"), np.loadtxt(times, delimiter="\t", ndmin=2)[:, 0]
-    if a.shape[1] != 4 or not np.isfinite(a).all() or np.abs(np.diff(a[:, 0]) - 1e-3).max() > 1e-5:
-        raise ValueError("unexpected layout or sampling")
-    edges = np.rint((marks - a[0, 0]) * 1000).astype(int)
-    length = np.diff(edges)
-    if edges[0] < 0 or edges[-1] >= len(a) or (length < 150).any() or (length > 600).any():
-        raise ValueError("beat marks do not fit the recording")
-    a[:, 2:] /= 60
-    return a, edges, float(np.median(length)) / 1000
-
-
-def pilot(folder: Path) -> dict:
-    name = SOURCE["development"][0]
-    entry = SOURCE["rabbits"][name]["recordings"]["1"]
-    a, edges, period = load(fetch(entry["data"], folder), fetch(entry["beats"], folder))
-    p = beats(a[:, 1], edges)
-    return {"schema": "healthhub.claude.r5-pilot.v1", "source": SOURCE["doi"], "rabbit": name, "segment": "baseline", "purpose": "development only, not evidence", "kidneys": {f"column {k}": compare(p, beats(a[:, k - 1], edges), period) for k in (3, 4)}}
-
-
-def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--data", type=Path, required=True, help="download folder, outside version control")
-    parser.add_argument("--out", type=Path, required=True)
-    args = parser.parse_args(argv)
-    try:
-        prepare_output(args.out)
-        result = pilot(args.data)
-    except InputError as error:
-        print(f"ERROR: {error}", file=sys.stderr)
-        return 2
-    except (OSError, ValueError) as error:
-        print(f"BLOCKED_ASSET: {error}", file=sys.stderr)
-        return 3
-    write_json(args.out / "r5_pilot.json", result)
-    for side, r in result["kidneys"].items():
-        print(f"{side}: {r['mean_pressure']:.0f} mmHg, {r['mean_flow_ml_min']:.0f} mL/min, {r['beats']} beats, error without structure {100 * r['without_structure']:.1f} %")
-        for name, row in r["models"].items():
-            print(f"  {name:40} error {100 * row['error']:5.1f} %")
-    return 0
-
-
-if __name__ == "__main__":
-    sys.exit(main())

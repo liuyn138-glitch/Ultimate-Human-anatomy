@@ -1,0 +1,644 @@
+{
+ "schema": "healthhub.claude.r4-endpoints.v1",
+ "viscosity_pa_s": 0.004,
+ "density_kg_m3": 1060.0,
+ "vessels": [
+  {
+   "case": "KiTS-00002",
+   "vessel": "right",
+   "sections": 32,
+   "accepted": 32,
+   "covered_mm": {
+    "bins": 32.0,
+    "trapezoid": 31.0
+   },
+   "difference_from_published": {
+    "resistance": 2.220446049250313e-16,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.01693620506098668,
+    "trapezoid": 0.016544819071758227,
+    "half_end_bins": 0.0003913859892284528,
+    "change_percent": -2.3109426687920154
+   },
+   "inertance": {
+    "bins": 0.006669429548362521,
+    "trapezoid": 0.006489033197137363,
+    "half_end_bins": 0.00018039635122515764,
+    "change_percent": -2.704824301944231
+   }
+  },
+  {
+   "case": "KiTS-00002",
+   "vessel": "left",
+   "sections": 22,
+   "accepted": 22,
+   "covered_mm": {
+    "bins": 22.0,
+    "trapezoid": 21.0
+   },
+   "difference_from_published": {
+    "resistance": 4.440892098500626e-16,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.02041997487343269,
+    "trapezoid": 0.01975646993618101,
+    "half_end_bins": 0.0006635049372516789,
+    "change_percent": -3.249293602779757
+   },
+   "inertance": {
+    "bins": 0.005921116831857544,
+    "trapezoid": 0.005691385060351379,
+    "half_end_bins": 0.00022973177150616565,
+    "change_percent": -3.87987229487069
+   }
+  },
+  {
+   "case": "KiTS-00002",
+   "vessel": "left accessory",
+   "sections": 22,
+   "accepted": 22,
+   "covered_mm": {
+    "bins": 22.0,
+    "trapezoid": 21.0
+   },
+   "difference_from_published": {
+    "resistance": 2.220446049250313e-16,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.7208774879144317,
+    "trapezoid": 0.6875208961877873,
+    "half_end_bins": 0.03335659172664437,
+    "change_percent": -4.627220614580185
+   },
+   "inertance": {
+    "bins": 0.03589939823711663,
+    "trapezoid": 0.03427824297291909,
+    "half_end_bins": 0.0016211552641975388,
+    "change_percent": -4.515828520271448
+   }
+  },
+  {
+   "case": "KiTS-00146",
+   "vessel": "right",
+   "sections": 27,
+   "accepted": 27,
+   "covered_mm": {
+    "bins": 27.0,
+    "trapezoid": 26.0
+   },
+   "difference_from_published": {
+    "resistance": -1.1102230246251565e-16,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.04412018824102558,
+    "trapezoid": 0.04270877359514133,
+    "half_end_bins": 0.00141141464588425,
+    "change_percent": -3.199022266572815
+   },
+   "inertance": {
+    "bins": 0.009672688096253526,
+    "trapezoid": 0.009350640554665215,
+    "half_end_bins": 0.00032204754158831093,
+    "change_percent": -3.32945235474974
+   }
+  },
+  {
+   "case": "KiTS-00146",
+   "vessel": "left",
+   "sections": 18,
+   "accepted": 18,
+   "covered_mm": {
+    "bins": 18.0,
+    "trapezoid": 17.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.03398348895094772,
+    "trapezoid": 0.032143004984943886,
+    "half_end_bins": 0.0018404839660038303,
+    "change_percent": -5.415818159990627
+   },
+   "inertance": {
+    "bins": 0.007011016288085606,
+    "trapezoid": 0.006636906095567854,
+    "half_end_bins": 0.00037411019251775145,
+    "change_percent": -5.336033709599397
+   }
+  },
+  {
+   "case": "KiTS-00156",
+   "vessel": "right",
+   "sections": 57,
+   "accepted": 57,
+   "covered_mm": {
+    "bins": 57.0,
+    "trapezoid": 56.0
+   },
+   "difference_from_published": {
+    "resistance": 2.220446049250313e-16,
+    "inertance": -2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.06782917908756751,
+    "trapezoid": 0.06689606728377069,
+    "half_end_bins": 0.0009331118037968131,
+    "change_percent": -1.3756790460226154
+   },
+   "inertance": {
+    "bins": 0.017888219580951853,
+    "trapezoid": 0.01761172841982577,
+    "half_end_bins": 0.00027649116112608114,
+    "change_percent": -1.545660594531728
+   }
+  },
+  {
+   "case": "KiTS-00156",
+   "vessel": "left",
+   "sections": 14,
+   "accepted": 14,
+   "covered_mm": {
+    "bins": 14.0,
+    "trapezoid": 13.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": -1.1102230246251565e-16
+   },
+   "resistance": {
+    "bins": 0.013313320266751002,
+    "trapezoid": 0.012244547232380281,
+    "half_end_bins": 0.00106877303437072,
+    "change_percent": -8.02784739611424
+   },
+   "inertance": {
+    "bins": 0.003905661154773515,
+    "trapezoid": 0.0036096312979400245,
+    "half_end_bins": 0.0002960298568334909,
+    "change_percent": -7.579506902990851
+   }
+  },
+  {
+   "case": "C3L-01465",
+   "vessel": "right",
+   "sections": 26,
+   "accepted": 26,
+   "covered_mm": {
+    "bins": 26.0,
+    "trapezoid": 25.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": 0.0
+   },
+   "resistance": {
+    "bins": 0.022744155180296044,
+    "trapezoid": 0.021840399447069538,
+    "half_end_bins": 0.0009037557332265074,
+    "change_percent": -3.9735735447736342
+   },
+   "inertance": {
+    "bins": 0.007004794845476676,
+    "trapezoid": 0.006730631216671213,
+    "half_end_bins": 0.0002741636288054625,
+    "change_percent": -3.9139423045701727
+   }
+  },
+  {
+   "case": "C3L-01465",
+   "vessel": "left",
+   "sections": 30,
+   "accepted": 30,
+   "covered_mm": {
+    "bins": 30.0,
+    "trapezoid": 29.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": 0.0
+   },
+   "resistance": {
+    "bins": 0.019749918140563153,
+    "trapezoid": 0.019128633799806016,
+    "half_end_bins": 0.0006212843407571383,
+    "change_percent": -3.145756535978339
+   },
+   "inertance": {
+    "bins": 0.007035117194936711,
+    "trapezoid": 0.006807022172146323,
+    "half_end_bins": 0.00022809502279038963,
+    "change_percent": -3.242234869300431
+   }
+  },
+  {
+   "case": "C3N-00312",
+   "vessel": "right",
+   "sections": 33,
+   "accepted": 33,
+   "covered_mm": {
+    "bins": 33.0,
+    "trapezoid": 32.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.024796649599519903,
+    "trapezoid": 0.024149166548335287,
+    "half_end_bins": 0.000647483051184617,
+    "change_percent": -2.6111715156758586
+   },
+   "inertance": {
+    "bins": 0.008226052028674071,
+    "trapezoid": 0.00799586548916791,
+    "half_end_bins": 0.0002301865395061596,
+    "change_percent": -2.798262625908332
+   }
+  },
+  {
+   "case": "C3N-00312",
+   "vessel": "left",
+   "sections": 21,
+   "accepted": 21,
+   "covered_mm": {
+    "bins": 21.0,
+    "trapezoid": 20.0
+   },
+   "difference_from_published": {
+    "resistance": -1.1102230246251565e-16,
+    "inertance": 0.0
+   },
+   "resistance": {
+    "bins": 0.023203872053229355,
+    "trapezoid": 0.022391459168935673,
+    "half_end_bins": 0.0008124128842936844,
+    "change_percent": -3.501195328219442
+   },
+   "inertance": {
+    "bins": 0.006358699540071004,
+    "trapezoid": 0.006099765762808583,
+    "half_end_bins": 0.00025893377726242113,
+    "change_percent": -4.072118451747608
+   }
+  },
+  {
+   "case": "C3N-00380",
+   "vessel": "right",
+   "sections": 37,
+   "accepted": 37,
+   "covered_mm": {
+    "bins": 37.0,
+    "trapezoid": 36.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": -2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.0699878635576118,
+    "trapezoid": 0.06812786655153104,
+    "half_end_bins": 0.0018599970060807585,
+    "change_percent": -2.6575993487066074
+   },
+   "inertance": {
+    "bins": 0.014690717055024043,
+    "trapezoid": 0.014297342849413612,
+    "half_end_bins": 0.0003933742056104328,
+    "change_percent": -2.677705956333165
+   }
+  },
+  {
+   "case": "C3N-00380",
+   "vessel": "left",
+   "sections": 18,
+   "accepted": 18,
+   "covered_mm": {
+    "bins": 18.0,
+    "trapezoid": 17.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.12714761534920238,
+    "trapezoid": 0.1136649934092993,
+    "half_end_bins": 0.013482621939903074,
+    "change_percent": -10.603912549105987
+   },
+   "inertance": {
+    "bins": 0.01340077164394692,
+    "trapezoid": 0.012358372871874088,
+    "half_end_bins": 0.0010423987720728323,
+    "change_percent": -7.778647377695447
+   }
+  },
+  {
+   "case": "C3N-01524",
+   "vessel": "right",
+   "sections": 34,
+   "accepted": 34,
+   "covered_mm": {
+    "bins": 34.0,
+    "trapezoid": 33.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": 0.0
+   },
+   "resistance": {
+    "bins": 0.049425634601610924,
+    "trapezoid": 0.04841575444465744,
+    "half_end_bins": 0.0010098801569534777,
+    "change_percent": -2.043231543901247
+   },
+   "inertance": {
+    "bins": 0.011754503303809623,
+    "trapezoid": 0.011467523134084147,
+    "half_end_bins": 0.0002869801697254737,
+    "change_percent": -2.4414487138088248
+   }
+  },
+  {
+   "case": "C3N-01536",
+   "vessel": "right",
+   "sections": 47,
+   "accepted": 47,
+   "covered_mm": {
+    "bins": 47.0,
+    "trapezoid": 46.0
+   },
+   "difference_from_published": {
+    "resistance": -1.1102230246251565e-16,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.015582514481478528,
+    "trapezoid": 0.01533224685027545,
+    "half_end_bins": 0.00025026763120307796,
+    "change_percent": -1.6060798884579786
+   },
+   "inertance": {
+    "bins": 0.007802337402513865,
+    "trapezoid": 0.007658699895826857,
+    "half_end_bins": 0.00014363750668700844,
+    "change_percent": -1.8409548225987837
+   }
+  },
+  {
+   "case": "C3N-01536",
+   "vessel": "left",
+   "sections": 8,
+   "accepted": 8,
+   "covered_mm": {
+    "bins": 8.0,
+    "trapezoid": 7.0
+   },
+   "difference_from_published": {
+    "resistance": -2.220446049250313e-16,
+    "inertance": 0.0
+   },
+   "resistance": {
+    "bins": 0.002019691937447816,
+    "trapezoid": 0.0017387731802931022,
+    "half_end_bins": 0.00028091875715471404,
+    "change_percent": -13.908990373536712
+   },
+   "inertance": {
+    "bins": 0.0011515893276071356,
+    "trapezoid": 0.0010020147371067592,
+    "half_end_bins": 0.00014957459050037635,
+    "change_percent": -12.988535662376666
+   }
+  },
+  {
+   "case": "C3L-02112",
+   "vessel": "right",
+   "sections": 44,
+   "accepted": 44,
+   "covered_mm": {
+    "bins": 44.0,
+    "trapezoid": 43.0
+   },
+   "difference_from_published": {
+    "resistance": 2.220446049250313e-16,
+    "inertance": 0.0
+   },
+   "resistance": {
+    "bins": 0.033214977836013744,
+    "trapezoid": 0.03254925616295941,
+    "half_end_bins": 0.0006657216730543355,
+    "change_percent": -2.0042815513563794
+   },
+   "inertance": {
+    "bins": 0.01059736377135628,
+    "trapezoid": 0.010366077984533473,
+    "half_end_bins": 0.00023128578682280626,
+    "change_percent": -2.182484170713761
+   }
+  },
+  {
+   "case": "C3L-02112",
+   "vessel": "left",
+   "sections": 21,
+   "accepted": 21,
+   "covered_mm": {
+    "bins": 21.0,
+    "trapezoid": 20.0
+   },
+   "difference_from_published": {
+    "resistance": 2.220446049250313e-16,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.016697956512295893,
+    "trapezoid": 0.016100278173704113,
+    "half_end_bins": 0.0005976783385917806,
+    "change_percent": -3.57935019265182
+   },
+   "inertance": {
+    "bins": 0.005334803979942768,
+    "trapezoid": 0.005122150976621246,
+    "half_end_bins": 0.00021265300332152205,
+    "change_percent": -3.9861446478827056
+   }
+  },
+  {
+   "case": "C3N-00513",
+   "vessel": "right",
+   "sections": 36,
+   "accepted": 36,
+   "covered_mm": {
+    "bins": 36.0,
+    "trapezoid": 35.0
+   },
+   "difference_from_published": {
+    "resistance": -1.1102230246251565e-16,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.09898701377112577,
+    "trapezoid": 0.09670770406886739,
+    "half_end_bins": 0.002279309702258379,
+    "change_percent": -2.3026350785048666
+   },
+   "inertance": {
+    "bins": 0.017148175513517036,
+    "trapezoid": 0.01671328911048875,
+    "half_end_bins": 0.0004348864030282842,
+    "change_percent": -2.5360505710096515
+   }
+  },
+  {
+   "case": "C3N-00513",
+   "vessel": "left",
+   "sections": 25,
+   "accepted": 25,
+   "covered_mm": {
+    "bins": 25.0,
+    "trapezoid": 24.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": 2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.07302832084237967,
+    "trapezoid": 0.07068870053366154,
+    "half_end_bins": 0.002339620308718135,
+    "change_percent": -3.2037164236157656
+   },
+   "inertance": {
+    "bins": 0.012191426706206772,
+    "trapezoid": 0.011763730415625638,
+    "half_end_bins": 0.00042769629058113335,
+    "change_percent": -3.508172594462544
+   }
+  },
+  {
+   "case": "TCGA-KM-8440",
+   "vessel": "right",
+   "sections": 33,
+   "accepted": 33,
+   "covered_mm": {
+    "bins": 33.0,
+    "trapezoid": 32.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": 0.0
+   },
+   "resistance": {
+    "bins": 0.07328436363347592,
+    "trapezoid": 0.07160100724871475,
+    "half_end_bins": 0.0016833563847611572,
+    "change_percent": -2.2970198570329337
+   },
+   "inertance": {
+    "bins": 0.014147079065812345,
+    "trapezoid": 0.013781535388036382,
+    "half_end_bins": 0.0003655436777759637,
+    "change_percent": -2.5838809274723817
+   }
+  },
+  {
+   "case": "TCGA-KM-8440",
+   "vessel": "left",
+   "sections": 8,
+   "accepted": 8,
+   "covered_mm": {
+    "bins": 8.0,
+    "trapezoid": 7.0
+   },
+   "difference_from_published": {
+    "resistance": -2.220446049250313e-16,
+    "inertance": -2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.00834519433669973,
+    "trapezoid": 0.007401132819004029,
+    "half_end_bins": 0.000944061517695703,
+    "change_percent": -11.312636705702516
+   },
+   "inertance": {
+    "bins": 0.002361032421247472,
+    "trapezoid": 0.002081335766182195,
+    "half_end_bins": 0.000279696655065277,
+    "change_percent": -11.846370788821991
+   }
+  },
+  {
+   "case": "TCGA-KM-8442",
+   "vessel": "right",
+   "sections": 32,
+   "accepted": 32,
+   "covered_mm": {
+    "bins": 32.0,
+    "trapezoid": 31.0
+   },
+   "difference_from_published": {
+    "resistance": 0.0,
+    "inertance": 0.0
+   },
+   "resistance": {
+    "bins": 0.0811330606717281,
+    "trapezoid": 0.0790795827961126,
+    "half_end_bins": 0.002053477875615486,
+    "change_percent": -2.5310001355970724
+   },
+   "inertance": {
+    "bins": 0.014535934838962728,
+    "trapezoid": 0.014130704461149066,
+    "half_end_bins": 0.0004052303778136629,
+    "change_percent": -2.7877833954474296
+   }
+  },
+  {
+   "case": "TCGA-KM-8442",
+   "vessel": "left",
+   "sections": 20,
+   "accepted": 20,
+   "covered_mm": {
+    "bins": 20.0,
+    "trapezoid": 19.0
+   },
+   "difference_from_published": {
+    "resistance": -2.220446049250313e-16,
+    "inertance": -2.220446049250313e-16
+   },
+   "resistance": {
+    "bins": 0.06220261189880276,
+    "trapezoid": 0.05956142056735993,
+    "half_end_bins": 0.0026411913314428382,
+    "change_percent": -4.246110011810722
+   },
+   "inertance": {
+    "bins": 0.009892371911425711,
+    "trapezoid": 0.009451253293932984,
+    "half_end_bins": 0.00044111861749272676,
+    "change_percent": -4.4591794712371735
+   }
+  }
+ ],
+ "human_review": "pending: side, endpoints and connection",
+ "change_percent": {
+  "resistance": {
+   "smallest": -13.908990373536712,
+   "median": -3.2013693450942906,
+   "largest": -1.3756790460226154
+  },
+  "inertance": {
+   "smallest": -12.988535662376666,
+   "median": -3.418812474606142,
+   "largest": -1.545660594531728
+  }
+ }
+}

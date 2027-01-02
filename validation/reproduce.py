@@ -16,6 +16,9 @@ never as passed:
     --viewer          Node tests, build check and browser tests (needs npm ci, playwright)
 
 Independent stages run in parallel. Exit status 1 if any stage fails.
+
+The verdict speaks only for the stages that ran. Readiness is COMPLETE only if
+every stage ran, none is incomplete and no unit test was skipped.
 """
 
 from __future__ import annotations
@@ -115,6 +118,16 @@ def execute(item: tuple[str, tuple]) -> tuple[str, dict]:
     return name, record
 
 
+def readiness(results: dict[str, dict], blocked: dict[str, str]) -> tuple[str, list[str]]:
+    """Whether the evidence is complete, and what is missing."""
+    failed = [f"{name}: failed" for name, r in results.items() if r["status"] == FAIL]
+    missing = [f"{name}: {reason}" for name, reason in blocked.items()]
+    missing += [f"{name}: {r['status']}" for name, r in results.items() if r["status"] not in (PASS, FAIL)]
+    missing += [f"{name}: {r['skipped']} tests skipped" for name, r in results.items() if r.get("skipped")]
+    missing += [f"{name}: no test ran" for name, r in results.items() if name.startswith("unit/") and not r.get("tests")]
+    return "FAILED" if failed else "INCOMPLETE" if missing else "COMPLETE", failed + missing
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Reproduce the full verification evidence.")
     parser.add_argument("--out", type=Path, required=True)
@@ -147,8 +160,9 @@ def main(argv: list[str] | None = None) -> int:
     results["atlas"] = execute(("atlas", (script("atlas_check.py", *atlas, "--out", out / "atlas"), {}, {0: PASS, 3: "INCOMPLETE"})))[1]
 
     failed = [name for name, r in results.items() if r["status"] == FAIL]
+    ready, open_points = readiness(results, blocked)
     summary = {
-        "schema": "healthhub.claude.reproduction.v1", "verdict": FAIL if failed else PASS, "failed": failed,
+        "schema": "healthhub.claude.reproduction.v1", "verdict": FAIL if failed else PASS, "failed": failed, "readiness": ready, "open": open_points,
         "python": platform.python_version(), "system": f"{platform.system()} {platform.machine()}",
         "inputs": {name: sha256(ROOT / name) for name in ("examples/renal.csv", "examples/summary.json")},
         "unit_tests": sum(r.get("tests", 0) for r in results.values()), "unit_tests_skipped": sum(r.get("skipped", 0) for r in results.values()),
@@ -162,6 +176,7 @@ def main(argv: list[str] | None = None) -> int:
     for name, reason in blocked.items():
         print(f"{'—':11s} {name}: {reason}")
     print(f"{summary['verdict']}: {summary['unit_tests']} unit tests ({summary['unit_tests_skipped']} skipped) -> {args.out}")
+    print(f"readiness {ready}" + (f", {len(open_points)} open: " + "; ".join(open_points) if open_points else ""))
     return 1 if failed else 0
 
 

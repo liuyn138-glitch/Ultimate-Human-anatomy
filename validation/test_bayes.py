@@ -120,5 +120,56 @@ class Study(unittest.TestCase):
         self.assertAlmostEqual(study.chi_square_tail(43.8202, 19), 0.001, delta=1e-4)
 
 
+class Inputs(unittest.TestCase):
+    """The five calls of reports/codex/r2/README.md and their neighbours must be refused."""
+
+    def test_step_counts(self):
+        for steps in (0, -4, 3, 4.0, True):
+            with self.subTest(steps=steps), self.assertRaises(ParameterError):
+                bayes.reduce_samples("qin", [7.0, 8.0, 9.0, 8.0], steps, 0.1)
+            with self.subTest(steps=steps), self.assertRaises(ParameterError):
+                bayes.expected((1, 2, 3), ("qin",), steps=steps)
+        for cycles in (0, -1, math.nan, math.inf):
+            with self.subTest(cycles=cycles), self.assertRaises(ParameterError):
+                bayes.expected((1, 2, 3), ("qin",), cycles)
+
+    def test_noise_signals_and_samples(self):
+        good = [7.0, 8.0, 9.0, 8.0]
+        for sigma in (-0.1, 0.0, math.nan, math.inf):
+            with self.subTest(sigma=sigma), self.assertRaises(ParameterError):
+                bayes.reduce_samples("qin", good, 4, sigma)
+            with self.subTest(sigma=sigma), self.assertRaises(ParameterError):
+                bayes.expected((1, 2, 3), ("qin",), noise={"qin": sigma})
+        for signal, samples in (("pa", good), ("", good), ("qin", [7.0, math.nan, 9.0, 8.0]), ("qin", [7.0, math.inf, 9.0, 8.0]), ("qin", [])):
+            with self.subTest(signal=signal, samples=samples), self.assertRaises(ParameterError):
+                bayes.reduce_samples(signal, samples, 4, 0.1)
+
+    def test_scales(self):
+        for bad in (math.nan, math.inf, -1.0):
+            with self.subTest(gain_sd=bad), self.assertRaises(ParameterError):
+                bayes.Problem((), gain_sd=bad)
+            with self.subTest(inflation=bad), self.assertRaises(ParameterError):
+                bayes.Problem((), inflation=bad)
+        for bad in (math.nan, math.inf, 0.0, -1.0):
+            with self.subTest(prior_sd=bad), self.assertRaises(ParameterError):
+                bayes.Prior(sd=(0.5, bad, 0.5))
+
+    def test_quantile_levels(self):
+        w = bayes.Weighted([(1,), (2,)], [0.4, 0.6])
+        for level in (-1, -1e-9, 1 + 1e-9, math.nan):
+            with self.subTest(level=level), self.assertRaises(ParameterError):
+                w.quantiles(lambda r: r[0], (0.5, level))
+        self.assertEqual(w.quantiles(lambda r: r[0], (0, 0.39, 0.41, 1)), [1, 1, 2, 2])
+
+    def test_noise_cannot_be_estimated_without_a_residual(self):
+        clean = bayes.reduce_samples("qin", bayes.waveform(LEFT, "qin", 240), 240, 0.1)
+        self.assertLess(clean.rss, 1e-20)
+        with self.assertRaises(ParameterError):
+            bayes.Problem((clean,), noise="estimated")
+        bayes.Problem((clean,))                                       # known noise stays valid
+        noisy = bayes.synthesize(LEFT, ("qin",), random.Random(1), noise={"qin": 1e-6})
+        self.assertGreater(bayes.Problem(noisy, noise="estimated").scale(noisy[0]), 0)
+
+
 if __name__ == "__main__":
     unittest.main()

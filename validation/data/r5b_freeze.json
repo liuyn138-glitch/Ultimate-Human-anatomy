@@ -1,0 +1,130 @@
+{
+ "schema": "healthhub.claude.r5b-freeze.v1",
+ "files": {
+  "forecast_cases.py": "f9f1765901b0c8c77dae2bb69b268afb6607e903fb72bbeee3dfa4aac1e4f117",
+  "forecast_reference.py": "50241d80b99838ade7f0ca38b36a52bc321e01112175f4056362d64a98318877",
+  "forecast_score.py": "0bf3862dbe908044e2aebcf64fe3d4bfa3251b9ac4cecfd8bd46d54794f37536",
+  "forecast_adapter.py": "510ec45c03800e5e33073f9991509ad9f49d378d5d3094794678ed44571884ef",
+  "forecast_study.py": "b127f0ba2296dfbd11dff0248dc954f1a68a0fac51f08368ee7c9c1d49caa9ef"
+ },
+ "detector_stress": {
+  "first_altered_sample": 6297,
+  "removed": [
+   6200
+  ],
+  "added": [
+   6300
+  ],
+  "half_count_edge": [
+   6200,
+   6500
+  ]
+ },
+ "memory_sweep": {
+  "visible_above": 0.05,
+  "invisible_below": 0.05
+ },
+ "operating_limits": {
+  "storage": {
+   "predictive_gain": [
+    "at least",
+    0.8
+   ],
+   "state_attribution": [
+    "at least",
+    0.8
+   ]
+  },
+  "instrument": {
+   "predictive_gain": [
+    "at least",
+    0.8
+   ],
+   "state_attribution": [
+    "at least",
+    0.8
+   ]
+  },
+  "storage_fast": {
+   "predictive_gain": [
+    "at most",
+    0.125
+   ],
+   "state_attribution": [
+    "at most",
+    0.125
+   ]
+  },
+  "forcing": {
+   "predictive_gain": [
+    "at most",
+    0.125
+   ],
+   "state_attribution": [
+    "at most",
+    0.125
+   ]
+  },
+  "innovation": {
+   "predictive_gain": [
+    "at most",
+    0.125
+   ],
+   "state_attribution": [
+    "at most",
+    0.125
+   ]
+  },
+  "clock": {
+   "predictive_gain": [
+    "at most",
+    0.125
+   ],
+   "state_attribution": [
+    "at most",
+    0.125
+   ]
+  },
+  "abrupt": {
+   "predictive_gain": [
+    "at most",
+    0.125
+   ],
+   "state_attribution": [
+    "at most",
+    0.125
+   ]
+  },
+  "drift": {
+   "state_attribution": [
+    "at most",
+    0.125
+   ]
+  }
+ },
+ "withheld": {
+  "sha256": "79e7eaafc001de57f9b52f58b022697773b7c1994665024f33f79b97e7c49cad",
+  "studies": 24,
+  "seeds": 1152,
+  "release": "together with reports/claude/R5B_AUDIT.md",
+  "candidate_rule": "forecast_study.candidate_seeds(full commit SHA of the candidate)"
+ },
+ "version": "1.0.0",
+ "date": "2027-01-02",
+ "base": "cd9bac4d992f52e441dbd86bea7f15714ae5aa3e",
+ "r5a_head": "6cfd6696bf4c5f4578658b0ebf7568b41554fefd",
+ "protocol_sha256": "2c398939ae3a9d7fe4df8439f4f12c1430b964999cf28949892235fb970eb40e",
+ "decision": {
+  "margin": 0.05,
+  "one_sided_level": 0.95,
+  "units_per_study": 6,
+  "least_coverage": 0.95,
+  "most_false": 0.05,
+  "tie": 1e-09,
+  "primary": [
+   "continuous",
+   "strong",
+   "next_event"
+  ]
+ }
+}

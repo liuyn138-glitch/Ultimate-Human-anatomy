@@ -1,6 +1,7 @@
 """Common carotid artery and upper thoracic aorta of Boileau et al. 2015.
 
     python validation/boileau.py --source DIR   # rebuild data/boileau2015.json
+    python validation/boileau.py --source DIR --corrections   # rebuild data/boileau2015_corrections.json
     python validation/boileau.py                # run both cases and print the errors
 
 E. Boileau et al., A benchmark study of numerical schemes for one-dimensional
@@ -15,6 +16,7 @@ the JSON file. Needs NumPy.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import sys
@@ -25,11 +27,35 @@ import numpy as np
 from artery import ML, Artery, Terminal, balance, solve, steps_for
 
 HERE = Path(__file__).resolve().parent
-STORE = HERE / "data/boileau2015.json"
+STORE = HERE / "data/boileau2015.json"                          # as imported, never edited
+CORRECTIONS = HERE / "data/boileau2015_corrections.json"         # versioned changes applied by load()
 CODES = ("DCG", "LCG", "FEM", "FVM", "McC", "STM")
 QUANTITIES = ("p", "q", "dr", "dp")  # kPa, mL/s, mm, kPa: at mid-vessel; dp = inlet - outlet
 METRICS = ("rms", "max", "sys", "dias")
 ROW_LAG = {"DCG": 1}  # the DCG file starts one row later than the others (t = 0.001 s)
+
+
+def digest(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+def load(corrected: bool = True) -> dict:
+    """The imported file, by default with the listed corrections. Both files stay as they are."""
+    store = json.loads(STORE.read_text(encoding="utf-8"))
+    if corrected:
+        change = json.loads(CORRECTIONS.read_text(encoding="utf-8"))
+        if digest(STORE) != change["applies_to_sha256"]:
+            raise ValueError("the corrections belong to another version of boileau2015.json")
+        for c in change["corrections"]:
+            column = store["cases"][c["case"]]["published"][c["quantity"]][c["metric"]]
+            i = CODES.index(c["code"])
+            if column[i] != c["from"]:
+                raise ValueError("the value to be corrected is not the one on record")
+            column[i] = c["to"]
+        for name, check in change["table_check"].items():
+            store["cases"][name]["table_check"] = check
+        store["version"] = change["version"]
+    return store
 
 
 def errors(own: dict, ref: dict) -> dict:
@@ -116,7 +142,7 @@ def compare(name: str, cells: int = 64, alpha: float = 1.0) -> dict:
     as printed, and with its mean replaced by the mean flow the codes really
     carry (five of them carry 0.25 % less than printed in the aorta).
     """
-    case = json.loads(STORE.read_text(encoding="utf-8"))["cases"][name]
+    case = load()["cases"][name]
     done = run(case, cells, alpha)
     own, ref, middle = done.pop("curves"), case["reference"], case["median_of_codes"]
     flow = float(np.median([c["mean_flow"] for c in case["codes"].values()]))
@@ -137,6 +163,54 @@ def compare(name: str, cells: int = 64, alpha: float = 1.0) -> dict:
 # --------------------------------------------------------------------------
 # Import and check of the published data
 # --------------------------------------------------------------------------
+
+def table_gaps(source: Path, name: str, case: dict, offset: float, lag: dict) -> np.ndarray:
+    """Recomputed minus printed errors, by code, quantity and measure."""
+    made = []
+    for code in CODES:
+        d = np.loadtxt(source / name / f"{code}.txt")
+        made.append(errors(sample(d[:, 0], dict(zip(QUANTITIES, d[:, 1:].T)), case, offset + 0.001 * lag.get(code, 0)), case["reference"]))
+    return np.array([[[made[i][q][m] - case["published"][q][m][i] for m in METRICS] for q in QUANTITIES] for i in range(len(CODES))])
+
+
+def alignments(source: Path, name: str, case: dict) -> dict:
+    """Three different claims about time, kept apart.
+
+    timestamp: equal times in all files, at an origin chosen without the table (0 and 55 ms).
+    row: equal row numbers, which shifts DCG by 1 ms because its file starts one row later.
+    search: the origin in 50 to 63 ms that fits the printed table best. This uses the table, so
+    agreement after the search is no independent confirmation of the origin.
+    """
+    def count(ms: int, lag: dict) -> dict:
+        try:
+            gap = np.abs(table_gaps(source, name, case, 0.001 * ms, lag))
+        except ValueError:
+            return {"offset_ms": ms, "numbers_compared": None, "reason": "at least one file of this copy holds no complete period from this origin"}
+        return {"offset_ms": ms, "numbers_compared": int(gap.size), "within_rounding": int((gap <= 0.0051).sum()), "within_0.012": int((gap <= 0.012).sum()), "mean_difference": round(float(gap.mean()), 4), "largest_difference": float(gap.max())}
+    searched = {kind: min((count(ms, lag) for ms in range(50, 64)), key=lambda r: r["mean_difference"]) for kind, lag in (("equal times", {}), ("equal rows", ROW_LAG))}
+    return {"timestamp": [count(ms, {}) for ms in (0, 55)], "row": [count(ms, ROW_LAG) for ms in (0, 55)], "search": searched}
+
+
+def correct(source: Path) -> dict:
+    """Recompute everything that the corrected number enters."""
+    change = json.loads(CORRECTIONS.read_text(encoding="utf-8"))
+    store = json.loads(STORE.read_text(encoding="utf-8"))
+    change["applies_to_sha256"] = digest(STORE)
+    for c in change["corrections"]:
+        case = store["cases"][c["case"]]
+        case["published"][c["quantity"]][c["metric"]][CODES.index(c["code"])] = c["to"]
+        c["recomputed"] = case["codes"][c["code"]]["errors"][c["quantity"]][c["metric"]]
+    change["table_check"], change["alignments"] = {}, {}
+    for name, case in store["cases"].items():
+        scan = {k: float(np.abs(table_gaps(source, name, case, 0.001 * k, ROW_LAG)).mean()) for k in range(50, 64)}
+        best = min(scan, key=scan.get)
+        if 0.001 * best != case["offset_s"]:
+            raise ValueError("the correction changes the chosen offset")
+        gap = np.abs(table_gaps(source, name, case, 0.001 * best, ROW_LAG))
+        change["table_check"][name] = {"numbers_compared": int(gap.size), "within_rounding": int((gap <= 0.0051).sum()), "largest_difference": float(gap.max()), "mean_difference_by_offset_ms": {str(k): round(x, 4) for k, x in scan.items()}}
+        change["alignments"][name] = alignments(source, name, case)
+    return change
+
 
 def rebuild(source: Path) -> dict:
     """Read the supplement, check it against the printed tables, keep what is needed."""
@@ -188,7 +262,11 @@ def write(store: dict) -> None:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--source", type=Path, help="folder with the supplement; rebuilds the stored file")
+    parser.add_argument("--corrections", action="store_true", help="with --source: only recompute the correction file")
     args = parser.parse_args(argv)
+    if args.source and args.corrections:
+        CORRECTIONS.write_text(json.dumps(correct(args.source), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        return 0
     if args.source:
         store = rebuild(args.source)
         write(store)
