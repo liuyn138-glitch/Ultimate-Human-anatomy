@@ -2,7 +2,10 @@
 
 import json
 import math
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
 try:
     import numpy as np
@@ -17,7 +20,7 @@ except ImportError:
 class Benchmark(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.store = json.loads(boileau.STORE.read_text(encoding="utf-8"))["cases"]
+        cls.store = boileau.load()["cases"]
 
     def test_error_measures_by_hand(self):
         ref = {q: [1.0, 2.0, 4.0] for q in boileau.QUANTITIES}
@@ -31,15 +34,37 @@ class Benchmark(unittest.TestCase):
             self.assertAlmostEqual(e[q]["dias"], dias)
 
     def test_stored_curves_return_the_printed_tables(self):
-        """The DCG column was printed with a shift of one row; one aortic number is a misprint."""
+        """Every number, without exception. The DCG column needs a shift of one row."""
         for name, case in self.store.items():
             for i, code in enumerate(boileau.CODES[1:], 1):
                 for q in boileau.QUANTITIES:
                     for m in boileau.METRICS:
-                        if (name, code, q, m) == ("aorta", "STM", "q", "dias"):
-                            continue
                         self.assertAlmostEqual(case["codes"][code]["errors"][q][m], case["published"][q][m][i], delta=0.012, msg=f"{name} {code} {q} {m}")
-            self.assertLessEqual(case["table_check"]["numbers_compared"] - case["table_check"]["within_rounding"], 5)
+            self.assertLess(case["table_check"]["largest_difference"], 0.012)
+        self.assertEqual([c["table_check"]["within_rounding"] for c in self.store.values()], [93, 92])
+
+    def test_correction_is_versioned_and_the_import_untouched(self):
+        raw, change = boileau.load(corrected=False), json.loads(boileau.CORRECTIONS.read_text(encoding="utf-8"))
+        self.assertEqual(raw["cases"]["aorta"]["published"]["q"]["dias"], [2.75, 2.67, 3.09, 3.48, 2.67, 12.95])
+        self.assertEqual(self.store["aorta"]["published"]["q"]["dias"], [2.75, 2.67, 3.09, 3.48, 2.67, 2.95])
+        self.assertAlmostEqual(change["corrections"][0]["recomputed"], 2.95, delta=0.005)
+        for name, case in self.store.items():  # nothing else changes, and the chosen origin stays
+            before = raw["cases"][name]
+            self.assertEqual({k: v for k, v in case.items() if k not in ("published", "table_check")}, {k: v for k, v in before.items() if k not in ("published", "table_check")})
+            for check in (case["table_check"], before["table_check"]):
+                scan = check["mean_difference_by_offset_ms"]
+                self.assertEqual(int(min(scan, key=scan.get)), round(1000 * case["offset_s"]))
+
+    def test_correction_refuses_another_file(self):
+        change = json.loads(boileau.CORRECTIONS.read_text(encoding="utf-8"))
+        for field, value in (("applies_to_sha256", "0" * 64), ("from", 2.0)):
+            bad = json.loads(json.dumps(change))
+            (bad if field in bad else bad["corrections"][0])[field] = value
+            with tempfile.TemporaryDirectory() as folder, self.subTest(field=field):
+                path = Path(folder) / "c.json"
+                path.write_text(json.dumps(bad), encoding="utf-8")
+                with mock.patch.object(boileau, "CORRECTIONS", path), self.assertRaises(ValueError):
+                    boileau.load()
 
     def test_inflow_series(self):
         for case in self.store.values():
