@@ -26,6 +26,17 @@ from typing import Callable, Sequence
 from spec import DRIVE, Bed, ParameterError
 
 Vector = Sequence[float]
+
+
+def _need(condition: bool, message: str) -> None:
+    if not condition:
+        raise ParameterError(message)
+
+
+def _whole(value: object, least: int) -> bool:
+    return isinstance(value, int) and not isinstance(value, bool) and value >= least
+
+
 SIGNALS = ("qin", "qout", "pc")
 SIGMA = {"qin": 0.1, "qout": 0.1, "pc": 1.0}  # assumed noise per sample: mL/s, mL/s, mmHg
 OMEGA = DRIVE.omega
@@ -37,6 +48,10 @@ class Prior:
 
     mean: tuple[float, float, float] = (math.log(3.0), math.log(8.0), math.log(0.12))
     sd: tuple[float, float, float] = (0.5, 0.4, 0.5)
+
+    def __post_init__(self) -> None:
+        _need(len(self.mean) == len(self.sd) == 3 and all(map(math.isfinite, self.mean)), "the prior needs three finite means")
+        _need(all(math.isfinite(s) and s > 0 for s in self.sd), "prior widths must be finite and positive")
 
     def draw(self, rng: random.Random) -> tuple[float, ...]:
         return tuple(rng.gauss(m, s) for m, s in zip(self.mean, self.sd))
@@ -110,6 +125,13 @@ class Observation:
     drive_amplitude: float = DRIVE.amplitude
     lag: float = 0.0  # correlation of neighbouring residuals
 
+    def __post_init__(self) -> None:
+        _need(self.signal in SIGNALS, f"unknown signal {self.signal!r}")
+        _need(_whole(self.count, 4), "at least four samples are needed for a mean, a harmonic and a residual")
+        _need(math.isfinite(self.sigma) and self.sigma > 0, "the noise must be finite and positive")
+        _need(all(map(math.isfinite, (self.mean, self.harmonic.real, self.harmonic.imag, self.drive_mean, self.drive_amplitude, self.lag))), "statistics must be finite")
+        _need(math.isfinite(self.rss) and self.rss >= 0, "the residual sum of squares must be finite and not negative")
+
     def squares(self, mean: float, harmonic: complex) -> float:
         """Sum of squared deviations of the samples from a given model waveform."""
         d = self.harmonic - harmonic
@@ -119,8 +141,9 @@ class Observation:
 def reduce_samples(signal: str, samples: Vector, steps: int, sigma: float, **drive: float) -> Observation:
     """Least-squares mean and harmonic of samples at t = h, 2h, ... over whole cycles."""
     n = len(samples)
-    if n % steps or steps < 4 or n == 0:
+    if not _whole(steps, 4) or n == 0 or n % steps:
         raise ParameterError("samples must cover whole cycles of at least four steps")
+    _need(all(map(math.isfinite, samples)), "samples must be finite")
     angles = [2 * math.pi * k / steps for k in range(1, steps + 1)]
     sine, cosine = [math.sin(a) for a in angles], [math.cos(a) for a in angles]
     mean = math.fsum(samples) / n
@@ -155,6 +178,7 @@ def synthesize(theta: Vector, signals: Sequence[str], rng: random.Random, *, cyc
 
 def expected(theta: Vector, signals: Sequence[str], cycles: float = 1, steps: int = 240, noise: dict | None = None) -> tuple[Observation, ...]:
     """Noise-free statistics with the residual a correct model leaves on average."""
+    _need(_whole(steps, 4) and math.isfinite(cycles) and cycles > 0, "at least four steps and a positive number of cycles are needed")
     result = []
     for signal in signals:
         g0, g1 = gains(to_phi(theta), signal, rate())
@@ -185,8 +209,12 @@ class Problem:
     s: complex = complex(0.0, OMEGA)
 
     def __post_init__(self) -> None:
-        if self.noise not in ("known", "estimated") or self.gain_sd < 0 or self.inflation < 1:
+        if self.noise not in ("known", "estimated") or not 0 <= self.gain_sd < math.inf or not 1 <= self.inflation < math.inf:
             raise ParameterError("invalid noise model")
+        if self.noise == "estimated":
+            for o in self.data:  # rounding alone leaves about 1e-16 of the signal per sample
+                size = max(abs(o.mean), abs(o.harmonic))
+                _need(o.rss > o.count * (1e-12 * size) ** 2, f"{o.signal} fits without residual, so its noise cannot be estimated; give it as known")
 
     @property
     def dimension(self) -> int:
@@ -347,6 +375,7 @@ class Weighted:
         return chosen
 
     def quantiles(self, f: Callable[[Vector], float], levels: Vector) -> list[float]:
+        _need(all(0 <= p <= 1 for p in levels), "quantile levels must lie between 0 and 1")
         pairs = sorted((f(v), w) for v, w in zip(self.draws, self.weights))
         total, cumulative = 0.0, []
         for _, w in pairs:
